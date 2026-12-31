@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB31-ASINTRODUCED
+2027SESSION
+27-0470
+11/05
+31
+SENATEBILL
+ANACT relativetocollectivebargainingbystateemployees.
+SPONSORS: Sen. Fenton, Dist 10; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Harned, Dist 7; Sen. McLaughlin, Dist 9; Sen. Perkins Kwoka, Dist 21; Sen.
+Prentiss,Dist5;Sen.Reardon,Dist15;Sen.Watters,Dist4;Rep.Roy,Rock.31
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Removes the inclusion of a single employee bargaining committee comprised of exclusive
+representatives of all interested bargaining units as a requirement for negotiating cost items and
+termsandconditionsofstateemployment,andreplacesitwithindividualbargainingunits.
+II. Enables bargaining units to jointly engage in collective bargaining negotiations with the
+governor.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB31-ASINTRODUCED
+27-0470
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetocollectivebargainingbystateemployees.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 BargainingbyStateEmployees. AmendRSA273-A:9,Itoreadasfollows:
+2 I. All cost items and terms and conditions of employment affecting state employees in the
+3 classified system generally shall be negotiated by the state, represented by the governor as chief
+4 executive, with [a single employee bargaining committee comprised of exclusive representatives of
+5 all interested bargaining units. Negotiations regarding terms and conditions of employment unique
+6 to] the individual bargaining units and shall be negotiated individually with the representatives of
+7 those units by the governor. Two or more bargaining units may jointly engage in collective
+8 bargainingnegotiationswiththegovernoratthediscretionofthebargainingunits.
+9 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,59 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB23 -ASINTRODUCED
+2027SESSION
+27-0300
+06/09
+23
+SENATEBILL
+ANACT relative to the hiring of tradespeople as educators in career and technical
+educationprograms.
+SPONSORS: Sen. McConkey, Dist 3; Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Carson,
+Dist 14; Sen. Creighton, Dist 8; Sen. Gannon, Dist 23; Sen. Gray, Dist 6; Sen.
+Pearl,Dist17;Sen.Rochefort,Dist1;Rep.Thibault,Merr.25
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillestablishestheeligibilityrequirementsforcareerandtechnicaleducationeducators.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB23-ASINTRODUCED
+27-0300
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the hiring of tradespeople as educators in career and technical
+educationprograms.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Hiring Educators for Career and Technical Education Programs. Amend
+2 RSA188-Ebyinsertingaftersection30thefollowingnewsubdivision:
+3 HiringEducatorsforCareerandTechnicalEducationPrograms
+4 188-E:31 HiringEducatorsforCareerandTechnicalEducationPrograms;Requirements.
+5 I. The local school board, in consultation with the superintendent, may hire any person
+6 interested in employment as a career and technical education educator on a full-time or part-time
+7 basis, without requiring a person to possess a state board of education credential provided that such
+8 person:
+9 (a) Has a minimum of 7 years of successful full-time working experience in their related
+10 CTEfield;
+11 (b) Maintains any and all state or national licensure, certification, or registration, in
+12 theirrelatedCTEfield;
+13 (c) IssubjecttoacriminalhistoryrecordscheckpursuanttoRSA189:13-a;and
+14 (d) Isqualifiedforthepositionbyrelevantexperienceandeducation.
+15 II. The professional code of ethics and the professional code of conduct shall apply to all
+16 individualsworkingasapart-timeorfull-timeeducatorpursuanttothissection.
+17 III. Any person who has had an educator credential, educator license, or other educator
+18 certification revoked under RSA 189:14-c or RSA 189:14-d, or who has been rendered ineligible to be
+19 employed as an educator under another provision of law, shall not be eligible to teach under this
+20 section.
+21 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

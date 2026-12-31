@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB84-ASINTRODUCED
+2027SESSION
+27-0665
+05/07
+84
+SENATEBILL
+ANACT relativetotheadministrationofthecontrolleddrugprescriptionhealthandsafety
+program.
+SPONSORS: Sen.Birdsell,Dist19;Sen.Prentiss,Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows federal health care prescribers, dispensers, or their designees working in federal
+facilitiestoaccessthestatecontrolleddrugprescriptionhealthandsafetyprogram.
+Thebillisarequestofthedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB84-ASINTRODUCED
+27-0665
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheadministrationofthecontrolleddrugprescriptionhealthandsafety
+program.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Department of Health and Human Services; Controlled Drug Prescription Health and Safety
+2 ProgramOperation. AmendRSA126-A:91,IIItoreadasfollows:
+3 III. Only registered prescribers, dispensers, or their designees, and federal health
+4 prescribers, [and] dispensers, or their designees working in federal facilities [located in New
+5 Hampshire,Massachusetts,Maine,andVermont]shallbeeligibletoaccesstheprogram.
+6 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

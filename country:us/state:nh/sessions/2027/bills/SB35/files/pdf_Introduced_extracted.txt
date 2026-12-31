@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB35-ASINTRODUCED
+2027SESSION
+27-0622
+06/09
+35
+SENATEBILL
+ANACT renaming the Route 108 bridge between Newfields and Stratham to "The William
+(Bill)TeboUnitedStatesSubmarineVeteransofWorldWarIIMemorialBridge".
+SPONSORS: Sen. Perkins Kwoka, Dist 21; Sen. Watters, Dist 4; Rep. Cahill, Rock. 10; Rep.
+Simpson,Rock.33;Rep.DiLorenzo,Rock.10
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill renames a bridge on Route 108 between Newfields and Stratham to "The William (Bill)
+TeboUnitedStatesSubmarineVeteransofWorldWarIIMemorialBridge".
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB35-ASINTRODUCED
+27-0622
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT renaming the Route 108 bridge between Newfields and Stratham to "The William
+(Bill)TeboUnitedStatesSubmarineVeteransofWorldWarIIMemorialBridge".
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 TownsofNewfieldsandStratham;TheWilliam(Bill)TeboUnitedStatesSubmarineVeterans
+2 of World War II Memorial Bridge Named. Pursuant to RSA 4:43, the Route 108 bridge between
+3 Newfields and Stratham, otherwise known as Squamscott Bridge, is hereby named The William
+4 (Bill)TeboUnitedStatesSubmarineVeteransofWorldWarIIMemorialBridge.
+5 2 Signage. The cost of design, construction, maintenance, and installation of any signage,
+6 replacement signage, or other markers required under section 1 of this act shall not be a charge to
+7 the state. However, the design, construction, and installation of any signage or other markers
+8 requiredunderthisactshallbeapprovedbythedepartmentoftransportation.
+9 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

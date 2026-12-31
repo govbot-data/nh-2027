@@ -1,0 +1,164 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB239-FN-ASINTRODUCED
+2027SESSION
+27-1440
+05/09
+239-FN
+SENATEBILL
+ANACT relativetothecalculationofcertaingroup Ibenefits withintheretirement system
+andmakinganappropriationtherefor.
+SPONSORS: Sen. McCarthy, Dist 16; Sen. Altschiller, Dist 24; Sen. Harned, Dist 7; Sen.
+Watters,Dist4
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill revises retirement benefits for group I members of the New Hampshire retirement
+system who commenced service prior to July 1, 2011 but who had not vested prior to January 1,
+2012. The bill directs the retirement system to recalculate earned compensation and average final
+compensationforthisgroupandmakesanappropriationforthispurpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB239-FN-ASINTRODUCED
+27-1440
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothecalculationofcertaingroup Ibenefits withintheretirement system
+andmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Definitions;EarnableCompensation;GroupI. AmendRSA100-A:1,XVIItoreadasfollows:
+2 XVII. "Earnablecompensation"shallmean:
+3 (a) For group I members who [have attained vested status prior to January 1, 2012]
+4 commenced service prior to July 1, 2011, the full base rate of compensation paid, as determined
+5 by the employer, plus any overtime pay, holiday and vacation pay, sick pay, longevity or severance
+6 pay, cost of living bonus, annual attendance stipend or bonus, additional pay for extracurricular and
+7 instructional activities for full-time teachers and full-time employees who are employed in
+8 paraprofessional or support position, additional pay for instructional activities of full-time faculty of
+9 the community college system, and any military differential pay, plus the fair market value of non-
+10 cash compensation paid to, or on behalf of, the member for meals or living quarters if subject to
+11 federal income tax, but excluding other compensation except cash incentives paid by an employer to
+12 encourage members to retire, supplemental pay paid by the employer while the member is receiving
+13 workers' compensation, and teacher development pay that is not part of the contracted annual
+14 salary. However, earnable compensation in the final 12 months of creditable service prior to
+15 terminationofemploymentshallbelimitedto1-1/2timesthehigheroftheearnablecompensationin
+16 the 12-month period preceding the final 12 months or the highest compensation year as determined
+17 for the purpose of calculating average final compensation, but excluding the final 12 months. Any
+18 compensation received in the final 12 months of employment in excess of such limit shall not be
+19 subjecttomember or employer contributionstotheretirement system andshall not beconsidered in
+20 the computation of average final compensation. Provided that, the annual compensation limit for
+21 members of governmental defined benefit pension plans under section 401(a)(17) of the United
+22 States Internal Revenue Code of 1986, as amended, shall apply to earnable compensation for all
+23 employees and teachers who first become eligible for membership in the system on or after July 1,
+24 1996. Earnable compensation shall not include compensation in any form paid later than 120 days
+25 after the member's termination of employment from a retirement eligible position, with the limited
+26 exceptions of disability related severance pay paid to a member or retiree no later than 120 days
+27 after a decision by the board of trustees granting the member or retiree disability retirement
+28 benefits pursuant to RSA 100-A:6 and of severance pay which a member was entitled to be paid
+29 within 120 days after termination but which, without the consent of the member and not through
+30 anyfaultofthemember,waspaidmorethan120daysafterthemember'stermination. Themember
+
+SB239-FN-ASINTRODUCED
+-Page2-
+1 shallhavetheburdenofprovingtotheboardoftrusteesthatanyseverancepaymentpaidlaterthan
+2 120 days after the member's termination of employment is earnable compensation and meets the
+3 requirementsofanassertedexceptiontothe120-daypost-terminationpaymentrequirement.
+4 (b)(1) For group I members who [have not attained vested status prior to January 1,
+5 2012] commenced service on or after July 1, 2011, the full base rate of compensation paid, as
+6 determined by the employer, plus compensation over base pay. Compensation over base pay shall
+7 include as applicable, subject to subparagraphs (2) and (3), any overtime pay, cost of living bonus,
+8 annual attendance stipend or bonus, annual longevity pay, additional pay for extracurricular and
+9 instructional activities for full-time teachers and full-time employees who are employed in
+10 paraprofessional or support position, additional pay for instructional activities of full-time faculty of
+11 the community college system and any military differential pay, plus the fair market value of non-
+12 cash compensation paid to, or on behalf of, the member for meals or living quarters if subject to
+13 federal income tax, but excluding other compensation except supplemental pay paid by the employer
+14 while the member is receiving workers' compensation and teacher development pay that is not part
+15 ofthecontractedannualsalary.
+16 (2) Compensation over base pay shall be limited during the highest 5 years of
+17 creditableserviceasprovidedinparagraphXVIII.
+18 (3) Earnable compensation shall not include incentives to encourage members to
+19 retire, severance pay or end-of-career additional longevity payments, and pay for unused sick or
+20 vacation time. Earnable compensation in the final 12 months of creditable service prior to
+21 terminationof employment shall be limited to 11/2times the higher of the earnable compensation in
+22 the 12-month period preceding the final 12 months or the highest compensation year as determined
+23 for the purpose of calculating average final compensation, but excluding the final 12 months. Any
+24 compensation received in the final 12 months of employment in excess of such limit shall not be
+25 subjecttomember or employer contributionstotheretirement system andshall not beconsidered in
+26 the computation of average final compensation. Provided that, the annual compensation limit for
+27 members of governmental defined benefit pension plans under section 401(a)(17) of the United
+28 States Internal Revenue Code of 1986, as amended, shall apply to earnable compensation for all
+29 employees and teachers who first become eligible for membership in the system on or after July 1,
+30 1996. Earnable compensation shall not include compensation in any form paid later than 120 days
+31 afterthemember'sterminationofemploymentfromaretirementeligibleposition.
+32 2 AverageFinalCompensation. AmendRSA100-A:1,XVIIItoreadasfollows:
+33 XVIII. "Averagefinalcompensation"shallmean:
+34 (a) For members who [have attained vested status prior to January 1, 2012]
+35 commencedservicepriortoJuly1,2011,theaverageannualearnablecompensationofamember
+36 during his or her highest 3 years of creditable service, or during all of the years in his or her
+37 creditable service if less than 3 years. For purposes of this calculation, the inclusion of the average
+
+SB239-FN-ASINTRODUCED
+-Page3-
+1 annual compensation for extra and special duty in the 3 years shall not exceed the average annual
+2 amount of compensation for extra and special duty paid to the member over the member's last 7
+3 years of creditable service on or after July 1, 2009, as reported by the employer in accordance with
+4 RSA 100-A:16, VI, or over all of the years in his or her creditable service on or after July 1, 2009 if
+5 lessthan7years.
+6 (b) For group I members who commenced service on or after July 1, 2011 [or who have
+7 not attained vested status prior to January 1, 2012,] the average annual earnable compensation of a
+8 memberduringhisorherhighest5yearsofcreditableservice,orduringalloftheyearsinhisorher
+9 creditable service if less than 5 years. For purposes of inclusion in this calculation, the average
+10 percentage of compensation paid in excess of the full base rate of compensation in the highest 5
+11 years shall not exceed the average percentage of compensation paid in excess of the full base rate of
+12 compensation over all the member's years of service on or after January 1, 2012, but excluding the
+13 highest5years.
+14 3 RecalculationofRetirementBenefitsforCertainGroupIMembers.
+15 I. The New Hampshire retirement system shall recalculate retirement benefits for group I
+16 memberswhosemembershipcommencedbeforeJuly1,2011,butwhohadnotattainedvestedstatus
+17 as of January 1, 2012, as though the changes to earnable compensation and average final
+18 compensation enacted in 2011, 224 had not applied to such members. Any member whose
+19 membership commenced before July 1, 2011 and whose retirement allowance was calculated using
+20 the post-2011 provisions shall be entitled to have such retirement allowance recalculated under the
+21 law in effect immediately prior to July 1, 2011. The retirement system shall identify all group I
+22 eligible members and beneficiaries, determine any underpayments resulting from application of the
+23 post-2011provisions,anddevelopaplantomakeretroactivepaymentsofsuchamountsinamanner
+24 similar to the reimbursement process previously authorized for group II members pursuant to 2025,
+25 142:11-25,27.
+26 II. On or before November 1, 2027, the retirement system shall submit its finding and
+27 recommendations, including the benefits distribution plan and any recommendations for legislation,
+28 to the senate president, the speaker of the house of representatives, the senate clerk, the house
+29 clerk,thegovernor,andthestatelibrary.
+30 4 Funding; Appropriations. The sum necessary to fund the cost of providing benefits to group I
+31 employees eligible for a recalculation of benefits in accordance with section 3 of this act is hereby
+32 appropriated to the New Hampshire retirement system for the fiscal year ending June 30, 2029, and
+33 each state fiscal year every year thereafter in accordance with the actuarial formula provided by the
+34 retirement system. Such sums shall be transferred on July 1 each year until 2034. The governor is
+35 authorized to draw a warrant for said sums out of any money in the treasury not otherwise
+36 appropriated.
+37 5 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1440
+12/18/2026
+SB 239-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the calculation of certain group I benefits within the retirement
+system and making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/17/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

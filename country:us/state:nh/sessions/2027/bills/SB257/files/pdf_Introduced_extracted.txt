@@ -1,0 +1,196 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB257-FN-ASINTRODUCED
+2027SESSION
+27-0626
+07/05
+257-FN
+SENATEBILL
+ANACT extending the taxation and regulation of tobacco products to include nicotine-
+analagousproducts.
+SPONSORS: Sen. Reardon, Dist 15; Sen. Rochefort, Dist 1; Rep. Hunt, Ches. 14; Rep. J.
+Sullivan,Graf.2;Rep.Stringham,Graf.3
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill extends the taxation and regulation of tobacco products to include nicotine-analagous
+products.
+ThisbillisarequestoftheNewHampshireliquorcommission.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB257-FN-ASINTRODUCED
+27-0626
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT extending the taxation and regulation of tobacco products to include nicotine-
+analagousproducts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 TobaccoTax;Definitions. AmendRSA78:1,III-atoreadasfollows:
+2 III-a. "Electronic cigarette" means a noncombustible device regardless of shape or size that
+3 can be used to deliver aerosolized or vaporized nicotine, or a nicotine analogue, to a person
+4 inhaling from the device, including but not limited to a device manufactured, distributed, marketed,
+5 or sold as an electronic cigarette, electronic cigar, electronic cigarillo, electronic pipe, electronic
+6 hookah, vape pen, or any other similar product or device under any other product name or
+7 descriptor. The term includes any liquid or other substance containing nicotine that is intended to
+8 be used with or in such a device, including in a closed cartridge or container that is not intended to
+9 beopened.
+10 2 New Paragraph; Tobacco Tax; Definitions. Amend RSA 78:1 by inserting after paragraph VI
+11 thefollowingnewparagraph:
+12 VI-a. “Nicotineanalogue”meansasubstance:
+13 (a)(1) Where the chemical structure is substantially similar to the chemical structure of
+14 nicotine;or
+15 (2) Which has, purports to have, or is represented to have, an effect on the central
+16 nervoussystemthatissimilartoorgreaterthantheeffectofnicotine.
+17 (b) Factors relevant to determining whether a substance is a nicotine analogue shall
+18 include, but are not limited to, the marketing, advertising, and labeling of the substance and
+19 whether the substance has been manufactured, formulated, sold, distributed, or marketed with the
+20 intenttoavoidtheprovisionsofthisparagraphorotherapplicableprovisionsoflaw.
+21 3 TobaccoTax;Definitions. AmendRSA78:1,XIIItoreadasfollows:
+22 XIII. "Tobacco products" means any product containing, made, or derived from tobacco or
+23 nicotine, or a nicotine analogue, that is intended for human consumption, including but not
+24 limited to cigarettes, electronic cigarettes, loose tobacco, smokeless tobacco, and cigars. Tobacco
+25 products shall not include premium cigars or any product that has been approved by the United
+26 States Food and Drug Administration for sale as a tobacco cessation product and is being marketed
+27 andsoldexclusivelyforsuchapproveduse.
+28 4 TobaccoTax;TaxImposed. AmendRSA78:2,II(b)(1)-(2)toreadasfollows:
+29 (1) For closed cartridges or containers of liquid or other substances containing
+30 nicotine or a nicotine analogue that are not intended to be opened, at a rate of $0.30 per milliliter
+
+SB257-FN-ASINTRODUCED
+-Page2-
+1 on the volume of the liquid or other substance in the cartridge or container as listed by the
+2 manufacturer;and
+3 (2) For containers of liquid or other substances containing nicotine or a nicotine
+4 analoguethatareintendedtobeopened,atarateof8percentofthewholesalesalesprice.
+5 5 Youth Access to and Use of Tobacco Products; Definitions. Amend RSA 126-K:2, I to read as
+6 follows:
+7 I. "Alternative nicotine product" means any noncombustible product containing nicotine
+8 (whether natural or synthetic) or a nicotine analogue that is intended for human consumption,
+9 whether chewed, absorbed, dissolved, ingested, inhaled, or consumed by any other means.
+10 "Alternative nicotine product" does not include any e-cigarettes, e-liquid, or tobacco products, or any
+11 product regulated as a drug or device by the United States Food and Drug Administration under
+12 chapterVoftheFood,DrugandCosmeticAct.
+13 6 Youth Access to and Use of Tobacco Products; Definitions. Amend RSA 126-K:2, II-a - II-c to
+14 readasfollows:
+15 II-a. "Device" means any product composed of a mouthpiece, a heating element, a battery,
+16 and electronic circuits designed or used to deliver any aerosolized or vaporized substance including,
+17 but not limited to, nicotine, a nicotine analogue, or cannabis. Device may include, but is not
+18 limitedto,hookah,e-cigarette,e-cigar,e-pipe,vapepen,ore-hookah.
+19 II-b. "E-cigarette"meansanyelectronicsmokingdevicecomposedofamouthpiece,aheating
+20 element, a battery, and electronic circuits that may or may not contain nicotine, a nicotine
+21 analogue, or e-liquid. This term shall include such devices whether they are manufactured as e-
+22 cigarettes,e-cigars,ore-pipes,orunderanyotherproductname.
+23 II-c. "E-liquid" means any liquid, oil, or wax product containing, but not limited to, nicotine,
+24 anicotineanalogue,orcannabisintendedforuseindevicesusedforinhalation.
+25 7 New Paragraph; Youth Access to and Use of Tobacco Products; Definitions. Amend RSA 126-
+26 K:2byinsertingafterparagraphVthefollowingnewparagraph:
+27 V-a. “Nicotineanalogue”meansasubstance:
+28 (a)(1) Where the chemical structure is substantially similar to the chemical structure of
+29 nicotine;or
+30 (2) Which has, purports to have, or is represented to have, an effect on the central
+31 nervoussystemthatissimilartoorgreaterthantheeffectofnicotine.
+32 (b) Factors relevant to determining whether a substance is a nicotine analogue shall
+33 include, but are not limited to, the marketing, advertising, and labeling of the substance and
+34 whether the substance has been manufactured, formulated, sold, distributed, or marketed with the
+35 intenttoavoidtheprovisionsofthisparagraphorotherapplicableprovisionsoflaw.
+36 8 Youth Access to and Use of Tobacco Products; Definitions. Amend RSA 126-K:2, XI to read as
+37 follows:
+
+SB257-FN-ASINTRODUCED
+-Page3-
+1 XI. "Tobacco product" means any product containing, made or derived from tobacco or
+2 nicotine, or a nicotine analogue, that is intended for human consumption, including but not
+3 limited to cigarettes, electronic cigarettes, loose tobacco, smokeless tobacco, and cigars. Tobacco
+4 products shall not include premium cigars or any product that has been approved by the United
+5 States Food and Drug Administration for sale as a tobacco cessation product and is being marketed
+6 andsoldexclusivelyforsuchapproveduse.
+7 9 DefinitionsandGeneralProvisions;Definitions. AmendRSA175:1,IV-atoreadasfollows:
+8 IV-a. "Alternative nicotine product" means any noncombustible product containing nicotine
+9 (whether natural or synthetic) or a nicotine analogue that is intended for human consumption,
+10 whether chewed, absorbed, dissolved, ingested, inhaled, or consumed by any other means.
+11 "Alternative nicotine product" does not include any e-cigarettes, e-liquid, or tobacco products, or any
+12 product regulated as a drug or device by the United States Food and Drug Administration under
+13 chapterVoftheFood,DrugandCosmeticAct.
+14 10 DefinitionsandGeneralProvisions. AmendRSA175:1,XXXI-atoreadasfollows:
+15 XXXI-a. "E-cigarette" means any electronic smoking device composed of a mouthpiece, a
+16 heating element, a battery, and electronic circuits that may or may not contain nicotine, a nicotine
+17 analogue, or e-liquid. This term shall include such devices whether they are manufactured as e-
+18 cigarettes, e-cigars, or e-pipes, or under any other product name, and e-liquid. "E-liquid" means any
+19 liquid, oil, or wax product containing, but not limited to, nicotine or cannabis intended for use in
+20 devicesusedforinhalation.
+21 11 New Paragraph; Definitions and General Provisions; Definitions. Amend RSA 175:1 by
+22 insertingafterparagraphLXXthefollowingnewparagraph:
+23 LXXI. “Nicotineanalogue”meansasubstance:
+24 (a)(1) Where the chemical structure is substantially similar to the chemical structure of
+25 nicotine;or
+26 (2) Which has, purports to have, or is represented to have, an effect on the central
+27 nervoussystemthatissimilartoorgreaterthantheeffectofnicotine.
+28 (b) Factors relevant to determining whether a substance is a nicotine analogue shall
+29 include, but are not limited to, the marketing, advertising, and labeling of the substance and
+30 whether the substance has been manufactured, formulated, sold, distributed, or marketed with the
+31 intenttoavoidtheprovisionsofthisparagraphorotherapplicableprovisionsoflaw.
+32 12 Definitions and General Provisions; Definitions. Amend RSA 175:1, LXIV-d to read as
+33 follows:
+34 LXIV-d. "Tobacco products" means any product containing, made, or derived from tobacco or
+35 nicotine, or a nicotine analogue, that is intended for human consumption, including but not
+36 limited to cigarettes, e-cigarettes, loose tobacco, smokeless tobacco, and cigars. Tobacco products
+37 shall not include premium cigars or any product that has been approved by the United States Food
+
+SB257-FN-ASINTRODUCED
+-Page4-
+1 and Drug Administration for sale as a tobacco cessation product and is being marketed and sold
+2 exclusivelyforsuchapproveduse.
+3 13 Liquor Licenses and Fees; Retail Tobacco Licenses. Amend RSA 178:19-a, VI to read as
+4 follows:
+5 VI. All New Hampshire tobacco licensees shall abide by all federal laws, regulations, and
+6 rules governing the sale, packaging, distribution and advertising of tobacco products, e-cigarettes,
+7 liquidnicotine,liquidnicotineanalogues,andalternativenicotineproducts.
+8 14 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0626
+12/10/2026
+SB 257-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT extending the taxation and regulation of tobacco products to include
+nicotine-analagous products.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestaterevenue.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+Revenue $0
+($100,000to ($100,000to ($100,000to
+$500,000) $500,000) $500,000)
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+ThisbillexpandsthescopeofRSA78:1,III-atoincludenicotineanaloguesasataxabletobaccoproduct.The
+billwouldresultinanindeterminableincrease inrevenue tothe GeneralFundandthe EducationTrustFund
+beginning in FY 2028. The exact increase in revenue is unknown due to insufficient data regarding use and
+sale of nicotine analogues in the state. The Liquor Commission estimates this range would be between
+$100,000and$500,000.
+Thisbillwouldbeeffectiveuponpassage,whichtheDepartmentofRevenueAdministration(DRA)estimates
+to be either July or August 2027. The DRA further suggests an applicability date of October 1, 2027 to
+accommodate implementation tasks relevant to the bill. Both the DRA and the Liquor Commission report
+beingabletoabsorbanyassociatedincreaseinworkloadandadministrativecostswithexistingresources.
+SOURCE(S)
+DepartmentofRevenueAdministration,LiquorCommission

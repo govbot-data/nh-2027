@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB89-ASINTRODUCED
+2027SESSION
+27-0792
+11/07
+89
+SENATEBILL
+ANACT requiring municipalities to allow multi-family dwelling units in mixed-use
+developmentzoningdistricts.
+SPONSORS: Sen. Long, Dist 20; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. McLaughlin,
+Dist 9; Sen. Reardon, Dist 15; Sen. Watters, Dist 4; Sen. Webber, Dist 2; Rep. A.
+Murray, Hills. 20; Rep. Kerwin, Hills. 40; Rep. Staub, Hills. 25; Rep. Seibert,
+Hills.21
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill clarifies that municipalities shall allow multi-family dwelling units in certain zoning
+districtswithmixed-usedevelopments.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB89-ASINTRODUCED
+27-0792
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring municipalities to allow multi-family dwelling units in mixed-use
+developmentzoningdistricts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Multi-Family Residential Development on Commercially Zoned Land; Amendment to Zoning
+2 Regulations. AmendtheintroductoryparagraphofRSA674:80,Itoreadasfollows:
+3 I. Notwithstanding any provision to the contrary, municipalities shall allow multi-family
+4 dwelling units, as defined in RSA 674:43, I on commercially zoned land, including land in any
+5 zoning district in which mixed-use development is permitted, provided that adequate
+6 infrastructure, including roads, water, and sewage systems, shall be available to support the
+7 development. Where infrastructure is not adequate it may be provided by the applicant in
+8 accordancewithregulations. Indeterminingwhetherinfrastructureisadequate,theplanningboard
+9 may:
+10 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

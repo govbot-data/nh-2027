@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB203 -ASINTRODUCED
+2027SESSION
+27-1344
+11/07
+203
+HOUSEBILL
+ANACT relativetorequirementsforunitowners'associationstovotewithoutameeting.
+SPONSORS: Rep.A.Murray,Hills.20
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires unit owners to petition for special meetings of the unit owners' association
+according to the requirements set in statute and allows unit owners to request a vote without a
+meetinginapetitionforaspecialmeeting.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB203-ASINTRODUCED
+27-1344
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetorequirementsforunitowners'associationstovotewithoutameeting.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Condominium Act; Unit Owners' Associations; Voting Without a Meeting.
+2 AmendRSA356-B:39-abyinsertingafterparagraphVthefollowingnewparagraph:
+3 VI. Unit owners submitting a petition for a special meeting pursuant to RSA 356-B:37, II
+4 may specify in the petition that the proposed action or actions be submitted to a vote without a
+5 meetingpursuant tothis section. Uponreceipt of apetitionsatisfying therequirements of RSA 356-
+6 B:37,II,theassociationshallconducttherequestedvoteinaccordancewiththissection.
+7 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

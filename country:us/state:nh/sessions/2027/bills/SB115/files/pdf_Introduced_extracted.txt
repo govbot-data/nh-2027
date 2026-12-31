@@ -1,0 +1,163 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB115-FN-ASINTRODUCED
+2027SESSION
+27-0352
+04/05
+115-FN
+SENATEBILL
+ANACT relativetostarterhomes,downsizinghomes,andhomedevelopments.
+SPONSORS: Sen. Watters, Dist 4; Sen. McConkey, Dist 3; Sen. McLaughlin, Dist 9; Sen.
+Perkins Kwoka, Dist 21; Sen. Reardon, Dist 15; Sen. Webber, Dist 2; Rep. A.
+Murray,Hills.20;Rep.Dumont,Hills.13
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Creates definitions for starter and downsizing homes, starter and downsizing home
+developments,andcottagecourtdevelopments.
+II. Requires municipalities to allow starter and downsizing homes and qualifying starter and
+downsizinghomedevelopmentswhereverdetachedsingle-familydwellingsarepermitted.
+III. Limits municipal zoning and subdivision requirements for qualifying developments,
+including restrictions on minimum lot sizes, frontage requirements, setbacks, density requirements,
+andotherdimensionalstandards.
+IV. Requiresmunicipalitiestopermitqualifyingcottagecourtdevelopmentsifthedwellingunits
+qualifyasstarteranddownsizinghomes.
+V. Authorizes applicants who are improperly denied approval or subjected to prohibited local
+requirementstorecoverattorney'sfees,litigationcosts,andequitablerelief.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB115-FN-ASINTRODUCED
+27-0352
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetostarterhomes,downsizinghomes,andhomedevelopments.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. ThisactmaybeknownasandcitedastheHomesforEveryGenerationAct.
+2 2 LegislativeFindings. Thegeneralcourtherebyfindsthat:
+3 I. For much of New Hampshire’s history, modestly sized detached single-family homes
+4 provided attainable homeownership opportunities for first-time home buyers, working families, and
+5 olderresidentsseekingtodownsize.
+6 II. Today, relatively few new modestly sized single-family homes are constructed because
+7 locallanduseregulationsoftenmakesuchhomeseconomicallyinfeasible.
+8 III. Asaresult,manyfirst-timehomebuyers,youngfamilies,andolderhomeownersseeking
+9 todownsizeareunabletofindhomesthatmeettheirneedswithintheirowncommunities.
+10 IV. The shortage of attainable owner-occupied housing adversely affects New Hampshire's
+11 workforce,economiccompetitiveness,andlong-termprosperity.
+12 V. Smaller detached single-family homes have historically been an important component of
+13 New Hampshire's housing stock and remain an appropriate form of residential development
+14 throughoutthestate.
+15 VI. Increasing opportunities for starter and downsizing homes while preserving public
+16 health, safety, environmental protection, and municipal infrastructure is a matter of statewide
+17 concern.
+18 3 NewSubdivision;HomesforEveryGenerationAct. AmendRSA674byinsertingaftersection
+19 84thefollowingnewsubdivision:
+20 HomesforEveryGenerationAct
+21 674:85 Inthissubdivision:
+22 I. “Starter and downsizing home” means a detached single-family dwelling containing not
+23 more than 1,600 square feet of finished living area, exclusive of garages, porches, unfinished
+24 basements,unfinishedattics,andaccessorydwellingunitsauthorizedbylaw.
+25 II. “Starter and downsizing home development” means a residential development approved
+26 through subdivision, site plan, or other applicable municipal approval process for which an
+27 application is first accepted as complete after July 1, 2028, and in which not less than 75 percent of
+28 thedetachedsingle-familydwellingsqualifyasstarteranddownsizinghomes.
+29 III. “Cottage court development” means a residential development consisting of detached
+30 single-family dwellings arranged around a shared common open space or courtyard and served by
+31 commonpedestrianfacilities.
+
+SB115-FN-ASINTRODUCED
+-Page2-
+1 674:86 StarterandDownsizingHomeDevelopments.
+2 I.(a) Starter and downsizing homes shall be a permitted use by right on any lot where a
+3 detached single-family dwelling is permitted by themunicipality's zoning ordinance, and starter and
+4 downsizing home development shall be a permitted use by right wherever a detached single-family
+5 dwelling is permitted, with dimensional standards no more restrictive than those applied to single-
+6 family dwellings, except where those dimensional standards are in conflict with state laws and
+7 regulations governing drinkingwater and sewagedisposal. Further, a municipalityshall permit the
+8 subdivision of land for starter and downsizing home development pursuant to subdivision
+9 regulationsadoptedunderRSA674:35.
+10 (b) Any application submitted pursuant to this subdivision shall be reviewed in
+11 accordance with the time requirements of RSA 676:4, I(c). Failure of the planning board to approve
+12 or disapprove a completed application within the applicable time period prescribed by RSA 676:4,
+13 I(c),orwithinanyextensionagreedtobytheapplicant,shallconstituteapprovaloftheapplication.
+14 II. To encourage the construction of starter and downsizing homes while protecting public
+15 health, safety, and the environment, municipalities shall not impose dimensional standards more
+16 restrictivethanthefollowing:
+17 (a) For lots served by both municipal water and municipal sewer, no municipality shall
+18 require a minimum lot size greater than 7,500 square feet. Nothing in this paragraph shall prohibit
+19 amunicipalityfromallowingasmallerminimumlotsize.
+20 (b) For lots not served by both municipal water and municipal sewer, including lots
+21 served by only municipal water or only municipal sewer, no municipality shall require a minimum
+22 lot size greater than necessary to comply with applicable state laws and regulations governing
+23 drinkingwaterandsewagedisposal.
+24 (c) No municipality shall require more than 50 feet of frontage on a public highway.
+25 Where access is provided by a private road or shared driveway approved under municipal
+26 regulations,nominimumfrontageshallberequired.
+27 (d) No municipality shall require setbacks greater than 10 feet for the front, 10 feet for
+28 the side, and 20 feet for the rear. Setbacks shall be measured in accordance with the municipality's
+29 zoningordinance. Nosetbacksshallberequiredbetweenstructuresonthesamelot. Amunicipality
+30 mayadoptsmallersetbackrequirements.
+31 (e) Municipalities shall not impose density, open space, lot coverage, buildable area, or
+32 other dimensional requirements that have the practical effect of requiring lots larger than otherwise
+33 permittedunderthissubdivision.
+34 III. A municipality shall permit cottage court developments as starter and downsizing home
+35 developments if the dwelling units qualify as starter and downsizing homes. However, municipal
+36 regulations, not in conflict with other provisions of state law, may govern common open space,
+37 landscaping, pedestrian circulation, emergency access, utility construction, and storm water
+
+SB115-FN-ASINTRODUCED
+-Page3-
+1 management. If a municipality does not accept the road providing access to a cottage court
+2 development as a public highway, the road shall be deemed a private road and subject to the
+3 provisions of RSA 231:81-a. Nothing in this paragraph shall prohibit municipalities from requiring
+4 compliancewithapplicablestatefireaccessstandardsunderRSA153.
+5 IV. Notwithstanding any other provision of law, in any municipality that has adopted
+6 impact fees, impact fees assessed upon starter and downsizing homes shall qualify for a waiver
+7 underthelocalimpactfeeordinancepursuanttoRSA674:21,V(g).
+8 V. Applications for starter and downsizing home developments shall not be subject to
+9 developmentmoratoriumadoptedpursuanttoRSA674:23.
+10 VI. No municipality shall impose any condition, standard, review criterion, or approval
+11 requirement upon a starter and downsizing home development that has the effect of frustrating,
+12 delaying, or materially increasing the cost of development beyond the requirements expressly
+13 authorized by this subdivision or otherwise applicable to all detached single-family dwellings within
+14 thesamezoningdistrict.
+15 VII. Nothing in this section shall prohibit enforcement of applicable state fire, building,
+16 environmental, and other requirements under RSA 153, RSA 155-A, RSA 485-A, or any other
+17 provisionoflaw.
+18 VIII. Any applicant or owner of land proposed for a starter and downsizing home
+19 development who is improperly denied approval under this subdivision or who is subjected to other
+20 requirements prohibited by this subdivision, and who is thereby required to bring an action to
+21 enforce the rights established by this subdivision, shall be entitled to recover reasonable attorneys'
+22 feesandlitigationcosts. Thecourtmayawardsuchfurtherequitablereliefasjusticerequires.
+23 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0352
+12/14/2026
+SB 115-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to starter homes, downsizing homes, and home developments.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+The fiscal impact of this bill on municipalities is indeterminable. Any impact cannot be quantified due to
+unknown administrative and operational requirements at the municipal level; however, the bill may have a
+potentialcosttomunicipalities.Municipalitiesmayalsobeliableforattorney'sfeesandlitigationcosts.
+SOURCE(S)
+None

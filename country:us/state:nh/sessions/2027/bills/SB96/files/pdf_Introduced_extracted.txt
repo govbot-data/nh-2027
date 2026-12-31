@@ -1,0 +1,222 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB96-FN-ASINTRODUCED
+2027SESSION
+27-0612
+04/07
+96-FN
+SENATEBILL
+ANACT establishing a battery peak-shaving program, authorizing a bulk energy storage
+program,andcreatingaNewHampshirereliabilityindexingcreditprogram.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Harned, Dist 7; Sen.
+McLaughlin, Dist 9; Sen. Reardon, Dist 15; Sen. Webber, Dist 2; Rep. McGhee,
+Hills.35;Rep.Cormen,Graf.17;Rep.Paul,Straf.19
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a battery peak-shaving program, requires compensation and tariff
+mechanisms for certain energy storage resources, provides for energy storage export and peak-
+reductioncredits,limitscertainmunicipalsitingrestrictions,andcreatesareliabilityindexingcredit
+pilotprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB96-FN-ASINTRODUCED
+27-0612
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a battery peak-shaving program, authorizing a bulk energy storage
+program,andcreatingaNewHampshirereliabilityindexingcreditprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Customer Energy Storage; Co-located Energy Storage. Amend RSA 374-H:2, I(d) and (e) to
+2 readasfollows:
+3 (d) The commission [may] shall approve mechanisms for a utility to compensate a non-
+4 utilityortheirelectricitysupplierforjustandreasonablecosts,asdeterminedbythecommission,
+5 of any transmission charges, or distribution [charges] costs actually avoided because of a non-
+6 utilityenergystorageproject,totheextentpracticable,basedondeterminablecostcomponents.
+7 (e) For behind-the-meter storage, the rules or orders shall allow for a bring-your-own-
+8 device peak reduction program. The commission [may] shall approve mechanisms for a utility to
+9 compensate such projects, either directly or through their electricity supplier, for the value
+10 they actually provide including any transmission charges, capacity charges, or distribution costs
+11 actually avoided because of the non-utility energy storage project, to the extent practicable based on
+12 determinable cost components, provided that such mechanisms shall not apply to eligible
+13 batteries as defined under RSA 374-H:3. If an energy storage system is co-located with load
+14 otherthanstationservice,isnotlocatedbehindthemeterwithanygeneration,andexports
+15 power to the grid, the account associated with that system shall receive credit for the
+16 amount of power exported. The credit shall equal any transmission rate charges, stranded
+17 cost recovery charges, and system benefit charges, plus not less than 25 percent of any
+18 distribution rate charged on a per-kilowatt-hour basis for electricity consumed by the
+19 account. If such a system is served by utility default service, then the account shall also be
+20 credited with the applicable default service rate for exports to the grid. Emergency
+21 generation that can only run when the load is disconnected from the distribution grid
+22 shallnotbeconsideredgenerationforthepurposeofthisparagraph.
+23 2 New Paragraph; Customer Energy Storage System. Amend RSA 374-H:2 by inserting after
+24 paragraphIIthefollowingnewparagraph:
+25 III.(a) The commission shall conduct proceedings, approve tariffs, and issue orders to
+26 implement subparagraph I(d) and a bring-your-own device peak reduction program pursuant to
+27 subparagraph I(e) that includes credit for actual avoided regional network service charges and a
+28 mechanism by which the energy storage system’s electricity supplier receives credit for actual
+29 avoidedcapacitychargesinloadsettlementbynolaterthanOctober1,2028.
+30 (b) The cost of credits given to energy storage systems for avoided transmission costs
+
+SB96-FN-ASINTRODUCED
+-Page2-
+1 shall be charged to retail transmission rates, as costs in lieu of the avoided transmission charges,
+2 throughtransmissioncostadjustmentmechanisms.
+3 (c) ThecommissionshallacttoimplementRSA362-F:3-abynolaterthanMay1,2029.
+4 3 Customer Energy Storage; Battery Peak-Shaving Program. RSA 374-H:3 is repealed and
+5 reenactedtoreadasfollows:
+6 374-H:3 BatteryPeak-ShavingProgram.
+7 I. Inthissection:
+8 (a) "Eligible battery" means energy storage, as defined in RSA 374-H:1, III, that stores
+9 electricityinbatteries;hasamaximumrateddischargecapacityofatleast100kilowattsalternating
+10 current but less than 5 megawatts alternating current; is interconnected to the distribution system
+11 of a public utility as defined in RSA 362:2, I; is not co-located with load, other than station service
+12 load; is not an ISO-New England market participant, except as an alternative technology regulation
+13 resource, and is owned by a non-utility, as defined in RSA 374-H:1, VII. Eligibility shall not be
+14 conditioned on purchasing energy supply from, or selling exported energy exclusively to the public
+15 utilitytowhosedistributionsystemtheeligiblebatteryisinterconnected.
+16 (b) “Capacity charges” means the ISO-New England charges allocated to an eligible
+17 battery's designated supplier during a capacity period based on the designated supplier's customers'
+18 shareofthecapacityloadobligationfortheapplicablecapacityperiod.
+19 (c) “Capacity coincident peak hour” means the hour of highest aggregate load across
+20 ISO-NewEnglandduringacapacityperiod.
+21 (d) “Designated supplier" means the load serving entity from which an eligible battery
+22 purchases energy supply and sells exported energy. A designated supplier may be the public utility
+23 towhosedistributionsystemtheeligiblebatteryinterconnects,acompetitiveelectricpowersupplier,
+24 oramunicipalorcountyaggregationauthorizedunderRSA53-E.
+25 (e) “Transmission coincident peak hour” means the hour of each month of highest
+26 aggregate load that ISO-New England uses to allocate regional network service transmission
+27 charges.
+28 (f) “Transmission peak load contribution” means the applicable public utility’s load
+29 duringthetransmissioncoincidentpeakhour.
+30 (g) “Transmissionrate”meansthepublishedISO-NewEnglandregionalnetworkservice
+31 (RNS)ratesallocatedtoapublicutility’sloadbasedontransmissionpeakloadcontributionduringa
+32 transmissioncoincidentpeakhour.
+33 II. A public utility shall compensate the owner of an eligible battery for the actual avoided
+34 transmission charges produced by discharge from the battery during each transmission coincident
+35 peak hour. A public utility shall also compensate the owner of an eligible battery on utility default
+36 service for a portion of the actual avoided capacity charges produced by discharge from the battery
+37 during each capacity coincident peak hour. Such compensation shall be between 10 percent and 50
+
+SB96-FN-ASINTRODUCED
+-Page3-
+1 percentoftheactualavoidedcapacitychargesandshallbedeterminedonalinearscalebasedonthe
+2 eligible battery's interconnection costs, ranging from a minimum of $30 per kilowatt to a maximum
+3 of $150 per kilowatt of export capacity. If the eligible battery's interconnection costs are $30 per
+4 kilowatt of export capacity or less, the owner shall be compensated for 10 percent of the actual
+5 avoided capacity charges produced by discharge from the battery during each capacity coincident
+6 peak hour. If the eligible battery's interconnection costs are $150 per kilowatt of export capacity or
+7 more,theownershallbecompensatedfor50percentoftheactualavoidedcapacitychargesproduced
+8 by discharge from the battery during each capacity coincident peak hour. The eligible battery's
+9 designated supplier shall receive credit for actual avoided capacity charges resulting from discharge
+10 to the grid in the supplier's load settlement with ISO-New England. Avoided transmission charges
+11 shall be determined by multiplying the battery's discharge during a transmission coincident peak
+12 hour by the applicable transmission rate. Avoided capacity charges shall be determined by
+13 multiplyingthebattery'sdischargeduringacapacitycoincidentpeakhourbytheapplicablemonthly
+14 capacity charge rate. The eligible battery's discharge to the grid shall be measured by a revenue-
+15 grade meter installed at the owner's expense. Each public utility shall report and use, for load-
+16 settlement purposes, each eligible battery's imports and exports based on the eligible battery's
+17 revenue-grade interval meter readings and shall not use a profiled basis. Each public utility shall
+18 take all other actions necessary to enable non-public-utility designated suppliers to realize the
+19 avoided capacity costs produced by eligible batteries. Avoided transmission charge payments and
+20 avoided capacity charge payments made by a public utility to the owner of an eligible battery shall
+21 compensate the battery for reducing peak demand and shall not constitute compensation for energy
+22 dischargedfromthebattery.
+23 III. The rate a public utility shall charge an eligible battery for charging, including service
+24 essential to battery operation, such as battery management and thermal regulation systems, but
+25 excluding other station service, and the rate a public utility shall pay for discharging an eligible
+26 battery shall be the ISO-New England real-time hourly locational marginal price applicable to the
+27 load zone. A public utility may also require an eligible battery to pay a fixed monthly customer
+28 charge,nottoexceed$75,forthecostofadministeringthecustomeraccount,andamonthlydemand
+29 charge based on an analysis of the probability of distribution-system peak demand conducted during
+30 three rate periods: off-peak, mid-peak, and peak. Such rate periods may vary seasonally. The rate
+31 and structure of the monthly demand charge shall be consistent with the demand-charge rates and
+32 structures included in interstate wholesale distribution access tariffs in effect in ISO-New England.
+33 A public utility shall not require an eligible battery to pay any other charges. Upon enactment, the
+34 department of energy shall promptly convene and support a collaborative process involving electric
+35 distribution utilities and interested stakeholders to recommend tariff parameters not specified in
+36 statute for utility tariff proposals and commission consideration. Not later than 9 months after the
+37 effective date of this act, each public utility shall file with the commission a retail tariff for eligible
+
+SB96-FN-ASINTRODUCED
+-Page4-
+1 batteries participating in this peak-shaving program that is consistent with paragraph II and this
+2 paragraph. Thecommissionshallconductproceedings,approvetariffs,andissueordersnecessaryto
+3 implementparagraphIIandthisparagraphnotlaterthanOctober1,2028.
+4 IV. No municipality may prohibit the siting and use of an eligible battery on a property
+5 zonedforcommercialorindustrialuse,providedthatamunicipalitymayplacereasonableconditions
+6 on such siting and use. A condition is unreasonable if it would obstruct commercially viable
+7 operationofeligiblebatteries.
+8 V. The department of energy shall adopt rules, pursuant to RSA 541-A, to enable an eligible
+9 battery developer to choose a dispatch limiting schedule under which to have its interconnection
+10 study conducted. Such rules shall be filed with the joint legislative committee on administrative
+11 rulesforapprovalnolaterthanoneyearafterthepassageofthisact.
+12 4 New Chapter; Reliability Indexing Credit Pilot Program. Amend RSA by inserting after
+13 chapter374-Hthefollowingnewchapter:
+14 CHAPTER374-I
+15 RELIABILITYINDEXINGCREDITPILOTPROGRAM
+16 374-I:1 Definitions. Inthischapter:
+17 I. “Energystorage”meansenergystorageasdefinedinRSA374-H:1,III.
+18 II. “Qualified energy storage resource” means an energy storage resource located in New
+19 Hampshire, which is expected to provide reliability value to the system by participating in the
+20 interstate wholesale energy market operated by ISO-New England, is or will be interconnected to
+21 the transmission grid at 115 kilovolts or higher voltage and has completed a feasibility study with
+22 theindependentsystemoperator.
+23 III. “Reliability indexing credit” means the record that identifies and represents each
+24 megawatt-hourofcapacityavailablefromaqualifiedenergystorageresourceeachday.
+25 IV. “Reliability indexing credit reference price” means an approximation of the wholesale
+26 market revenues available for each megawatt-hour of capacity from an energy storage resource each
+27 day.
+28 V. “Strike price” means the contract price for reliability indexing credits from a contracted
+29 qualifiedenergystorageresource.
+30 VI. “Reliabilityindexingcreditprogram”meansaprogramfortheprocurementof reliability
+31 indexing credits in which payment for reliability indexing credits produced by qualified energy
+32 storage resources would be the difference between the competitively bid strike price and the
+33 reliability indexing credit reference price, calculated each day. On days for which the strike price
+34 exceeds the reliability indexing credit reference price, the contract would result in payment to the
+35 energy storage resource. On days for which the reliability indexing credit reference price exceeds
+36 thestrikeprice,thecontractwouldresultinachargetotheenergystorageresource.
+
+SB96-FN-ASINTRODUCED
+-Page5-
+1 374-I:2 ReliabilityIndexingCreditProgram.
+2 I. The public utilities commission shall authorize the state electric distribution utilities to
+3 enter into multi-year agreements with qualified energy storage resources to undertake a reliability
+4 indexing credit pilot program for up to 500 megawatts of energy storage and shall authorize the
+5 utilities to recover the costs associated with those agreements through an appropriate rate
+6 mechanismifitfindssuchagreementstobejustandreasonableandinthepublicinterest..
+7 II. The department of energy shall develop, in consultation with stakeholder participation,
+8 recommended terms and conditions of the reliability indexing credit pilot program through an
+9 investigation which shall be completed by December 1, 2027. Upon the completion of the
+10 investigation, but no later than February 1, 2028, the state electric distribution utilities shall
+11 petitionthe public utilities commissionto undertake the reliabilityindexing credit program with the
+12 recommended terms and conditions specified by the department of energy and to seek rate recovery
+13 forthecostsassociatedwiththoseagreements.
+14 5 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0612
+12/18/2026
+SB 96-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a battery peak-shaving program, authorizing a bulk energy
+storage program, and creating a New Hampshire reliability indexing credit
+program.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislation service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/18/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

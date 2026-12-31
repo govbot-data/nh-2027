@@ -1,0 +1,162 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB245 -ASINTRODUCED
+2027SESSION
+27-1468
+05/08
+245
+SENATEBILL
+ANACT relative to patient choice in emergency medical transportation and transfers from
+freestandinghospitalemergencyfacilities.
+SPONSORS: Sen. Telerski, Dist 13; Sen. Webber, Dist 2; Sen. Harned, Dist 7; Sen. Reardon,
+Dist 15; Sen. Chandley, Dist 11; Rep. Veilleux, Hills. 34; Rep. M. Murray, Hills.
+37;Rep.Chourasia,Hills.11
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill regulates transfer policies at freestanding hospital emergency facilities (FHEFs). This
+bill prohibits incentives to encourage transport to a particular hospital and provides that patients
+receiving emergency medical care at FHEFs shall have the option to transfer to the acute care
+hospitaloftheirchoiceandshallnotbelimitedsolelytothefacilitythatownsoroperatestheFHEF.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB245-ASINTRODUCED
+27-1468
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to patient choice in emergency medical transportation and transfers from
+freestandinghospitalemergencyfacilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewSections;EmergencyMedicalTransportation;PatientChoiceandFinancialInducements.
+2 AmendRSA153-Abyinsertingaftersection20-athefollowingnewsections:
+3 153-A:20-b PatientChoiceofHospitalDestination.
+4 I. When an emergency medical services unit responds to a request for emergency medical
+5 transportation, the emergency medical care provider responsible for the patient shall, when the
+6 patient's condition permits, ask the patient or a person legally authorized to make health care
+7 decisionsforthepatienttoidentifyapreferredreceivinghospital.
+8 II. The unit shall honor the patient's choice when the hospital is reasonably accessible, can
+9 provide appropriate care, and the destination is consistent with the patient's medical condition and
+10 applicable emergency medical services protocols. The provider may select another destination only
+11 when an individualized medical determination or applicable destination protocol establishes a
+12 compelling reason to do so, including a material risk from travel time or the need for specialized
+13 care.
+14 III. Nothing in this section shall require transportation outside a reasonable service area
+15 established by applicable protocols, delay necessary emergency care, or authorize treatment or
+16 transportationwithoutconsentwhenconsentisrequiredbylaw.
+17 153-A:20-c FinancialInducementsAffectingPatientDestinations.
+18 I. Noemergencymedicalservicesunit,emergencymedicalcareprovider,orpersonactingon
+19 behalf of either shall solicit or accept payment, a bonus, subsidy, gift, equipment, or other benefit
+20 intended to influence or reward the selection of a particular receiving hospital because of its identity
+21 or affiliation rather than patient choice and clinical need. This prohibition includes incentives tied
+22 to an individual patient destination or to the number, percentage, or pattern of transports. Proof
+23 thatanindividualpatientobjectedshallnotberequired.
+24 II. This section shall not prohibit bona fide payment for transportation services actually
+25 furnished, medical direction, training, equipment, or emergency preparedness, provided the
+26 arrangement is not conditioned upon or intended to reward improper hospital destination steering.
+27 Violationsshallbesubjecttoenforcementunderthischapter,includingRSA153-A:22.
+28 2 New Section; Hospitals; Financial Inducements for Emergency Transportation Destinations.
+29 AmendRSA151byinsertingaftersection53thefollowingnewsection:
+30 151:53-a FinancialInducementsforEmergencyTransportationDestinations.
+
+SB245 -ASINTRODUCED
+-Page2-
+1 No hospital licensed under this chapter, or person acting on its behalf, shall offer or provide a
+2 payment or other benefit intended to influence or reward the selection of a particular hospital
+3 destination by an emergency medical services unit or emergency medical care provider because of
+4 the hospital's identity or affiliation rather than patient choice and clinical need. This prohibition
+5 includesincentives tied toanindividual patient destinationor tothenumber, percentage, or pattern
+6 of transports. This section shall not prohibit bona fide payments for actual transportation services,
+7 medical direction, training, or emergency preparedness that are not conditioned upon improper
+8 destinationsteering. Violationsshallbesubjecttoenforcementunderthischapter.
+9 3 New Subdivision; Freestanding Hospital Emergency Facilities; Patient Choice and Records.
+10 AmendRSA151byinsertingaftersection53-athefollowingnewsubdivision:
+11 TransfersFromFreestandingHospitalEmergencyFacilities
+12 151:54 Definitions. Inthissubdivision:
+13 I. "Freestanding hospital emergency facility" or "FHEF" means an emergency department
+14 geographically separate from, and owned or operated directly or indirectly by, a licensed parent
+15 generalhospital.
+16 II. "Covered movement" means transportation from an FHEF to another hospital location
+17 for inpatient admission, continued emergency care, or specialized hospital services, regardless of
+18 common ownership, shared licensure, or whether federal law characterizes the movement as a
+19 transferbetweenhospitals.
+20 151:55 PatientChoiceinTransfers.
+21 I. Before a covered movement, an FHEF shall, when medically practicable, inform the
+22 patient or a legally authorized health care decision-maker of the right to choose the receiving
+23 hospital,includingahospitalnotaffiliatedwiththeFHEForitsparenthospital.
+24 II. TheFHEFshallhonorthepatient'sselection,promptlyseekacceptancefromtheselected
+25 hospital, and arrange transportation if the hospital has the needed services and capacity, agrees to
+26 receive the patient when acceptance is required, and the movement can be completed safely. The
+27 treating emergency physician may override the selection only upon an individualized medical
+28 determination that the selected destination would create a material risk to the patient, materially
+29 delaynecessarycare,orconflictwithanapplicabletime-sensitivespecialty-careprotocol.
+30 III. Common ownership, hospital affiliation, reimbursement considerations, administrative
+31 convenience, or a standing transfer arrangement alone shall not justify disregarding patient choice.
+32 NoFHEFshallmisleadorcoerceapatienttoselecttheparenthospital.
+33 IV. If the selected hospital cannot receive the patient or the selection is overridden, the
+34 FHEF shall explain and document the specific reason and offer another clinically appropriate choice
+35 when doing so will not delay necessary care. If neither the patient nor an authorized decisionmaker
+36 can participate safely and without delay, the physician shall select a clinically appropriate
+37 destination,consideringanyknownpatientpreference.
+
+SB245 -ASINTRODUCED
+-Page3-
+1 V. This section shall not require a receiving hospital to accept a patient beyond its legal
+2 obligations, authorize a medically unsafe movement, or supersede applicable law governing consent
+3 orrefusalofcare.
+4 151:56 MedicalRecordsandCommunications.
+5 I. Copies of the medical assessment and treatment notes shall accompany each patient
+6 transported from an FHEF to another hospital in paper or immediately accessible electronic form.
+7 TheFHEFshallretaintheoriginalmedicalrecord.
+8 II. As soon as a proposed receiving hospital is identified and contacted for transfer
+9 coordination, the FHEF shall begin secure electronic transmission of available, clinically relevant
+10 information needed to evaluate and care for the patient, including available test results, medication
+11 information, and imaging reports or images when clinically necessary. Additional available
+12 information shall be transmitted promptly when the destination is confirmed, and significant later-
+13 arrivingresultsshallbecommunicatedassoonaspracticable.
+14 III. If electronic transmission is unavailable, the FHEF shall promptly use another secure
+15 method and ensure that available essential records accompany the patient. Transmission shall not
+16 delay medically necessary transportation. When clinically indicated, the FHEF shall arrange a
+17 directclinicalhandofftothereceivinghospitalanddocumentthetransmissionorcommunication.
+18 IV. The requirements of this section apply equally to an affiliated and an unaffiliated
+19 receivinghospital,subjecttoapplicablefederalandstateconfidentialitylaws.
+20 151:57 RegionalCommunicationProtocols.
+21 I. The commissioner of health and human services shall establish regional communication
+22 service areas for FHEFs by rules adopted under RSA 541-A, in consultation with the department of
+23 safety and affected hospitals and emergency medical services providers. In establishing such areas,
+24 the commissioner shall consider travel times, normal transfer patterns, access to specialty care,
+25 ruralconditions,andhospitalsinadjoiningstates.
+26 II. Each FHEF shall maintain written communication procedures for acute-care hospitals in
+27 its designated service area and hospitals to which it routinely transfers patients. Such procedures
+28 shall address 24-hour contacts, transfer requests, secure record and imaging exchange, clinical
+29 handoffs, backup communications, and subsequent test results. The FHEF shall make reasonable
+30 effortstoestablishprocedureswithreceivinghospitals,butnoreceivinghospitalshallberequiredby
+31 thissectiontoenterintoacontract.
+32 III. A service-area designation shall not restrict a patient's right under RSA 151:55 to select
+33 another clinically appropriate hospital. Until service areas are designated, each FHEF shall
+34 maintain communication procedures for hospitals to which it routinely transfers patients and shall
+35 communicatewithotherhospitalsselectedbypatients.
+36 151:58 FederalLaw:Enforcement:Rulemaking.
+37 I. Nothing in this subdivision shall authorize conduct contrary to the federal Emergency
+
+SB245 -ASINTRODUCED
+-Page4-
+1 Medical Treatment and Labor Act, 42 U.S.C. section 1395dd, or delay required screening,
+2 stabilization, or necessary emergency transportation. Compliance with that act alone shall not
+3 establishcompliancewiththeindependentstaterequirementsofthissubdivision.
+4 II. The department of health and human services shall enforce this subdivision under RSA
+5 151, including RSA 151:16-a, and may adopt rules under RSA 541-A concerning medical record
+6 transmission and communication procedures. The department shall adopt rules establishing
+7 regionalcommunicationserviceareaswithinoneyearaftertheeffectivedateofthissection.
+8 4 EffectiveDate. Thisactshalltakeeffect180daysafteritspassage.

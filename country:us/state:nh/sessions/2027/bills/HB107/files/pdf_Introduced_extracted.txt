@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB107 -ASINTRODUCED
+2027SESSION
+27-0210
+06/09
+107
+HOUSEBILL
+ANACT designatingaportionoflocalhighwayforoff-highwayrecreationalvehicleusage.
+SPONSORS: Rep.Ouellet,Coos3;Rep.Arnold.Davis,Coos2;Rep.Hoehn,Coos1
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilldesignatesaportionofacertainhighwayforoff-highwayrecreationalvehicleusage.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB107-ASINTRODUCED
+27-0210
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT designatingaportionoflocalhighwayforoff-highwayrecreationalvehicleusage.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; OHRV Operation on Certain Designated Highways. Amend RSA 215-
+2 A:10,IVbyinsertingaftersubparagraph(e)thefollowingnewsubparagraph:
+3 (f) Croydon Turnpike, from the Croydon town line easterly to its intersection with route
+4 10,shallbedesignatedforOHRVuse.
+5 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

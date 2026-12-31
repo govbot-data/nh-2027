@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB162 -ASINTRODUCED
+2027SESSION
+27-1341
+06/09
+162
+HOUSEBILL
+ANACT relativetotherequirementsofverificationforabsenteeballots.
+SPONSORS: Rep.Dargie,Hills. 43;Rep.Aho, Hills.43; Rep.Veilleux,Hills. 34;Sen. Chandley,
+Dist11
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillamendstheverificationrequirementstoreceiveanabsenteeballot.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB162-ASINTRODUCED
+27-1341
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotherequirementsofverificationforabsenteeballots.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Verification of Absentee Ballot Applicant; Address on Record. Amend RSA 657:17-c, I to read
+2 asfollows:
+3 I. Every applicant for an absentee ballot shall provide verification before being issued an
+4 absenteeballot,unlesstheabsenteeballotwillbemailedtotheapplicant'saddressof record
+5 on the checklist, and which is identified on the form required by RSA 657:4. Verification
+6 shallbesatisfiedbyoneofthefollowingmethods:
+7 (a) Including a copy of the voter's photo identification with the absentee ballot
+8 application. TheidentificationshallmeettherequirementsofRSA659:13,II(a);
+9 (b) Includinganotarizedsignatureontheabsenteeballotapplicationform;or
+10 (c) Personally presenting a qualifying photo identification, as defined in RSA 659:13,
+11 II(a),tothecityortownclerkortheirdesigneepriortotheissuanceoftheabsenteeballot.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

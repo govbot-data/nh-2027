@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB106 -ASINTRODUCED
+2027SESSION
+27-0213
+02/09
+106
+HOUSEBILL
+ANACT limiting conflicts of interest and concentrations of power for municipal board and
+committeemembers.
+SPONSORS: Rep.Spilsbury,Sull.3
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill limits conflicts of interest and concentrations of power for municipal board and
+committeemembers.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB106-ASINTRODUCED
+27-0213
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT limiting conflicts of interest and concentrations of power for municipal board and
+committeemembers.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 IncompatibilityofOffices. RSA669:7isrepealedandreenactedtoreadasfollows:
+2 669:7 IncompatibilityofOffices.
+3 I.(a) No person shall at the same time hold any 2 of the following offices: selectman,
+4 treasurerordeputytreasurer,moderator,trusteeoftrustfunds,collectoroftaxes,financedirectoror
+5 equivalentposition,auditor,highwayagent,andheadofthetown’spoliceorfiredepartment.
+6 (b) No town clerk or deputy town clerk shall hold any other elected or appointed office
+7 other than tax collector, if authorized as provided in RSA 41:45-a. No deputy town clerk shall hold
+8 any other elected or appointed office other than deputy tax collector, if authorized as provided in
+9 RSA41:45-c. Notwithstandingtheserequirements,atownclerkordeputytownclerkmayserveasa
+10 schooldistrictclerk.
+11 (c) No town employee or department head shall at the same time hold the office of
+12 selectman.
+13 (d) No town manager or town administrator shall at the same time hold any other office
+14 listedinsubparagraph(a),otherthantaxcollectorwhenauthorizedunderRSA37:16.
+15 (e) No selectmanmayalsoserveas amember ofaboard ofassessors elected pursuant to
+16 RSA41:2-c.
+17 (f) Noofficialhandlingfundsofatownshallatthesametimeholdtheofficeofauditor.
+18 (g) No selectman, moderator, town clerk, deputy town clerk, or inspector of elections
+19 shallatthesametimeserveasasupervisorofthechecklist.
+20 (h) No selectman, town manager, town administrator, member of a school board, village
+21 districtcommissioner,employee,ordepartmentheadofthetownshallserveontheirrespectivetown
+22 or school advisory budget or finance committee under RSA 32:24. Municipal office limitations for
+23 members-at-largeofamunicipalbudgetcommitteeshallbeasexpresslyprovidedinRSA32:15,V.
+24 (i) No municipal employee working in a capacity that provides support for a local land
+25 use board established under RSA 673 may serve on a local land use board of the same municipality
+26 orconservationcommissionestablishedunderRSA36-Aofthesamemunicipality.
+27 (j) Nomunicipalemployeeordepartmentheadshallserveonaplanningboardor zoning
+28 boardofadjustment,exceptasexpresslyprovidedinRSA673:2.
+29 II. No person shall at thesame time file a declaration of candidacy for any 2 or more elected
+30 offices that are incompatible under paragraph I. A person may file a declaration of candidacy for an
+
+HB106 -ASINTRODUCED
+-Page2-
+1 elected officethat is incompatibleunder paragraphIwithanofficethepersoncurrentlyholds only if
+2 thetermoftheheldofficedoesnotextendbeyondthedateoftheelectionforwhichthedeclarationof
+3 candidacyisfiled.
+4 III. The provisions of paragraph I shall not be construed to prevent the transfer between
+5 officesofinformationobtainedintheregularconductofbusinessnor topreventthepersonnelinany
+6 officefromfurnishingclericalassistancetoanyotheroffice.
+7 IV. This section shall not prevent a member of the governing body from serving ex officio on
+8 anycommitteeoverwhichthegoverningbodyhassupervisoryresponsibility.
+9 V. Alternatesforanyboardshallbetreatedasaregularmemberinthesamemannerforthe
+10 purposesofthissection.
+11 2 Applicability;ConflictingPositionsPursuanttoRSA669:7.
+12 On the effective date of RSA 669:7, as amended by section 1 of this act, members of boards and
+13 committees holding conflicting positions may remain in those positions until the next municipal
+14 electionsareheld.
+15 3 EffectiveDate. Thisactshalltakeeffectuponpassage.

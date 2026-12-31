@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB76-ASINTRODUCED
+2027SESSION
+27-0596
+11/09
+76
+SENATEBILL
+ANACT relativetotheadoptionofamendmentstothestatebuildingcode.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Gannon, Dist 23; Sen. Reardon, Dist 15; Sen. Creighton,
+Dist8;Sen.Harned,Dist7;Rep.Thibault,Merr.25
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill changes the date that amendments which have been reviewed and approved by the
+statebuildingcodereviewboardareadoptedintothestatebuildingcode.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB76-ASINTRODUCED
+27-0596
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheadoptionofamendmentstothestatebuildingcode.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewHampshireBuildingCode;Definitions. AmendRSA155-A:1,IVtoreadasfollows:
+2 IV. "NewHampshirebuildingcode"or"statebuildingcode"meanstheadoptionbyreference
+3 of the International Building Code 2024, the International Existing Building Code 2024, the
+4 International Plumbing Code 2024, the International Mechanical Code 2024, the International
+5 Energy Conservation Code 2018, the International Swimming Pool and Spa Code 2024 and the
+6 International Residential Code 2024, as published by the International Code Council Inc., and the
+7 National Electrical Code 2023, as published by the National Fire Protection Association, Inc., as
+8 reviewed and recommended by the state building code review board, including all amendments
+9 reviewed and approved by the board as of [October 10, 2025] September 11, 2026, and ratified by
+10 the legislature in accordance with RSA 155-A:10, and any errata issued by the model code
+11 organization,oramendmentsinformedbysucherrata,asapprovedbytheboard.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB82 -ASINTRODUCED
+2027SESSION
+27-0131
+02/09
+82
+HOUSEBILL
+ANACT establishingredistrictingcriteria.
+SPONSORS: Rep.Lane,Merr.16;Rep.Weber,Ches.5
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillestablishescriteriaforredistricting.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB82-ASINTRODUCED
+27-0131
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingredistrictingcriteria.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Redistricting. Amend RSA 14 by inserting after section 14-c the following new
+2 section:
+3 14:14-d Redistricting; Criteria for Redistricting. Any districts created by the New Hampshire
+4 senate, house of representatives, or any subcommittee thereof, shall comply with the following
+5 criteria:
+6 I. Districts shall complywiththeUnitedStates Constitutionand all applicablefederal laws,
+7 andshallbedrawnonthebasisoftotalpopulation.
+8 II. Districts shall comply with the New Hampshire constitution and all applicable state
+9 laws.
+10 III. Districts shall form single boundaries and shall not be bisected or otherwise divided by
+11 other districts, and shall respect the geographic integrity of cities, towns, and unincorporated areas
+12 totheextentpracticablewithoutviolatingtherequirementsofstatelaw.
+13 IV. Districts shall consider theintegrity of communities of interest to theextent practicable.
+14 For purposes of this paragraph, a community of interest is defined as an area with recognized
+15 similarities of interests, including but not limited to racial, ethnic, economic, social, cultural, school
+16 districts, geographic, or historic identities. Communities of interest shall not include common
+17 relationshipswithpoliticalpartiesorpoliticalcandidates.
+18 V. The plan as a whole shall not have the intent or the effect of favoring or disfavoring any
+19 politicalparty,incumbent,orcandidateforoffice.
+20 VI. Districts shall not have the intent or the effect of unduly favoring or disfavoring any
+21 racialorlanguagegroup.
+22 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

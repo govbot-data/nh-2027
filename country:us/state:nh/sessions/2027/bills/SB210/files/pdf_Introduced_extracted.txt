@@ -1,0 +1,91 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB210-FN-ASINTRODUCED
+2027SESSION
+27-1403
+09/08
+210-FN
+SENATEBILL
+ANACT relativetothepenaltyfortheoffenseofarmedcareercriminal.
+SPONSORS: Sen. Gannon, Dist 23; Rep. Khan, Rock. 30; Rep. Roy, Rock. 31; Rep. L. Walsh,
+Rock.15;Sen.Carson,Dist14;Sen.Pearl,Dist17;Sen.Webber,Dist2
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill amends the penalty for the offense of armed career criminal to permit parole after the
+10-year mandatory minimum sentence of incarceration, but to prohibit work release, study release,
+early parole, or earned time credits from being applied or a reduced level of custody prior to the
+completionoftheminimumsentence.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB210-FN-ASINTRODUCED
+27-1403
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothepenaltyfortheoffenseofarmedcareercriminal.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ArmedCareerCriminals;Penalty. AmendRSA159:3-a,IIItoreadasfollows:
+2 III. Notwithstanding any other provision of law, neither the whole, nor any part of the
+3 minimum mandatory sentence provided under paragraph II shall be served concurrently with any
+4 other term, nor shall thewhole or anypart of suchadditional term of imprisonment besuspended or
+5 deferred. No action brought to enforce sentencing under this section shall be continued for
+6 sentencing, nor shall the provisions of RSA 651:20 relative to suspensions, RSA 651:25, I-VI,
+7 relative to work release, study release, or early parole, or [RSA 651-A relative to parole] RSA
+8 651-A:22-a relative to earned time credits, apply to any sentence of imprisonment imposed; nor
+9 shallthedepartmentofcorrectionsgrantareducedlevelofcustodypriortothecompletion
+10 oftheminimumsentence.
+11 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1403
+12/21/2026
+SB 210-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the penalty for the offense of armed career criminal.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures, but it does not include an appropriation. Any fiscal impact would
+needtobeaddressedeitherthroughthereallocationofexistingresources,amendingthisbilltoaddfunding,or
+throughnewfuturebudgetrequestsaspartoftheoperatingbudgetprocess.Thepotentialimpactsareoutlined
+below.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+$0 IndeterminableIncrease
+PotentialCosts
+GeneralFund
+FundingSource(s) *Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill amends the penalty for the offense of armed career criminals to be permited parole after the
+mandatoryminimumsentenceof10yearsincarceration.However,thebillalsopreventsadecreaseincustody
+level,om addition towork release,study release,early parole,or earnedtime credits from beingapplied prior
+tothecompletionofthemandatoryminimumsentence.
+DepartmentofCorrectionsImpact
+The Department of Corrections states this bill would create considerable additional costs to the Department.
+TheDepartmentreportsthisbillwouldremoverehabilitation-relatedopportunities,custodyclassification,and
+earned time programs from those serving sentences for the offense of armed career criminal. By removing
+these opportunities, the Department states there is the potential for increased incarceration costs related to
+additionalhousing,food,medicine,andstaffingandoperationalexpenses.However,thebillalsoallowsparole
+followingthecompletionofthemandatoryminimumsentence,whichcouldpotentiallydecreaseincarceration
+expenditures. The Department reports 14 individuals currently serving sentences for the offense of armed
+
+careercriminal.
+AdultParoleBoardImact
+TheAdultParoleBoardreportsthislegislationwouldnothaveanyfisalimpacttoit.
+SOURCE(S)
+DepartmentofCorrectionsandAdultParoleBoard

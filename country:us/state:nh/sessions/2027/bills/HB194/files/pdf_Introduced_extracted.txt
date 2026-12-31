@@ -1,0 +1,123 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB194-FN-ASINTRODUCED
+2027SESSION
+27-0815
+04/08
+194-FN
+HOUSEBILL
+ANACT relativetoballoonsbeingreleasedintotheair.
+SPONSORS: Rep. O'Rorke, Ches. 7; Rep. Z. Hill, Graf. 15; Rep. C. Harvey, Ches. 6; Rep.
+Bricchi, Merr. 15; Rep. P. Jones, Ches. 3; Rep. Wall, Straf. 11; Rep. Tilton, Ches.
+12
+COMMITTEE: EnvironmentandAgriculture
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits the release of lighter-than-air balloons into the air and establishes penalties
+forviolationsofthisprohibition.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB194-FN-ASINTRODUCED
+27-0815
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoballoonsbeingreleasedintotheair.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 DeclarationofIntent. AmendRSA163-B:1toreadasfollows:
+2 163-B:1 DeclarationofIntent.
+3 I. It is the intention of the legislature by this chapter to provide for uniform prohibition
+4 throughout the state of any and all littering on public or private property and to curb thereby the
+5 desecration of the beauty of the state and harm to the health, welfare and safety of its citizens
+6 causedbyindividualswholitter.
+7 II. The general court declares that the release into the atmosphere of balloons
+8 inflated with lighter-than-air gases constitutes littering, because the balloons eventually
+9 return to the earth's surface. Deflated balloons pose a serious threat to the life and well-
+10 beingofwildlifeandmarineanimalsviaingestionorentanglementwithattachedribbons.
+11 2 UnlawfulActivities;BalloonRelease. AmendRSA163-B:3toreadasfollows:
+12 163-B:3 UnlawfulActivities.
+13 I. Itshallbeunlawfulforanypersonorpersonstodump,deposit,throworleave,ortocause
+14 or permit the dumping, depositing, placing, throwing or leaving of litter on any public or private
+15 propertyinthisstate,orinoroniceorinanywatersinthisstate,unless:
+16 [I.] (a) Such property is designated by the state or by any of its agencies or political
+17 subdivisions for the disposal of such litter, and such person is authorized by the proper public
+18 authoritytousesuchproperty;
+19 [II.](b) Suchlitterisplacedintoalitterreceptacleorcontainerinstalledonsuchproperty;
+20 [III.] (c) Such person is the owner or tenant in lawful possession of such property, or has
+21 firstobtainedconsentoftheownerortenantinlawfulpossession,orunlesstheactisdoneunderthe
+22 personaldirectionofsaidownerortenant,allinamannerconsistentwiththepublicwelfare.
+23 II. It shall be unlawful for any person to intentionally release or intentionally
+24 cause to be released into the atmosphere 20 or more balloons inflated with lighter-than-air
+25 gases,exceptfor:
+26 (a) Balloons released by or on behalf of any agency of the United States, the
+27 state of New Hampshire, or any other state, territory, or government for scientific or
+28 meteorologicalpurposes;or
+29 (b) Hotairballoonsrecoveredafterlaunch.
+30 III. Lighter than air balloons shall be sold with a weight and tag that informs the
+31 purchaser that the release of 20 or more balloons is harmful to wildlife and that a
+
+HB194-FN-ASINTRODUCED
+-Page2-
+1 violationpunishablebya$250fineforthefirstoffenseand$500forsubsequentoffenses.
+2 3 Penalties. AmendRSA163-B:4toreadasfollows:
+3 163-B:4 Penalties.
+4 I. Except as provided in paragraph III, any person violating the provisions of RSA 163-
+5 B:3, shall be guilty of a misdemeanor, or, in lieu thereof, in the sound discretion of any court in
+6 which conviction is obtained, any such person may be directed by the judge of such court to pick up
+7 and remove from any public street or highway or public or private right-of-way, or public beach or
+8 public park, or with prior permission of the legal owner or tenant in lawful possession of such
+9 property,anyprivatepropertyuponwhichithasbeenestablishedbycompetentevidencethathehas
+10 deposited litter, any and all litter deposited thereon by anyone prior to the date of execution of
+11 sentence.
+12 I-a. Any fines collected under this section for littering in coastal waters or beaches and for
+13 abandoning fishing gear shall be credited to the derelict fishing gear and coastal cleanup fund
+14 establishedinRSA211:77.
+15 II. The court is hereby directed to publish the names of persons convicted of violating the
+16 provisionsofRSA163-B:3.
+17 III. Any person who violates the provisions of RSA 163-B:3, II, relative to balloon
+18 release, shall be guilty of a violation and fined $250 for the first offense and $500 for each
+19 subsequentoffense.
+20 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0815
+12/15/2026
+HB 194-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to balloons being released into the air.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

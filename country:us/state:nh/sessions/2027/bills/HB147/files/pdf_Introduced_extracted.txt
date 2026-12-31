@@ -1,0 +1,166 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB147-FN-ASINTRODUCED
+2027SESSION
+27-0169
+07/05
+147-FN
+HOUSEBILL
+ANACT establishinganemploymenttaxcreditprogramforcertainnewsorganizations.
+SPONSORS: Rep.Jakoby,Hills.38
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes business tax credits programs for qualifying local news organizations that
+employjournalists.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB147-FN-ASINTRODUCED
+27-0169
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishinganemploymenttaxcreditprogramforcertainnewsorganizations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act shall be known as the "New Hampshire Community News Employment
+2 CreditAct".
+3 2 Statement of Purpose. The purpose of this act is to strengthen local news coverage of schools,
+4 municipalgovernment,publicsafety,andcommunityaffairsbysupportingjournalistemployment.
+5 3 New Paragraph; Business Profits Tax; Credits. Amend RSA 77-A:5 by inserting after
+6 paragraphXVIIIthefollowingnewparagraph:
+7 XIX.(a) Asusedinthisparagraph:
+8 (1) "Eligible news organization" means a commercial or nonprofit print, digital,
+9 broadcast,orsoleproprietoroutletthat:
+10 (A) Producesoriginal,localnews;
+11 (B) ServesNewHampshirecommunities;and
+12 (C) Employsatleastonejournalist.
+13 (2) "Journalist" means an employee or contractor whose primary duties include
+14 reporting,editing,photography,videography,orproducingoriginalnewscontent.
+15 (b) There shall be ataxcredit allowed against thetaxdue under this chapter for eligible
+16 newsorganizations. Theamountofthecreditshallbeasfollows:
+17 (1) $20,000perfull-timejournalist,forupto5positions.
+18 (2) $15,000perfull-timejournalistforeachadditionalposition.
+19 (3) $7,500perpart-timejournalist.
+20 (4) $15,000 for each new journalist hired above the new organization's average
+21 headcountovertheprior2years.
+22 (c) No carry forward of this credit shall be allowed. Taxpayers shall apply for the tax
+23 credit on forms provided by the commissioner and shall be accompanied by information or records
+24 requiredbythecommissioner. SuchapplicationshallbefilednolaterthanJune30followingthetax
+25 year during which the donations occurred. A determination of the final amount of the credit
+26 awarded by the commissioner to each taxpayer claiming the credit shall be made no later than
+27 September30ofeachyear.
+28 (d) Thedepartmentofrevenueadministrationshalladoptrules,pursuanttoRSA541-A,
+29 relative to the implementation and administration of the community news employment tax credit
+30 programundersubparagraph(b).
+31 4 New Section; Business Enterprise Tax; Community News Employment Credit. Amend RSA
+
+HB147-FN-ASINTRODUCED
+-Page2-
+1 77-Ebyinsertingaftersection3-gthefollowingnewsection:
+2 77-E:3-h CommunityNewsEmploymentCredit.
+3 I. Asusedinthissection:
+4 (a) "Eligible news organization" means a commercial or nonprofit print, digital,
+5 broadcast,orsoleproprietoroutletthat:
+6 (1) Producesoriginal,localnews;
+7 (2) ServesNewHampshirecommunities;and
+8 (3) Employsatleastonejournalist.
+9 (b) "Journalist" means an employee or contractor whose primary duties include
+10 reporting,editing,photography,videography,orproducingoriginalnewscontent.
+11 II. There shall be a tax credit allowed against the tax due under this chapter for eligible
+12 newsorganizations. Theamountofthecreditshallbeasfollows:
+13 (a) $20,000perfull-timejournalist,forupto5positions.
+14 (b) $15,000perfull-timejournalistforeachadditionalposition.
+15 (c) $7,500perpart-timejournalist.
+16 (d) $15,000 for each new journalist hired above the new organization's average
+17 headcountovertheprior2years.
+18 III. Nocarryforwardofthiscredit shallbeallowed. Taxpayersshallapplyforthetaxcredit
+19 onforms provided by the commissioner and shall be accompanied by information or records required
+20 by the commissioner. Such application shall be filed no later than June 30 following the tax year
+21 during which the donations occurred. A determination of the final amount of the credit awarded by
+22 the commissioner to each taxpayer claiming the credit shall be made no later than September 30 of
+23 eachyear.
+24 IV. The department of revenue administration shall adopt rules, pursuant to RSA 541-A,
+25 relative to the implementation and administration of the community news employment tax credit
+26 programunderparagraphII.
+27 5 New Section; Department of Revenue Administration; Community News Employment Tax
+28 CreditReport. AmendRSA21-Jbyinsertingaftersection45thefollowingnewsection:
+29 21-J:45-a Community News Employment Tax Credit Report. The department shall publish an
+30 annual report summarizing the number of participating business organizations, the number of
+31 journalist positions supported, and the total value of tax credit claimed under the community news
+32 employmenttaxcreditprogramsunderRSA77-A:5,XIXandRSA77-E:3-h.
+33 6 Applicability. Sections 3-5 of this act shall apply to all tax periods ending on or after
+34 December31,2027.
+35 7 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0169
+12/01/2026
+HB 147-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing an employment tax credit program for certain news
+organizations.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable Indeterminable Indeterminable
+Revenue
+Decrease Decrease Decrease Decrease
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill creates the Community News Employment Tax Credit (CNETC) against the Business Profits Tax
+(BPT)andtheBusinessEnterpriseTax(BET)foreligiblenewsorganizations.Aneligiblenewsorganization is
+defined as a commercial or nonprofit print, digital, broadcast, or sole proprietor outlet that produces original,
+localnews, serves New Hampshire communities,and employs atleast one journalist. Journalistis defined as
+an employee or contractor whose primary duties include reporting, editing, photography, videography, or
+producingoriginalnewscontent.
+Theamountofthecredit,whichcannotbecarriedforward,isasfollows:
+(1) $20,000perfull-timejournalist,forupto5positions.
+(2) $15,000perfull-timejournalistforeachadditionalposition.
+(3) $7,500perpart-timejournalist.
+(4) $15,000 for each new journalist hired above the news organization’s average headcount over the
+prior2years.
+
+The Department of Revenue Administration states, as currently drafted, the credit is to be the sum of all four
+items. In addition, the bill would allow the credit to be applied against the BET and then again against the
+BPT. Additionally if the credit reduces the BET liability, it would also reduce the BET taxes paid, thus
+reducing the BET credit available against the BPT. The Department states if this is not the intention, the bill
+mayneedlanguagetoclarifytheintent.
+TheDepartmentnotesseveralotherareasofthebillalsoneedclarification,including:
+· howlongajournalistmustbeemployedbeforethenewsorganizationisabletoclaimataxcredit;
+· thedateoftheemploymentstatustobeusedrelativetotheemployer'staxyear;
+· forhowmanyyearsthecreditmaybeclaimedperjournalist;
+· what tax period the credit must be claimed relative to the date of employment (though it is not
+permittedtobecarriedforwardfromthatperiodtoothers);and
+· ifthetaxableperiodendingonorafterDecember31,2027istomeanthecreditswouldbeavailableto
+be claimed beginning with the journalists employed in tax year 2027 or beginning with tax year 2027
+orboth
+ThebillprovidesforanapplicationandapprovalprocesstobeadministeredbytheDepartment,howeverthere
+is no aggregate limit on the credits to be awarded so it is unclear why an application and approval would be
+required.
+ThisbillwouldresultinanindeterminabledecreaseinGeneralFundandEducationTrustFundrevenue.The
+exactimpactcannotbedeterminedasitisnotknownhowthecreditwillbeutilizedbythenewsorganizations
+or the number of journalists at a news organization that would be eligible for the credit. Assuming the credit
+can be used in tax year 2027, there may be a fiscal impact in FY 2027 if taxpayers adjust their June estimate
+payments,howeverthemajorityofanyimpactwouldstartinFY2028andeachyearthereafter.
+The Department would need to update all necessary tax return forms and electronic management systems
+related to this bill, however the Department could absorb this additional administrative cost within its
+operatingbudget.
+SOURCE(S)
+DepartmentofRevenueAdministration

@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB168 -ASINTRODUCED
+2027SESSION
+27-1423
+05/07
+168
+SENATEBILL
+ANACT authorizing the department of insurance to participate in a cooperative
+procurement group via an intergovernmental agreement for a prescription drug
+discountprogram.
+SPONSORS: Sen.Rochefort,Dist1;Sen.Birdsell,Dist19;Sen.Prentiss,Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes the department of insurance to participate in a cooperative procurement
+groupviaanintergovernmentalagreementforaprescriptiondrugdiscountprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB168-ASINTRODUCED
+27-1423
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT authorizing the department of insurance to participate in a cooperative
+procurement group via an intergovernmental agreement for a prescription drug
+discountprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 DepartmentofInsurance;Authorization. Thedepartmentofinsuranceisherebyauthorizedto
+2 participate in a cooperative procurement group via an intergovernmental agreement for a
+3 prescriptiondrugdiscountprogram. Suchagreementshallbesubjecttotheapprovalofthegovernor
+4 andtheexecutivecouncil.
+5 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

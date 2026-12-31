@@ -1,0 +1,176 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB85-ASINTRODUCED
+2027SESSION
+27-0699
+07/09
+85
+SENATEBILL
+ANACT repealingtheresidencetaxandreferencesthereto.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrepealstheresidenttaxandreferencesthereto.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB85-ASINTRODUCED
+27-0699
+07/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealingtheresidencetaxandreferencesthereto.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Registration by Dealer Agents; Duties of Dealer Agents. Amend RSA 261:74-k to read as
+2 follows:
+3 261:74-k Duties of Dealer Agents. Each dealer agent or its staff shall perform all the duties
+4 necessary to register motor vehicles, issue a permit for registration, transfer motor vehicle
+5 registrations, and process title applications unless the director determines otherwise. Dealers shall
+6 be responsible to the division, or towns and cities where applicable, for any inventory of title
+7 applications,registrationforms,andanyothermaterialsissuedtothemandforallmoneyscollected.
+8 ThedealeragentthroughtheEVRintegratorshallelectronicallytransmittotheappropriatetownor
+9 city a copy of the newly issued registration permit and a signed affidavit of residency, and, where
+10 applicable, a copy of the registration transferred [and a copy of either the resident tax affidavit or
+11 thetaxreceiptassetforthin261:74-n,III]. DealeragentsshallbeincompliancewiththeRedFlags
+12 Rule,16C.F.Rpart681,andtheSafeguardsRule,16C.F.R.part314,aspromulgatedbytheFederal
+13 TradeCommission.
+14 2 Annual Inventory of Polls and Taxable Property; Annual List. Amend RSA 74:1 to read as
+15 follows:
+16 74:1 Annual List. The selectmen of each town shall annually [make a list of all the polls and
+17 shall]takeaninventoryofalltheestateliabletobetaxedinsuchtownasofApril1.
+18 3 Annual Inventory of Polls and Taxable Property; Exempt Realty. Amend RSA 74:2 to read as
+19 follows:
+20 74:2 ExemptRealty. Atthetimeofmakingthe[listofpollsandthe]inventoryofestateliableto
+21 betaxedtheselectmenshallalsomakeaninventoryofalllands,buildingsandstructureswhich,but
+22 for the tax exemption laws of the state, would be taxable as real estate, including all land, but
+23 excluding the buildings of the United States, state, county, town, school district or any political
+24 subdivisionthereofusedforpublicoreducationalpurposes.
+25 4 AppraisalofTaxableProperty;Oath. AmendRSA75:7toreadasfollows:
+26 75:7 Oath. The selectmen and assessors shall take and subscribe upon the copies or original
+27 inventories and assessments of [both resident and nonresident taxes] all taxable property,
+28 furnished by them to the town clerks in their respective towns, to be recorded in the clerk's records,
+29 thefollowingoath,whichmaybesubscribedbeforeanyjusticeofthepeaceornotarypublic: We,the
+30 selectmen and assessors of __________ , certify under the penalty of perjury that in making the
+31 inventory for the purpose of assessing the foregoing taxes all taxable property was appraised to the
+
+SB85-ASINTRODUCED
+-Page2-
+1 bestofourknowledgeandbeliefatitsfullvalue,inaccordancewithstateappraisalstandards.
+2 5 Assessment; Delivery of List; Notice to Taxpayer; Other Bills. Amend RSA 76:11, I to read as
+3 follows:
+4 I. Such list shall be delivered to the collector within 30 days from the receipt of information
+5 by the selectmen from the commissioner of revenue administration of the rate percent of taxation as
+6 provided in RSA 41:15, unless for good cause the time is extended by the commissioner of revenue
+7 administration. Thecollectorshall,within30daysafterthereceiptofsuchlist,sendtoeveryperson
+8 taxed, a bill for such taxes by first class mail or, with the approval of the governing body, by
+9 electronic means as provided in paragraph II, unless for good cause the time is extended by the
+10 commissioner of revenue administration. Said bill shall be mailed separately and not included with
+11 mailing of other town or city bills, unless the governing body of the town or city votes to mail other
+12 townorcitybillsorinformationdirectlyrelatedtomunicipalbusinessalongwiththetaxbill. Under
+13 no circumstances shall a city or town mail statements of position on matters of public policy along
+14 with the tax bill. Upon written request of a mortgagee or its representative, the tax collector of a
+15 city or town shall mail or transfer by electronic means as provided in paragraph II a duplicate copy
+16 of the property tax bill, as it was sent to the property taxpayer, to the party making such request.
+17 Other form of notification of tax owed, acceptable to the mortgagee and the tax collector, may be
+18 substituted for the duplicate tax bill. A separate written request, with specific property
+19 identification,shallberequiredforeachduplicatecopyorform. Thegoverningbodyofacityortown
+20 mayestablishareasonablefeetobechargedforeachduplicatecopyorform. [Residenttaxbillsmay
+21 beincludedwithpropertytaxbillswhentheinclusionofsuchresidenttaxbillswillnotundulydelay
+22 themailingofeithertheresidentorpropertytaxbills.]
+23 6 Assessment;Interest. AmendRSA76:13toreadasfollows:
+24 76:13 Interest. Interestat 8percentper annumshall bechargeduponalltaxes [except resident
+25 taxes], except as otherwise provided by statute, not paid on or before December 1 after their
+26 assessment, which shall be collected from that date with the taxes as incident thereto, except in the
+27 case where a tax bill sent to the taxpayer on or after November 2 and before April 1 of the following
+28 yearinterestshallnotbechargeduntil30daysafterthebillsaremailed. Interestdueinanamount
+29 up to $25 may be waived by the collector, with the approval and consent of the board of selectmen
+30 and the board of assessors, if in the collector's judgment the administrative and collection costs
+31 involveddonotwarrantcollectionoftheamountdue. Thetaxcollectorshallstateonthetaxbill the
+32 date from which interest will be charged and such date shall be determined by the day the collector
+33 sends out the last tax bill on the list. The collector shall notify the board of tax and land appeals in
+34 writingofthedateonwhichthelasttaxbillwassent.
+35 7 CurrentUseTaxation;Enforcement. AmendRSA79-A:23toreadasfollows:
+36 79-A:23 Enforcement. All taxes levied pursuant to RSA 79-A:7 which shall not be paid when
+37 dueshallbecollectedinthesamemannerasprovidedinRSA[80:1-42-a]80:2-aand80:4-42-a.
+
+SB85-ASINTRODUCED
+-Page3-
+1 8 CollectionofContributions;Collection,Distraint. AmendRSA282-A:146toreadasfollows:
+2 282-A:146 Collection, Distraint. If, after due notice, any employer shall fail to make any
+3 payment of contributions or interest thereon, the amount due, with interest thereon pursuant to
+4 RSA 282-A:141, shall be collectible by any means provided by law for the collection of any tax due to
+5 the state of New Hampshire or to any subdivision thereof[, including any means provided by RSA
+6 80:2]. Tax warrants referred to in said chapter may be signed by either the commissioner of the
+7 departmentofemploymentsecurityorthedulyauthorizedcounselforsuchdepartment.
+8 9 CollectionofTaxes;Discount. AmendRSA80:52toreadasfollows:
+9 80:52 Discount. Any town may, by vote at the annual meeting, direct a discount to be made to
+10 thosepersons who shall paytheir taxes withinsuchperiods as thetownmaylimit; and everyperson
+11 so paying shall be entitled to such discount[; provided, that no discount shall be granted on resident
+12 taxes].
+13 10 WordsandPhrasesDefined;Domicile. AmendRSA259:23toreadasfollows:
+14 259:23 Domicile. "Domicile" shall mean a natural person taking up residence in a town or city
+15 within the state and includes but is not limited to occupying a primary place of habitation, placing
+16 children in a public school within the state, or accepting gainful employment, [or being a registered
+17 voter liable for a resident tax,] provided, however, that no person shall be considered to be domiciled
+18 in this state who simultaneously claims residence in any other state for any of the purposes
+19 indicated above. In the case of other than a natural person, domicile shall also apply in the case of
+20 vehicles principally garaged or kept on the premises of a firm or corporation with a place of business
+21 withinthestate.
+22 11 Certificates of Title; Joint Tenancy With Rights of Survivorship. Amend RSA 261:17, III to
+23 readasfollows:
+24 III. Individuals who are joint owners may provide for survivorship. If their joint ownership
+25 is held by using "and" between their names, they may obtain title as joint tenants with rights of
+26 survivorshipbydesignatingthispreferenceontheirtitleapplication. Iftheirjoint ownershipis held
+27 by using "or" between their names, no other designation is required. Upon the death of one of the
+28 owners, the surviving owner may transfer the vehicle pursuant to RSA 261:14 without obtaining a
+29 new title. The surviving owner may continue to register the vehicle without obtaining a new title.
+30 The surviving owner's birth month shall determine the month for registration renewal, which shall
+31 be accomplished pursuant to RSA 261:62. The signature of the surviving owner on the record and a
+32 copy of the death record shall be deemed valid and sufficient for the proper transfer of the motor
+33 vehicle. One of the joint owners may be a nonresident[, who shall be exempt from the requirements
+34 ofRSA261:71forthepurposesofthissectiononly].
+35 12 Repeals. Thefollowingarerepealed:
+36 I. RSA72:1,relativetopersonsliablefortheresidenttax.
+37 II. RSA 261:74-n, III, relative to registration permit applications in towns that assess a
+
+SB85-ASINTRODUCED
+-Page4-
+1 residenttax.
+2 III. RSA72:1-b,relativetonoticeofexemptionsfromtheresidenttax.
+3 IV. RSA72:1-c,relativetotheoptionalcollectionoftheresidenttax.
+4 V. RSA 72:3-a, relative to exemptions from payments of the resident tax for members of the
+5 armedforces.
+6 VI. RSA72:5,relativetotheliabilityofahusbandforthepaymentofawife'sresidenttax.
+7 VII. RSA72:5-a,relativetothedistributionoftheresidenttax.
+8 VIII. RSA72:5-b,relativetothecompensationofcollectorsoftheresidenttax.
+9 IX. RSA72:5-c,relativetoreferencesofpolltaxes.
+10 X. RSA73:1,relativetoresidentssubjecttotheresidenttax.
+11 XI. RSA73:24,relativetoresidenttaxespaidtoothertowns.
+12 XII. RSA 74:4, III, relative to the taxpayer-completed census of persons occupying taxable
+13 property.
+14 XIII. RSA76:12,relativetolistsofresidenttaxes.
+15 XIV. RSA76:13-a,relativetoresidenttaxpenalties.
+16 XV. RSA76:16-c,relativetotheabatementofresidenttaxes.
+17 XVI. RSA80:1,relativetowhenresidenttaxesarepayable.
+18 XVII. RSA80:1-a,relativetotheprepaymentofresidenttaxes.
+19 XVIII. RSA 80:2, relative to collectors distrainting goods, chattels, or other property rights
+20 orinterestuponthefailuretopayresidenttaxes.
+21 XIX. RSA80:3,relativetonoticetothedirectorofthedivisionof motorvehicles ofdefault in
+22 payments.
+23 XX. RSA261:71,relativetopaymentsofresidenttaxes.
+24 XXI. RSA261:72,relativetorequiringanaffidavitforthepaymentofresidenttaxes.
+25 XXII. RSA 261:73, relative to penalties for false statements given pursuant to the payment
+26 ofresidenttaxes.
+27 XXIII. RSA259:39,I(a),relativetoconvictionsofoffensesspecifiedinRSA261:73.
+28 13 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

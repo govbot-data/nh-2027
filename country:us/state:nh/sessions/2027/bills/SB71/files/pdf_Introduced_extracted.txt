@@ -1,0 +1,198 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB71-FN-ASINTRODUCED
+2027SESSION
+27-0535
+02/09
+71-FN
+SENATEBILL
+ANACT relativetoqualificationsofgeneralelectioncandidatesrequiredtobeontheballot
+andestablishingremovalproceduresifthequalificationsarenotmet.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishes that the qualifications for county attorney and county sheriff shall include that a
+county attorney must be a member of the New Hampshire bar and a county sheriff must be a New
+Hampshirecertifiedlawenforcementofficer.
+II. Amends candidate nomination, vote counting, and winner declaration procedures to include
+thetermqualifiedcandidate.
+III. Amends candidate disqualification procedures to include a lack of qualifications as reasons
+fordisqualification.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB71-FN-ASINTRODUCED
+27-0535
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoqualificationsofgeneralelectioncandidatesrequiredtobeontheballot
+andestablishingremovalproceduresifthequalificationsarenotmet.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 CountyOfficers. AmendRSA655:9toreadasfollows:
+2 655:9 CountyOfficers.
+3 I. To hold the office of county commissioner, sheriff, county attorney, county treasurer,
+4 register of deeds, or register of probate, a person shall be, at the time of his or her election, an
+5 inhabitantwhoresidesactuallyandpermanentlyinthecountyfromwhichheorsheischosen.
+6 II. Additionalqualificationsforcountyofficersshallincludebutarenotlimitedto:
+7 (a) [In addition, to] To hold the office of county commissioner, a person shall be an
+8 inhabitant who resides actually and permanentlyin the district from whichhe or she may be chosen
+9 to represent and shall cease to represent such district immediately on his or her ceasing to be
+10 qualifiedasaforesaid.
+11 (b) To hold the office of county attorney, a person shall be a member of the New
+12 Hampshirebarandremainamemberthroughouthisorhertimeascountyattorney.
+13 (c) To hold the office of county sheriff, a person must be a certified New
+14 Hampshire law enforcement officer and retain the certification throughout his or her time
+15 ascountysheriff.
+16 2 AffidavitofQualifications. AmendRSA655:28toreadasfollows:
+17 655:28 AffidavitofQualifications.
+18 I. A candidate for nomination [for the] to any office to be voted elected at the state
+19 general election [of governor, councilor, state senator or state representative] shall swear an
+20 affidavit [covering his] attesting to his or her qualifications as specified in RSA 655:1 though
+21 655:9, [as to age, that the candidate is a registered voter, that his domicile is in the district he
+22 desires to represent,] that he or she is not a candidate for incompatible offices as defined in RSA
+23 655:10, and that he or she is not a federal employee which he or she understands would make him
+24 orherineligibletofilehisorhercandidacy.
+25 II. The secretary of state shall not print upon the primary ballot of any party, or upon the
+26 generalelectionballot,thenameofanypersonwhodoesnotmeetthequalificationsspecified
+27 in RSA 655:1 through 655:9 or has not [unless there is] filed [with him] such an affidavit of
+28 qualification[atthetimehiscandidacyisfiled].
+29 III. If the candidate files in person before a town clerk or a deputy town clerk, such clerk
+30 shallbeempoweredtowitnesstheaffidavitwhetherornotthatclerkisanotarypublic.
+
+SB71-FN-ASINTRODUCED
+-Page2-
+1 3 DisqualificationofCandidate. AmendRSA655:38toreadasfollows:
+2 655:38 DisqualificationofCandidate.
+3 I. If a candidate to be voted for at the general election is found not to meet the
+4 qualifications for the office sought, or [shall make] makes an oath that a change in their
+5 qualifications has occurred, between the date of the candidate's nomination and the day of the
+6 election, that he or she does not now qualify for the public office which he or she seeks because of
+7 age,domicile,orincapacitatingphysicalormentaldisabilityacquiredsubsequenttotheprimary,the
+8 secretary of state may, if time permits, reprint ballots with [remove] said person's name
+9 removed[fromtheballot].
+10 II. Anysuchoathcitinganincapacitatingphysicalormentaldisabilityshallbeaccompanied
+11 byaletterfromalicensedphysicianconfirmingsuchacondition.
+12 III. If a party's candidate is disqualified and if time permits for printing revised
+13 ballots, a new candidate may be substituted by the appropriate party committee by submitting the
+14 nameofthenewcandidateandtherequiredaffidavittothesecretaryofstatewithin3daysofthe
+15 notice of disqualification. The name of the substitute candidate shall be placed on the ballots as
+16 providedinRSA656:21.
+17 IV. If time does not permit for the reprinting of ballots, the secretary of state shall
+18 draftalettertobepostedatthepollinglocationsaffected.
+19 4 NameandDomicile. AmendRSA656:4toreadasfollows:
+20 656:4 Name and Domicile. Every state general election ballot shall contain the name of each
+21 qualified candidate who has been nominated in accordance with the election laws, except as
+22 hereinafter provided, and shall contain no other name except party appellations. The names and
+23 addresses of the presidential electors shall not be printed on the ballot, but, in lieu thereof, the
+24 names of a party's candidates for president and vice-president shall be printed thereon under the
+25 designationfor"PresidentandVice-PresidentoftheUnitedStates".
+26 5 Pasters;SubstituteCandidates. AmendRSA656:21toreadasfollows:
+27 656:21 [Pasters;] Substitute Candidates. In the event that a candidate dies or is disqualified as
+28 provided in RSA 655:38 or 655:39, the name of [the] a qualified, substitute candidate shall be
+29 printed on the state general election ballot. If the state general election ballots have already been
+30 prepared and time will permit, the secretary of state may authorize adhesive [slips or] pasters or
+31 reprint ballots with the name of the substitute candidate thereon to be printed and sent to the
+32 town or city clerks representing the territory wherein the deceased or disqualified candidate was to
+33 be voted for. [Such paster] Pasters shall be affixed to the ballots as provided in RSA 658:34. The
+34 name of [the] a qualified, substitute candidate shall be received by the secretary of state no later
+35 than [the Tuesday] 14 days prior to the election in order for a substitute name to be placed on the
+36 ballot.
+37 6 CanvassandDeclarationsGenerally. AmendRSA659:81toreadasfollows:
+
+SB71-FN-ASINTRODUCED
+-Page3-
+1 659:81 Canvass and Declaration Generally. Except as provided in RSA 659:82, when the
+2 secretary of state has received the returns for an office from all towns or wards comprising the
+3 elective district for that office, he or she shall examine, record and total such returns and shall
+4 declare elected to the office the same number of persons as the number of officers to which the
+5 district is entitled; provided that those persons declared officers-elect shall be those qualified
+6 personswhoreceivedthehighestnumberofvotescastforsaidoffice.
+7 7 DeclarationofStateRepresentatives-ElectFromRepresentativeDistrictContainingOnlyOne
+8 TownorWard. AmendRSA659:82toreadasfollows:
+9 659:82 Declaration of State Representatives-Elect From Representative District Containing
+10 Only One Town or Ward. In a state representative district containing only one town or ward, the
+11 moderator of such town or ward shall declare state representatives-elect from such a district the
+12 qualifiedpersonorpersonswhoreceivedthehighestnumberofvotescastforsaidoffice.
+13 8 ElectiontoIncompatibleOffices. AmendRSA659:85toreadasfollows:
+14 659:85 Election to Incompatible Offices. If, upon the conclusion of the canvass of votes in any
+15 state general election, any person shall have received the largest number of votes for 2 or more
+16 incompatible offices for which they are qualified, the secretary of state shall notify the candidate
+17 of that fact. Thereupon, the candidate shall, within 10 days, notify the secretary of state of which
+18 office he or she intends to accept. The secretary of state shall then declare that person elected to
+19 that office and declare vacant the other offices for which the person received a sufficient number of
+20 votestowin. SuchavacancyshallbefilledasprovidedbyRSA661.
+21 9 CanvassandDeclarationGenerally. AmendRSA659:86toreadasfollows:
+22 659:86 Canvass and Declaration Generally. Except as provided in RSA 659:87, when, for each
+23 political party having an official state primary election ballot, the secretary of state has received the
+24 returnsforanominationfromalltownsorwardscomprisingtheelectivedistrictforthatoffice,heor
+25 she shall examine, record and total such returns and, for each political party, shall declare
+26 nominatedfortheofficethesamenumberofpersonsasthenumberofofficerstowhichthedistrictis
+27 entitled; provided that those persons declared nominated for the office shall be those qualified
+28 persons who, on each party ballot, received the highest number of votes cast for the office, except as
+29 providedinRSA659:91.
+30 10 Declaration of Nominees for Office of State Representative From District Containing Only
+31 OneTownorWard. AmendRSA659:87toreadasfollows:
+32 659:87 Declaration of Nominees for Office of State Representative From District Containing
+33 Only One Town or Ward. In a state representative district containing only one town or ward, the
+34 moderator of such town or ward shall, for each political party having an official state primary
+35 election ballot, declare nominees for the office of state representative from such district the
+36 qualifiedpersonorpersonswhoreceivedthehighestnumberofvotescastforsaidoffice.
+37 11 Write-InVotesandNominations. AmendRSA659:88,Itoreadasfollows:
+
+SB71-FN-ASINTRODUCED
+-Page4-
+1 I.(a) A person whose name was not printed on the official state primary election ballot of a
+2 politicalpartyshallnot beentitled tothenominationofthat partyfor anyofficeunlessthepersonis
+3 qualified for the office and received at least 35 write-in votes or write-in votes equaling 10
+4 percent or more of the total ballots cast for that party in the state primary election, whichever is
+5 smaller.
+6 (b) A qualified person whose name was not printed anywhere on the official state
+7 primary election ballot, and who receives the nomination of a party by write-in vote in a primary
+8 election and wishes to accept the nomination, shall file a declaration of candidacy with the secretary
+9 of state no later thanthe first Monday after theprimary. The declarationof candidacy shall be filed
+10 with the understanding that, where the form says "primary election," it shall be construed to mean
+11 "general election." Such person shall not, however, be required to pay the administrative
+12 assessmentunderRSA655:19-c.
+13 12 Declaration;Certificate. AmendRSA660:6,Itoreadasfollows:
+14 I. If the recount shall show that [some] a qualified candidate other than the one declared
+15 elected upon the original canvass of votes has the greatest number of votes cast for the office, the
+16 secretary of state shall declare said candidate to be elected; and, unless the result is changed upon
+17 an appeal taken to the ballot law commission, as provided in RSA 665:8, II, such candidate shall be
+18 entitledtoacertificateofelection.
+19 13 QualificationofOfficers. AmendRSA669:6toreadasfollows:
+20 669:6 Qualification of Officers. Unless otherwise provided by law, no person shall be declared
+21 elected or hold an elective town office who does not have his or her domicile within the town and
+22 whodoesnotmeetthequalificationsforsaidtownoffice.
+23 14 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0535
+12/14/2026
+SB 71-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to qualifications of general election candidates required to be on
+the ballot and establishing removal procedures if the qualifications are not
+met.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill pending information from the Department of State due to
+theupcomingtransitioninleadershipandtheDepartment’sdesiretoallowtheSecretary-Electtoprovideinput
+as appropriate. The Secretary-Elect is scheduled to assume office on January 6, 2027. The Department was
+contacted on December 2, 2026, for a fiscal note worksheet. The fiscal note will be updated and completed
+upon receipt of the Department’s fiscal note worksheet. When completed, the fiscal note will be forwarded to
+theSenateClerk'sOffice.
+SOURCE(S)
+None

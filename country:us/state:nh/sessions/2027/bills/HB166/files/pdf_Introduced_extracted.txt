@@ -1,0 +1,155 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB166-FN-ASINTRODUCED
+2027SESSION
+27-0334
+02/09
+166-FN
+HOUSEBILL
+ANACT relativetofinancialinterestsandlegislativeethics.
+SPONSORS: Rep.Wall,Straf.11;Rep.Lynn,Rock.17
+COMMITTEE: LegislativeAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes additional definitions for conflicts of interest and financial interests related
+tolegislativeethics.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB166-FN-ASINTRODUCED
+27-0334
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetofinancialinterestsandlegislativeethics.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Legislative Ethics; Recusal for Conflicts of Interest. Amend RSA 14-C:4-a by
+2 insertingafterparagraphIIthefollowingnewparagraph:
+3 III. Forpurposesofthissection:
+4 (a) A "direct benefit" exists when a legislator or household member will receive a
+5 financial benefit as the result of the enactment of legislation, unless the decision as to whether the
+6 benefit will be received by the legislator or household member is subject to the discretion of an
+7 unrelated third party. A direct benefit exists only when a legislator advocates or votes in a manner
+8 inordertoobtainthepositiveimpactofthelegislation.
+9 (b) A "direct detriment" exists when a legislator or household member will experience a
+10 negative impact on their financial interests as the result of the enactment of the legislation, unless
+11 the decision as to whether the detriment will be applied to the legislator or household member is
+12 subjecttothediscretionofanunrelatedthirdparty. Adirectdetrimentexistsonlywhenalegislator
+13 advocatesorvotesinamannertoavoidthenegativeimpactofthelegislation.
+14 (c) "Official legislative activity" is any activity that relates to official responsibilities,
+15 including the introduction of legislation, testifying before any legislative committee or state agency,
+16 voting in committee or in house or senate session, or otherwise participating in any decision of the
+17 legislature,countydelegation,oranystateagency.
+18 (d) A "substantial benefit" exists when a legislator or household member will receive a
+19 benefit having more than an insignificant economic value. Any such benefit with a yearly value in
+20 excessof$250shallbeconsideredsubstantial.
+21 (e) A "substantial detriment" exists when a legislator or household member will
+22 experience a negative impact on their financial interests having more than insignificant economic
+23 value. Any such negative impact with a yearly value in excess of $250 shall be presumed to be
+24 substantial.
+25 (f) A legislator who has recused from participation in any official legislative activity
+26 pursuant to paragraph I or paragraph II of this section may testify before a legislative committee on
+27 the legislation from which the legislator has recused, provided that the legislator makes a written
+28 disclosure by filing a declaration of intent form with the member’s respective body, house or senate,
+29 andmakesaverbaldisclosureidentifyingtheconflictofinterestbeforetestifying.
+30 2 ExceptionstoRecusalforConflictsofInterest. AmendRSA14-C:4-btoreadasfollows:
+31 14-C:4-b Exceptions to Recusal for Conflicts of Interest. A legislator shall not be required to
+
+HB166-FN-ASINTRODUCED
+-Page2-
+1 recuse themselves from participation in any official legislative activity regarding preparation,
+2 review, or approval or disapproval of the state operating budget, state capital budget, trailer
+3 bill, or general revenue bills that involve business tax, meals and rooms tax, tobacco tax,
+4 interest and dividends tax, real estate transfer tax, communications services tax, current
+5 use tax, statewide property tax, road tolls, income tax, sales tax, capital gains tax, or
+6 inheritance tax. This exception shall not apply to participation in any official legislative
+7 activity regarding amendments to the trailer bill when the amendment concerns solely
+8 subjectmattersastowhichthelegislatorhasaconflictofinterest.
+9 3 LegislativeEthicsCommittee;Definitions. AmendRSA14-B:1,Itoreadasfollows:
+10 I. "Conflict of interest" means the condition in which a legislator has a financial or
+11 nonfinancial personal interest in the outcome of a matter that is the subject of official
+12 activity, distinct from and greater than the interests of the public at large, [special interest
+13 in any matter] which could directly or indirectly affect or influence the performance of the
+14 legislator'sofficialactivities.
+15 (a) Afinancialinterestexistswhere:
+16 (1) A legislator or household member could stand to gain or lose anything of
+17 materialvalueasaresultoftheofficialactivity;or
+18 (2) A legislator or household member is employed by, or receives
+19 compensation from, a person or an organization, whether nonprofit or for profit, to act as
+20 the person's or organization's agent or advocate, where the person or organization could
+21 standtogainorloseanythingofmaterialvalueasaresultoftheofficialactivity.
+22 (b) A nonfinancial personal interest exists where a legislator or household
+23 member has a responsibility for the welfare of an organization, whether nonprofit or for
+24 profit, by virtue of holding a position with a fiduciary responsibility, such as a board
+25 member,trustee,ordirector.
+26 (c) A legislator's or household member's ownership of securities of a publicly
+27 traded corporation shall not be construed to constitute a "conflict of interest" in matters
+28 that may affect the corporation unless the legislator or household member serves as an
+29 officer, board member, trustee, or director of the corporation or owns more than one
+30 percentoftheoutstandingsecuritiesofthecorporation.
+31 4 SpecialInterest;Definition. AmendRSA14-B:1,V-VItoreadasfollows:
+32 [V. "Special interest" means any financial or non-financial personal interest in the outcome
+33 of a matter that is the subject of official activity, distinct from and greater than the interests of the
+34 publicatlarge.
+35 (a) A financial interest exists where a legislator or household member, or a person or
+36 organization, whether nonprofit or for profit, by which the legislator is employed, or from which the
+37 legislator receives compensation, to act as the person's or organization's agent or advocate, could
+
+HB166-FN-ASINTRODUCED
+-Page3-
+1 standtogainorloseanythingofmaterialvalueasaresultoftheofficialactivity.
+2 (b) A non-financial personal interest exists where a legislator or household member has
+3 a responsibility for the welfare of an organization, whether nonprofit or for profit, by virtue of
+4 holdingapositionwithafiduciaryresponsibility,suchasaboardmember,trustee,ordirector.
+5 (c) A legislator's or household member's ownership of securities of a publicly traded
+6 corporation shall not be construed to constitute a "special interest" in matters that may affect the
+7 corporationunlessthelegislatororhouseholdmemberservesasanofficer,boardmember,trusteeor
+8 director of the corporation or owns more than one percent of the outstanding securities of the
+9 corporation.]
+10 [VI] V. "Sworn complaint" means a statement of facts within the personal knowledge of the
+11 complainant alleging a violation of law, guideline, rule, or regulation of the legislature and relating
+12 to the conduct of individuals in the performance of their duties as members, officers, or employees of
+13 thelegislature.
+14 5 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0334
+12/10/2026
+HB 166-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to financial interests and legislative ethics.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

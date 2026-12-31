@@ -1,0 +1,130 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB156-FN-ASINTRODUCED
+2027SESSION
+27-1472
+05/08
+156-FN
+SENATEBILL
+ANACT relativetoupdatingthe10-yearmentalhealthplan.
+SPONSORS: Sen. Telerski, Dist 13; Sen. Altschiller, Dist 24; Sen. McCarthy, Dist 16; Sen.
+Carson, Dist 14; Sen. Chandley, Dist 11; Sen. Fenton, Dist 10; Sen. Long, Dist 20;
+Sen. McLaughlin, Dist 9; Sen. Reardon, Dist 15; Sen. Watters, Dist 4; Sen.
+Webber, Dist 2; Rep. Weber, Ches. 5; Rep. LaMontagne, Straf. 17; Rep.
+Stringham,Graf.3;Rep.M.Pearson,Rock.34;Rep.Lucas,Graf.7
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the department of health and human services to update the 10-year mental
+healthplanandmakesappropriationstothedepartmentforthispurpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB156-FN-ASINTRODUCED
+27-1472
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoupdatingthe10-yearmentalhealthplan.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraphs; 10-Year Mental Health Plan. Amend RSA 126-A:5, XXXIII by inserting
+2 aftersubparagraph(b)thefollowingnewsubparagraphs:
+3 (c) The department of health and human services shall develop a revised comprehensive
+4 10-year plan for the behavioral health system in New Hampshire. The design of the plan and its
+5 initiatives shall incorporate the principles of resiliency and recovery, evidence-based practice,
+6 effectiveness, and efficiency. In developing the plan, the department shall consult with individuals
+7 with lived experience, families and caregivers; provider organizations and associations; advocates;
+8 and policymakers. The department shall incorporate information on community needs from existing
+9 initiatives and needs assessments to inform the plan's design and ascertain the following
+10 information. For any information it cannot ascertain from other needs assessments, it shall conduct
+11 itsownneedsassessmenttoascertain:
+12 (1) An inventory of existing services, including inpatient and outpatient services,
+13 housingsupports,andpeerandfamilysupports;
+14 (2) Agapanalysistodeterminetheneedversusthecurrentcapacityofservices. The
+15 analysisshalltakeintoaccountwait-timesforservices.
+16 (3) Dischargebarriersandhousing/supportivehousingcapacity;and
+17 (4) Thedistinctneedsofchildren,family,andadultbehavioralhealth.
+18 (d) Theplanshall,ataminimum:
+19 (1) Focus on a population health approach, particularly regarding the integration of
+20 the mental health system with other systems of care, including, but not limited to medical services,
+21 substanceuseservices,andsocialservices.
+22 (2) Providespecificrecommendationsandstepstoeliminateorreducetothegreatest
+23 extent practicable the number of persons waiting in hospital emergency departments and
+24 unnecessary or extended stays in inpatient settings (including barriers to timely discharge to
+25 appropriate community-based services and supports) and the resources necessary to implement
+26 thoseactions.
+27 (3) Address a continuum of care including prevention, early identification and
+28 intervention, outpatient and community-based treatment, crisis services, inpatient and residential
+29 care, housing and other recovery supports, the children's behavioral health system of care including
+30 but not limited to prevention, family supports, high-fidelity wraparound, crisis stabilization,
+31 community-based alternatives to residential/inpatient care, and transitions between levels of care
+
+SB156-FN-ASINTRODUCED
+-Page2-
+1 thatencompasstheservicesandsupportsneededacrossthelifespanincluding:
+2 (A) Establishingperformancemetricstodetermineeffectivenessofservices.
+3 (B) Emergingandevidence-informedmodelsofcare.
+4 (C) Providing recommendations to policymakers on strategies to meet the goals
+5 of the plan including, where practicable, estimated resource needs, potential financing mechanisms,
+6 responsibleentities,implementationmilestones,andmeasurableoutcomes.
+7 (D) Developatimelinerepresentingtheappropriatephasingofpriorities.
+8 (E) Identify the workforce, infrastructure, housing, financing, regulatory, and
+9 other systemic barriers that impede access to timely behavioral health services or movement
+10 betweenlevelsofcare,andrecommendstrategiestoaddresssuchbarriers.
+11 (F) Address other priorities as identified in the initial needs assessment and
+12 consultationprocessandanysubsequentreviewoftheplan.
+13 (e) In the fourth year of the plan, the department shall conduct a formal review of the
+14 plan, the first 3 years of its progress, and new and existing needs of the behavioral health system.
+15 Within this formal review process, the department shall consult individuals with lived experience,
+16 families and caregivers; provider organizations and associations; advocates; and policymakers. The
+17 department shall revise the plan as necessary to address needs identified through the review
+18 process.
+19 (f) The commissioner of the department of health and human services shall submit the
+20 2029 plan to the speaker of the house of representatives, the president of the senate, and the
+21 governor on or before January 2, 2029. The department shall provide interim reports to the
+22 oversight committee on health and human services, established under RSA 126-A:13, on or before
+23 March 1, 2028 and on or before June 1, 2028. Thereafter, the department shall report annually to
+24 the health and human services oversight committee providing an update on the progress of the
+25 developmentandimplementationoftheplan.
+26 2 Appropriations; Department of Health and Human Services; 10-Year Mental Health Plan.
+27 The sum of $500,000 for the fiscal year ending June 30, 2028, is hereby appropriated to the
+28 department of health and human services for consultation services to convene stakeholders,
+29 includingpeoplewithlivedexperience,reviewandassessanyexistingneedsassessments,andassist
+30 the department in the development of the new 10-year mental health plan. This appropriation shall
+31 be nonlapsing. The governor is authorized to draw a warrant for said sum out of any money in the
+32 treasurynototherwiseappropriated.
+33 3 PositionEstablished;Appropriation.
+34 I. A classified position is established in the department of health and human services to
+35 support the implementation, assessment, and reporting of progress regarding the new 10-year
+36 mentalhealthplan.
+37 II. The sum of $150,000 for the biennium ending June 30, 2029, which shall not lapse until
+
+SB156-FN-ASINTRODUCED
+-Page3-
+1 June 30, 2029, is hereby appropriated to the department of health and human services for the
+2 purpose of funding the position established in paragraph I. The governor is authorized to draw a
+3 warrantforsaidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+4 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1472
+12/21/2026
+SB 156-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to updating the 10-year mental health plan.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services.. The Department was initially contacted on 12/02/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

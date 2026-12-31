@@ -1,0 +1,112 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB202 -ASINTRODUCED
+2027SESSION
+27-1069
+11/07
+202
+SENATEBILL
+ANACT relative to credit enhancement agreements for municipalities and qualifying
+housingdevelopments.
+SPONSORS: Sen. Webber, Dist 2; Sen. Long, Dist 20; Sen. McLaughlin, Dist 9; Sen. Perkins
+Kwoka,Dist21;Sen.Watters,Dist4
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill enables municipalities to enter into project-based credit enhancement agreements with
+ownersordevelopersofcertainhousingdevelopments.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB202-ASINTRODUCED
+27-1069
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to credit enhancement agreements for municipalities and qualifying
+housingdevelopments.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Purpose. Thegeneralcourtherebyfindsthat:
+2 I. Thesupplyofhousingservesanimportantpublicpurposebysupportingeconomicgrowth,
+3 expanding housing opportunities, strengthening municipal tax bases, and promoting the health and
+4 welfareofNewHampshireresidents.
+5 II. To encourage housing development, a municipality may enter into a credit enhancement
+6 agreement with the owner or developer of a qualifying housing development in accordance with this
+7 act.
+8 2 Municipal Economic Development and Revitalization Districts; Definitions. Amend RSA 162-
+9 K:11toreadasfollows:
+10 162-K:11 AnnualReport.
+11 I. The municipality's annual report shall contain a financial report for any development
+12 district in the municipality. The report shall include at least the following information: the amount
+13 and source of revenue of the district, the amount and purpose of expenditures, the amount of
+14 principal and interest on any outstanding bonded indebtedness, the original assessed value of the
+15 district, the captured assessed value retained by the district, the tax increments received and any
+16 additionalinformationnecessarytodemonstratecompliancewiththetaxincrementfinancingplan.
+17 II. The municipality's annual report shall contain information regarding each
+18 credit enhancement agreement in effect, all project types, original and current assessed
+19 values,capturedvalues,rebatepercentages,rebatedamounts,andremainingterms.
+20 3 New Subdivision; Credit Enhancement Agreements for Housing Developments. Amend RSA
+21 162-Kbyinsertingaftersection16thefollowingnewsubdivision:
+22 CreditEnhancementAgreementsforHousingDevelopments
+23 162-K:17 Definitions. Inthissubdivision:
+24 I. "Captured assessed value" means the increase in assessed value above the property's
+25 originalassessedvalueestablishedatthecommencementofaCEA.
+26 II. "Credit enhancement agreement" or "CEA" means a written agreement providing for the
+27 rebateofaportionofmunicipalpropertytaxesgeneratedbyaqualifyinghousingdevelopment.
+28 III. "Housing increment" means the anticipated assessed valuation of a qualified housing
+29 development,asdeterminedbyamunicipalassessor.
+30 IV. "Qualified housing development" means the construction, substantial rehabilitation,
+
+SB202 -ASINTRODUCED
+-Page2-
+1 adaptive reuse, redevelopment, or expansion of residential or mixed-use property resulting in the
+2 creationofadditionaldwellingunits.
+3 162-K:18 CreditEnhancementAgreements.
+4 I. Municipalities shall be able to enter into CEAs with owners or developers of qualified
+5 housingdevelopments.
+6 II. Prior to entering into a CEA under this section, the governing body of the municipality
+7 shall hold a public hearing with notice. A governing body shall have the discretion to approve a
+8 CEA. AgoverningbodymayapproveaCEAuponafindingthat:
+9 (a) Theprojectisaqualifyinghousingdevelopment;
+10 (b) TheCEAservesapublicpurposebysupportingthedevelopmentofhousing;and
+11 (c) TheanticipatedpublicbenefitsreasonablyjustifytheCEA.
+12 III. EachCEAenteredintobyamunicipalityshallspecify:
+13 (a) Thepropertysubjecttotheagreement;
+14 (b) The anticipated value of the housing development as established by the municipal
+15 assessoratthecommencementoftheagreement;
+16 (c) Thepercentageofhousingincrementtoberebated;
+17 (d) Themethodofcalculatingrebatepayments;
+18 (e) ThecommencementandexpirationdatesoftheCEA;
+19 (f) Reportingrequirements;and
+20 (g) Eventsofdefault,termination,andrepayment,ifany.
+21 IV. When a qualified housing development is completed, any CEA between its owner or
+22 developer and a municipality shall be renegotiated based on the development's actual assessed
+23 value.
+24 V. Amunicipalitymayrebateupto100percentofthehousingincrement.
+25 VI. NoCEAshallexceed20years.
+26 VII. Rebate payments shall be made only from the housing increment actually received by
+27 themunicipality.
+28 VIII. Nothinginthissubdivisionshallaltertheassessmentortaxationofproperty.Property
+29 subjecttoaCEAshallbeassessedandtaxedinthesamemannerasallothertaxableproperty.
+30 IX. ACEAshallnotconstitutemunicipaldebtorapledgeofthemunicipality'sfullfaithand
+31 credit.
+32 X. A municipality may require reports or certifications reasonably necessary to determine
+33 continuedcompliancewithaCEA.
+34 XI. A municipality may suspend, reduce, terminate, or recapture rebate payments in
+35 accordancewiththeagreementfollowingnoticeandanopportunitytocure.
+36 162-K:19 Rulemaking. The department of revenue administrationshall adopt rules pursuant to
+37 RSA541-Aasnecessarytoimplementthissubdivision.
+
+SB202 -ASINTRODUCED
+-Page3-
+1 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

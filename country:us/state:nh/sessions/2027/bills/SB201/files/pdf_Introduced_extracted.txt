@@ -1,0 +1,168 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB201-FN-ASINTRODUCED
+2027SESSION
+27-1067
+09/05
+201-FN
+SENATEBILL
+ANACT relative to statewide information campaigns regarding the use of cannabis and
+drivingundertheinfluenceofcannabis.
+SPONSORS: Sen. Webber, Dist 2; Sen. Bell, Dist 18; Sen. Birdsell, Dist 19; Sen. Long, Dist 20;
+Sen.McCarthy,Dist16;Sen.Rochefort,Dist1
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrequires:
+I. The department of health and human services to implement a statewide cannabis education
+andillicitusepreventioncampaign.
+II. Thedepartmentofhealthandhumanservices,inconsultationwiththedepartmentofsafety,
+to implement a statewide impaired driving education campaign to raise awareness and prevent
+cannabis-relatedimpaireddriving.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB201-FN-ASINTRODUCED
+27-1067
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to statewide information campaigns regarding the use of cannabis and
+drivingundertheinfluenceofcannabis.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Cannabis Education and Illicit Use Prevention Campaign. Amend RSA 172 by
+2 insertingaftersection8-cthefollowingnewsection:
+3 172:8-d CannabisEducationandIllicitUsePreventionCampaign.
+4 I. In this section, "cannabis" means the same as "cannabis-type drug" as defined in RSA
+5 172:1,XIV.
+6 II. The department of health and human services shall implement a statewide cannabis
+7 educationandillicitusepreventioncampaigntopublicizeaccurateinformationregarding:
+8 (a) Thelegalrequirementsforlicituseandpossessionofcannabisinthisstate.
+9 (b) For those who may legally possess cannabis, the safe use of cannabis, including
+10 preventingaccessbypersonswhomaynotlegallypossesscannabis,particularlychildren.
+11 (c) The short-term and long-term health effects of cannabis use, particularly on minors
+12 andyoungadults.
+13 (d) Other cannabis-related education determined by the department to be necessary to
+14 thepublichealthandsafety.
+15 III. The department shall provide educational materials regarding the eligibility for use of
+16 cannabisfortherapeuticpurposesunderRSA126-X.
+17 IV. The department may use television messaging, radio broadcasts, print media, digital
+18 strategies, social media, and any other form of messaging deemed necessary and appropriate by the
+19 department to implement the campaign. The department may work with school districts,
+20 community organizations, businesses and business organizations, and other entities to provide
+21 trainingandprogramming.
+22 V. Thedepartmentmaycontractwithoneormorevendorstoimplementthecampaign.
+23 VI. Thedepartmentshallcontractwithanindependententitytoconductannualevaluations
+24 of the campaign. The evaluations shall assess the reach and impact of the campaign, success in
+25 educating the citizens of the state regarding the legal parameters for cannabis use, success in
+26 preventingillicitaccessbyadultsandyouth,andsuccessinpreventingnegativehealthimpactsfrom
+27 the legal use of cannabis. The first year of the program, the evaluator shall conduct surveys to
+28 establish baseline data on youth and adult cannabis use, the attitudes of youth and the general
+29 publictowardcannabis,andanyotherdatadeemednecessaryforlong-termanalysis. ByJanuary31
+30 of each year, the department shall submit the report on the evaluation of the campaign to the
+
+SB201-FN-ASINTRODUCED
+-Page2-
+1 governor,thepresidentofthesenate,andthespeakerofthehouseofrepresentatives.
+2 2 New Section; Impaired Driver Education Campaign. Amend RSA 265-A by inserting after
+3 section42thefollowingnewsection:
+4 265-A:42-a CannabisImpairedDrivingEducationCampaign.
+5 I. The department of health and human services, in consultation with the department of
+6 safety, shall implement a statewide impaired driving education campaign to raise awareness and
+7 prevent cannabis-related impaired driving. The department of health and human services may
+8 contract with one or more vendors to implement the campaign. The department of health and
+9 human services may use television messaging, radio broadcasts, print media, digital strategies,
+10 socialmedia,andanyotherformofmessagingdeemednecessaryandappropriatebythedepartment
+11 toimplementthecampaign.
+12 II. The department of safetyshall establishbaseline dataonthenumber of cannabis-related
+13 citations for driving under the influence, cannabis-related traffic arrests, cannabis-related traffic
+14 accidents,andcannabis-relatedtrafficfatalities,andshalltrackthesemeasuresannuallythereafter.
+15 III. The department of health and human services or a contracted vendor, in consultation
+16 with the department of safety, shall annually evaluate and compile a report on the efficacy of the
+17 campaign based on the measures identified in paragraph II and other measures established by the
+18 department of health and human services or the department of safety. By January 31 of each year,
+19 the department of health and human services shall submit the report on the evaluation of the
+20 campaign to the governor, the president of the senate, and the speaker of the house of
+21 representatives.
+22 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1067
+12/21/2026
+SB 201-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to statewide information campaigns regarding the use of cannabis
+and driving under the influence of cannabis.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $729,000 $236,000 $0
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+Indeterminable Indeterminable
+CountyPotentialCosts $0 $0
+Increase Increase
+LocalRevenue $0 $0 $0 $0
+Indeterminable Indeterminable
+LocalPotentialCosts $0 $0
+Increase Increase
+The Office is unable to provide a complete fiscal note for this bill as it is awaiting information from the
+Department of Health and Human Services. The Department was contacted on 12/09/2026 for a fiscal note
+worksheet. Whencompleted,arevisedfiscalnotewillbeforwardedtotheSenateClerk'sOffice.
+METHODOLOGY
+This bill requires the Department of Health and Human Services (DHHS) to implement a statewide cannabis
+
+education and illicit use prevention campaign and, in consultation with the Department of Safety (DOS),
+implement a related statewide impaired driving education campaign. DOS is expected to establish baseline
+data on the number of cannabis-related citations for driving under the influence, as well as other cannabis-
+related statistics. DOS states that it does not currently keep cannabis-specific statistics, and so software
+integrationstoitsrecordsmanagementsystem(RMS)willneedtobebuiltsothatthevarioussystemsusedby
+locallawenforcementmaybeupgradedwithnewfieldsforcannabisreporting.DOSexpectstheseupgradesto
+cost$500,000inFY28.Inaddition,theDOSexpectstoneedtwonewpositions(anAnalyst2andanAnalyst
+4) to gather information from municipalities and other state agencies that deal with cannabis-related crashes
+andarrests,atacombinedcostof$229,000inFY28and$236,000inFY29.Thesecostsareshownbelow,with
+positionseffective9/1/27.
+Analyst2 FY2028 FY2029
+Salary $45,000 $56,000
+Benefits $35,000 $43,000
+OtherCosts $28,000 $11,000
+Total: $108,000 $110,000
+Analyst4 FY2028 FY2029
+Salary $56,000 $69,000
+Benefits $37,000 $46,000
+OtherCosts $28,000 $11,000
+Total: $121,000 $126,000
+TotalPositionCosts: $229,000 $236,000
+In correspondence with the Office of the Legislative Budget Assistant (LBA), the DOS defended its need for
+two new positions on the grounds that previous RMS upgrades have required significant time and work to
+coordinate with multiple vendors and all NH towns that utilize the software. The DOS anticipates that the
+positions will be needed for two years, at which pointthe new data collection process will be routine. For the
+purposes of this fiscal note, it is assumed that the positions will only be needed through the end of the
+FY28/29biennium.
+The DOS further expects that counties and municipalities may incur some additional costs related to new
+reportingresponsibilities.Anysuchcostsareindeterminable.
+TheLBAisawaitinginformationfromDHHSwithrespecttoitsresponsibilitiesunderthebill.
+SOURCE(S)
+DepartmentsofSafetyandHealthandHumanServices

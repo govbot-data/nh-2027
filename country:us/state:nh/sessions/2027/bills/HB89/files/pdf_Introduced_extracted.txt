@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB89 -ASINTRODUCED
+2027SESSION
+27-0089
+04/07
+89
+HOUSEBILL
+ANACT relativetotheplanningboard'sauthorityoversubdivisionapplications.
+SPONSORS: Rep.Harrington,Straf.18
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill clarifies that applicants must obtain an initial planning board decision on a proposed
+subdivisionbeforeseekinganyrelatedzoningrelieffromthezoningboardofadjustment.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB89-ASINTRODUCED
+27-0089
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheplanningboard'sauthorityoversubdivisionapplications.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Zoning Board of Adjustments; Subdivision Application; Review by Planning
+2 Board. AmendRSA676:5byinsertingafterparagraphIIIthefollowingnewparagraph:
+3 III-a. For any proposed subdivision, an applicant shall first submit the subdivision
+4 applicationtotheplanningboardforreviewunderRSA674:35andRSA674:36. Thezoningboardof
+5 adjustmentshallnothearoractuponanyrequestforavarianceorotherzoningreliefarisingfroma
+6 proposed subdivision until the planning board has issued a decision to deny the subdivision
+7 application or has granted conditional approval identifying the specific zoning deficiencies
+8 necessitatingrelief.
+9 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

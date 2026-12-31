@@ -1,0 +1,108 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB148-FN-ASINTRODUCED
+2027SESSION
+27-0585
+05/09
+148-FN
+SENATEBILL
+ANACT relative to Medicaid reimbursement rates for certain hospital stays by parents of
+newborns.
+SPONSORS: Sen. Prentiss, Dist 5; Sen. Altschiller, Dist 24; Sen. Birdsell, Dist 19; Sen.
+Chandley, Dist 11; Sen. Fenton, Dist 10; Sen. Gannon, Dist 23; Sen. Harned, Dist
+7; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen.
+Pearl, Dist 17; Sen. Perkins Kwoka, Dist 21; Sen. Telerski, Dist 13; Sen. Watters,
+Dist 4; Rep. Damon, Sull. 8; Rep. Hakken-Phillips, Graf. 12; Rep. Sorensen, Rock.
+28
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilldirectsthedepartmentofhealthandhumanservicestoestablishanadministrativeday
+rate and swing bed rate under the state Medicaid plan for certain hospital stays for parents of
+newborns.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB148-FN-ASINTRODUCED
+27-0585
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to Medicaid reimbursement rates for certain hospital stays by parents of
+newborns.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Coverage for Hospital Stays under the State Medicaid Plan. Amend RSA 126-A
+2 byinsertingaftersection18-bthefollowingnewsection:
+3 126-A:18-c CoverageforHospitalStaysundertheStateMedicaidPlan.
+4 HospitalstaysshallbecoveredunderthestateMedicaidplanasfollows:
+5 I.(a) The department shall establish an administrative day rate for those days of hospital
+6 stay in which a client does not meet criteria for acute inpatient level of care, but is not discharged
+7 because:
+8 (1) Anappropriateplacementoutsidethehospitalisnotavailable;and
+9 (2) The postpartum parent's newborn remains on an inpatient claim for monitoring
+10 post-inuteroexposuretosubstancesthatmayleadtophysiologicdependenceandcontinuouscareby
+11 thepostpartumparentistheappropriatefirst-linetreatment. "Postpartumparent"meanstheclient
+12 whodeliveredthebabyorbabies.
+13 (b) The department shall use the annual statewide weighted average nursing facility
+14 Medicaid payment rate to update the all-inclusive administrative day rate on November 1st of each
+15 year.
+16 (c) The administrative day rate shall include pharmacy services, pharmaceuticals, and
+17 medically necessary ancillary services, as determined by the department, when these services are
+18 providedduringadministrativedays.
+19 (d) The department shall identify administrative days during the length of stay review
+20 processaftertheclient'sdischargefromthehospital.
+21 (e) The state Medicaid plan shall cover up to 5 newborn administrative days and may
+22 include additional days with expedited prior authorization (EPA). For EPA, the hospital shall
+23 establish that the clinically appropriate EPA criteria outlined in the department's published billing
+24 guideshavebeenmet,andthehospitalshallusetheappropriateEPAnumberforbillingpurposes.
+25 (f) The department shall pay the administrative day rate starting with the date of
+26 hospitaladmissioniftheadmissionissolelyforanoplacementadministrativedaystay.
+27 (g) Thedepartmentshallpaythehospitalthenewbornadministrativedayrateonlyif:
+28 (1) The postpartum parent rooms with their newborn and provides parental
+29 support/care;and
+30 (2) Thehospitalprovidesallprescribedmedicationstothepostpartumparentforthe
+
+SB148-FN-ASINTRODUCED
+-Page2-
+1 durationofthestay,includingmedicationsprescribedtotreatsubstanceusedisorder.
+2 II. The department shall establish a swing bed day rate for those days when a client is
+3 receivingdepartment-approvednursingservicelevelofcareinaswingbed.
+4 (a) The department shall not pay a hospital the rate applicable to the acute inpatient
+5 levelofcareforthosedaysofahospitalstaywhenaclientisreceivingdepartment-approvednursing
+6 servicelevelofcareinaswingbed.
+7 (b) The department's allowed amount for those ancillary services not covered under the
+8 swing bed day rate shall be based on the payment methods provided in rules adopted under RSA
+9 541-A. These ancillaryservices maybebilled bythehospital onanoutpatient hospital claim, except
+10 forpharmacyservicesandpharmaceuticals.
+11 (c) The department shall allow pharmacy services and pharmaceuticals not covered
+12 under the swing bed day rate, that are provided to a client receiving department-approved nursing
+13 service level of care, to be billed directly by a pharmacy through the point of sale system. The
+14 department shall not allow those pharmacy services and pharmaceuticals to be paid to the hospital
+15 throughsubmissionofahospitaloutpatientclaim.
+16 III. The department shall adopt rules under RSA 541-A to establish the rate setting
+17 methodologyandcriteriarequiredunderthissection.
+18 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0585
+12/21/2026
+SB 148-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to Medicaid reimbursement rates for certain hospital stays by
+parents of newborns.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 11/24/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

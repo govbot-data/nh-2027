@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB67-ASINTRODUCED
+2027SESSION
+27-0489
+02/09
+67
+SENATEBILL
+ANACT relativetothefundingfororderingthenationalguardintoactivestateservice.
+SPONSORS: Sen. Creighton, Dist 8; Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen.
+McLaughlin, Dist 9; Rep. Moffett, Merr. 4; Rep. Roy, Rock. 31; Rep. Rollins, Sull.
+3;Rep.Soucy,Merr.21
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes and specifies the fund used to fund ordering the national guard into active
+stateservice.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB67-ASINTRODUCED
+27-0489
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothefundingfororderingthenationalguardintoactivestateservice.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 OrderingNationalGuardintoActiveStateService. AmendRSA110-B:6toreadasfollows:
+2 110-B:6 Ordering National Guard Into Active State Service. The governor shall have power, in
+3 caseofinvasion,disaster,insurrection,riot,breachofthepeace,resistancetoprocessofthisstate,or
+4 imminent danger thereof, or for the safety of the inhabitants of the state, to order into the active
+5 service of the state for such period, to such extent, and in such manner as the governor may deem
+6 necessary, all or any part of the national guard. Such power shall include the power to order the
+7 national guard or any part thereof to function under the operational control of the United States
+8 army, navy or air force commander in charge of the defense of any area within the state which is
+9 invaded or attacked or is or may be threatened with invasion or attack. The governor shall also
+10 permit paid and unpaid training and other state duty under such regulations as prescribed by the
+11 adjutant general. There is hereby established the state active duty fund. The fund, from
+12 appropriations provided in accounting unit 02-00012-012-1200-33490000, shall be used to
+13 carry out the provisions of this section. The fund shall be nonlapsing and continually
+14 appropriated to the adjutant general for the purposes of this chapter. Funds may be
+15 transferred for other purposes within the department at the discretion of the adjutant
+16 general.
+17 2 New Subparagraph; State Active Duty Fund; Application of Receipts. Amend RSA 6:12, I(b)
+18 byinsertingaftersubparagraph(419)thefollowingnewsubparagraph:
+19 (420) MoneysdepositedinthestateactivedutyfundestablishedinRSA110-B:6.
+20 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

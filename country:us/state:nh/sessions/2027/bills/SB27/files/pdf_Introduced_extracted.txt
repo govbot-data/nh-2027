@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB27-FN-ASINTRODUCED
+2027SESSION
+27-0270
+07/05
+27-FN
+SENATEBILL
+ANACT relativetofundsgeneratedfromtaxesontransfersofrealproperty.
+SPONSORS: Sen.Carson,Dist14;Sen.Birdsell,Dist19
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill changes the amount of real property transfer tax revenue that is transferred to the
+affordablehousingfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB27-FN-ASINTRODUCED
+27-0270
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetofundsgeneratedfromtaxesontransfersofrealproperty.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Tax on Transfer of Real Property; Distribution of Funds. Amend RSA 78-B:13, III to read as
+2 follows:
+3 III. Annually, on or before October 1, the commissioner shall direct the state treasurer to
+4 transfer [the sum of $5,000,000 from] 3.25 percent of revenue collected in the prior fiscal year,
+5 pursuant to the tax imposed by RSA 78-B:1, to the affordable housing fund established in RSA 204-
+6 C:57.
+7 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0270
+12/04/2026
+SB 27-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to funds generated from taxes on transfers of real property.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+It is unknown year to year if the real estate transfer tax collection will increase or decrease therefore the
+estimatedimpactofthisbillbelowmaybeoverstatedorunderstatedforfutureyears.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+EstimatedIncreaseof$2,700,000toAffordableHousing
+Fundeachyear
+Revenue $0
+EstimatedDecreaseof$2,700,000toGeneralFundand
+EducationTrustFundeachyear
+RevenueFund(s) GeneralFundandEducationTrustFundandAffordableHousingFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill changes the amount transfered from the real estate transfer tax (RETT) revenue to the affordable
+housingfundfrom$5millionto3.25%oftherevenuecollectedinthepriorfiscalyear.
+Based on FY 2026 RETT collections of approximately $235,800,000, a transfer equal to 3.25 percent of
+collections would have been approximately $7,663,500. This amount exceeds the current $5,000,000 transfer
+by approximately $2,663,500. Therefore, under the assumption that RETT revenue doesn't decline, the bill
+would increase transfers to the affordable housing fund and correspondingly decrease revenue retained in the
+general fund and education trust fund. However it is unknown year to year if the real estate transfer tax
+collectionwillincreaseordecreasethereforetheexactimpactofthisbillcannotbedetermined.
+ItisassumedthatanyfiscalimpactwouldoccurafterFY2027.
+SOURCE(S)
+DepartmentofRevenueAdministration

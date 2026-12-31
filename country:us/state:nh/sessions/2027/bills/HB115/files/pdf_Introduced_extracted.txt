@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB115 -ASINTRODUCED
+2027SESSION
+27-0062
+09/08
+115
+HOUSEBILL
+ANACT relativetothetimetofilecertainappealstothesupremecourt.
+SPONSORS: Rep. DeRoy, Straf. 3; Rep. Bailey, Straf. 2; Rep. D. Kelley, Hills. 32; Rep.
+Bernardy,Rock.36;Rep.Kofalt,Hills.32
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill states that in any appeal to the supreme court in a non-criminal case, the supreme
+court shall consider timely any appeal filed by the moving party within 30 days from the date on the
+clerk's written notice of the decision on the merits or, if a timely post-decision motion is filed, from
+thedateontheclerk'swrittennoticeofthedecisionofthelastresolvedmotion.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB115-ASINTRODUCED
+27-0062
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothetimetofilecertainappealstothesupremecourt.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section;SupremeCourt;TimetoAppeal. AmendRSA490byinsertingaftersection14-a
+2 thefollowingnewsection:
+3 490:14-b. Timeliness of Appeal. In any appeal to the supreme court in a non-criminal case, the
+4 supreme court shall consider timely any appeal filed by the moving party within 30 days from the
+5 date on the clerk's written notice of the decision on the merits or, if a timely post-decision motion is
+6 filed,fromthedateontheclerk'swrittennoticeofthedecisionofthelastresolvedmotion.
+7 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

@@ -1,0 +1,218 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB63-FN-ASINTRODUCED
+2027SESSION
+27-0265
+07/05
+63-FN
+SENATEBILL
+ANACT relativetocommodity-basedeventcontractmarkets.
+SPONSORS: Sen.Watters,Dist4;Sen.Bell,Dist18;Sen.Fenton,Dist10;Sen.Harned,Dist7;
+Sen.McLaughlin,Dist9;Rep.Malloy,Rock.24;Rep.Egan,Graf.1
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes regulations for event contract markets and imposes a tax on event contract
+operators.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB63-FN-ASINTRODUCED
+27-0265
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetocommodity-basedeventcontractmarkets.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Event Contracts. Amend RSA by inserting after chapter 287-J the following
+2 newchapter:
+3 CHAPTER287-K
+4 EVENTCONTRACTS
+5 287-K:1 Definitions. Asusedinthischapter:
+6 I. “Boardoftrade”hasthesamemeaningasdefinedin7U.S.C.section1a,asamended.
+7 II. “Derivatives clearing organization” means a derivatives clearing organization as defined
+8 in7U.S.C.section1a,asamended.
+9 III. “Designatedcontractmarket”meansaboardoftradedesignatedasacontractmarketby
+10 the Commodity Futures Trading Commission pursuant to section 5 of the Commodity Exchange Act,
+11 title7U.S.C.section7,andsubjecttotitle17C.F.R.part38,asamended.
+12 IV. “Derivatives clearing organization” has the same meaning as defined in 7 U.S.C. section
+13 1a,asamended.
+14 V. "Event contract" means a contract for the sale of a commodity for future delivery, option
+15 onsuchacontract,orswapbasedononeormoreexcludedcommoditiesthatis:
+16 (a) Based upon an occurrence, extent of an occurrence, or contingency involving sports,
+17 other than a change in the price, rate, value, or levels of a commodity described in title 7 U.S.C.
+18 section1a(19)(i),asamended;and
+19 (b) Listed by a designated contract market or swap execution facility and cleared
+20 throughaclearinghouseregisteredwiththeCommodityFuturesTradingCommission.
+21 VI. “Futures commission merchant” means a futures commission merchant as defined in 7
+22 U.S.C.section1a,asamended.
+23 VII. “Introducing broker” means an introducing broker as defined in 7 U.S.C. section 1a, as
+24 amended.
+25 VIII. “Nettradingfeerevenue”meanspredictionmarketrevenueless:
+26 (a) Brokerormarketmakercompensation;
+27 (b) Promotionalincentives,accounts,orrebates;
+28 (c) Platformfeesorclearingfeeschargedbyaderivativesclearingorganization;and
+29 (d) Withdrawalfees;
+30 IX. “Prediction market” means any physical or electronic platform through which a
+31 consumer may buy, sell, or exchange event contracts. The term shall apply whether the platform is
+
+SB63-FN-ASINTRODUCED
+-Page2-
+1 located within or outside of this state and includes any designated contract market, futures
+2 commission merchant, or introducing broker registered with the Commodity Futures Trading
+3 Commission or any other exchange, platform, or business that offers event contracts for trading that
+4 aretradedbyaconsumerlocatedinthisstate.
+5 X. “Predictionmarketoperator”meansapersonorentitythatoperatesapredictionmarket.
+6 XI. “Prediction market revenue” means revenue actually received by a prediction market
+7 from:
+8 (a) Tradingortakerfees;
+9 (b) Feeschargedtoliquidityprovidersplacingrestingorders;and
+10 (c) Commissions charged to futures merchants, introducing brokers or other affiliated,
+11 authorizedorlicensed marketparticipants,clearinghouses orclearingorganizations, intermediaries,
+12 serviceprovidersandmarketinfrastructureparticipants.
+13 XII. “Swap execution facility” means a swap execution facility as defined in 7 U.S.C. section
+14 1a,asamended.
+15 XIII. "Exclusionofsportswagering"shallnotincludeanycontractexplicitlyregulatedunder
+16 RSA287-I.
+17 287-K:2 LevyofTax;Exemptions.
+18 I. There shall be levied a 7.5percent tax on thenet trading fee revenue earned by any event
+19 contract operator from transactions apportioned to the state of New Hampshire at the time of the
+20 transaction.
+21 II. NettradingfeerevenueisapportionedtoNewHampshirewhentherevenueresultsfrom
+22 trading an event contract involving sports by an individual who is domiciled in New Hampshire and
+23 physically present in New Hampshire at the time of the trade, and the trade results in payment of a
+24 feeincludedinpredictionmarketrevenue.
+25 III. No tax shall be levied under this chapter upon the individual winnings, payouts, or
+26 capitalgainsofaconsumer’seventcontract.
+27 287-K:3 AdministrationandRevenueAllocation.
+28 I. The department of revenue administration shall administer, collect, and enforce the tax
+29 imposed by this chapter. The department shall adopt rules, pursuant to RSA 541-A, relative to the
+30 filingofreturns,thepaymentoftaxes,andthemaintainingofrecordsbyeventcontractoperators.
+31 II.(a) All revenues, interest, and penalties collected by the department under this chapter,
+32 netofadministrativecosts,shallbedepositedasfollows:
+33 (1) $2,000,000intothefishandgamefund;
+34 (2) $3,000,000intotheaddiction,treatment,andpreventionfundestablishedinRSA
+35 176-A:1;and
+36 (3) Anyremainderintothegeneralfund.
+37 (b) Notwithstanding subparagraph (a), if revenues are less than $5,000,000, they shall
+
+SB63-FN-ASINTRODUCED
+-Page3-
+1 bedepositedequallyintothefishandgamefund,theaddiction,treatment,andpreventionfund,and
+2 thegeneralfund.
+3 287-K:4 ConsumerProtections;Location;AgeVerification.
+4 I. No event contract operator shall allow an individual under the age of 18 to open an
+5 account, deposit funds, or execute trades. Operators shall utilize robust, commercially reasonable
+6 identityverificationsystems.
+7 II. Operators shall implement reasonable technology to verify that any individual executing
+8 a trade is located within the borders of New Hampshire or a jurisdiction where such trading is
+9 legallyauthorized.
+10 287-K:5 Limitations.
+11 I. Thetaximposedbythischaptershallbearevenuemeasureonlyandshallnotimposeany
+12 license, registration, approval, market-access, operational, or other regulatory requirement or
+13 obligation of any kind on a prediction market or prediction market operator. This chapter shall
+14 impose a tax only and shall not be construed to impose any license, registration, or other state
+15 regulatoryrequirementorobligationonapredictionmarket.
+16 II.(a) It is the intent of the legislature to defer to the Commodity Exchange Act, as well as
+17 any applicable implementing regulations thereunder, including, but not limited to, those
+18 enumerated under Chapter 17 of the United States Code of Federal Regulations, regarding
+19 regulation of the operation of and any trading on prediction markets registered with the Commodity
+20 FuturesTradingCommissionwhichareavailabletoNewHampshireresidents.
+21 (b) Any law or regulation passed in New Hampshire pertaining to prediction markets
+22 shall be construed such that it is not in conflict with, contrary to, in place of, or otherwise
+23 inconsistent with any applicable federal statute or regulation. Under 7 U.S.C. section 2(a)(1)(A), as
+24 amended, the Commodity Futures Trading Commission has exclusive jurisdiction over swaps and
+25 contracts of sale of a commodity for future delivery, and options thereon, traded or executed on
+26 designated contract markets and other federally regulated markets, and the United States
+27 Commodity Futures Trading Commission regulates the operation of and trading on such markets
+28 pursuanttotheCommodityExchangeActandtheregulationspromulgatedthereunder.
+29 287-K:6 Simultaneous Offerings. No prediction market operator shall offer contracts based on
+30 the outcome of a single athletic sporting event or individual athletic performance unless such
+31 contract is simultaneously offered nationally under Commodity Futures Trading Commission
+32 jurisdiction.
+33 287-K:7 Severability. The provisions of this chapter are severable. If any provision of this
+34 chapter or its application is held invalid, that invalidity shall not affect other provisions or
+35 applicationsthatcanbegiveneffectwithouttheinvalidprovisionorapplication.
+36 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0265
+12/16/2026
+SB 63-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to commodity-based event contract markets.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures relative to information system needs, but it does not include an
+appropriation. Any fiscal impact would need to be addressed either through the reallocation of existing
+resources, amending this bill to add funding, or through new future budget requests as part of the operating
+budgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable Indeterminable Indeterminable
+GeneralFund,FishandGameFund,andLotteryFund/EducationTrust
+Fund-Lotteryrevenueiscreditedtothelotteryfund,withnetrevenues
+RevenueFund(s)
+afterexpendituresbeingcreditedtothestateeducationtrustfund.
+Addiction,treatment,andpreventionfund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $800,000 $0 $0
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill establishes a 7.5% tax on net event contract fee revenue, to be paid by operators on all transactions
+executed by individuals physically located within the State at the time of the transaction. Of the revenue
+generated,afterthecosttoadministertheprogram,revenuewillbedepositedtothefollowingfunds:
+· $2,000,000intotheFishandGameFund
+· $3,000,000intotheAddiction,Treatment,andPreventionFund
+· AnyremainderintotheGeneralFund.
+If revenues are less than $5,000,000, then the revenue is to be equally deposited between the Fish and Game
+FundandtheAddiction,Treatment,andPreventionFund. Itisnotclearifthe"lessthan$5,000,000"isnetof
+administrative costs so clarification may be needed. Additionally the bill does not provide the disposition of
+thefundstocoveradministrativecosts.Itisassumedthefundstopaytheadministrativecostswillbedeposited
+intotheGeneralFund.
+
+It is anticipated this bill will result in an indeterminable increase in General Fund, Fish and Game Fund and
+Addiction, Treatment, and Prevention Fund revenue. However, this bill may result in a decrease in Lottery
+revenuetransferredtotheEducationTrustFundasaresultoftheestimatedimpactonsportsbetting.
+The Department of Revenue Administration is responsible for administering the tax on net trading fee
+revenue. The Department will need to create forms, adopt rules and modify its existing IT systems to
+accommodate the administration of this tax. Based on the assumption that this bill will result in less than 75
+operators filing monthly returns, the Department will be able to administer this new tax with its existing
+personnel and administrative resources. The Department does require a General Fund appropriation of
+$800,000 in FY 2028 to implement an electronic filing and payment mechanism within Revenue Information
+System (RIMS) and the Granite Tax Connect portal (GTC). This is not a cost the Department is able to
+absorb.
+TheLotteryCommissionstatesthisbillwillhaveanimpactonlegalsportswageringofferedpursuanttoRSA
+287-I. Theimpactisdifficulttoquantify,howeverusingthefollowingassumptions,theCommissionisableto
+provideanestimatedimpact:
+· authorizinganotherformofsportsbettingwillhaveanegativeimpactonexistingsportsbettinginthe
+State.
+· authorizingsportsbettingviaeventcontractsofferedbydesignatedcontractmarketscouldincentivize
+operators that are hesitant to operate in the state to increase marketing and advertising to NH
+residentscreatingcompetitionwiththecurrentcontractedentityprovidingsportsbetting.
+· for FY 2028, the sports betting handle between designated contract markets and Draftkings will be
+splitapproximately40%and60%respectively.
+· the Draftkings contract has an option to extend to FY 2030, however for this purpose it is being
+assumed a new procurement will occur for FY 2029 and FY 2030. It is still assumed the betting
+handle will be split approximately 40% to designated contract markets and 60% to the next online
+sports betting procurement. The most significant change is the assumption that the revenue share
+underthenextprocurementwillbe15%,notthecurrent51%.
+Based on these assumptions, the Commission estimates the following revenue impact as it relates to sports
+bettingintheState.
+FY2028 FY2029 FY2030
+GeneralFund $3,000,000 $3,200,000 $3,400,000
+EducationTrustFund ($12,500,000) ($34,000,000) ($33,500,000)
+SOURCE(S)
+DepartmentofRevenueAdministration,LotteryCommission

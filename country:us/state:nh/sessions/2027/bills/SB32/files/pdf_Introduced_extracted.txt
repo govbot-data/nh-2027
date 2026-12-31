@@ -1,0 +1,109 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB32-ASINTRODUCED
+2027SESSION
+27-0487
+02/09
+32
+SENATEBILL
+ANACT relativetothefirstforveteransprogram.
+SPONSORS: Sen. Creighton, Dist 8; Sen. Birdsell, Dist 19; Sen. McLaughlin, Dist 9; Sen.
+Rochefort,Dist1;Rep.Roy,Rock.31
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Amends the membership of the New Hampshire first for veterans program authority
+includingremovingthechairpersonposition.
+II. Amends the reporting requirements for the New Hampshire first for veterans program
+authority.
+III. Repeals the New Hampshire first for veterans number plate advisory commission and the
+agencyreportsforthecommission.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB32-ASINTRODUCED
+27-0487
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothefirstforveteransprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewHampshireFirstForVeteransAuthority. AmendRSA110-B:95toreadasfollows:
+2 110-B:95 NewHampshireFirstForVeteransAuthority.
+3 I. There is hereby established the New Hampshire first for veterans authority, which shall
+4 act as both a public and private entity. The authority shall be constituted as a public
+5 instrumentalityof thestate. The authority and power conferred bythis subdivisionshall be deemed
+6 and held to be the performance of public and essential governmental functions. The authority shall
+7 beanonprofitcorporationorganizedunderRSA292.
+8 II. The authority shall be governed by a board of directors composed of 11 members. [A
+9 chairpersonshallbeelectedfromamongthemembers.]
+10 III. Boardmembersshallbeasfollows:
+11 (a) Onememberofthesenate,appointedbythepresidentofthesenate.
+12 (b) [Two members] One member of the house of representatives, appointed by the
+13 speakerofthehouseofrepresentatives.
+14 (c) [Five]Twomembersoftheveteranscouncil,appointedbythegovernor.
+15 (d) The commissioner of the department of military affairs and veteran services, or
+16 designee.
+17 (e) ThechairoftheNewHampshirestateveteransadvisorycommittee,ordesignee.
+18 (f) A member of the New Hampshire military leadership team, appointed by the
+19 adjutantgeneral.
+20 (g) Thecommissionerofemploymentsecurity,ordesignee.
+21 (h) Thecommissionerofsafety,ordesignee.
+22 (i) The commissioner of the department of business and economic affairs, or
+23 designee.
+24 (j) The commissioner of the department of health and human services, or
+25 designee.
+26 IV.(a) The terms of state agencymembers, member of the senate, and members of the house
+27 ofrepresentativesshallbecoterminouswiththeirrespectivetermsinoffice.
+28 (b) Members appointed by the governor may be removed from office for cause by the
+29 governor. Cause for removal shall include incapacity or failure to perform a member's duties.
+30 Vacancies shall be filled for the unexpired term of the office in the same manner as the original
+31 appointment. Legislative members shall be entitled to mileage reimbursement at the legislative
+
+SB32-ASINTRODUCED
+-Page2-
+1 rate.
+2 V. Five members shall constitute a quorum. Decisions shall be made by a majority of those
+3 present and voting. The board shall meet quarterly and at such other times as may be deemed
+4 necessarybythe[chairperson]executivedirector.
+5 VI. Board members shall not be subject to civil liability for acts performed in accordance
+6 withtheirdutiesunderthissubdivision.
+7 VII. Board members shall appoint a secretary from the department of military
+8 affairsandveteranservicestokeepadetailedrecordofallcommissionproceedings.
+9 2 PowersandDutiesoftheAuthority. AmendRSA110-B:96,VIItoreadasfollows:
+10 VII. Prepareanannual,unifiedreporttobepresentedandfiled,bynolaterthanDecember
+11 [1] 31, to the president of the senate, the speaker of the house of representatives, the governor, and
+12 the state library. The report shall detail the activities and administrative costs of the authority, as
+13 well as a complete financial accounting of the funds established under RSA 110-B:99 and 110-B:100.
+14 The report shall also include the reports from the other state agencies receiving proceeds
+15 pursuant to RSA 261:97-i as well as a historical summary of the program's activities to date. A
+16 copyofthereportshallbemadeavailablebytheauthoritytoanyinterestedperson.
+17 3 ExecutiveDirector. AmendtheintroductoryparagraphofRSA110-B:97toreadasfollows:
+18 110-B:97 ExecutiveDirector.
+19 The board of directors shall nominate one for appointment by the governor to serve as an
+20 executive director. The executive director shall serve a term of 5 years, with reappointment or a
+21 vacancy to be filled in the same manner as the original appointment. At the request of the board,
+22 the governor may remove the executive director for cause. [The chairperson of the authority shall
+23 notserveconcurrentlyastheexecutivedirector.]Theexecutivedirectorshall:
+24 4 SpecialVeteranNumberPlates. AmendRSA261:97-g,Itoreadasfollows:
+25 I. The director is hereby authorized to issue special New Hampshire first for veterans
+26 number plates, in lieu of other number plates. [The design of these special plates shall be
+27 determined as provided in RSA 261:97-k. The plates shall retain the "live free or die" logo.] Such
+28 plates shall be issued only upon application and upon payment of a $60 fee that shall be in addition
+29 totheregularmotorvehicleregistrationfeeandanyothernumberplatefeesotherwiserequired.
+30 5 Repeal. RSA 261:97-k, relative to the New Hampshire first for veterans number plate
+31 advisorycommission,isrepealed.
+32 6 Repeal. RSA 261:97-l, relative to special veteran number plates and special veteran number
+33 platefundagencyreports,isrepealed.
+34 7 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

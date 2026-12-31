@@ -1,0 +1,105 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB141-FN-ASINTRODUCED
+2027SESSION
+27-0227
+05/08
+141-FN
+HOUSEBILL
+ANACT relativetooccasionalfoodserviceestablishments.
+SPONSORS: Rep. Comtois, Belk. 7; Rep. Bixby, Straf. 13; Sen. Pearl, Dist 17; Sen. Watters,
+Dist4
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill clarifies the definition of, and licensing exemption for, occasional food service
+establishments. The bill permits them to engage in advanced preparation of food, prohibits
+requirements regarding food preparation sites not established by statute or rule, and authorizes
+preparation of potentially hazardous foods provided that they are maintained at appropriate
+temperatures.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB141-FN-ASINTRODUCED
+27-0227
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetooccasionalfoodserviceestablishments.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Food Service Licensure; Definition of Occasional Food Service Establishment. Amend RSA
+2 143-A:3,Vtoreadasfollows:
+3 V. "Occasional food serviceestablishment" means anyfood serviceestablishment where food
+4 isprovidedforthepublicandservedonpremisesortakenawayandconsumedoffpremises,whether
+5 ornotthereisachargeforsuchfood,nomorethan4daysduringa28-dayperiod. Anypartofaday
+6 shall be considered one full day for the purposes of this definition. A day on which food is
+7 prepared, processed, cooked, cooled, fermented, stored, packaged, or transported, but is not
+8 providedforthepublic,shallnotbecountedasadayofoperation.
+9 (a) Food to be provided by an occasional food service establishment may be
+10 prepared, processed, cooked, cooled, fermented, stored, or packaged before the day and
+11 away from the location at which it is provided to the public, provided that the activity
+12 occurs at a location where such activity is lawful under municipal zoning, or private
+13 property restrictions, or state statute, including a food service establishment licensed
+14 underthischapterorexemptfromlicensureunderRSA143-A:5.
+15 (b) Food preparation by an occasional food service establishment shall not be
+16 required to occur in a commercial kitchen or at the location where the food is provided to
+17 thepublic.
+18 2 New Section; Food Service Licensure; Occasional Food Service Establishments. Amend RSA
+19 143-Abyinsertingaftersection5-athefollowingnewsection:
+20 143-A:5-b OccasionalFoodServiceEstablishments.
+21 I. An occasional food service establishment exempt from licensure pursuant to RSA 143-A:3,
+22 V shall not be required to obtain a departmental permit or other departmental authorization as a
+23 conditionofoperation.
+24 II. An occasional food service establishment operating under this exemption shall
+25 conspicuouslydisplayatthepointofsaleorservicethefollowingstatement:
+26 “ThisfoodserviceestablishmentisexemptfromNewHampshirefoodservicelicensure.”
+27 III. Thedepartmentshallnot:
+28 (a) Require all food preparation to occur at the location where food is provided to the
+29 public.
+30 (b) Requirefoodpreparationtooccurinacommercialkitchen.
+31 (c) Require the operator of an occasional food service establishment to obtain a separate
+
+HB141-FN-ASINTRODUCED
+-Page2-
+1 license for a commercial kitchen or other food service establishment that is already licensed under
+2 thischapter,whenthelicenseholderhasauthorizedtheoperator'suseofthepremises.
+3 (d) Impose a binding food-source, preparation-location, equipment, plan-review, permit,
+4 approval, or operational requirement that is not explicitly established in statute or valid rules
+5 adoptedthereunder.
+6 IV. Participation in a fair, farmers' market, festival, public exhibition, or similar gathering,
+7 standing alone, shall not eliminate or narrow the exemption applicable to an establishment that
+8 otherwisesatisfiesRSA143-A:3,V.
+9 V. An occasional food service establishment may prepare, process, cook, cool, store,
+10 transport, possess, serve, or provide potentially hazardous food, provided that such food is
+11 maintained at temperatures necessary to protect against foodborne illness during preparation,
+12 storage,transportation,display,andservice.
+13 VI. Nothinginthissectionshallbeconstruedto:
+14 (a) Permit food preparation at a location where the activity is otherwise prohibited by
+15 law;
+16 (b) Enlargethescopeofanexistingfoodserviceestablishmentlicense;
+17 (c) Prevent inspection when the department has reason to suspect an imminent health
+18 hazardasprovidedinRSA143-A:5;or
+19 (d) Limitenforcementofarequirementimposedbyfederallaw.
+20 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0227
+12/14/2026
+HB 141-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to occasional food service establishments.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillhasatotalfiscalimpactoflessthan$10,000ineachofthefiscalyears2027through2030.
+SOURCE(S)
+DepartmentofHealthandHumanServices

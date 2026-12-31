@@ -1,0 +1,304 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB190-FN-ASINTRODUCED
+2027SESSION
+27-0951
+08/07
+190-FN
+SENATEBILL
+ANACT establishing the state environmental adaptation, resilience, and innovation
+council, requiring the preparation and maintenance of a statewide resilience
+assessment and hazard mitigation plan, and establishing the resilient New
+Hampshiregrantprogram.
+SPONSORS: Sen. Harned, Dist 7; Sen. Bell, Dist 18; Sen. Chandley, Dist 11; Sen. Prentiss,
+Dist5;Sen.Watters,Dist4
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishesthestateresilienceandinnovationcouncil.
+II. Requires the division of homeland security and emergency management to prepare and
+maintain a statewide resilience assessment and hazard mitigation plan including a list of state and
+localresilienceprojects.
+III. EstablishestheresilientNewHampshiregrantprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB190-FN-ASINTRODUCED
+27-0951
+08/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing the state environmental adaptation, resilience, and innovation
+council, requiring the preparation and maintenance of a statewide resilience
+assessment and hazard mitigation plan, and establishing the resilient New
+Hampshiregrantprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactmaybeknownandcitedasthe"ResilientNewHampshireAct."
+2 2 StatementofFindings.
+3 I. New Hampshire's communities, economy, critical infrastructure, and natural resources
+4 are vulnerable to a broad range of natural hazards, including inland and coastal flooding, severe
+5 storms, extreme precipitation, drought, wildfire, erosion, and extreme heat. The consequences of
+6 such events extend beyond immediate physical damage, disrupting essential public services,
+7 threatening public health and safety, interrupting business operations and supply chains, and
+8 imposingsignificant and often unanticipated financial burdens on stateand municipal governments,
+9 propertytaxpayers,businesses,andhouseholds.
+10 II. In July 2023, severe storms and flooding across New Hampshire resulted in more than
+11 $8.5millioninvalidateddamageseligibleforfederalpublicassistanceacross9counties. Inthetown
+12 of Acworth alone, validated damages approached $2 million, exceeding the town's entire annual
+13 operating budget of approximately $1.55 million. The same 32 roads damaged during severe storms
+14 and flooding in 2021 were again impacted in 2023. Such recurring losses demonstrate the financial
+15 and public safety consequences of rebuilding infrastructure without adequately addressing
+16 underlyingrisksandvulnerabilities.
+17 III. Investments in hazard mitigationand disaster resilience represent afiscally responsible
+18 approach to reducing future public and private expenditures. According to the National Institute of
+19 Building Sciences, federally funded natural hazard mitigation investments generate an estimated
+20 national average of $6 in societal benefits for every $1 invested. Proactive investments in risk
+21 reduction can reduce the cost of disaster response and recovery, prevent repetitive losses, extend the
+22 usefullifeofpublicinfrastructure,andprotecttaxpayersfromavoidablefutureexpenditures.
+23 IV. New Hampshire's small and rural municipalities may possess limited financial,
+24 technical, and administrative capacity to independently assess complex and evolving risks,
+25 undertake engineering and design studies, secure outside funding, and implement necessary hazard
+26 mitigation measures. The cost of a single disaster may exceed a municipality's annual operating
+27 budget, placing disproportionate financial pressure on communities with limited property tax bases.
+28 A coordinated state investment in resilience can expand access to technical and financial assistance
+29 whilepreservinglocaldecision-makingauthorityandreducingrelianceonlocalpropertytaxpayers.
+
+SB190-FN-ASINTRODUCED
+-Page2-
+1 V. New Hampshire's forests, wetlands, floodplains, watersheds, agricultural lands, and
+2 other natural capital assets provide significant economic, environmental, and public safety benefits,
+3 including floodwater storage, water purification, erosion control, and the protection of drinking
+4 watersupplies. Theprotection,restoration,andresponsiblemanagementoftheseassetscanprovide
+5 cost-effectivealternativesorcomplementstotraditionalinfrastructureinvestmentswhilesupporting
+6 thestate'sagricultural,forestry,tourism,andoutdoorrecreationeconomies.
+7 VI. Public infrastructure and capital investments made today will serve New Hampshire
+8 communities and our economy for decades. Reliance on historical hazard conditions alone may
+9 underestimate future risks and result in costly investments that fail to adequately protect people,
+10 property, and essential services over their intended useful life. The application of the best available
+11 science, probabilistic risk modeling, and geographically specific assessments of current and future
+12 conditions will enable state and local governments to better identify vulnerabilities, prioritize
+13 investments, evaluate the economic benefits of risk reduction, and make informed decisions
+14 regardingtheallocationoflimitedpublicresources.
+15 VII. The general court finds that protecting the lives, livelihoods, property, and economic
+16 security of Granite Staters requires a coordinated, forward-looking, and sustained commitment to
+17 disaster resilience. Establishing a statewide framework for risk assessment, long-term planning,
+18 interagency coordination, and targeted financial assistance will strengthen New Hampshire's ability
+19 toanticipate,withstand,adaptto,andrecoverfromhazardouseventswhilereducinglong-termcosts
+20 totaxpayersandsafeguardingthestate'seconomicprosperity.
+21 3 Purpose. It is the purpose of this act to protect the lives, livelihoods, and property of Granite
+22 Staters, safeguard critical infrastructure and natural capital assets, strengthen New Hampshire’s
+23 economic resilience, and reduce long-term disaster costs to taxpayers through modernized risk
+24 assessments, risk-informed capital investments, and sustainable, dedicated funding for locally
+25 drivenhazardmitigationandresilienceprojects.
+26 4 New Subdivision; State Resilience and Hazard Mitigation. Amend RSA 21-P by inserting
+27 aftersection71thefollowingnewsubdivision:
+28 StateResilienceandHazardMitigation
+29 21-P:72 Definitions. Inthissubdivision:
+30 I. "Council" means the state resilience and innovation council established under RSA 21-
+31 P:73.
+32 II. "Critical asset" means publicly or privately owned infrastructure or facilities whose
+33 failure would substantially impair transportation, emergency response, public safety, drinking
+34 water, wastewater service, communications, energy delivery, health care, or other essential public
+35 services.
+36 III. "Department"meansthedepartmentofsafety.
+37 IV. "Division"meansthedivisionofhomelandsecurityandemergencymanagement.
+
+SB190-FN-ASINTRODUCED
+-Page3-
+1 V. "Natural capital assets" means the ecosystems and natural resources that provide, or
+2 have the capacity to provide, societal, health, and/or economic benefits to people and communities
+3 overtime.
+4 VI. "Resilience" means the ability of a community, facility, system, or asset to anticipate,
+5 withstand, recover from, adapt to, and reduce vulnerability to natural hazards and changing
+6 environmentalconditions.
+7 VII. "Risk" means the potential for harm, loss, or disruption from hazardous events in a
+8 givenplaceandoveraspecifiedperiod,reflectingboththelikelihoodofthoseeventsandtheseverity
+9 of their potential consequences for people, property, infrastructure, essential services, livelihoods,
+10 andtheenvironment.
+11 VIII. "State-funded project" means a capital, infrastructure, repair, reconstruction, or
+12 facilityprojectfinancedinwholeorinpartwithstatefunds.
+13 21-P:73 StateResilienceandInnovationCouncil.
+14 I. Thereisestablishedthestateresilienceandinnovationcouncil.
+15 II. NotwithstandingRSA14:49,II(c),thecouncilshallconsistof:
+16 (a) The director of the division of homeland security and emergency management, or
+17 designee.
+18 (b) Thecommissionerofthedepartmentofenvironmentalservices,ordesignee.
+19 (c) Thecommissionerofthedepartmentoftransportation,ordesignee.
+20 (d) Thecommissionerofthedepartmentofadministrativeservices,ordesignee.
+21 (e) Thecommissionerofthedepartmentofbusinessandeconomicaffairs,ordesignee.
+22 (f) Theinsurancecommissioner,ordesignee.
+23 (g) Threemunicipalofficials,appointedbythegovernor.
+24 (h) Onecountyrepresentative,appointedbythegovernor.
+25 (i) Two members of the public with expertise in hazard mitigation, infrastructure
+26 resilience, emergency management, engineering, insurance, planning, or environmental science,
+27 appointedbythegovernor.
+28 (j) Two members representing environmental nonprofit organizations, appointed by the
+29 commissionerofthedepartmentofenvironmentalservices.
+30 (k)ThechairoftheboardofdirectorsforNewHampshireHealthyClimate,ordesignee.
+31 III. Thecouncilshall:
+32 (a) Coordinateresilienceandhazardmitigationactivitiesamongstateagencies.
+33 (b) Recommendstatewideresiliencepriorities.
+34 (c) Align hazard mitigation priorities and long-term planning priorities with state
+35 capitalinvestments.
+36 (d) Monitorimplementationofthissubdivision.
+37 (e) SubmitrecommendationstothegeneralcourtonorbeforeNovember1ofeachyear.
+
+SB190-FN-ASINTRODUCED
+-Page4-
+1 21-P:74 StatewideResilienceAssessmentandHazardMitigationPlan.
+2 I. The division shall prepare and maintain a statewide resilience assessment and hazard
+3 mitigationplan.
+4 II. The department of environmental services shall provide scientific, technical, hydrologic,
+5 meteorological,climatic,andrelateddataandanalysisnecessarytosupportplandevelopment.
+6 III. Theplanshallbeupdatedatleastonceevery3years.
+7 IV. Theplanshall:
+8 (a) Assesscurrentandprojectedhazardrisks.
+9 (b) Conduct and provide statewide spatial evaluation of conditions and related risks,
+10 such as flooding, drought, wildfire, at future intervals to include, but not limited to, early-century,
+11 mid-century,andlate-centuryplanninghorizons.
+12 (c) Include analysis of inland flooding, coastal flooding, erosion, extreme rainfall, severe
+13 storms,convectivestorms,drought,wildfire,smoke,andheat.
+14 (d) Utilize geospatial analysis, mapping, probabilistic risk modeling, and quantitative
+15 risk assessment methodologies as the basis for risk analysis and assessment serving as the
+16 foundationforplanning,prioritization,andinvestmentdecisions.
+17 (e) Identify and assess critical infrastructure, natural capital, and economic assets of
+18 statewide,regional,county,andmunicipalsignificance.
+19 (f) Identify infrastructure failures that could interrupt emergency response, drinking
+20 water,wastewaterservice,communications,transportationaccess,orelectricalservice.
+21 (g) Evaluateprojectedhazardsovertheexpectedusefullifeofpublicassets.
+22 21-P:75 RegionalandLocalResiliencePlanning.
+23 I. Subject to available appropriations, the division may provide grants to regional planning
+24 commissionsto:
+25 (a) Updateregionalhazardandresilienceplans.
+26 (b) Translate municipal risk assessments and plans into prioritized projects and capital
+27 investment strategies, including the 200 ranked state and local projects in the statewide plan,
+28 ranking such projects by statewide risk and consequences for essential services. At least 30 percent
+29 ofprioritizedprojectsshallbeinruraljurisdictions.
+30 (c) Providetechnicalassistancetomunicipalities.
+31 II. Municipalparticipationinplanningactivitiesunderthissectionshallbevoluntary.
+32 III. Nothing in this chapter shall require a municipality to adopt any ordinance, regulation,
+33 capitalimprovementprogram,orland-usecontrolmeasure.
+34 IV. The division may develop and distribute model ordinances and guidance relating to
+35 floodplain management, river corridors, stormwater management, wildfire risk reduction, and
+36 relatedhazardmitigationsubjects.
+37 21-P:76 PriorityResilienceProjectList.
+
+SB190-FN-ASINTRODUCED
+-Page5-
+1 I. Thestatewideresilienceassessmentandhazardmitigationplanshallincludeaprioritized
+2 listofstateandlocalresilienceprojects.
+3 II. The project list shall identify projects according to risk reduction potential, protection of
+4 essentialservicesandeconomicassets,costeffectiveness,andregionalsignificance.
+5 III. The division shall seek to maintain a balanced geographic distribution of projects,
+6 includingprojectsservingruralcommunities.
+7 21-P:77 ResilienceStandardsforPublicInvestments.
+8 I. Beginning July 1, 2028, state agencies undertaking new construction or substantial
+9 reconstruction of state-owned and state-funded infrastructure shall conduct a resilience screening
+10 process.
+11 II. Thescreeningprocessshallevaluate:
+12 (a) Currentandprojectedhazardexposure.
+13 (b) Expectedassetlife.
+14 (c) Potentialimpactsofserviceinterruption.
+15 (d) Alternativeprojectdesignsandmitigationmeasures.
+16 III. Forprojectspresentingsubstantialhazardrisk,agenciesshallevaluate:
+17 (a) Facilityhardening.
+18 (b) Retrofits.
+19 (c) Relocation.
+20 (d) Redundancy.
+21 (e) Nature-basedmitigationmeasures.
+22 (f) Otherreasonableriskreductionalternatives.
+23 IV. Screening under paragraphs II and III shall consider higher standards where failure of
+24 infrastructurewouldisolateresidentsorinterruptessentialservices.
+25 V. This section shall not delay emergency response or emergency protective measures
+26 undertakenduringorimmediatelyfollowingadisaster.
+27 VI. The commissioner of the department of administrative services, in consultation with
+28 affectedagenciesandthecouncil,shalladoptrulesunderRSA541-Atoimplementthissection.
+29 21-P:78 ResilientNewHampshireGrantProgram.
+30 I. ThereisestablishedwithinthedepartmenttheresilientNewHampshiregrantprogram.
+31 II. Thedivisionshalladministertheprogramandmayawardgrantsfor:
+32 (a) Hazardandresilienceassessments.
+33 (b) Engineeringanddesign.
+34 (c) Constructionandimplementationofresilienceprojects.
+35 (d) Communitywildfireprotectionplanning.
+36 (e) Fuelreductionandwildfiremitigationactivities.
+37 (f) Matchingfundsrequiredforfederalhazardmitigationandresilienceprograms.
+
+SB190-FN-ASINTRODUCED
+-Page6-
+1 III. Inevaluatingapplications,thedivisionshallconsider:
+2 (a) Localfiscalcapacity.
+3 (b) Repetitivelosshistory.
+4 (c) Protectionofessentialservices.
+5 (d) Populationserved.
+6 (e) Projectreadiness.
+7 (f) Expectedriskreductionbenefitsexpressedineconomicterms.
+8 IV. The department shall adopt rules under RSA 541-A relative to administration of the
+9 grantprogram.
+10 21-P:79 ResilientNewHampshire Fund. Thereisestablishedanonlapsingfundtobeknownas
+11 the resilience fund. All appropriations made for the purposes of this chapter shall be deposited into
+12 the fund. Moneys in the fund shall be continuously appropriated to the department for
+13 administrationofthischapterandforgrantsauthorizedunderRSA21-P:78.
+14 21-P:80 Insurance Incentives. The insurance department shall study and report to the state
+15 resilienceandinnovationcouncilandthegeneralcourtregarding:
+16 I. Opportunities to encourage premium reductions or other incentives for residential and
+17 commercialpropertyownerswhoimplementandmaintainhazardmitigationmeasures.
+18 II. Feasible mechanisms for supporting resilience improvements for low-income property
+19 owners,includinganincentivefeeforinsurancepremiumsonmitigatedpropertiestobededicatedto
+20 astatefundforlow-incomepropertyresilience.
+21 III. Potentialpublic-privatepartnershipsthatsupporthazardmitigationinvestments.
+22 21-P:81 Annual Report. The council shall submit an annual report on or before November 1 of
+23 each year to the president of the senate, the speaker of the house of representatives, the governor,
+24 andthestatelibrary. Thereportshallinclude:
+25 I. Grantsawardedandtheirgeographicdistribution.
+26 II. Projectscompleted.
+27 III. Measuredreductionsinrepetitivedamageandserviceinterruptions.
+28 IV. Progresstowardstatewideresilienceobjectives.
+29 V. Recommendationsforlegislationorappropriations.
+30 5 New Subparagraph; Resilient New HampshireFund. Amend RSA 6:12, I(b) by inserting after
+31 subparagraph(419)thefollowingnewsubparagraph:
+32 (420) Monies deposited in the resilient New Hampshire fund established in RSA 21-
+33 P:78.
+34 6 Appropriation;DepartmentofSafety.
+35 I. The sumof$1,500,000forthefiscalyearendingJune30, 2028,andthesumof $1,500,000
+36 for the fiscal year ending June 30, 2029, are hereby appropriated to the department of safety for the
+37 purpose of administering hazard mitigation planning and risk reduction programs under RSA 21-P.
+
+SB190-FN-ASINTRODUCED
+-Page7-
+1 The governor is authorized to draw a warrant for said sums out of any money in the treasury not
+2 otherwiseappropriated. Fundsappropriatedunderthissectionshallbenonlapsing.
+3 II.(a) No more than $500,000 annually shall be available for grants to municipalities,
+4 counties, regional planning commissions, or other regional entities for the development, revision, or
+5 updateofhazardmitigation,resilience,orriskreductionplans.
+6 (b) No less than $1,000,000 annually shall be used for grants to eligible entities for
+7 projects that implement prioritized risk reduction, hazard mitigation, resilience, or adaptation
+8 measures identified through planning efforts or otherwise demonstrated to reduce public safety,
+9 infrastructure,environmental,oreconomicrisks.
+10 7 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0951
+12/21/2026
+SB 190-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing the state environmental adaptation, resilience, and innovation
+council, requiring the preparation and maintenance of a statewide
+resilience assessment and hazard mitigation plan, and establishing the
+resilient New Hampshire grant program.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislation service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/18/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

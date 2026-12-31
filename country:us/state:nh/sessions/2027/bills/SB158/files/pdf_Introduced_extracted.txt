@@ -1,0 +1,58 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB158-FN-ASINTRODUCED
+2027SESSION
+27-0285
+07/05
+158-FN
+SENATEBILL
+ANACT relativetothecalculationofaveragedailymembershipinresidence.
+SPONSORS: Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Creighton, Dist 8; Sen. Gannon,
+Dist23;Sen.McConkey,Dist3;Sen.Pearl,Dist17;Sen.Rochefort,Dist1
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill changes average daily membership in residence definitions to allow school districts to
+receive pro-rated ADMR for nonpublic, charter school, EFA, and home school students taking public
+schoolclassesunderRSA193:1-c.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB158-FN-ASINTRODUCED
+27-0285
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothecalculationofaveragedailymembershipinresidence.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 AdequateEducation;EducationTrustFund;Definitions. AmendRSA198:38,I-a(b)toreadas
+2 follows:
+3 (b) For the purpose of calculating ADMR, each pupil who is [home] educated in
+4 compliance with RSA [193-A] 193:1-c [and who is enrolled in a school board approved public school
+5 academic course in grades 7 through 12] shall count as an additional 0.15 pupil for each such
+6 academic course takeninapublic school. [Inthis subparagraph, "public school" shall have the same
+7 meaningas"standardschool"asdefinedinRSA189:24.]
+8 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0285
+12/21/2026
+SB 158-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the calculation of average daily membership in residence.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+DepartmentofEducation. TheDepartmentwasinitiallycontactedon11/09/2026forafiscalnoteworksheet,
+withfollow-upcontactmadeon12/17/2026. Whencompleted,thefiscalnotewillbeforwardedtotheSenate
+Clerk'sOffice.

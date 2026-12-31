@@ -1,0 +1,41 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB155 -ASINTRODUCED
+2027SESSION
+27-0600
+04/09
+155
+HOUSEBILL
+ANACT increasing the allowable vessel length for 16- and 17-year-old commercial vessel
+operators.
+SPONSORS: Rep.Nagel,Belk.6;Rep.Hayward,Belk.5
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the maximum length of a vessel that a 16- or 17-year-old holding a valid
+operatorcertificatemayoperatefrom16feetto20feet.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB155-ASINTRODUCED
+27-0600
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT increasing the allowable vessel length for 16- and 17-year-old commercial vessel
+operators.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Minimum Age for Operation of Boats; Vessel Length. Amend RSA 270:30, III(a) to read as
+2 follows:
+3 (a) Suchvesselmustbe[16]20feetinlengthorless.
+4 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

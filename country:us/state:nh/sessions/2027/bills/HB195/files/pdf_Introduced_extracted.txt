@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB195 -ASINTRODUCED
+2027SESSION
+27-0865
+06/09
+195
+HOUSEBILL
+ANACT relativetoschooldistrictcollectiondevelopmentandreconsiderationpolicies.
+SPONSORS: Rep. N. Germana, Ches. 15; Rep. Balboni, Rock. 38; Rep. Bordes, Belk. 5; Rep.
+Butler, Straf. 12; Rep. Damon, Sull. 8; Rep. Z. Hill, Graf. 15; Rep. A. Murray,
+Hills.20;Sen.Fenton,Dist10;Sen.Telerski,Dist13
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires school boards to adopt policies governing library media collections and the
+reconsiderationoflibrarymaterials.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB195-ASINTRODUCED
+27-0865
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoschooldistrictcollectiondevelopmentandreconsiderationpolicies.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraphs; Duties of State Board of Education. Amend RSA 186:11 by inserting after
+2 paragraphIX-fthefollowingnewparagraphs:
+3 IX-g. Require school districts to adopt a policy governing collection development for the
+4 district’slibrarymediacenters. Suchpolicyshall outline criteriafor theselectionand deaccessionof
+5 librarymaterialsandmustbewritteninsubstantialcompliancewiththeaimsandgoalsofRSA354-
+6 A:27, including prohibitions on proscribing materials on the basis of authors’ or subjects’ age, sex,
+7 gender identity, race, creed, color, marital status, familial status, physical or mental disability,
+8 national origin or sexual orientation. Such policy shall further state that material shall not be
+9 proscribed on the basis of viewpoint. This paragraph does not prohibit a school district from
+10 adoptingproceduresrequiredunderparagraphIX-cofthissection.
+11 IX-h. Require school districts to adopt a policy governing the reconsideration of library
+12 materials. Such policy must be written in substantial compliance with the aims and goals of RSA
+13 354-A:27, including prohibitions on removing materials on the basis of authors’ or subjects’ age, sex,
+14 gender identity, race, creed, color, marital status, familial status, physical or mental disability,
+15 national origin or sexual orientation. Such policy shall further state that material shall not be
+16 removed on the basis of viewpoint. Such policy shall establish a process by which parents and
+17 permanent guardians may submit a request for reconsideration to the school superintendent or
+18 principal where the student is enrolled alleging that certain library material is unsuitable on the
+19 basis of those selection criteria outlined in the district’s collection development policy. Such
+20 reconsideration policy shall define a process for review of the material that is the subject of the
+21 request and a timeline for resolution of the request. Such policy shall stipulate that access to the
+22 material that is subject to the request shall not be removed or restricted while review is pending.
+23 This paragraph does not prohibit a school district from adopting procedures required under
+24 paragraphIX-cofthissection.
+25 IX-i. When used in this chapter, "library materials" shall mean books, videos, databases,
+26 newspapers, magazines and other such periodicals, charts, graphs, movies, games, maps, interactive
+27 applications and software, and other such enrichment or entertainment materials made available in
+28 aschoolorclassroomlibraryinanyprintedorelectronicformat,inclusiveoffictionandnon-fiction.
+29 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

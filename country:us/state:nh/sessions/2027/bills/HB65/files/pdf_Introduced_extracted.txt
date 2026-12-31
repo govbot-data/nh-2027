@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB65 -ASINTRODUCED
+2027SESSION
+27-0225
+07/05
+65
+HOUSEBILL
+ANACT requiring local school boards to adopt policies allowing certain pupils to represent
+multipleschoolsinathleticsinanacademiccalendaryear.
+SPONSORS: Rep.Weyler,Rock.14;Rep.Freeman,Belk.8
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires local school boards to adopt policies allowing certain pupils to represent
+multipleschoolsinathleticsinanacademiccalendaryear.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB65-ASINTRODUCED
+27-0225
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring local school boards to adopt policies allowing certain pupils to represent
+multipleschoolsinathleticsinanacademiccalendaryear.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Access to Public School Programs by Nonpublic, Public Chartered School, Education Freedom
+2 Account,orHomeEducatedPupils. AmendRSA193:1-c,Itoreadasfollows:
+3 I. Nonpublic, public chartered school, education freedom account, or home educated pupils
+4 shall have access to curricular courses and cocurricular programs offered by the school district in
+5 whichthepupil resides, includingthestatewideassessment and preliminaryscholastic aptitudetest
+6 (PSAT). The local school board shall adopt a policy regulating participation in curricular courses
+7 and cocurricular programs. Suchpolicyshall not bemorerestrictivefor non-public, public chartered
+8 school, education freedom account, or home educated pupils than the policy governing the school
+9 district's resident pupils. Such policy shall allow nonpublic, public chartered school,
+10 education freedom account, or home educated pupils to represent multiple schools in
+11 athletics in an academic calendar year. In this section, "cocurricular" shall include those
+12 activities which are designed to supplement and enrich regular academic programs of study, provide
+13 opportunities for social development, and encourage participation in clubs, athletics, performing
+14 groups, and service to school and community. For purposes of allowing access as described in this
+15 section,a"homeeducatedpupil"includesanypupilwhoisa"childwithadisability"underRSA186-
+16 C:2, I, until such time as such pupil has acquired a high school diploma or reached age 21 inclusive;
+17 but shall not include any other pupil who has graduated from a high school level program of home
+18 education,oritsequivalent,orhasattainedtheageof21.
+19 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

@@ -1,0 +1,272 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB251-FN-ASINTRODUCED
+2027SESSION
+27-0975
+08/09
+251-FN
+SENATEBILL
+ANACT relative to certain tax credits for purchases from New Hampshire farms, setting a
+local food purchasing goal for thestate, and establishingthe New Hampshire food
+hubnetworkandNewHampshirefoodhubnetworkprogram.
+SPONSORS: Sen.Harned,Dist7;Sen.Fenton,Dist10;Sen.Prentiss,Dist5
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishes a credit against the business profits tax for grocery stores that purchase 10
+percentoftheirproductsfromregisteredfarms.
+II. Establishes a local food purchasing goal for the state and requires the department of
+agriculture,markets,andfoodtosubmitanannualreportonprogresstowardssuchgoal.
+III. Establishes the New Hampshire food hub network and food hub network grant program in
+ordertocoordinatetheactivitiesoftheNewHampshirefoodhubnetwork.
+IV. Makes appropriations for the establishment and maintenance of the New Hampshire food
+hubnetworkgrantprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB251-FN-ASINTRODUCED
+27-0975
+08/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to certain tax credits for purchases from New Hampshire farms, setting a
+local food purchasing goal for thestate, and establishingthe New Hampshire food
+hubnetworkandNewHampshirefoodhubnetworkprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactshallbeknownasthe“EatLocalAct.”
+2 2 StatementofFindings.
+3 I. According to the United States Department of Agriculture’s 2022 Census of Agriculture,
+4 New Hampshire’s 3,949 farms averaged 106 acres and $63,131 in annual agricultural product sales.
+5 The state’s largest agricultural sales category was predominantly nonfood products - nursery,
+6 greenhouse, floriculture, and sod - at approximately $69 million. Cow’s milk was the leading food
+7 commodity, with nearly $63 million in sales. These figures underscore the importance of measuring
+8 foodproductionandpurchasingspecificallywhenassessingopportunities toexpand marketsfor food
+9 producedbyNewHampshirefarms.
+10 II. Researchers with New England Feeding New England estimated that locally and
+11 regionally sourced food accounted for approximately 3.2 percent of food spending in New Hampshire
+12 in 2022. That estimate includes products from elsewhere in New England. Increasing purchases
+13 from New Hampshire farms can retain more food spending in the state, strengthen local farm
+14 businesses, and diversify the supply chains on which New Hampshire residents and businesses
+15 depend.
+16 III. Grocery stores provide a market through which New Hampshire farms can reach
+17 consumers as part of their regular food shopping. The 2025 New Hampshire Food and Agriculture
+18 Strategic Plan identifies gaps in information about product availability, processing facilities, and
+19 distribution capacity, as well as a need for cold and dry storage that would help smaller growers fill
+20 larger orders. Developing a strategic plan and action plan focused on development of solutions to
+21 these supply chain limitations is a critical first step in supporting the expansion and growth of local
+22 farmsandagricultureeconomicdevelopmentacrosstheGraniteState.
+23 IV. UndertheGraniteStatefarmtoplatefoodpolicyandprinciplesinRSA425:2-a,itisthe
+24 policy of the state to support local food producers and the businesses that purchase, distribute, and
+25 selltheirproducts. Atargetedbusinessprofitstaxcreditconditionedondocumentedpurchasesfrom
+26 registered New Hampshire farms and a reduction in the retail price of qualifying products advances
+27 that policy by giving grocery stores a financial incentive to buy from New Hampshire farms and
+28 passingadirectpricebenefittoconsumers.
+29 V. The purpose of this act is to expand markets for New Hampshire farms, make locally
+
+SB251-FN-ASINTRODUCED
+-Page2-
+1 produced food more accessible and affordable in grocery stores, and strengthen the state’s food
+2 supplychainandeconomybyincreasingdirectpurchasesfromfarmsbyretailers.
+3 3 New Subdivision; Local Farm Registry. Amend RSA 12-O by inserting after section 76 the
+4 followingnewsubdivision:
+5 LocalFarmRegistry
+6 12-O:77 Definitions. Inthissubdivision:
+7 I. “Department”meansthedepartmentofbusinessandeconomicaffairs.
+8 II. “Registered farm” means a farm located in New Hampshire that has voluntarily enrolled
+9 intheregistryestablishedunderthissubdivision.
+10 III. “Grocery store” means any establishment or section of an establishment where food and
+11 food products are offered to the consumer and intended for off-premise consumption. The term
+12 includes delicatessens that offer prepared food in bulk quantities only. The term does not include
+13 establishments which handle only prepackaged, non-potentially hazardous foods; roadside markets
+14 that offer only fresh fruits and fresh vegetables for sale; food service establishments; or food
+15 beveragevendingmachines.
+16 IV. “Eligible purchase” means a transaction in which a grocery store purchases agricultural
+17 productsdirectlyfromaregisteredfarm.
+18 12-O:78 Voluntary Farm Registry. The department shall create and maintain a publicly
+19 accessible,voluntaryself-registryofNewHampshirefarms. Theregistryshallinclude,atminimum,
+20 the name, location, contact information, and types of agricultural products offered by each
+21 participating farm. Farms may enroll in the registry by submitting an application to the
+22 department,whichshallbemadeavailableonline.
+23 12-O:79 Rulemaking. The department of business and economic affairs shall adopt rules under
+24 RSA541-Arelativetothecreationandmaintenanceofthevoluntaryfarmregistry.
+25 4 NewSection;RegisteredFarm ProductCredit. AmendRSA77-Abyinsertingaftersection5-c
+26 thefollowingnewsection:
+27 77-A:5-d RegisteredFarmProductTaxCredit.
+28 I. A business organization subject to taxation under this chapter that operates a grocery
+29 storewithinthestatemayclaimacreditagainstthetaxdueunderRSA77-Aforeachtaxableperiod
+30 inwhichthebusinessorganization:
+31 (a) Purchases at least 10 percent of its total annual product inventory, by cost, from
+32 registeredfarms;and
+33 (b) Reducesthesalepriceofsuchitemsby10percent.
+34 II. Forpurposesofthissection:
+35 (a) “Grocery store” means any establishment or section of an establishment where food
+36 and food products are offered to the consumer and intended for off-premise consumption. The term
+37 includes delicatessens that offer prepared food in bulk quantities only. The term does not include
+
+SB251-FN-ASINTRODUCED
+-Page3-
+1 establishments which handle only prepackaged, non-potentially hazardous foods; roadside markets
+2 that offer only fresh fruits and fresh vegetables for sale; food service establishments; or food
+3 beveragevendingmachines.
+4 (b) “Registered farm” means a farm located within the state of New Hampshire that is
+5 registeredwiththedepartmentofbusinessandeconomicaffairsunderRSA12-O:78.
+6 III. The amount of the credit shall be equal to 10 percent of the total amount paid by the
+7 grocerystoretolocalfarmsforqualifyingproductsduringthetaxableperiod.
+8 IV. The credit allowed under this section shall not exceed the business organization’s tax
+9 liability under this chapter for the taxable period. Any unused portion of the credit may be carried
+10 forwardforupto5consecutivetaxableperiods.
+11 V. A business organization claiming the credit shall submit, with its return under RSA 77-
+12 A:6,documentationasprescribedbythecommissioner,includingbutnotlimitedto:
+13 (a) Alistofregisteredfarmsfromwhichproducewaspurchased;
+14 (b) Thetotalamountofqualifyingpurchases;
+15 (c) Certification from each farm that it meets the definition of “registered farm” under
+16 thissection;and
+17 (d) Evidencethattheproductsweresoldata10percentdiscount.
+18 VI. The commissioner shall adopt rules, pursuant to RSA 541-A, relative to the
+19 administrationofthissection,includingproceduresforclaimingthecreditandverifyingeligibility.
+20 5 New Subdivision; Local Food Economy and Supply Chain Development. Amend RSA 425 by
+21 insertingaftersection26thefollowingnewsubdivision:
+22 LocalFoodEconomyandSupplyChainDevelopment
+23 425:27 NewHampshireLocalFoodPurchasingGoal.
+24 I. It is the policy of the state of New Hampshire to increase the production, sale, and
+25 consumptionoffoodproducedwithinthestate.
+26 II. Itshallbethegoalofthestatethat,bycalendaryear2030,notlessthan25percentofall
+27 food purchased in New Hampshire, measured by total annual dollar value, consists of New
+28 Hampshire food products. Of the purchases counted toward such goal, no less than 10 percent shall
+29 besourcedfromsmallNewHampshirefarms.
+30 425:28 Definitions.
+31 Inthissubdivision:
+32 I. "New Hampshire food product" means a food product grown, raised, harvested, processed,
+33 orsubstantiallytransformedwithinthestate.
+34 II.(a) "SmallNewHampshirefarm"meansafarmthat:
+35 (1) Conducts agriculture or farming in New Hampshire as defined in RSA 21:34-a,
+36 II.
+37 (2) Produces food for sale, and has average annual gross agricultural sales of less
+
+SB251-FN-ASINTRODUCED
+-Page4-
+1 than$100,000overits3mostrecentlycompletedtaxableyears.
+2 (b) In this paragraph,“gross agricultural sales” means receipts from the sale of
+3 agriculturalproductsproducedbytheoperation,beforedeductionofexpenses.
+4 (c) Sales of farming operations under common control shall be combined for purposes of
+5 determiningeligibility.
+6 (d) An operation with fewer than 3 completed taxable years shall use the average of its
+7 completedtaxableyears.
+8 (e) An operation with no completed taxable year may qualify based on a good-faith
+9 estimateoffirst-yearsalessupportedbyaproductionandmarketingplan.
+10 III. "Regional food aggregation and distribution organization" means a business,
+11 cooperative,nonprofit organization, or other entityservingageographic areawhollyor partlywithin
+12 New Hampshire that aggregates food products from multiple producers and markets or distributes
+13 suchproductstomultiplebuyers.
+14 IV. "New Hampshire food hub network" means a coordinated statewide network of
+15 participating regional food hubs and supply-chain partners that facilitates aggregation, processing,
+16 storage,transportation,anddistributionofNewHampshirefoodproducts.
+17 425:29 NewHampshireFoodHubNetwork.
+18 I. The commissioner of the department of agriculture, markets, and food, in collaboration
+19 with the New Hampshire Food Alliance and existing regional food aggregation and distribution
+20 organizations, shall establish and oversee the development and operation of the New Hampshire
+21 Food Hub Network. The network shall connect regional food aggregation and distribution
+22 organizations to provide coordinated service throughout the state and address gaps between food
+23 production on New Hampshire farms and the processing, storage, distribution, and sale of that food
+24 inNewHampshire.
+25 II. The network shall connect participating regional food aggregation and distribution
+26 organizations to provide coordinated service throughout the state. The network shall address gaps
+27 between farm production and market access by coordinating the aggregation, storage, processing,
+28 transportation,distribution, andsaleofNew Hampshirefoodproducts. The networkshall help New
+29 Hampshire producers, including small New Hampshire farms, reach retail, institutional, and other
+30 buyersinthestate.
+31 III. The department shall direct and oversee, through a grant or contract, the qualified
+32 nonprofit organization selected under RSA 425:30 to coordinate the network’s day-to-day operations
+33 andworkwithparticipatingorganizationstoidentifyandaddressgeographicandservicegaps.
+34 425:30 StatewideFoodSupplyChainActionPlan.
+35 I. BySeptember1,2027,thedepartmentshallselectthroughacompetitivegrantaqualified
+36 nonprofit organization operating in New Hampshire to assess the supply chain for food produced in
+37 the state and develop a statewide food supply chain action plan to guide the establishment and
+
+SB251-FN-ASINTRODUCED
+-Page5-
+1 operation of the New Hampshire food hub network. The organization shall conduct the assessment
+2 and develop the plan under the department’s direction and oversight, in collaboration with the New
+3 Hampshire Food Alliance and existing regional food aggregation and distribution organizations, and
+4 with input from producers, processors, distributors, and buyers. The assessment and plan shall
+5 include,ataminimum,thefollowing:
+6 (a) An inventory of existing aggregation, processing, storage, and distribution capacity
+7 and an identification of geographic and service gaps that limit market access for New Hampshire
+8 producers,includingsmallfarms.
+9 (b) Recommendations to modernize state food processing statutes, rules, and practices
+10 based on the food safety risks and facility requirements associated with minimally processed
+11 productsandproductsrequiringmoreextensiveprocessing.
+12 (c) Recommended locations or service areas for shared storage facilities and estimates of
+13 thedry,refrigerated,andfrozenstoragecapacityneededineacharea.
+14 (d) Recommendations to improve in-state distribution and an assessment of the costs
+15 and benefits of expanding sales to schools, hospitals, other health care facilities, retailers, and other
+16 buyers.
+17 (e) A phased implementation plan for the network that identifies priority actions,
+18 responsibleentities,timelines,estimatedcosts,potentialfundingsources,andmeasuresofprogress.
+19 II. The department shall oversee the award through a written agreement specifying
+20 allowable expenditures, deliverables, timelines, and financial and performance reporting
+21 requirements. ThecommissionermayadoptrulesunderRSA541-Arelativetotheselectionprocess.
+22 III. No later than May 1, 2028, the selected nonprofit organization shall submit a statewide
+23 food supply chain action plan to the commissioner for approval. The organization shall develop the
+24 plan in collaboration with the New Hampshire Food Alliance and participating regional food
+25 aggregation and distribution organizations and in consultation with producers, processors,
+26 distributors, and buyers. The plan shall identify barriers to expanding in-state markets for New
+27 Hampshire food products and recommend actions to increase the share of the state’s food needs that
+28 canbemetbyNewHampshireproducers.
+29 IV. Thecommissionershallsubmitthestatewidefoodsupplychainactionplannolaterthan
+30 July 1, 2028 to the president of the senate, the speaker of the house of representatives, and the
+31 chairs of the house and senate standing committees with jurisdiction over agricultural issues. The
+32 departmentshallmakeeachreportpubliclyavailable.
+33 425:31 AnnualReport.
+34 I. The commissioner, acting through the department and in collaboration with the New
+35 Hampshire Food Alliance, shall establish baseline measures and publish an annual report on New
+36 Hampshire food production, market expansion, and progress toward the food purchasing targets
+37 established bythis act and theapplicablegoals of theNew Hampshirefood and agriculture strategic
+
+SB251-FN-ASINTRODUCED
+-Page6-
+1 plan.
+2 II. The report shall state, by dollar value, the share of all in-state food purchases
+3 attributabletoNew Hampshirefoodproducts andtheshare ofthoseNew Hampshirefood purchases
+4 sourcedfromsmallNewHampshirefarms. Thereportshalldescribethedatasources,methods,and
+5 limitations of the estimates. It shall also summarize implementation of the statewide action plan
+6 andidentifybarriersaffectingprogresstowardthepurchasingtargets.
+7 III. The commissioner shall submit the first report no later than November 1, 2027 and
+8 annually thereafter to the president of the senate, the speaker of the house of representatives, and
+9 the chairs of the house and senate standing committees with jurisdiction over agricultural issues.
+10 Thedepartmentshallmakeeachreportpubliclyavailable.
+11 6 Appropriation. Thesumof$350,000isherebyappropriatedforthefiscalyearendingJune30,
+12 2028, to the department of agriculture, markets, and food for a grant award to the qualified
+13 nonprofit organization selected under RSA 425:30. The award shall be used to assess the supply
+14 chain for food produced in the state and develop a statewide food supply chain action plan to inform
+15 andguidetheestablishmentandoperationoftheNewHampshireFoodHubNetwork. Thegovernor
+16 is authorized to draw a warrant for said sum out of any money in the treasury not otherwise
+17 appropriated.
+18 7 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0975
+12/22/2026
+SB 251-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to certain tax credits for purchases from New Hampshire farms,
+setting a local food purchasing goal for the state, and establishing the New
+Hampshire food hub network and New Hampshire food hub network
+program.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislation service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/22/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

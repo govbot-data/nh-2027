@@ -1,0 +1,146 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB159-FN-ASINTRODUCED
+2027SESSION
+27-0923
+02/09
+159-FN
+HOUSEBILL
+ANACT raisingthemealsandroomstaxrate.
+SPONSORS: Rep.Cahill,Rock.10
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillincreasesthemealsandroomstaxrate.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB159-FN-ASINTRODUCED
+27-0923
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT raisingthemealsandroomstaxrate.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ImpositionofTax;TaxonMealsandRooms. AmendRSA78-A:6toreadasfollows:
+2 78-A:6 ImpositionofTax.
+3 I. Ataxof[8.5]9percentoftherentisimposeduponeachoccupancy.
+4 II. Ataxisimposedontaxablemealsbaseduponthechargethereforasfollows:
+5 (a) Fourcentsforachargebetween$.36and$.37inclusive;
+6 (b) Fivecentsforachargebetween$.38and$.50inclusive;
+7 (c) Sixcentsforachargebetween$.51and$.62inclusive;
+8 (d) Sevencentsforachargebetween$.63and$.75inclusive;
+9 (e) Eightcentsforachargebetween$.76and$.87inclusive;
+10 (f) Ninecentsforachargebetween$.88and$1.00inclusive;
+11 (g) [Eight and a half] Nine percent of the charge for taxable meals over $1.00, provided
+12 thatfractionsofcentsshallberoundeduptothenextwholecent.
+13 II-a. Ataxof[8.5]9percentisimposeduponthegrossrentalreceiptsofeachrental.
+14 III. The operator shall collect the taxes imposed by this section and shall pay them over to
+15 thestateasprovidedinthischapter.
+16 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0923
+12/16/2026
+HB 159-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT raising the meals and rooms tax rate.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Itisunknownyeartoyearifthemealsandroomstaxrevenuecollectionwillincreaseordecreasethereforethe
+estimatedimpactofthisbillbelowmaybeoverstatedorunderstatedforfutureyears.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $21,700,000 $29,000,000 $29,000,000
+RevenueFund(s) GeneralFundandEducationTrustFund,M&RMunicipalRevenueFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+Estimated Estimated
+PotentialCosts $0 $0 Increaseof Increaseof
+$10,300,000 $12,500,000
+FundingSource(s) M&RMunicipalRevenueFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 $0 $0 $0
+Estimated Estimated
+LocalRevenue $0 $0 Increaseof Increaseof
+$10,300,000 $12,500,000
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+This bill increase the Meals and Rooms (M&R) rate from 8.5% to 9.0%. This change in the M&R rate will
+increase General Fund and Education Trust Fund revenue and increase local revenue from the increased
+distribution from the Meals and Rooms (M&R) Municipal Revenue Fund. The exact fiscal impact of
+
+increasing the M&R rate to 9% cannot be predicted for M&R revenues in future years. The Department of
+RevenueAdministrationisabletoprovideastaticanalysisofthepotentialimpactusingFY2026dataandthe
+followingassumptionsandmethodology:
+· ThefiscalimpactwouldbeginOctober2027assumingthebilltakeseffectbySeptember1,2027.
+· M&R tax collected on a gross cash basis during FY 2026 was $495,000,000. Operators retained
+commissions of $13,100,000 (2.6% of the total collected based on data reported by Operators in FY
+2026. The total tax collected by operators and remitted back to the State for FY 2026 was
+$495,000,000($508,100,000grossM&R-$13,100,000commissionretained).
+· TheFY2026M&Rtaxbasewas$5,977,600,000($508,100,000/8.5%).
+· The FY 2026 M&R tax base is then multiplied by the new proposed 9.0% tax rate, yielding a new
+estimated amount of tax collected by operators. Using the same rate of commissions from FY 2026,
+the commission retained under the new rate is calculated and subtracted from the new liability
+amount.
+ThenexttwotablesshowthepotentialincreaseofM&RrevenueandthesplitbetweentheGeneralFundand
+Education Trust Fund. The potential increases are prior to any transfer to the M&R Municipal Revenue
+Fund. Thethirdtabledepictsthisimpact.
+M&RTax-StaticAnalysisusingFY2026Revenue
+EstimatedFiscal
+M&RRevenue- EstimatedFY Cumulative
+FiscalYear ImpactPer
+CurrentLaw Revenue FiscalImpact
+FiscalYear
+2028 $495,000,000 $516,700,000 $21,700,000 $21,700,000
+2029andonwards $495,000,000 $524,000,000 $29,000,000 $50,700,000
+M&RTax-StaticAnalysisusingFY2026Revenue(SplitbetweenGeneralFundandEducationTrustFund
+EstimatedM&R Estimated
+EstimatedGeneral
+FiscalYear RevenueIncrease EducationTrust
+FundImpact*
+Total FundImpact
+2028 $21,700,000 $21,200,000 $500,000
+2029andForward $29,000,000 $28,000,000 $1,000,000
+*Note: GeneralFundamountsarepriortotransfertotheMealsandRoomsMunicipalRevenueFund
+ImpactofMealsandRoomsMunicipalRevenueFundDistribution
+Municipalities receive 30% of the prior fiscal year’s M&R tax revenue net of the Department's cost to
+administer the M&R tax and the motor vehicle rental tax portion of the M&R tax deposited into the M&R
+MunicipalRevenueFund.WhencalculatingtheM&RMunicipalRevenueFunddisbursementforthecurrent
+
+fiscal year the M&R tax revenue from the prior fiscal year is used. Therefore FY 2028 will be based on FY
+2027M&Rtaxrevenue,whichwillnotbeaffectedbytheproposedtaxrateincrease. FY2029willbethefirst
+year where the M&R Municipal Revenue Fund disbursement will increase due to the rate changes. The
+increased distribution amounts will decrease the General Fund revenue estimates indicated in the first part of
+theanalysisforfiscalyears2029andbeyond.
+For FY 2029 and beyond, the base M&R tax revenue that will be used to calculate the M&R Municipal
+Revenue Fund transfer will be based on the M&R tax revenue at the proposed rate of 9.0% (FY2029 has a 9-
+monthimpact). Toestimatethisimpact,theDepartmentusedtheresultsfromtheestimatedFY2028revenue
+under the proposed rate of 9.0% for FYs 2029 and beyond, and the latest (FY 2026) calculated cost of
+administrationof$3.6millionasthedeductionagainsteachFY’sbasebeforeapplyingthetransferrateof30%.
+The following chart provides the change to the transfer to the M&R Municipal Revenue Fund due to the
+proposedM&Rrateincreaseto9.0%.
+M&RDistributiontotheMealsandRoomsMunicipalRevenueFund-StaticAnalysisusingFY2025Data
+TransferUnder TransferUnder EstimatedFiscal CumulativeFiscal
+FiscalYear
+CurrentLaw ProposedLaw ImpactPerYear Impact
+2029 $140,200,000 $150,500,000 $10,300,000 $10,300,000
+2030andBeyond $140,200,000 $152,700,000 $12,500,000 $22,800,000
+The Department would need to update forms and electronic management systems as result of this bill.
+However,theDepartmentanticipatesitwillbeabletoabsorbanycoststomakethenecessarychanges within
+itsoperatingbudget.
+SOURCE(S)
+DepartmentofRevenueAdministration

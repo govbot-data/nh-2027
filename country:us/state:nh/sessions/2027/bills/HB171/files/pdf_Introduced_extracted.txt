@@ -1,0 +1,177 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB171 -ASINTRODUCED
+2027SESSION
+27-0406
+02/08
+171
+HOUSEBILL
+ANACT relativetodeclarationsofcandidacyforstateandfederaloffices.
+SPONSORS: Rep.Newsom,Merr.9;Rep.Muirhead,Graf.12
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill amends the declarations of candidacy for state and federal offices and creates new
+declarationsforUnitedStatesSenate,HouseofRepresentatives,andcountyattorneycandidates.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB171-ASINTRODUCED
+27-0406
+02/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetodeclarationsofcandidacyforstateandfederaloffices.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NominationsbyPrimary;Filing:GeneralProvisions. AmendRSA655:14toreadasfollows:
+2 655:14 Filing; General Provisions. The name of any person shall not be printed upon the ballot
+3 ofanypartyforaprimaryunlessheorsheisaregisteredmemberofthatparty,heorsheshallhave
+4 met the age [and domicile qualifications] qualification for the office he or she seeks at the time of
+5 thegeneralelection,heorsheisregisteredtovoteattheircurrentdomicileaddressandmeets
+6 all the other qualifications at the time [of] the candidate filing period opened, and he or she shall
+7 file with the appropriate official between the first Friday in March and the Friday of the following
+8 weekadeclarationofcandidacyasprovidedinRSA655:17.
+9 2 NominationsbyPrimary;DeclarationsofCandidacy. RSA655:17isrepealedandreenactedto
+10 readasfollows:
+11 655:17 Declarations of Candidacy. Declarations of candidacy shall be in the appropriate
+12 following form, identify the candidate's campaign treasurer, provide contact information for the
+13 candidate,andbesignedbythecandidate.
+14 I. Forcandidatesfordelegatetothestatepartyconvention:
+15 I, __________ (print name as it will appear on ballot, RSA 655:14-b), declare that I am domiciled in
+16 Ward___,inthecity(ortownorunincorporatedplace)of__________,countyof__________,stateof
+17 New Hampshire, in state representative district county __________ and district ___ , and that I am a
+18 candidate for delegate to the state convention to be made at the primary election to be held on the
+19 ___dayof __________ and Iherebyrequest that myname beprinted ontheofficial primaryballot of
+20 thepartyinwhichIamregisteredasacandidateforsuchelection.
+21 ____ (initials) I declare that I am registered to vote in ___________, which is the town, place, or city
+22 wardinwhichIamdomiciled.
+23 ____(initials)IdeclarethatIamaregisteredmemberofthe____________party.
+24 ____ (initials) I declare that I am not a federal employee which makes me ineligible to file as a
+25 candidateforthisoffice.
+26 ____ (initials) I declare that I have not been convicted of a felony or, if I have, I have completed my
+27 sentenceasrequiredinRSA607-A:2.
+28 ____ (initials) I declare that if elected, I will be qualified for, will not withdraw, and will assume the
+29 dutiesofsaidoffice.
+30 II. ForcandidatesforUnitedStatesHouseofRepresentativesorUnitedStatesSenate:
+31 I,__________(printnameasitwillappearonballot,RSA655:14-b),declarethatIamacandidatefor
+
+HB171 -ASINTRODUCED
+-Page2-
+1 nomination for the office of ______________, congressional district No. ___ (if applicable), to be made
+2 at the primary election to be held on the ___ day of __________ , and I hereby request that my name
+3 be printed as a candidate for such nomination on the official primary ballot of the party in which I
+4 amregistered,orwithwhichIaffiliate,ifIamnotcurrentlyregisteredtovote.
+5 ____ (initials) I declare that I am a registered member of the ____________ party or, if not currently
+6 registeredtovote,thatIaffiliatewith___________party.
+7 ____(initials)IdeclarethatIamnotacandidateforincompatibleofficesasdefinedinRSA655:10.
+8 ____ (initials) I declare that I am not a federal employee which makes me ineligible to file as a
+9 candidateforthisoffice.
+10 ____(initials)IdeclarethatIintendtobedomiciledinaNewHampshiremunicipalitybythedateof
+11 theelection.
+12 ____ (initials) I declare that if elected, I will be qualified for, will not withdraw, and will assume the
+13 dutiesofsaidoffice.
+14 III. Forcandidatesforcountyattorney:
+15 I, __________ (print name as it will appear on ballot, RSA 655:14-b), declare that I am domiciled in
+16 Ward___,inthecity(ortownorunincorporatedplace)of__________,countyof__________,stateof
+17 NewHampshire,andIamacandidatefornominationfortheofficeofcountyattorneyfor__________
+18 county, to be made at the primary election to be held on the ___ day of __________ ; and I hereby
+19 request that my name be printed on the official primary ballot of the party in which I am registered
+20 asacandidateforsuchnomination.
+21 ____ (initials) I declare that I am registered to vote in ___________, which is the town, place, or city
+22 wardinwhichIamdomiciled.
+23 ____(initials)IdeclarethatIamaregisteredmemberofthe____________party.
+24 ____(initials)IdeclarethatIamnotacandidateforincompatibleofficesasdefinedinRSA655:10.
+25 ____ (initials) I declare that I am not a federal employee which makes me ineligible to file as a
+26 candidateforthisoffice.
+27 ____ (initials) I declare that I have not been convicted of a felony or, if I have, I have completed my
+28 sentenceasrequiredinRSA607-A:2.
+29 ____ (initials) I declare that if elected, I will be qualified for, will not withdraw, and will assume the
+30 dutiesofsaidoffice.
+31 ____(initials) Ideclarethat Iam anattorneywho isanactivestatus memberof theNew Hampshire
+32 BarAssociation,asrequiredbyRSA7:33.
+33 IV. Forcandidatesforallotherstateandcountyoffices:
+34 I, __________ (print name as it will appear on ballot, RSA 655:14-b), declare that I am domiciled in
+35 Ward___,inthecity(ortownorunincorporatedplace)of__________,countyof__________,stateof
+36 New Hampshire, that I am a candidate for nomination for the office of __________ district no. ____,
+37 tobemadeattheprimaryelectiontobeheldonthe___dayof__________;andIherebyrequestthat
+
+HB171 -ASINTRODUCED
+-Page3-
+1 my name be printed on the official primary ballot of the party in which I am registered as a
+2 candidateforsuchnomination.
+3 ____ (initials) I declare that I am registered to vote in ___________, which is the town, place, or city
+4 wardinwhichIamdomiciled.
+5 ____ (initials) I declare that I will meet the New Hampshire domicile duration requirements for
+6 holdingtheofficeIseekbythedateofthegeneralelection
+7 Governor, executive council, state senate: domiciled in N.H. for 7 years immediately preceding
+8 election;
+9 Staterepresentative:domiciledinNewHampshirefor2yearsimmediatelyprecedingelection;
+10 Countyoffice:nodurationaldomicilerequirement.
+11 ____(initials)IdeclarethatIamaregisteredmemberofthe____________party.
+12 ____(initials)IdeclarethatIamnotacandidateforincompatibleofficesasdefinedinRSA655:10.
+13 ____ (initials) I declare that I am not a federal employee which makes me ineligible to file as a
+14 candidateforthisoffice.
+15 ____ (initials) I declare that I have not been convicted of a felony or, if I have, I have completed my
+16 sentenceasrequiredinRSA607-A:2.
+17 ____ (initials) I declare that if elected, I will be qualified for, will not withdraw, and will assume the
+18 dutiesofsaidoffice.
+19 3 Nominations by Primary; Declarations of Intent; Other Candidates. RSA 655:17-a is repealed
+20 andreenactedtoreadasfollows:
+21 Declarations of intent for nonparty or other candidates shall be in the following form and signed by
+22 thecandidate:
+23 I. ForcandidatesforUnitedStatesHouseofRepresentativesorUnitedStatesSenate:
+24 I, __________ (print name as it will appear on ballot, RSA 655:14-b), declare that I intend to be a
+25 candidate for the office of __________, congressional district No. ___ (if applicable), representing the
+26 following political organization or principles _______________________, to be chosen at the general
+27 election to be held on the __________ day of _________; and I intend to file nomination papers by the
+28 deadlineestablishedunderRSA655:43.
+29 ____(initials)IdeclarethatIintendtobedomiciledinaNewHampshiremunicipalitybythedateof
+30 theelection.
+31 ____ (initials) I declare that if elected, I will be qualified for, will not withdraw, and will assume the
+32 dutiesofsaidoffice.
+33 II. Forcandidatesforcountyattorney:
+34 I, __________ (print name as it will appear on ballot, RSA 655:14-b), declare that I am domiciled in
+35 Ward __________ , in the city (or town or unincorporated place) of __________ , county of __________ ,
+36 state of New Hampshire, and that I intend to be a candidate for the office of county attorney for
+37 __________ county, representing the following political organization or principles
+
+HB171 -ASINTRODUCED
+-Page4-
+1 ______________________, to be chosen at the general election to be held on the __________ day of
+2 __________;andIintendtofilenominationpapersbythedeadlineestablishedunderRSA655:43.
+3 ____ (initials) I declare that I am registered to vote in ___________, which is the town, place, or city
+4 wardinwhichIamdomiciled.
+5 ____ (initials) I declare that I have not been convicted of a felony or, if I have, I have completed my
+6 sentenceasrequiredinRSA607-A:2.
+7 III. Forallotherdeclarationsofintent:
+8 I, __________ (print name as it will appear on ballot, RSA 655:14-b), declare that I am domiciled in
+9 Ward __________ , in the city (or town or unincorporated place) of __________ , county of __________ ,
+10 state of New Hampshire, and that I intend to be a candidate for the office of __________, district no.
+11 ____, to be chosen at the general election to be held on the __________ day of __________ ; and I
+12 intendtofilenominationpapersbythedeadlineestablishedunderRSA655:43.
+13 ____ (initials) I declare that I am registered to vote in ___________, which is the town, place, or city
+14 wardinwhichIamdomiciled.
+15 ____ (initials) I declare that I will meet the New Hampshire domicile duration requirements for
+16 holdingtheofficeIseekbythedateofthegeneralelection.
+17 · Governor, executive council, state senate: domiciled in New Hampshire for 7 years
+18 immediatelyprecedingelection;
+19 · State representative: domiciled in New Hampshire for 2 years immediately preceding
+20 election;
+21 · Countyoffice:nodurationaldomicilerequirement.
+22 ____ (initials) I declare that I have not been convicted of a felony or, if I have, I have completed my
+23 sentenceasrequiredinRSA607-A:2.
+24 ____ (initials) I declare that if elected, I will be qualified for, will not withdraw, and will assume the
+25 dutiesofsaidoffice.
+26 4 EffectiveDate.
+27 I. Section1ofthisactshalltakeeffectJanuary1,2028,at12:01a.m..
+28 II. Theremainderofthisactshalltakeeffect60daysafteritspassage.

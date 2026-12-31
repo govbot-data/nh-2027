@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB85 -ASINTRODUCED
+2027SESSION
+27-0114
+04/05
+85
+HOUSEBILL
+ANACT allowingsubdivisionregulationsconcerningwatersupply.
+SPONSORS: Rep. McGhee, Hills. 35; Rep. N. Murphy, Hills. 12; Rep. Rung, Hills. 12; Rep.
+Colby,Merr.9
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows planning boards to incorporate discretionary water-adequacy considerations into
+subdivisionreviewsandtochargeapplicantsforrelatednoticeandadministrativecosts.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB85-ASINTRODUCED
+27-0114
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT allowingsubdivisionregulationsconcerningwatersupply.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraphs; Planning and Zoning; Subdivision Regulations; Water Supply. Amend
+2 RSA674:36,IIbyinsertingaftersubparagraph(o)thefollowingnewsubparagraphs:
+3 (p) Request a water supply study in accordance with local regulations to ensure water
+4 adequacy in subdivisions of 4 or more units. Water studies for new subdivisions are discretionary
+5 and fall under the jurisdiction of local planning boards. This provision shall not apply to community
+6 watersystemsorlargegroundwaterwithdrawalsregulatedunderRSA485andRSA485-C.
+7 (q) Include provisions to ensure there is an adequate water quantity to support existing,
+8 proposed, and reasonably anticipated future land and associated water uses, and to ensure the
+9 protection of water-dependent natural resources. Such provisions shall be established and
+10 administered in accordance with plans developed and approved under RSA 674:2. This provision
+11 shallnotapplytocommunitywatersystemsorlargegroundwaterwithdrawalsregulatedunderRSA
+12 485andRSA485-C.
+13 (r) Prescribe minimum on-lot private well testing requirements to ensure an adequate
+14 water supply. This provision shall not apply to community water systems or large groundwater
+15 withdrawalsregulatedunderRSA485andRSA485-C.
+16 2 NewParagraph; Planningand Zoning;SubdivisionRegulations;Costs. Amend RSA674:36by
+17 insertingafterparagraphVIthefollowingnewparagraph:
+18 VII. The planning board may, as part of its subdivision regulations, require an applicant to
+19 pay for notifying abutters and may assess reasonable costs for local administrative or investigative
+20 expensesdeemednecessaryformorecomplexapplications.
+21 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

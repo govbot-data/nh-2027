@@ -1,0 +1,125 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB130-FN-ASINTRODUCED
+2027SESSION
+27-0513
+04/07
+130-FN
+SENATEBILL
+ANACT relative to the definition of municipal host under the limited electrical energy
+producersactandaccesstothelow-moderateincomesolarprogram.
+SPONSORS: Sen. Fenton, Dist 10; Sen. Harned, Dist 7; Sen. Pearl, Dist 17; Sen. Watters, Dist
+4; Sen. Webber, Dist 2; Rep. McGhee, Hills. 35; Rep. Caplan, Merr. 8; Rep.
+Cormen,Graf.17;Rep.Paul,Straf.19
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Broadens the definition of municipal host to include a customer generator that directly
+benefitsresidentsofapublichousingauthorityoraqualifyinghouseproject.
+II. Changestheeligibilitycriteriafor"low-moderateincomecommunitysolarprojects"underthe
+eligible renewable portfolio standard and increases the annual capacity of community solar projects
+eligibleforlow-moderateincomedesignationunderthenetenergymeteringprogram.
+III. Expands the 20-year net metering tariff eligibility period to all eligible customer-generators
+and applies a similar 20-year eligibility period to future net metering tariffs adopted by the
+commission.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB130-FN-ASINTRODUCED
+27-0513
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the definition of municipal host under the limited electrical energy
+producersactandaccesstothelow-moderateincomesolarprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Limited ElectricalEnergyProducers Act;Definitions; MunicipalHost. AmendRSA362-A:1-a,
+2 II-ctoreadasfollows:
+3 II-c. "Municipal host" means a customer generator with a total peak generating capacity of
+4 greaterthanonemegawattandlessthan5megawattsusedtooffsettheelectricityrequirementsofa
+5 group consisting exclusively of one or more customers who are political subdivisions, provided that
+6 all customers are located within the same utility franchise service territory. A municipal host may
+7 be owned by either a public or private entity. For this definition, "political subdivision" means the
+8 state of New Hampshire or any city, town, county, school district, chartered public school, village
+9 district, school administrative unit, or any district or entity created for a special purpose
+10 administered or funded by any of the above-named governmental units. A "political subdivision"
+11 also means a public housing authority established under RSA 203, or a housing project, as
+12 described in RSA 78-B:2, XXIII(a), where the electric bills are either paid directly by the
+13 residentsorbythepublichousingauthorityorhousingproject.
+14 2 Electric Renewable Portfolio Standard; Low-moderate Income Community Solar Project;
+15 Definition. AmendRSA362-F:2,X-atoreadasfollows:
+16 X-a. "Low-moderate income community solar project" means ground-mounted or rooftop
+17 solar arrays with a total peak generating capacity of up to and including 3 megawatts that
+18 directly benefit a group of at least 5 residential end-user customers, where at least a majority of the
+19 residential end-user customers are at or below 300 percent of the federal poverty guidelines, or
+20 directlybenefittheresidentsofapublichousingauthoritycreatedpursuanttoRSA203orahousing
+21 project as described in RSA 78-B:2, XXIII, where the electric bills are either paid directly by the
+22 residents or by the public housing authority or housing project, provided that at least a majority of
+23 the residents receiving the direct benefit are at or below 80 percent of the Area Median Income
+24 (AMI) calculated by the Department of Housing and Urban Development. No more than 15 percent
+25 oftheprojectedloadforsuchprojectshallbeattributabletonon-residentialend-usercustomers.
+26 3 Limited Electrical Energy Producers Act; Net Energy Metering. Amend RSA 362-A:9, XIV(e)
+27 toreadasfollows:
+28 (e) The department of energy, by rule or order, shall develop a process by which
+29 community solar developers can apply for designation as a community solar project for new solar
+30 arrays. Such projects designate their production for the benefit of households on the list required in
+
+SB130-FN-ASINTRODUCED
+-Page2-
+1 subparagraph (d). Such projects will qualify for the low-moderate income solar addition as
+2 established in subparagraph (c) and shall specify the amount of on-bill credit they can offer to low-
+3 moderate income households. Annually, the number of projects designated as low-moderate income
+4 community solar shall not exceed a total nameplate capacity rating of [6] 18 megawatts in the
+5 aggregate. The department shall not establish or require a minimum bill credit or discount
+6 greater than 12 percent as a condition of eligibility for designation under this
+7 subparagraph. To the extent sufficient applications are received, the department shall
+8 designate eligible projects to fulfill the total annual capacity authorized under this
+9 subparagraph. If more than [6] 18 megawatts of projects apply for designation, the department of
+10 energy shall select the projects that offer the largest on-bill credit and that demonstrates project
+11 readiness.
+12 4 NetMetering;AlternativeTariffs. AmendRSA362-A:9,II-atoreadasfollows:
+13 II-a. Each electric distribution utility shall make available alternative tariffs for net
+14 metering to eligible customer-generators in accordance with order no. 26,029 dated June 23, 2017,
+15 and the net metering rules adopted by the commission. Any eligible customer-generator [that has
+16 submitted an interconnection application to a distribution utility on or before the effective date of
+17 thisactandthatiseitheralow-moderateincomecommunitysolarprojectdesignatedfortheElectric
+18 Assistance Program under RSA 362-A:9, XIV(e) in 2026 or earlier or is used to offset the electricity
+19 requirements of a group consisting exclusively of one or more customers who are political
+20 subdivisions] that first receives compensation under an order no. 26,029 alternative tariff shall
+21 remain eligible to receive that tariff for 20 years from the first day on which compensation is
+22 received. If the commission adopts a new net metering tariff through an adjudicated
+23 proceeding, any eligible customer-generator shall be eligible to receive that tariff until the
+24 date that is 20 years from the first date on which the eligible customer-generator received
+25 net metering compensation. Eligible customer-generators on an Order No. 26,029
+26 alternative tariff may opt to transition to a new net metering tariff established in such a
+27 proceeding, provided, however, once a customer-generator transitions to a new tariff, they
+28 may not revert to an Order No. 26,029 alternative tariff. Upon expiration of eligibility
+29 underanOrderNo.26,029alternativetariff,aneligiblecustomer-generatormaytransition
+30 tothetariffavailableatthattime.
+31 5 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0513
+12/18/2026
+SB 130-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the definition of municipal host under the limited electrical
+energy producers act and access to the low-moderate income solar
+program.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/16/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

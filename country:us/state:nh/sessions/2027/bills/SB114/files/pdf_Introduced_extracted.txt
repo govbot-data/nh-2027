@@ -1,0 +1,184 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB114-FN-ASINTRODUCED
+2027SESSION
+27-0324
+04/07
+114-FN
+SENATEBILL
+ANACT reducingenergycoststhroughgeothermalenergy.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Fenton,
+Dist10;Sen.PerkinsKwoka,Dist21;Rep.Cormen,Graf.17
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishes a framework for the development, ownership, and regulation of geothermal
+energyinNewHampshire.
+II. Authorizes gas companies and certain non-gas companies to develop, own, operate, and
+provide geothermal energy services and related infrastructure, subject to oversight by the public
+utilitiescommission.
+III. Requires NHSaves programs to provide qualifying ground-source heat pump systems with
+incentivesandrebatescomparabletothoseavailableforqualifyingair-sourceheatpumpsystems.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB114-FN-ASINTRODUCED
+27-0324
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT reducingenergycoststhroughgeothermalenergy.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Geothermal Energy. Amend RSA 362-F by inserting after section 15 the
+2 followingnewsubdivision:
+3 GeothermalEnergy
+4 362-F:16 Definitions.
+5 I. “Correlative right” means the right of each geothermal owner in a geothermal system to
+6 produce, without waste, the owner's just and equitable share of the geothermal resource in the
+7 geothermalsystem.
+8 II. “Gas company” means a corporation originally organized for the purpose of making and
+9 selling or distributing and selling gas within the state, even if subsequently authorized to make or
+10 sellelectricity.
+11 III. “Geothermal energy” means the usable energy that is extracted or that can be extracted
+12 fromageothermalresource.
+13 IV. “Geothermal resource” means the earth's natural heat and any energy connected to that
+14 heat,regardlessoftheformsuchenergytakesorifitmaybeconvertedintowhenextracted.
+15 V. “Geothermal system” means any aquifer, pool, reservoir, or other geologic formation
+16 containinggeothermalresources.
+17 VI. "Geothermal energy system" means a system, including ground heat exchangers,
+18 boreholes, piping, pumps, heat pumps, and controls that uses geothermal energy to provide space
+19 heating or cooling, water heating, or process heating or cooling for one or more buildings or
+20 structures,includingsystemswithsupplementalheatingorcoolingequipment.
+21 VII. “Thermalenergynetwork”meansasystemofinterconnectedground-sourceheatpumps
+22 that uses the subsurface temperature of the earth to deliver heating and cooling to buildings on a
+23 closedloopofpipelines.
+24 VIII. “Ground-source heat pump” means a heat pump system, including its ground heat
+25 exchanger, that exchanges heat with the ground, groundwater, or surface water through a closed
+26 loop or open loop configuration, or through a thermal energy network, to provide heating, cooling, or
+27 both.
+28 IX. "Non-gas company" means an electric distribution utility currently operating in New
+29 Hampshire, the New Hampshire Electric Cooperative, the Community Power Coalition of New
+30 Hampshire, and municipalities establishing entities for the purpose of operating a geothermal
+
+SB114-FN-ASINTRODUCED
+-Page2-
+1 systemandthermalenergynetwork.
+2 362-F:17 Ownership of Geothermal Resources. Ownership of any geothermal resource shall be
+3 vested in the owner of the surface property overlying the geothermal resource unless severance of
+4 the geothermal resource is clear and unambiguous in an instrument conveying or reserving
+5 ownershipofthegeothermalresource.
+6 362-F:18 OwnershipandOperationofGeothermalSystemsandThermalEnergyNetworks.
+7 I. Agascompanymay:
+8 (a) Make, sell, or distributeutility-scalenon-emittingthermal energy, includingthermal
+9 energynetworksanddeepgeothermalenergy.
+10 (b) Make, sell, or distribute geothermal energy to individual customers, if approved by
+11 thepublicutilitiescommission.
+12 (c) Develop programs to build, own, and operate geothermal energy infrastructure for
+13 individual customers in their existingservice territories if the infrastructure is designed and built to
+14 interconnect with future adjacent geothermal energy infrastructure or the customer’s energy use
+15 exceedsonemegawatt.
+16 II. Gas companies may require current natural gas customers to become customers of the
+17 newgeothermalutility.
+18 III. In areas of the state outside of the existing service territory of a gas company, non-gas
+19 companiesmay:
+20 (a) Make, sell, or distribute utility-scale non-emitting thermal energy, including
+21 networkedgeothermalanddeepgeothermalenergy;
+22 (b) Make, sell, or distribute geothermal energy to individual customers, if approved by
+23 thepublicutilitiescommission;
+24 (c) Develop programs to build, own, and operate geothermal energy infrastructure for
+25 individual customers in their existingservice territories if the infrastructure is designed and built to
+26 interconnect with future adjacent geothermal energy infrastructure or the customer’s energy use
+27 exceedsonemegawatt,asapprovedbythepublicutilitiescommission.
+28 III-a. Notwithstanding paragraph III, a municipality, or an entity established by a
+29 municipality as described in RSA 362-F:16, IX, may undertake the activities authorized in
+30 subparagraphs III(a) through (c) within the boundaries of the municipality, including within the
+31 existingserviceterritoryofagascompany,providedthatthemunicipalitygiveswrittennoticetothe
+32 gas company serving that territory not less than 90 days before seeking approval from the public
+33 utilitiescommissionunderparagraphIV.
+34 IV. The public utilities commission shall review and approve any program authorized under
+35 this subdivision, either as part of a ratemaking proceeding or in a separate proceeding upon petition
+36 byagascompanyornon-gascompany.
+37 V. If a gas companyor non-gas company operates aprogram approved by the public utilities
+
+SB114-FN-ASINTRODUCED
+-Page3-
+1 commission, the company may recover all reasonable costs it incurs through charges paid by the
+2 customerswhoparticipateintheprogram.
+3 VI. The public utilities commission shall supervise thermal energy facilities operated by gas
+4 companies and non-gas companies to ensure the public safety of utility-scale non-emitting thermal
+5 energy systems, including networked geothermal and deep geothermal energy facilities, and any
+6 equipment used in the manufacturing of thermal energy infrastructure and transportation of
+7 thermalenergy. Thecommissionshallmonitorandevaluatethemethods,practices,andconditionof
+8 all such facilities and equipment and shall make such examinations and investigations as necessary
+9 to ensure the safety of operations. The commission may adopt rules, pursuant to RSA 541-A, to
+10 implementthissubdivision.
+11 VII. Nothing in this subdivision shall be construed to limit any person from designing,
+12 installing, owning, or operating a geothermal energy system or thermal energy network, or from
+13 selling thermal energy to a customer; such a person shall not be deemed a public utility solely by
+14 reasonofsuchactivity.
+15 362-F:19 NHSavesIncentiveParityforGround-SourceHeatPumps.
+16 I. Program administrators of NHSaves programs, in coordination with the public utilities
+17 commission, shall ensure that qualifying ground-source heat pump systems receive incentives and
+18 rebates on terms no less favorable than those offered to qualifying air-source heat pump systems for
+19 eligible utility customers. Such requirements shall be performance-based and technology neutral,
+20 and shall not prescribe specific drilling methods, borehole construction, or ground heat exchanger
+21 configurationsforsystemsthatcomplywithapplicablestatewellandboringstandards.
+22 II. Incentiveparityshallinclude:
+23 (a) Equivalent rebate amounts based on installed heating and cooling capacity, provided
+24 that the ground-source heat pump system meets all applicable criteria under the most recently
+25 approved3-yearNHSavesplan;
+26 (b) Equivalent eligibility for enhanced incentives offered to customers replacing electric
+27 resistanceheatingsystems;and
+28 (c) Equivalent incentive opportunities for residential, business, and municipal
+29 customers,asapplicabletotheprogramsoffered.
+30 III. The program administrators of NHSaves programs shall establish appropriate technical
+31 and efficiency requirements for ground-source heat pump systems to qualify for incentives, taking
+32 intoaccounttheperformancecharacteristicsandinstallationrequirementsofthetechnology.
+33 IV. The public utilities commission shall ensure that NHSaves program plans and budgets
+34 incorporatethe requirements of this section, and review compliance with these requirements as part
+35 ofitsreviewandapprovalofenergyefficiencyprograms.
+36 2 New Paragraph; New Hampshire Energy Policy; Firm Energy Resources. Amend RSA 378:37
+37 byinsertingafterparagraphVIthefollowingnewparagraph:
+
+SB114-FN-ASINTRODUCED
+-Page4-
+1 VII. Forpurposesofthissection:
+2 (a) "Firm energy resources" means dispatchable, non-emitting energy that is provided
+3 under a long-term contract or pursuant to a capacity supply obligation, or successor capacity
+4 commitment, in a capacity market administered by ISO-New England and guaranteed to be
+5 continuouslyavailableatratedpowerduringoneormorediscretemulti-dayperiodsofextremeheat,
+6 cold weather, low non-dispatchable power production, or other grid contingencies designated by the
+7 departmentofenergytoensureelectricreliabilityandsecurityinazero-carbonelectricsystem.
+8 (b) “Firm energy resources delivery” means the delivery of energy from multiple firm
+9 energy resources, surplus interconnection service, energy storage systems managed in a coordinated
+10 manner,andothermarketservices.
+11 3 NewHampshireEnergyPolicy. AmendRSA378:37,Itoreadasfollows:
+12 I. NewHampshireshallpromotethedevelopment ofresourcestoachievethepurposeof this
+13 chapter, fostering a range of technology types, including reliable, on-demand, diverse, and firm
+14 energy resources, firm energy delivery, and distributed energy sources and storage capacities
+15 consistentwiththesegoals,whileallowingforcustomerchoice.
+16 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0324
+12/21/2026
+SB 114-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT reducing energy costs through geothermal energy.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/18/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

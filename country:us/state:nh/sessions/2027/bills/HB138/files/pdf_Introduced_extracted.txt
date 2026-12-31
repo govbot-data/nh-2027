@@ -1,0 +1,179 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB138-FN-ASINTRODUCED
+2027SESSION
+27-0121
+02/09
+138-FN
+HOUSEBILL
+ANACT establishing a veterans' emergency adaptive equipment fund and making an
+appropriationtherefor.
+SPONSORS: Rep. Moffett, Merr. 4; Rep. P. Jones, Ches. 3; Rep. Manohar, Hills. 9; Rep.
+Lundgren,Rock.16;Rep.York,Merr.4;Sen.Carson,Dist14;Sen.Pearl,Dist17
+COMMITTEE: State-FederalRelationsandVeteransAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes theveterans' emergencyadaptiveequipment fund tobeadministered bythe
+department of military affairs and veterans services to provide grants for adaptive equipment to
+eligibleresidentveteransandprovidesanappropriationforthatpurpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB138-FN-ASINTRODUCED
+27-0121
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a veterans' emergency adaptive equipment fund and making an
+appropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Veterans' Emergency Adaptive Equipment Fund. Amend RSA 6:12, I(b)
+2 byinsertingaftersubparagraph(419)thefollowingnewsubparagraph:
+3 (420) Moneys deposited in the veterans' emergency adaptive equipment fund
+4 establishedinRSA115-E:2.
+5 2 New Chapter; Veterans' Emergency Adaptive Equipment Fund. Amend RSA by inserting
+6 afterchapter115-Dthefollowingnewchapter:
+7 CHAPTER115-E
+8 VETERANS'EMERGENCYADAPTIVEEQUIPMENTFUND
+9 115-E:1Definitions.
+10 Inthischapter:
+11 I. “Adaptive equipment” means durable medical equipment and home or motor vehicle
+12 modificationsthatrestoreor improveaveteran’s mobility,safety,or independenceincluding,but not
+13 limited to, manual and power wheelchairs, mobility scooters, patient and vehicle lifts, stair lifts,
+14 accessramps,hospitalbeds,andbathroomsafetyandtransferequipment.
+15 II. "Department"meansthedepartmentofmilitaryaffairsandveteransservices.
+16 III. “Eligible veteran” means a person who meets the veteran eligibility criteria established
+17 byRSA21:50,I(a)andwhoisaresidentofNewHampshire.
+18 IV. “Fund” means the veterans’ emergency adaptive equipment fund established in RSA
+19 115-E:2.
+20 115-E:2 FundEstablished.
+21 There is hereby established the veterans’ emergency adaptive equipment fund. The fund shall
+22 beaseparate,nonlapsingfundcontinuallyappropriatedtothedepartment. Thefundshallconsistof
+23 state appropriations and any gifts, grants, donations, or federal funds received for the purposes of
+24 this chapter. The state treasurer shall invest the moneys in the fund, and any interest earned shall
+25 beaddedtoandbecomepartofthefund. Moneysinthefundshallnotbeusedforanypurposeother
+26 thanasprovidedinthischapter.
+27 115-E:3 Purpose;UseofFund.
+28 The department shall use the fund to provide grants to, or make payments on behalf of, eligible
+29 veterans for the purchase, rental, refurbishment, delivery, or installation of adaptive equipment to
+30 meetanimmediateneed. Inadministeringthefund,thedepartmentshall:
+
+HB138-FN-ASINTRODUCED
+-Page2-
+1 I. Give preference to refurbished or reused equipment obtained through established durable
+2 medical equipment reuse programs where the equipment meets the veteran’s need in a timely
+3 manner;
+4 II. Limit assistance to no more than $5,000 per eligible veteran per state fiscal year. The
+5 director of the department may waive this limit for good cause upon written justification placed in
+6 therecord;
+7 III. Be authorized to reimburse a nonprofit organization or veterans service organization
+8 that providedqualifyingadaptiveequipmenttoaneligibleveteran;and
+9 IV. Treat the fund as the payer of last resort, and coordinate with and seek reimbursement
+10 fromanyothersourcethatisorbecomesobligatedtoprovidetheequipment.
+11 115-E:4 Administration;Rulemaking.
+12 I. The director of the department shall administer the fund and adopt rules, pursuant to
+13 RSA541-A,relativeto:
+14 (a) Applicationandeligibilityprocedures;
+15 (b) Documentation of an immediate need including a prescription or the attestation of a
+16 licensed clinicianortherapist;
+17 (c) Grantlimitsandpermissibleuses;
+18 (d) Expeditedreviewtimelines;and
+19 (e) Theselectionofpartnerorganizations.
+20 II. The department may enter into agreements with veterans service organizations, centers
+21 forindependentliving,anddurablemedicalequipmentreuseprogramstoreceiveapplications,verify
+22 need,anddeliverorinstallequipmentonbehalfofthedepartment.
+23 115-E:5 Annual Report. On or before November 1 of each year, the department shall submit a
+24 report to the governor, the president of the senate, the speaker of the house of representatives, and
+25 the chairpersons of the house and senate committees with jurisdiction over veterans’ affairs. The
+26 report shall state the number of applications received, grants awarded, the types of equipment
+27 provided, the average time from application to fulfillment, total expenditures, the number and
+28 natureofrequeststhatcouldnotbemet,andanyrecommendationsforimprovingtheprogram.
+29 3 Appropriation; Source of Funds. The sum of $250,000 for the biennium ending June 30, 2029,
+30 is hereby appropriated to the department of military affairs and veterans services for deposit into
+31 the veterans' emergency adaptive equipment fund established in RSA 115-E:2. This appropriation
+32 shall be contingent upon the availability of sufficient general fund surplus, as reflected in the
+33 general fund unassigned fund balance as of June 30, 2027, determined by the official audit
+34 performed pursuant to RSA 21-I:8, II(a), and certified by the state comptroller. The governor is
+35 authorized to draw a warrant for said sum out of any money in the treasury not otherwise
+36 appropriated.
+37 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0121
+12/14/2026
+HB 138-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a veterans' emergency adaptive equipment fund and making an
+appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures and may increase state restricted revenues. This bill provides an
+appropriation that is insufficient to cover the estimated expenditures and does not authorize new positions.
+Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 IndeterminableIncrease
+RevenueFund(s) EmergencyAdaptiveEquipmentFund
+Appropriation(s)* $0 $250,000 $0 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $666,000 $672,000 $683,000
+FundingSource(s) GeneralFundandEmergencyAdaptiveEquipmentFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+Thisbill,effectiveJuly1,2027,establishestheVeterans'EmergencyAdaptiveEquipmentfund(“fund”)under
+RSA 115-E:2 within the Department of Military Affairs and Veterans Services ("Department"). The fund is
+separate, nonlapsing, and continually appropriated to the Department to support eligible veterans with
+adaptive equipment defined in the bill. The fund would consist of appropriations, gifts, grants, donations, or
+federal funds. Interest earned would become part of the fund. The Department shall use the fund to provide
+grants to,or make payments onbehalfof, eligible veterans for the purchase,rental,refurbishment,delivery or
+installation of adaptive equipment to meet an immediate need. Assistance shall be limited to $5,000 per
+eligibleveteranperfiscalyear,unlesswaivedbytheDirectoroftheDepartmentforgoodcause.
+This bill appropriates $250,000 from the General Fund to the Department of Military Affairs and Veterans
+ServicesfordepositintotheVeterans'EmergencyAdaptiveEquipmentFundforthebienniumendingJune30,
+2029, to provide grants to, or make payments on behalf of, eligible veterans for adaptive equipment. The
+appropriation is contingent upon the availability of sufficient General Fund surplus as of June 30, 2027, as
+
+determinedbytheofficialauditandcertifiedbytheStateComptroller.
+The Department of Military Affairs and Veterans Services states it does not currently have the staffing
+necessary to administer the program and would require two additional full time positions, a Community
+ServiceManager(SOC11-04,Step3)andaBuyerandPurchasingAgent(SOC13-05,Step3),bothstartingon
+July1,2027.
+Theestimatedcostsassociatedwiththesepositionsareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+ServiceManager(SOC11-04,Step3)
+Salary $67,000 $70,000 $73,000
+Benefits $44,000 $46,000 $49,000
+MiscellaneousCosts $5,000 $3,000 $3,000
+TotalServiceManagerCosts $116,000 $119,000 $125,000
+BuyerandPurchasingAgent(SOC13-05,Step3)
+Salary $54,000 $56,000 $59,000
+Benefits $41,000 $44,000 $46,000
+MiscellaneousCosts $5,000 $3,000 $3,000
+TotalBuyerandPurchasingAgentCosts $100,000 $103,000 $108,000
+TotalEstimatedCostsforTwoPositions $216,000 $222,000 $233,000
+Note:thisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+The Department estimates annual expenditures of $200,000 to contract for outreach and provide support to
+eligible veterans. Additionally, the Department estimates it will require an additional annual $250,000 in FY
+2029 andbeyondto provide grants of $5,000 to50 eligible veterans eachyear assumingeachveteran received
+the maximum grant amount. Including the estimated position costs, total state expenditures are estimated to
+be$666,000inFY2028,$672,000inFY2029and$683,000inFY2030.Totheextentannualexpendituresfor
+adaptive equipment exceed $250,000, state expenditures may increase by an additional indeterminable
+amount,subjecttotheavailabilityoffunding.
+The appropriation provided in the bill is insufficient to cover the estimated expenditures. The Department
+indicatestheadditionalexpenditurescannotbeabsorbedwithinitsexistingbudget.Additionally,thisbilldoes
+notprovideauthorizationforthetwopositionsidentifiedbytheDepartment.
+Theremaybeanindeterminableincreaseinstaterestrictedrevenuesastheamountofgifts,grants,donations,
+federalfundsandinterestearnedtobedepositedintothenewlyestablishedfundisunknown.
+SOURCE(S)
+DepartmentofMilitaryAffairsandVeteransServices

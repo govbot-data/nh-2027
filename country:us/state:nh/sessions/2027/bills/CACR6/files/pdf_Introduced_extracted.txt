@@ -1,0 +1,110 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+CACR6 -ASINTRODUCED
+2027SESSION
+27-1101
+12/09
+CONSTITUTIONALAMENDMENT
+6
+CONCURRENTRESOLUTION
+RELATINGTO: theNewHampshiresupremecourt.
+PROVIDINGTHAT: thereshall bea 15-year term limit for all supreme court justices and that the
+justices shall elect whom among them shall serve as chief justice for a 5-year
+term.
+SPONSORS: Sen. Reardon, Dist 15; Sen. Fenton, Dist 10; Sen. Chandley, Dist 11; Sen.
+Altschiller, Dist 24; Sen. Harned, Dist 7; Sen. Long, Dist 20; Sen.
+McLaughlin, Dist 9; Sen. Webber, Dist 2; Sen. Watters, Dist 4; Rep. Weber,
+Ches.5;Rep.Normand,Hills.18
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisconstitutionalamendmentconcurrentresolution:
+I. Establishes a 15-year limit for justices to be commissioned to the supreme court and requires
+thatsuchjusticesshallnotbecommissionedfollowingtheexpirationofthe15years.
+II. Requiresthatthepositionofchiefjusticeshallbeelectedbythejusticesofthesupremecourt
+toservea5-yearterm.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype
+
+CACR6-ASINTRODUCED
+27-1101
+12/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+CONCURRENTRESOLUTIONPROPOSINGCONSTITUTIONALAMENDMENT
+RELATINGTO: theNewHampshiresupremecourt.
+PROVIDINGTHAT: thereshall bea 15-year term limit for all supreme court justices and that the
+justices shall elect whom among them shall serve as chief justice for a 5-year
+term.
+BeitResolvedbytheSenate,theHouseofRepresentativesconcurring,thatthe
+ConstitutionofNewHampshirebeamendedasfollows:
+1 I. Thatarticle73-aofthesecondpartoftheconstitutionbeamendedtoreadasfollows:
+2 [Art.] 73-a. [Supreme Court, Election of Chief Justice, Administration.] The chief justice of
+3 the supreme court shall be the administrative head of all the courts. The justices of the supreme
+4 court shall elect whom among them shall serve as chief justice for a five year term. A
+5 justice may serve more than one term as chief justice. [He] The chief justice shall, with the
+6 concurrence of a majority of the supreme court justices, make rules governing the administration of
+7 all courts in the state and the practice and procedure to be followed in all such courts. The rules so
+8 promulgatedshallhavetheforceandeffectoflaw.
+9 II. That the second part of the constitution be amended by inserting after article 75 the
+10 followingnewarticle:
+11 [Art.] 75-a. [Supreme Court Justices Commissioned for Fifteen Years Only.] All commissions of
+12 supreme court justices shall become void at the expiration of fifteen years from their respective
+13 dates, and upon expiration of any commission no justice shall continue to serve on the supreme
+14 court, nor shall theybeeligiblefor another commissiontothesupremecourt. Nothinginthis article
+15 shall prohibit the governor with consent of the council from removing any commissioned supreme
+16 court justice for reasonable cause upon the address of both houses of the legislature, as provided for
+17 underArticle73rdofPart2.
+18 III. That the above amendment proposed to the constitution be submitted to the qualified
+19 votersofthestateatthestategeneralelectiontobeheldinNovember,2028.
+20 IV. That the selectmen of all towns, cities, wards and places in the state are directed to
+21 insert in their warrants for the said 2028 election an article to the following effect: To decide
+22 whether the amendments of the constitution proposed by the 2027 session of the general court shall
+23 beapproved.
+24 V. Thatthewordingofthequestionputtothequalifiedvotersshallbe:
+25 “Areyouinfavorof amendingthesecond part oftheconstitutionsothat article73-areads as follows
+26 andsothatthefollowingnewarticleisinsertedafterarticle75:
+27 [Art.] 73-a. [Supreme Court, Election of Chief Justice, Administration.] The chief justice of the
+
+CACR6 -ASINTRODUCED
+-Page2-
+1 supreme court shall be the administrative head of all the courts. The justices of the supreme court
+2 shall elect whom among them shall serve as chief justice for a five-year term. A justice may serve
+3 morethanonetermaschiefjustice. Thechiefjusticeshall,withtheconcurrenceofamajorityofthe
+4 supreme court justices, make rules governing the administration of all courts in the state and the
+5 practice and procedure to be followed in all such courts. The rules so promulgated shall have the
+6 forceandeffectoflaw.
+7 [Art.] 75-a. [Supreme Court Justices Commissioned for Fifteen Years Only.] All commissions of
+8 supreme court justices shall become void at the expiration of fifteen years from their respective
+9 dates, and upon expiration of any commission no justice shall continue to serve on the supreme
+10 court, nor shall they be eligiblefor another commission to the supremecourt. Nothing in this article
+11 shall prohibit the governor with consent of the council from removing any commissioned supreme
+12 court justice for reasonable cause upon the address of both houses of the legislature, as provided for
+13 underArticle73rdofPart2.”
+14 V. Thatthesecretaryofstateshallprintthequestiontobesubmittedonaseparateballot
+15 withotherconstitutionalquestionsorontheofficialballot. Theballotcontainingthequestionshall
+16 include2ovalsnexttothequestionallowingthevotertovote“Yes”or“No.” Ifnoovalismarked,the
+17 ballotshallnotbecountedonthequestion. Theoutsideoftheballotshallbethesameastheregular
+18 officialballotexceptthatthewords“QuestionsRelatingtoConstitutionalAmendmentsproposedby
+19 the2027GeneralCourt”shallbeprintedinboldtypeatthetopoftheballot.
+20 VI. Thatiftheproposedamendmentisapprovedby2/3ofthosevotingontheamendment, it
+21 becomeseffectivewhenthegovernorproclaimsitsadoption.
+22 VII. Voters'Guide.
+23 AT THE PRESENT TIME, there are no limits for how long a justice may be
+24 commissioned to the supreme court absent the mandatory retirement age of seventy years old, and
+25 the position of chief justice is not elected by the justices of the supreme court, nor does the position
+26 haveatermlimit.
+27 IF THE AMENDMENT IS ADOPTED, a justice shall only be commissioned to the
+28 supremecourtforamaximumoffifteenyearsandshallnotbe eligibleforanothercommissiontothe
+29 supreme court; and the position of chief justice will be elected by the justices of the supreme court to
+30 serveafive-yearterm.

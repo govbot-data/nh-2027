@@ -1,0 +1,101 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB129-FN-A-ASINTRODUCED
+2027SESSION
+27-0506
+06/09
+129-FN-A
+SENATEBILL
+ANACT relative to aquaculture in New Hampshire coastal waters and making an
+appropriationtherefor.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Carson, Dist 14; Sen.
+Chandley, Dist 11; Sen. Gannon, Dist 23; Sen. Harned, Dist 7; Sen. McLaughlin,
+Dist 9; Sen. Webber, Dist 2; Rep. C. Harvey, Ches. 6; Rep. Spillane, Rock. 2; Rep.
+Cook,Rock.37;Rep.Burton,Straf.10
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill requires thedepartment of fishandgametoadopt rules relativetofloatingaquaculture
+in coastal waters, directs multiple agencies to support coastal working fisheries, and makes an
+appropriation to the department of environmental services for water quality testing and shellfish
+inspection.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB129-FN-A-ASINTRODUCED
+27-0506
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to aquaculture in New Hampshire coastal waters and making an
+appropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Aquaculture; Rulemaking. Amend RSA 211:62-e by inserting after
+2 paragraphIVthefollowingnewparagraph:
+3 V. It is the policy of the state of New Hampshire to support current and proposed coastal
+4 working fisheries waterfronts through regulation, information, and services, provided by the
+5 departmentoffishandgame,andotherstateagenciesthatownorregulatecoastalaccessareas.
+6 2 New Section; Working Waterfront and Coastal Working Fisheries Waterfront Zones. Amend
+7 RSA79-Ebyinsertingaftersection4-dthefollowingnewsection:
+8 79-E:4-e WorkingWaterfrontandCoastalWorkingFisheriesWaterfrontZones.
+9 I. Forthepurposesofthissection:
+10 (a) "Working waterfront" means water-dependent or historic structures that represent a
+11 directandon-goingoperationalconnectiontothehistoricalcultureofamunicipalityanditsbusiness
+12 community.
+13 (b) "Coastal working fisheries waterfront" means a New Hampshire coastal area
+14 supporting fisheries and aquaculture, including current, new, or historic structures that have a
+15 direct and ongoing operational connection to the economic activity or historic culture of a
+16 municipality. A coastal working fisheries waterfront may also include facilities, such as boat ramps
+17 anddocks,thatalsofacilitateaccessforrecreationalwatercraft.
+18 II. The department of fish and game, in coordination with the department of environmental
+19 services, the New Hampshire port authority, and the department of business and economic affairs
+20 shallidentifyexistingcoastalworkingfisherieswaterfrontareas.
+21 III. Municipalities under RSA 79-E may establish tax-incentive financing districts for
+22 workingwaterfrontsandcoastalworkingfisherieswaterfronts.
+23 3 Aquaculture; Agency Directive. The department of fish and game shall report to the
+24 legislature by December 1, 2027, any recommendations related to gear types for permitting, rules
+25 relatedtooysteraquacultureoperationsintheGreatBayharbor,Hamptonharbor,Seabrookharbor,
+26 Rye harbor, and other coastal areas, including any concerns about environmental impacts,
+27 recreation,andcommercialboatingimpacts.
+28 4 Agency Directive; Water Quality Testing; Funding. The department of fish and game, the
+29 department of environmental services, and the department of health and human services shall
+30 consult with aquaculture operations and other industry experts, to identify additional testing
+
+SB129-FN-A-ASINTRODUCED
+-Page2-
+1 capacity and personnel needed to conduct timely water quality testing and shellfish inspection
+2 needed to support current and projected future aquaculture operations and report to the senate and
+3 the house of representatives by December 1, 2027. Funding for additional testing and personnel
+4 shall be funded from the department of environmental services, donations, federal or non-profit
+5 grants,orothersources.
+6 5 Appropriation. DepartmentofEnvironmentalServices;ExpandedWaterQualityTesting.
+7 There is hereby appropriated to the department of environmental services the sum of $151,000
+8 for the fiscal year ending June 30, 2028, and $155,000 for the fiscal year ending June 30, 2029,
+9 whichshallbenon-lapsing,forthepurposeofimplementingRSA487:34,includingbutnotlimitedto
+10 expanded water quality testing and shellfish testing. The governor is authorized to draw a warrant
+11 forsaidsumsofanymoneyinthetreasurynototherwiseappropriated.
+12 6 EffectiveDate. Thisactshalltakeeffectuponpassage.
+
+27-0506
+12/18/2026
+SB 129-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to aquaculture in New Hampshire coastal waters and making an
+appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill as it is awaiting information from the Department of
+Environmental Services and the Department of Fish and Game. Both Departments were contacted on
+12/14/2026 for a fiscal note worksheet. When completed, the fiscal note will be forwarded to the Senate
+Clerk'sOffice.

@@ -1,0 +1,84 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB120-FN-ASINTRODUCED
+2027SESSION
+27-0055
+05/07
+120-FN
+HOUSEBILL
+ANACT relative to amendments and corrections to vital records for gender marker
+changes.
+SPONSORS: Rep.P.Jones,Ches.3
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a process for issuing a new birth record following a court-ordered gender
+marker change and when the sex listed on the birth record was incorrectly recorded at the time of
+birth. The bill provides that in such cases the new birth record shall not include a marginal note or
+annotation indicating that the record was amended and the original record and supporting
+documentationshallbesealedandconfidential.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB120-FN-ASINTRODUCED
+27-0055
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to amendments and corrections to vital records for gender marker
+changes.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Procedure for Amendment and Correction of Birth Records; Gender Marker Change. Amend
+2 RSA5-C:87,Vtoreadasfollows:
+3 V. Upon receipt of a certified copy of a court order [advising that such] for a gender
+4 marker change for an individual born in the state of New Hampshire [has had a sex change], a
+5 newbirthrecordshallbepreparedtoreflectsuchchange.
+6 (a) A new birth record issued following a court order for a gender marker
+7 changeshallbe substitutedfor theoriginalrecordandshall serveasthe officialrecordfor
+8 allpurposes.
+9 (b) The new birth record shall not include any marginal note, annotation, or
+10 otherindicationonthefaceoftherecordindicatingthatitwasamended.
+11 (c) The original record and any supporting documentation shall be sealed and
+12 not subject to inspection except upon order of a court of competent jurisdiction or upon
+13 writtenrequestoftheindividualtowhomtherecordpertains.
+14 2 New Paragraph; Procedure for Amendment and Correction of Birth Record; Sex Incorrectly
+15 RecordedatBirth. AmendRSA5-C:87byinsertingafterparagraphVthefollowingnewparagraph:
+16 V-a.(a) Upon receipt of documentation satisfactory to the state registrar demonstrating that
+17 thesexlisted ona birthrecord was incorrectly recorded at the timeof birth, the registrar shall issue
+18 acorrectedbirthrecordreflectingthecorrectsex.
+19 (b) The corrected birth record shall be substituted for the original record and shall serve
+20 astheofficialrecordforallpurposes.
+21 (c) The corrected birth record shall not include any marginal note, annotation, or other
+22 indicationonthefaceoftherecordindicatingthatitwasamended.
+23 (d) The original record and any supporting documentation shall be sealed and not
+24 subjecttoinspectionexceptuponorderofacourtofcompetentjurisdictionoruponwrittenrequestof
+25 theindividualtowhomtherecordpertains.
+26 3 EffectiveDate. Thisactshalltakeeffect6monthsafteritspassage.
+
+27-0055
+12/08/2026
+HB 120-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to amendments and corrections to vital records for gender marker
+changes.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill pending information from the Department of State due to
+theupcomingtransitioninleadershipandtheDepartment’sdesiretoallowtheSecretary-Electtoprovideinput
+as appropriate. The Secretary-Elect is scheduled to assume office on January 6, 2027. The Department was
+contacted on November 19, 2026, for a fiscal note worksheet. The fiscal note will be updated and completed
+upon receipt of the Department’s fiscal note worksheet. When completed, the fiscal note will be forwarded to
+theHouseClerk'sOffice.
+SOURCE(S)
+DepartmentofState

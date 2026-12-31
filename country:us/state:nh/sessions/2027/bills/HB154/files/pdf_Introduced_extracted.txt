@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB154 -ASINTRODUCED
+2027SESSION
+27-0578
+06/09
+154
+HOUSEBILL
+ANACT establishing a committee to study the management and operation of public water
+systems.
+SPONSORS: Rep.Knab,Rock.12;Rep.Darby,Hills.11
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a committee to study remedies for public water system and village water
+districtfailures.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB154-ASINTRODUCED
+27-0578
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a committee to study the management and operation of public water
+systems.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Committee Established. There is established acommittee tostudyremedies whenthe owners
+2 of public water systems fail to provide adequate financial, managerial, or technical operation
+3 resultinginseriousthreattothehealthandsafetyofitscustomers.
+4 2 MembershipandCompensation.
+5 I. Themembersofthecommitteeshallbeasfollows:
+6 (a) 4 members of the house of representatives, appointed by the speaker of the house of
+7 representatives, 2 of whom shall be from the house resources, recreation, and development
+8 committee, one of whom who shall be from the house municipal and county government committee,
+9 andoneofwhomwhoshallbefromthehousefinancecommittee.
+10 (b) Onememberofthesenate,appointedbythepresidentofthesenate.
+11 II. Members of the committee shall receive mileage at the legislative rate when attending to
+12 thedutiesofthecommittee.
+13 3 Duties. Thecommitteeshall:
+14 I. Examine how public water systems are currently supported and whether small and
+15 medium sized public water systems and village water districts have sufficient financial, managerial,
+16 and technical capacity to ensure water delivered to customers meets operational and water quality
+17 standards.
+18 II. Examine available mechanisms for ensuring that failed public water systems and failed
+19 village water districts continue to reliably deliver drinking water that meets operational and water
+20 qualitystandards.
+21 III. Identify financial, operational, and technical risks with small public water systems and
+22 villagewaterdistrictsthatposeathreattothehealthandsafetyofwatercustomers.
+23 IV. Identify the range of legal and procedural mechanisms in other states to address the
+24 failureofpublicwatersystemstoprovideadequatefinancial,managerial,ortechnicaloperations.
+25 V. Evaluate the legal and procedural options available to New Hampshire to address failed
+26 publicwatersystemsandfailedvillagewaterdistricts,andthepotentialcostsofeach.
+27 4 Chairperson; Quorum. The members of the study committee shall elect a chairperson from
+28 among the members. The first meeting of the committee shall be called by the first-named house
+29 member. The first meeting of thecommitteeshall be held within45days of theeffectivedateof this
+30 section. Amajorityofthemembersofthecommitteeshallconstituteaquorum.
+
+HB154 -ASINTRODUCED
+-Page2-
+1 5 Report. The committee shall report its findings and any recommendations for proposed
+2 legislation to the speaker of the house of representatives, the president of the senate, the house
+3 clerk,thesenateclerk,thegovernor,andthestatelibraryonorbeforeNovember1,2027.
+4 6 EffectiveDate. Thisactshalltakeeffectuponitspassage.

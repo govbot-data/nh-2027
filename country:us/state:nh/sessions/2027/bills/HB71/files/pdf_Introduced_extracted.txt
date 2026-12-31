@@ -1,0 +1,143 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB71 -ASINTRODUCED
+2027SESSION
+27-0186
+04/05
+71
+HOUSEBILL
+ANACT relativetozoningenablingauthority.
+SPONSORS: Rep. Stavis, Graf. 13; Rep. Gilman, Rock. 11; Rep. Grund, Hills. 34; Rep. Colby,
+Merr.9
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill revises zoning authority provisions governing how municipalities adopt and administer
+zoningordinances.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB71-ASINTRODUCED
+27-0186
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetozoningenablingauthority.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Zoning;GrantofPower. RSA674:16isrepealedandreenactedtoreadasfollows:
+2 674:16 GrantofPower.
+3 I. For the purpose of promoting the orderly and balanced growth and development of the
+4 current and future residential, commercial and industrial development demands of municipalities;
+5 promoting needed or desirable economic development objectives and priorities; encouraging
+6 affordable, accessible, safe, and sanitary housing for all members of the community; maintaining
+7 community character and historic settlement patterns; encouraging growth and revitalization of
+8 downtown areas; protecting environmentally sensitive areas; and promoting the health, safety or
+9 welfare of the community while protecting and respecting constitutionally protected property rights,
+10 the local legislative body of any city, town, or county in which there are located unincorporated
+11 townsorunorganizedplacesisauthorizedtoadoptoramendazoningordinanceundertheordinance
+12 enactment procedures of RSA 675:2 and in accordance with the requirements of RSA 674:18 or RSA
+13 674:18-a,asapplicable.
+14 II. Thezoningordinanceoranyamendmenttheretoadoptedhereundershall,tothegreatest
+15 extent practicable, be designed to achieve the objectives set forth below. When adopting a zoning
+16 ordinance or any amendment thereto, the legislative body shall, whether in the article itself, or
+17 written testimony at the public hearing, make written findings demonstrating a reasonable
+18 relationship between the provision adopted and one or more of the objectives set forth below. No
+19 ordinance or amendment shall be enforceable until such findings are incorporated into the public
+20 record. Theobjectivesareasfollows:
+21 (a) Furthertheobjectivessetforthinthemunicipality’smasterplan.
+22 (b) Identify a range of land uses appropriate to the character of the municipality
+23 reflectingcurrentandexpectedfutureeconomicdevelopmentandhousingneeds.
+24 (c) Provide opportunities for a broad range of housing choices for all income levels,
+25 abilities,andages,andtopromoteaffordable,accessible,safe,andsanitaryhousing.
+26 (d) Protectuniqueorvaluablenaturalresourcesandfeatures.
+27 (e) Protectthehistoric,cultural,andsceniccharacterofthemunicipality.
+28 (f) Support the availability and capacity of existing and planned public and/or private
+29 services and facilities including roadways, transportation, solid waste facilities, water, sewerage,
+30 schools,parks,andchilddaycare.
+31 (g) Encourage the preservation of agricultural lands and buildings and the agricultural
+
+HB71 -ASINTRODUCED
+-Page2-
+1 operations described in RSA 21:34-a supporting the agricultural lands and buildings, and the
+2 protectionofsilviculture,aquaculture,andtimberresources.
+3 (h) Encouragetheinstallationanduseofsolar,wind,orotherrenewableenergysystems
+4 andprotectaccesstoenergysources.
+5 III. Thepowertoadoptazoningordinanceexpresslyincludesthepowerto:
+6 (a) Create a zoning map delineating districts, including special districts and overlays as
+7 wellasotherexplanatorytextofsuchnumber,shape,andareaasmaybebestsuitedtocarryoutthe
+8 objectives identified in paragraph II; and, within such districts, it may regulate the erection,
+9 construction, reconstruction, alteration or use of buildings or structures and the use of land. All
+10 zoning regulations shall be uniform for each class or kind of buildings, structures or use of land
+11 throughouteachdistrict,buttheregulationsinonedistrictmaydifferfromthoseinanotherdistrict.
+12 (b) Regulate allowed uses and provide that certain uses of land are permitted only after
+13 obtaining a conditional use permit from the planning board or a special exception from the zoning
+14 board, subject to standards set forth in the zoning ordinance and to conditions necessary to protect
+15 the health, safety, or welfare of the community while protecting and respecting constitutionally
+16 protectedpropertyrights.
+17 (c) Identify specific dimensional regulations for each district which may include building
+18 height, building setbacks, building form and massing, building and lot coverage, lot size, buffers for
+19 naturalresourceorotherprotections,streetfrontage,density.
+20 (d) Allow for provisions allowing adaptive reuse, economic incentives, public
+21 investments,andrequiredadequateutilitiesasallowedbystatelaw.
+22 (e) Adopt innovative land use controls, which may include, but are not limited to, the
+23 methodscontainedinRSA674:21.
+24 (f) Make provisions for nonconforming uses and structures consistent with RSA 674:19,
+25 andfurtherprovidethat,ifanonconforminguseisabandoned,itmaynotbereestablished.
+26 (g) Encouragecitizenparticipationatalllevelsoftheplanningprocess.
+27 IV. Notwithstanding paragraph III, the power to adopt a zoning ordinance shall be subject
+28 toandlimitedbythefollowing:
+29 (a) Except as provided in RSA 424:5, RSA 422-B, or any other provision of Title XXXIX,
+30 a zoning ordinance shall not regulate antennas used exclusively in the amateur radio services that
+31 fails to conform to the limited federal preemption entitled Amateur Radio Preemption, 101 FCC 2nd
+32 952(1985)issuedbytheFederalCommunicationsCommission.
+33 (b) Unless specifically proscribed by the municipality’s zoning ordinance, aircraft take
+34 offs and landings on private land by the owner of such land or by a person who resides on such land
+35 shallbeanalloweduseofsuchland.
+36 (c) Nomorethanoneresidentialparkingspacemayberequiredperdwellingunit.
+37 (d) Neither the number of occupants per dwelling unit nor the relationship of the
+
+HB71 -ASINTRODUCED
+-Page3-
+1 occupantsofadwellingunitshallberegulatedbythezoningordinance. Nothinginthissectionshall
+2 prohibittheenforcementofthestatebuildingcodeorstatefirecode.
+3 (e) If the municipality’s zoning ordinance allows an increased density, reduced lot size,
+4 expedited approval, or other dimensional or procedural incentive under this section for the
+5 development of housing for older persons, as defined and regulated pursuant to RSA 354-A:15, VIII,
+6 thesameincentivesshallbedeemedapplicabletoworkforcehousingdevelopment.
+7 (f) Any other statute that expressly enables a municipality to adopt or amend its zoning
+8 ordinance.
+9 V. Inits exerciseof thepowers granted under this subdivision, thelocal legislativebodyof a
+10 municipality shall allow home-based care (family day care home as defined in RSA 170-E:2, IV(a)
+11 and group family day care home as defined in RSA 170-E:2, IV(b)) by right as long as all
+12 requirements for such programs adopted in rules of the department of health and human services
+13 (He-C 4002) are met. A municipality shall not adopt or enforce any ordinance that is different from
+14 therequirements of RSA170-Eorrules adopted thereunder (He-C4002). Onalot where residential
+15 use is permitted, family or group family child care shall be allowed by right in the primary or an
+16 existingaccessorystructure,ifany,andshallnotbesubjecttolocalsiteplanreview. Nothinginthis
+17 paragraph shall be construed to override any private covenant, including homeowners' association
+18 covenants.
+19 VI. Inthissection,“municipality”meansanycity,town,orcountyinwhichtherearelocated
+20 unincorporatedtownsorunorganizedplaces.
+21 2 Zoning;Districts;Purposes. AmendRSA674:20toreadasfollows:
+22 674:20 Districts. In order to accomplish any or all of the purposes of a zoning ordinance
+23 enumerated under RSA [674:17]674:16, the local legislative body may divide the municipality into
+24 districtsofanumber,shapeandareaasmaybedeemedbestsuitedtocarryoutthepurposesofRSA
+25 [674:17]674:16. The local legislative body may regulate and restrict the erection, construction,
+26 reconstruction,alteration,repair,oruseofbuildings,structures,orlandwithineachdistrictwhichit
+27 creates. All regulations shall be uniform for each class or kind of buildings throughout each district,
+28 buttheregulationsinonedistrictmaydifferfromthoseinotherdistricts.
+29 3 CommissionDuties;ZoningPurposes. AmendRSA674:23-a,III(g)toreadasfollows:
+30 (g) Similarly, assess if the listed purposes in RSA [674:17]674:16 are still appropriate or
+31 applicabletoday,andifanycouldberemovedorifanynotpresentshouldbeadded.
+32 4 Repeal. RSA674:17,relativetothepurposesofzoningordinances,isrepealed.
+33 5 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

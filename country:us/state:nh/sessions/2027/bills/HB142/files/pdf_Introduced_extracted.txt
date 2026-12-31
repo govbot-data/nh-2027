@@ -1,0 +1,380 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB142-FN-ASINTRODUCED
+2027SESSION
+27-0413
+05/09
+142-FN
+HOUSEBILL
+ANACT relativetooptionsforendoflifecare.
+SPONSORS: Rep. Lynn, Rock. 17; Rep. Berch, Ches. 6; Rep. Bordes, Belk. 5; Rep. Spahr, Graf.
+12;Rep.Spilsbury,Sull.3;Sen.Reardon,Dist15
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillestablishesaprocedureforanindividualwithterminalillnesstoreceivemedicalaid-in-
+dying medication. The bill establishes criteria for the prescription of such medication and
+establishesreportingrequirementsandpenaltiesformisuseornoncompliance.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB142-FN-ASINTRODUCED
+27-0413
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetooptionsforendoflifecare.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactshallbeknownas"TheNewHampshireEndofLifeFreedomAct".
+2 2 New Chapter;End ofLifeOptions. Amend RSAbyinsertingafterchapter 137-Lthefollowing
+3 newchapter:
+4 CHAPTER137-M
+5 ENDOFLIFEOPTIONS
+6 137-M:1 Definitions. In this chapter, unless the context otherwise requires, the following
+7 definitionsshallapply:
+8 I. “Adult”meansanindividual18yearsofageorolder.
+9 II. “Attending health care provider” means a health care provider who is qualified by
+10 specialty or experience to make a professional diagnosis and prognosis regarding the individual’s
+11 disease,andprescribesmedicalaid-in-dyingmedication.
+12 III. “Consulting health care provider” means a health care provider who is qualified by
+13 specialty or experience to make a professional diagnosis and prognosis regarding the individual’s
+14 disease.
+15 IV. “Dispensing health care provider” means a health care provider who is authorized to
+16 dispenseprescriptionmedications.
+17 V. "Health care entity" means an entity or institution, other than an individual, that is
+18 licensed to provide any form of health care in the state, including a hospital, clinic, hospice agency,
+19 homehealthagency,long-termcarefacility,pharmacy, groupmedicalpractice,oranysimilar entity.
+20 A"healthcareentity"doesnotincludeahealthcareprovider.
+21 VI.(a) “Health care provider" means any of the following individuals authorized by law to
+22 prescribeordispensemedicationstobeusedinmedicalaidindying:
+23 (1) AphysicianlicensedpursuanttoRSA329;
+24 (2) AnosteopathicphysicianlicensedpursuanttoRSA329;
+25 (3) AnadvancedpracticeregisterednurselicensedpursuanttoRSA326-B;or
+26 (4) A pharmacist licensed pursuant to RSA 318; provided, however, that a
+27 pharmacist shall not qualify as an attending health care provider under RSA 137-M:1, II or as a
+28 consultinghealthcareproviderunderRSA137-M:1,III.
+29 (b) A"healthcareprovider"doesnotincludeahealthcareentity.
+30 VII. “Informed decision” means a decision by a mentally capable individual to request and
+31 obtainaprescriptionfor medications pursuant to this chapter, and that thequalified individual may
+
+HB142-FN-ASINTRODUCED
+-Page2-
+1 electtoself-administerthemedicationstobringabouttheindividual'speaceful death. The informed
+2 decision shall be based on the individual’s appreciation of the relevant facts, after being fully
+3 informedbytheattendinghealthcareproviderandconsultinghealthcareproviderof:
+4 (a) Theindividual’sdiagnosisandprognosis;
+5 (b) Thepotentialriskassociatedwithtakingthemedicationstobeprescribed;
+6 (c) Theprobableresultoftakingthemedicationstobeprescribed;
+7 (d) The feasible end-of-life care and treatment options for the individual’s terminal
+8 condition, including, but not limited to comfort care, palliative care, hospice care, and pain control,
+9 andtherisksandbenefitsofeach;and
+10 (e) The individual’s right to withdraw a request pursuant this chapter, or consent for
+11 anyothertreatment,atanytime.
+12 VIII. "Medical aid in dying” means the practice wherein a health care provider evaluates a
+13 request, determines qualification, performs the duties described in RSA 137-M:6, and prescribes
+14 medications to a qualified individual who may self-administer the medications to bring about a
+15 peacefuldeath.
+16 IX. "Mental capacity" means an individual's ability to understand and appreciate health
+17 care options available to that individual, including significant benefits and risks, and to make and
+18 communicate an informed health care decision. A determination of capacity shall be made only
+19 accordingtoprofessionalstandardsofcareandtheprovisionsofRSA137-J.
+20 X. "Mental health professional" means a state-licensed psychiatrist, psychologist, master
+21 socialworker,psychiatricnursepractitioner,orprofessionalclinicalmentalhealthcounselor.
+22 XI. “Public place” means any street, alley, park, public building, any place of business, or
+23 assembly open to or frequented by the public, and any other place that is open to the public view, or
+24 towhichthepublichasaccess.
+25 XII. "Qualified individual" means a capable adult who has satisfied the requirements of this
+26 chapter in order to obtain a prescription for medication to bring about a peaceful death. No person
+27 shall be considered a “qualified individual” under this chapter solely because of advanced age or
+28 disability.
+29 XIII. "Self-administer" means a qualified individual performs taking an affirmative,
+30 conscious, voluntary action to ingest medication prescribed pursuant to this chapter to bring about
+31 the individual’s peaceful death. Self-administration does not include administration by parenteral
+32 injectionorinfusion.
+33 137-M:2 Attending and Consulting Health Care Provider Determination; Patient Form. An
+34 attendinghealthcareprovidermayprovideaprescriptionformedicalaid-in-dyingmedicationstoan
+35 individualonlyaftertheattendinghealthcareproviderhas:
+36 I. Determinedthattheindividualhas:
+37 (a) Mentalcapacity;
+
+HB142-FN-ASINTRODUCED
+-Page3-
+1 (b) Aterminalcondition;
+2 (c) Prognosisof6monthsorlesstolive,orisenrolledinMedicare-certifiedhospice;
+3 (d) Voluntarilymadetherequestformedicalaidindying;and
+4 (e) Theabilitytoself-administerthemedicalaid-in-dyingmedications.
+5 II. Determined that the individual is making an informed decision as defined in RSA 137-
+6 M:1,VII.
+7 III. Determined in good faith that the individual's request does not arise from coercion or
+8 undueinfluencebyanotherperson,institution,orotherparty.
+9 IV. Noted in the individual's health record the attending health care provider's
+10 determinationthattheindividualqualifiestoreceivemedicalaidindying.
+11 V. Educatedthequalifiedindividualon:
+12 (a) Therecommendedprocedureforself-administeringthemedication;
+13 (b) The safe-keeping and proper disposal of unused medication in accordance with state
+14 andfederallaw;
+15 (c) The importance of having another person present when the individual self-
+16 administersthemedication;and
+17 (d) Nottakingthemedicationinapublicplace.
+18 VI.(a) Confirmedthattheindividualiseither:
+19 (1) EnrolledinaMedicare-certifiedhospiceprogram;or
+20 (2) Eligible to receive medical aid in dying after the attending health care provider
+21 hasreferredtheindividualtoaconsultinghealthcareprovider;and
+22 (b) Thattheconsultinghealthcareproviderhas:
+23 (1) Examinedtheindividual;
+24 (2) Reviewedtheindividual'srelevantmedicalrecords;and
+25 (3) Confirmed and has independently determined and documented that the
+26 individualmeetsalloftherequirementsofRSA137-M:2,I,II,andIII.
+27 VII. Provided substantially the following form to the individual and entered the form into
+28 the individual's health record after the form has been completed with all of the required signatures
+29 andinitials:
+30 REQUESTFORMEDICATIONSTOENDMYLIFEINAPEACEFULMANNER
+31 I, (patient name), am an adult of sound mind. I am suffering from a terminal condition that is
+32 incurable and irreversible and that, according to reasonable medical judgment, will result in my
+33 deathwithin6months. Myhealthcareprovider hasdeterminedthattheconditionisinits terminal
+34 phase. (PatientInitials)
+35 I have been fully informed of my diagnosis and prognosis, the nature of the medical aid-in-dying
+36 medications to be prescribed and the potential associated risks, the expected result, as well as
+37 feasible alternative, concurrent, or additional treatment opportunities, including hospice care and
+
+HB142-FN-ASINTRODUCED
+-Page4-
+1 palliativecarefocusedonrelievingsymptomsandreducingsuffering. (PatientInitials)
+2 I request that my health care provider prescribe medications and that a pharmacist dispense those
+3 medicationsthatwill endmylifeinapeacefulmanner ifIchoosetoself-administerthemedications,
+4 and I authorize my health care provider to contact a willing pharmacist to fulfill this request.
+5 (PatientInitials)
+6 I further understand that although most deaths occur within 3 hours, my death may take longer.
+7 Myhealthcareproviderhascounseledmeaboutthispossibility.
+8 IunderstandthatIhavetherighttorescindthisrequestatanytime. (PatientInitials)
+9 Iunderstandthefullimportofthisrequest,andIexpecttodieifIself-administerthemedicalaid-in
+10 -dyingmedicationsprescribed. (PatientInitials)
+11 I make this request voluntarily, on my own without coercion or undue influence from other
+12 individuals,institutions,orotherpartiesandwithoutreservation.
+13 Signed:
+14 Date: Time:
+15 DECLARATIONOFWITNESSES:
+16 Wedeclarethatthepersonsigningthisrequest:
+17 1. ispersonallyknowntousorhasprovidedproofofidentity;
+18 2. signedthisrequestinourpresence;
+19 3. appearstobeofsoundmindandnotunderduress,fraud,orundueinfluence;and
+20 4. isnotapatientforwhomeitherofusisahealthcareprovider.
+21 Witness1: Witness2:
+22 Signature:
+23 PrintedName:
+24 RelationshiptoPatient:
+25 Date:
+26 NOTE: No more than one witness shall be a relative by blood, marriage, or adoption of the person
+27 signing this request. No more than one witness shall own, operate, or be employed at a health care
+28 facilitywherethepersonsigningthisrequestisapatientorresident.
+29 137-M:3 StandardofCare.
+30 I. Carethatcomplieswiththischaptermeetsthemedicalstandardofcare.
+31 II. Nothing in this chapter exempts a health care provider or other medical personnel from
+32 meeting medical standards of care for an individual’s treatment that the individual is willing to
+33 accept.
+34 137-M:4 Determining Mental Capacity. If either the attending health care provider or the
+35 consulting health care provider has doubts as to whether the individual has mental capacity and is
+36 unabletoconfirmthattheindividualisabletomakeaninformeddecision,theattendinghealthcare
+37 provider or consulting health care provider shall refer the individual to a mental health professional
+
+HB142-FN-ASINTRODUCED
+-Page5-
+1 foradeterminationregardingmentalcapacity.
+2 I. The mental health professional who evaluates the individual under this section shall
+3 submit to the requesting attending or consulting health care provider a written determination of
+4 whethertheindividualhasthementalcapacitytomakeinformedhealthcaredecisions.
+5 II. If the mental health professional determines that the individual does not have the
+6 mental capacity to make informed health care decisions, the individual shall not be deemed a
+7 qualified individual and the attending health care provider shall not prescribe medication to the
+8 individualunderthischapter.
+9 137-M:5 WaitingPeriod. Aprescriptionformedicalaid-in-dyingmedicationsshall:
+10 I. Notbefilled until48hoursaftertheprescriptionformedicalaid-in-dyingmedications has
+11 been written, unless the qualified individual's attending health care provider has medically
+12 confirmed that the qualified individual may, within reasonable medical judgment, die before the
+13 expiration of the 48-hour waiting period identified herein, in which case, the prescription may be
+14 filled once the attending health care provider affirms that all requirements have been fulfilled
+15 pursuanttoRSA137-M:2;and
+16 II. Indicatethedateandtimethattheprescriptionformedicalaid-in-dyingmedicationswas
+17 writtenandindicatethefirstallowabledateandtimewhenitmaybefilled.
+18 137-M:6 EligibilityandDueDiligence.
+19 I. AmentallycapableindividualthatmeetsthecriteriainRSA137-M:2iseligibletorequest
+20 a prescription for medications under this chapter. The individual may make the requests in person
+21 orviatelehealthpursuanttoRSA167:4-d.
+22 II. The attending and consulting health care providers of an eligible individual shall have
+23 metalltherequirementsofRSA137-M:2throughRSA137-M:5.
+24 III. At the time the qualified individual meets with the consulting health care provider, the
+25 consultinghealthcareprovidershalloffertheindividualanopportunitytorescindtherequest.
+26 IV. Requests for medical aid in dying may be made only by the eligible individual and shall
+27 not be made by the individual’s surrogate decision-maker, guardian, health care proxy, attorney-in-
+28 factforhealthcare,norviaadvancehealthcaredirective.
+29 V. If a requesting individual decides to transfer care to an alternative provider, the records
+30 custodian of the transferor provider shall transfer to the transferee provider all relevant medical
+31 records within 2 business days, including written documentation of the dates of the individual’s
+32 requestconcerningmedicalaidindying.
+33 137-M:7 Safe Disposal of Medication. A person who has custody or control of medication
+34 prescribed pursuant to this chapter after the qualified individual’s death shall dispose of the
+35 medicationbylawfulmeansinaccordancewithapplicablestateandfederalguidelines.
+36 137-M:8 ImmunitiesandConscience-basedDecisions.
+37 I. An individual, a health care provider, health care entity, or professional organization or
+
+HB142-FN-ASINTRODUCED
+-Page6-
+1 association shall not be subject to criminal liability, civil liability, licensing sanctions, or other
+2 professionaldisciplinaryactionfor:
+3 (a) Participatinginmedicalaidindyingingoodfaithcompliancewiththischapter.
+4 (b) Being present when a qualified patient self-administers the prescribed medical aid-
+5 in-dying medications to end the qualified individual's life in accordance with the provisions of this
+6 chapter.
+7 (c) Refusing, for reasons of conscience, to provide information on medical aid in dying to
+8 a patient and refusing to refer a patient to any entity or individual who is able and willing to assist
+9 thepatientinobtainingmedicalaidindying. Apartywhoforreasonsofconscienceexpectstorefuse
+10 toparticipate in any part of the chapter shall so inform the qualified individual at or before the time
+11 oftheirrequest.
+12 II. Except as provided in paragraphs III and IV, a health care entity, health insurer,
+13 managed care organization, or health care provider shall not subject a person to censure, discipline,
+14 suspension, loss, or denial of license, credential, privileges, or membership or other penalty for
+15 participating, or refusing to participate, in the provision of medical aid in dying in good faith
+16 compliancewiththeprovisionsofthischapter.
+17 III. No health care provider who objects for reasons of conscience to participating in the
+18 provision of medical aid in dying shall be required to participate in the provision of aid in dying
+19 under any circumstance. If a health care provider is unable or unwilling to carry out an individual's
+20 requestpursuant tothis chapter,that healthcareprovider shallso informtheindividualat thetime
+21 of therequest and may refer theindividual toa healthcare provider who is ableand willingto carry
+22 out the individual's request or to another individual or entity to assist the requesting individual in
+23 seeking medical aid in dying. The prior health care provider shall transfer, upon request, a copy of
+24 theindividual'srelevantmedicalrecordstothenewhealthcareproviderwithin2businessdays.
+25 IV. A health care entity that chooses not to participate in providing medical aid in dying
+26 shall not forbid nor otherwise sanction a health care provider in its employ from providing medical
+27 aid in dying in accordance with the this chapter unless the health care entity has given written
+28 noticetothehealthcareproviderof theprohibitingentity'swrittenpolicyforbiddingparticipationin
+29 medical aid in dying and the health care provider participates in medical aid in dying in violation of
+30 the policy after receiving such notice. If the health care entity’s policy prohibits its health care
+31 provider employees from providing medical aid in dying both on and off the premises of the health
+32 care entity, and whether or not the health care provider employee is acting within the course and
+33 scopeofemployment,thepolicyshallexplicitlysostate.
+34 V. Nothing inthis section shall be construed toprevent an individual who seeks medical aid
+35 in dying from contracting with the individual's attending health care provider or consulting health
+36 care provider to act outside the course and scope of the provider's affiliation with a health care
+37 entity.
+
+HB142-FN-ASINTRODUCED
+-Page7-
+1 VI. Participating, or not participating, in medical aid in dying shall not be the basis for a
+2 reportofunprofessionalconduct.
+3 VII. A health care entity that prohibits medical aid in dying shall accurately and clearly
+4 articulate this in a readily accessible location on any website maintained by the entity and notify
+5 patientsinwritingofitspolicywithregardtomedicalaidindying.
+6 137-M:9 ProhibitedActs.
+7 I. Nothing in the chapter shall be construed to authorize a health care provider or any other
+8 person to end an individual's life by lethal injection, mercy killing, or euthanasia. Actions taken in
+9 accordance with this chapter shall not be construed, for any purpose, to constitute suicide, assisted
+10 suicide,euthanasia,mercykilling,homicide,oradultabuseunderthelaw.
+11 II. Notwithstanding any other law, a person shall not be subject to civil or criminal liability
+12 solely because the person was present when the qualified individual self-administers the prescribed
+13 aid-in-dying medications. A person who is present may, without civil or criminal liability, or any
+14 discipline for professional licensees, assist the qualified individual by preparing the aid-in-dying
+15 medications.
+16 III. Any person who knowingly does any of the following with the intent to cause, interfere
+17 with, or prevent a qualified individual's death against the qualified individual's wishes shall be
+18 guiltyofaclassBfelony:
+19 (a) Altering, forging, concealing, or destroying a request for a terminal prescription
+20 withoutthequalifiedindividual'sauthorization.
+21 (b) Concealing or destroying a withdrawal or rescission of a request for a terminal
+22 prescriptionwithoutthequalifiedindividual'sauthorization.
+23 (c) Concealing or destroying a qualified individual's terminal prescription without the
+24 qualified individual's authorization, or preventing a qualified individual from self-administering the
+25 terminalprescription.
+26 (d) Coercing or exerting undue influence on a qualified individual to request or to self-
+27 administeraterminalprescriptionforthepurposeofendingthequalifiedindividual'slife.
+28 (e) Coercing or exerting undue influence on a qualified individual to prevent the
+29 qualifiedindividualfromrequestingorself-administeringaterminalprescription.
+30 IV. Nothing in this section limits civil liability or damages arising from negligent conduct or
+31 intentionalmisconductbyahealthcareproviderorhealthcareentity.
+32 V. The penalties specified in this chapter do not preclude criminal penalties applicable
+33 underotherlawsforconductinconsistentwiththischapter.
+34 137-M:10 Reporting.
+35 I. A health care provider who prescribes medical aid in dying to a qualified individual in
+36 accordance with the provisions of this chapter shall provide a report of that provider's participation.
+37 The department of health and human services shall adopt rules pursuant to RSA 541-A that
+
+HB142-FN-ASINTRODUCED
+-Page8-
+1 establishthetimeframesandformsforreportingpursuanttothissection. Thereportshallinclude:
+2 (a) Thequalifiedindividual'sageatdeath;
+3 (b) Thequalifiedindividual'sraceandethnicity;
+4 (c) Thequalifiedindividual'sgender;
+5 (d) Whether the qualified individual was enrolled in hospice prior to or at the time of
+6 death;
+7 (e) Thequalifiedindividual'sunderlyingmedicalcondition;and
+8 (f) Whether the qualified individual self-administered the medical aid-in-dying
+9 medicationsand,ifso,thedatethatthisoccurred.
+10 II. The department of health and human services shall promulgate an annual statistical
+11 report,containingaggregateddata,ontheinformationcollectedpursuanttoparagraphIonthetotal
+12 number of aid-in-dying medications prescriptions written statewide and on the number of health
+13 care providers who have issued prescriptions for aid-in-dying medications during that year. Data
+14 reported pursuant to this section shall not contain individually identifiable health information and
+15 areexemptfromdisclosurepursuanttotheright-to-knowlaw,RSA91-A.
+16 137-M:11 EffectonConstructionofWills,Contracts,andStatutes.
+17 I. No provision in a contract, will, or other agreement, whether written or oral, that would
+18 determinewhetheranindividualmaymakeorrescindarequestpursuanttothischapterisvalid.
+19 II. Noobligationowingunderanycurrentlyexistingcontractshallbeconditionedoraffected
+20 byanindividual’sactofmakingorrescindingarequestpursuanttothischapter.
+21 III. It is unlawful for an insurer to deny or alter health care benefits otherwise available to
+22 an individual with a terminal disease based on the availability of medical aid in dying or otherwise
+23 attempt to coerce an individual with a terminal disease to make a request for medical aid-in-dying
+24 medications.
+25 137-M:12 InsuranceandAnnuityPolicies.
+26 I. The sale, procurement, or issuance of a life, health, or accident insurance or annuity
+27 policy,ortheratechargedforsuchpolicy,shallnotbeconditioneduponoraffectedbyanindividual’s
+28 actofmakingorrescindingarequestformedicationspursuanttothischapter.
+29 II. A qualified individual’s act of self-administering medications pursuant to this chapter
+30 doesnotinvalidateanypartofalife,health,oraccidentinsurance,orannuitypolicy.
+31 III. No insurershall denyor alterbenefits toanindividual withaterminaldisease, who is a
+32 covered beneficiary of a health insurance plan, based on the availability of medical aid in dying, his
+33 or her request for medications pursuant to this chapter, or the absence of a request for medications
+34 pursuanttothischapter.
+35 IV. Any insurer in violation of this section shall be subject to the penalties set forth in RSA
+36 400-A:15, or such other section of Title XXXVII as may be applicable, including, but not limited to
+37 RSA420-JandRSA417.
+
+HB142-FN-ASINTRODUCED
+-Page9-
+1 137-M:13 DeathCertificate.
+2 I. Unlessotherwiseprohibitedbylaw,theattendinghealthcareprovidermaysignthedeath
+3 certificate of a qualified individual who obtained and self-administered a prescription for
+4 medicationspursuanttothischapter.
+5 II. Whenadeathhasoccurred inaccordancewiththischapter, thedeathshall beattributed
+6 totheunderlyingterminaldisease.
+7 III. Death following self-administering medications under that chapter alone does not
+8 constitutegroundsforpost-morteminquiry.
+9 IV. Deathinaccordancewiththischaptershallnotbedesignatedsuicideorhomicide.
+10 V. A qualified individual’s act of self-administering medications prescribed pursuant to this
+11 chaptershallnotbeindicatedonthedeathcertificate.
+12 VI. A coroner may conduct a preliminary investigation to determine whether an individual
+13 receivedaprescriptionformedicationsunderthischapter.
+14 3 Severability. If a part of this act is invalid, all valid parts that are severable from the invalid
+15 part remain in effect. If a part of this act is invalid in one or more of its applications, the part
+16 remainsineffectinallvalidapplicationsthatareseverablefromtheinvalidapplications.
+17 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0413
+12/14/2026
+HB 142-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to options for end of life care.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillhasatotalfiscalimpactoflessthan$10,000ineachofthefiscalyears2027through2030.
+SOURCE(S)
+DepartmentofHealthandHumanServices

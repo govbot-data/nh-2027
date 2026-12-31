@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB67 -ASINTRODUCED
+2027SESSION
+27-0207
+07/08
+67
+HOUSEBILL
+ANACT relativetothefrequencyofthepaymentofwages.
+SPONSORS: Rep.M.Murphy,Hills.27;Rep.Spahr,Graf.12
+COMMITTEE: Labor,IndustrialandRehabilitativeServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillallowsemployerstoprocesspayrollsonasemi-monthlycycle.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB67-ASINTRODUCED
+27-0207
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothefrequencyofthepaymentofwages.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 PaymentofWages;WeeklyorBiweekly. AmendRSA275:43,Itoreadasfollows:
+2 I. Every employer shall pay all wages due to employees within 8 days after the expiration of
+3 the work week if the employee is paid on a weekly basis, or within [15] 16 days after the expiration
+4 of the work week if the employee is paid on a biweekly or semi-monthly basis, except when
+5 permitted to paywages less frequently as authorized bythe commissioner pursuant toparagraph IV
+6 orIV-a(a),onregularpaydaysdesignatedinadvancebytheemployerandatnocosttotheemployee:
+7 2 PaymentofWages;WeeklyorBiweekly. AmendRSA275:43,IVtoreadasfollows:
+8 IV. Thecommissionermay,uponwrittenpetitionshowinggoodandsufficientreason,permit
+9 payment of wages other than weekly or biweekly, or semi-monthly, except that it shall be at least
+10 once each calendar month. In all instances, payment shall be made regularly on a predesignated
+11 date. The commissioner may prescribe the terms and conditions of such permission, and limit the
+12 durationthereof.
+13 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

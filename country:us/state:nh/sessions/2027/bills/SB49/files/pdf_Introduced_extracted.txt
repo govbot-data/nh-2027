@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB49-ASINTRODUCED
+2027SESSION
+27-0780
+05/08
+49
+SENATEBILL
+ANACT relativetotheretentionofpatientidentificationbylicensedhospitals.
+SPONSORS: Sen.Rochefort,Dist1;Sen.Prentiss,Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill permits hospitals licensed under RSA 151 to copy and securely retain images of
+patients’ driver’s licenses and nondriver identification cards, with consent, for patient identification
+and fraud prevention. The bill creates direct statutory authority independent of department of
+safety approval and its criminal-background-check and conviction-based eligibility conditions, while
+preservingexistinghospitalemploymentrequirementsandpatientprivacysafeguards.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB49-ASINTRODUCED
+27-0780
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheretentionofpatientidentificationbylicensedhospitals.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Driver’s Licenses; Hospital Patient Identification. Amend RSA 263 by inserting
+2 aftersection12thefollowingnewsection:
+3 263:12-a HospitalPatientIdentification.
+4 I. Notwithstanding RSA 263:12, X, and any rules adopted to implement that paragraph, a
+5 hospital licensed under RSA 151:2, I(a) may, with the consent required under paragraph II, scan,
+6 photograph, photocopy, record, retain, or store an image of a patient’s driver’s license or nondriver
+7 identification card for verifying the patient’s identity, correctly associating the patient with medical
+8 records and treatment, preventing patient-identification errors, and preventing or investigating
+9 medical identity theft or health care fraud. This authority extends to registration and treatment
+10 sitesoperatingunderthehospital’slicense,butnottoindependentlylicensedfacilities.
+11 II. Before retaining an image, the hospital shall disclose the purposes of collection and
+12 retentionandobtainthepatient’swrittenorelectronicallyacknowledgedaffirmativeconsent,orthat
+13 of a legally authorized representative when permitted by law. Consent shall be separate from a
+14 general consent to treatment. Refusal to consent shall not, by itself, result in denial or delay of
+15 medicallynecessarycareorapenaltytothepatient.
+16 III. The hospital shall securely maintain images collected under this section, restrict access
+17 to persons with a legitimate work-related need, and, to the extent reasonably practicable, maintain
+18 the images in an administrative or registration system separate from clinical treatment notes.
+19 Secure electronic systems, remote hosting, and cloud-based services may be used, including through
+20 contractors and business associates, subject to any agreements and safeguards required by federal
+21 and state privacy laws. The hospital shall not sell, rent, use for marketing, or otherwise
+22 commercially exploit the images. Images may be used or disclosed for the purposes authorized by
+23 paragraph I, to persons acting on the hospital’s behalf subject to applicable law, or as otherwise
+24 required or permitted by law. Separate storage shall not limit a patient’s rights concerning a
+25 designatedrecordsetunderfederallaw.
+26 IV. The hospital shall maintain a written policy governing retention and secure disposal of
+27 identification images. Upon request by the patient or authorized representative, it shall delete the
+28 image within 30 days unless continued retention is required by law or reasonably necessary for a
+29 documented, ongoing fraud or identity-theft investigation or pending legal proceeding. When an
+30 image is retained despite such a request, the hospital shall inform the requestor of the basis for
+31 retention.
+
+SB49-ASINTRODUCED
+-Page2-
+1 V. The authority granted by this section does not require an application to, or approval or
+2 authorization by, the department of safety under RSA 263:12, X or department of safety rules. The
+3 department shall not impose criminal history record check or criminal-conviction eligibility
+4 requirementsasconditionsofahospital’sexerciseofthisauthority. Thecriminalhistoryofaperson
+5 otherwise lawfully employed or retained by the hospital shall not, by itself, disqualify the hospital
+6 from exercising this authority. Nothing in this section waives any criminal history record check,
+7 employment restriction, credentialing requirement, or other obligation imposed under RSA 151:2-d,
+8 rules adopted under RSA 151, or other applicable law, or grants any person unrestricted access to
+9 identificationimages.
+10 VI. Nothing in this section shall diminish any confidentiality, security, or patient-access
+11 protectionsunderstateorfederallaw,includingtheHealthInsurancePortabilityandAccountability
+12 Act of 1996 and its implementing regulations, or authorize a reproduction of an identification
+13 documenttobeusedasavalidlicenseoridentificationcard.
+14 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

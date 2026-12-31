@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB128-FN-ASINTRODUCED
+2027SESSION
+27-0479
+09/07
+128-FN
+HOUSEBILL
+ANACT establishing an exception to the prohibition against interception and disclosure of
+telecommunicationororalcommunications.
+SPONSORS: Rep. Damon, Sull. 8; Rep. A. Murray, Hills. 20; Rep. Thackaberry, Sull. 5; Rep.
+Deering, Sull. 8; Sen. Gannon, Dist 23; Sen. Altschiller, Dist 24; Sen. Telerski,
+Dist13;Sen.Reardon,Dist15
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill permits an individual to record a telecommunication after being informed that the call
+mayberecorded.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB128-FN-ASINTRODUCED
+27-0479
+09/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing an exception to the prohibition against interception and disclosure of
+telecommunicationororalcommunications.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Interception and Disclosure of Telecommunication or Oral
+2 CommunicationsProhibited;Exception. AmendRSA570-A:2,IIbyinsertingaftersubparagraph(m)
+3 thefollowingnewsubparagraph:
+4 (n) A person to record a telecommunication after the other party to the
+5 telecommunicationhasinformedthepersonthatthetelecommunicationmayberecorded.
+6 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0479
+12/06/2026
+HB 128-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing an exception to the prohibition against interception and disclosure of
+telecommunicationororalcommunications.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

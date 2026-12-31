@@ -1,0 +1,94 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB211-FN-ASINTRODUCED
+2027SESSION
+27-1410
+07/05
+211-FN
+SENATEBILL
+ANACT exemptingbuyersandsellersfromrealestatetransfertaxesifthebuyerisafirst-
+timehomebuyer.
+SPONSORS: Sen. Carson, Dist 14; Sen. Birdsell, Dist 19; Sen. Gannon, Dist 23; Sen. Pearl,
+Dist17
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill exempts buyers and sellers from real estate transfer taxes if the buyer is a first-time
+homebuyer.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB211-FN-ASINTRODUCED
+27-1410
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT exemptingbuyersandsellersfromrealestatetransfertaxesifthebuyerisafirst-
+timehomebuyer.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Legislative Intent. The general court hereby intends to make starter homes more affordable
+2 and accessible to first-time homebuyers by reducing the upfront cost of buying a principal residence.
+3 By exempting both parties from the real estate transfer tax on qualifying sales, the general court
+4 intends to lower buyers’ closing costs and give sellers a financial incentive to sell to first-time
+5 homebuyers.
+6 2 New Paragraph; Tax on Transfer of Real Property; Exceptions. Amend RSA 78-B:2 by
+7 insertingafterparagraphXXVthefollowingnewparagraph:
+8 XXVI.(a) To the sale of residential real estate if each purchaser taking title is a first-time
+9 homebuyer and intends, at the time of the sale, to occupy a dwelling on the property as the
+10 purchaser’s principal residence. The exemption under this paragraph shall apply to both the
+11 purchaserandtheseller.
+12 (b) Each purchaser claiming the exemption shall certify eligibility in the form and
+13 mannerprescribedbythecommissionerofthedepartmentofrevenueadministration.
+14 (c) For thepurposes of this paragraph, “first-time homebuyer” means anindividual who,
+15 before the sale, has never held an ownership interest, individually or jointly, in a dwelling that the
+16 individualoccupiedasaprincipalresidence.
+17 3 Applicability. RSA 78-B:2, XXVI, as inserted by section 2 of this act, shall apply to sales
+18 occurringonoraftertheeffectivedateofthisact.
+19 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1410
+12/10/2026
+SB 211-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT exempting buyers and sellers from real estate transfer taxes if the buyer is a
+first-time home buyer.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmaydecreasestate,county,andlocalrevenues.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 IndeterminableDecrease
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 IndeterminableDecrease
+CountyPotentialCosts $0 $0 $0 $0
+LocalRevenue $0 IndeterminableDecrease
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+This bill exempts buyers and sellers from real estate transfer taxes (RETT) if the buyer is a first-time home
+buyer. As a result, there would be an indeterminable decrease in RETT revenue to the General Fund and
+Education Trust Fund, and in the commission retained by local registers of deeds described in RSA 78-B:8.
+ThisindeterminabledecreasewouldbegininFebruary2028,withRETTreturnsfiledthatreflectJanuary2028
+transactions.
+ThedecreaseinRETTrevenueisindeterminablebecauseitisnotknownwhatthefuturevalueandvolumeof
+realestatetransactionswillbe,orwhatportionofthosetransactionsmightinvolvefirst-timehomebuyers.
+
+SOURCE(S)
+DepartmentofRevenueAdministration

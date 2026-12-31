@@ -1,0 +1,187 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB204-FN-ASINTRODUCED
+2027SESSION
+27-1108
+04/07
+204-FN
+SENATEBILL
+ANACT relativetotheparticipationofcustomer-generatorsinnetenergymetering.
+SPONSORS: Sen. Fenton, Dist 10; Sen. McLaughlin, Dist 9; Sen. Watters, Dist 4; Sen. Webber,
+Dist2;Rep.Cormen,Graf.17;Rep.Caplan,Merr.8;Rep.McGhee,Hills.35
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishesanewcategoryofeligiblecustomer-generatorknownasalocalgenerationhost.
+II. Modifiesprovisionsgoverningalternativenetmeteringtariffs.
+III. Establishes a new compensation structure for certain larger customer-generators based in
+partonavoidedtransmissioncosts.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB204-FN-ASINTRODUCED
+27-1108
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheparticipationofcustomer-generatorsinnetenergymetering.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Limited Electrical Energy Producers Act; Definition; Eligible Customer-Generator. Amend
+2 RSA362-A:1-a,II-btoreadasfollows:
+3 II-b. "Eligible customer-generator" or "customer-generator" means an electric utility
+4 customer who owns, operates, or purchases power from an electrical generating facility either
+5 powered by renewable energy or which employs a heat led combined heat and power system, with a
+6 total peak generatingcapacity, or maximum nameplate rating, of up to and includingone megawatt,
+7 except as provided for a municipal host as defined in paragraph II-c, and except as provided for a
+8 local generation host as defined in paragraph II-g, that is located behind a retail meter on the
+9 customer's premises, is interconnected and operates in parallel with the electric grid, and is used to
+10 offset the customer's own electricity requirements. Energy storage, as defined in RSA 374-H:1, III,
+11 may be added to such a generation facility without affecting the generation facility's size
+12 determination relating to its eligibility to net meter. Such energy storage, if configured to allow
+13 electricity to be exported to the grid, shall be charged only from such generation facility, except as
+14 provided for in RSA 362-A:9, XXV. Incremental generation added to an existing generation facility,
+15 that does not itself qualify for net metering, shall qualify if such incremental generation meets the
+16 qualificationsofthisparagraphandismeteredseparatelyfromthenon-qualifyingfacility.
+17 2 New Paragraph; Limited Electrical Energy Producers Act; Definition; Commercial and
+18 Industrial Host. Amend RSA 362-A:1-a by inserting after paragraph II-f the following new
+19 paragraph:
+20 II-g. "Local generation host" means a customer-generator with a total peak generating
+21 capacity greater than one megawatt and less than 5 megawatts used to offset the electrical
+22 requirements of a group, provided that no single group member may subscribe to more than 50
+23 percent of a local generation host’s peak generating capacity and each group must have at least 10
+24 members,unless:
+25 (a) The group consists solely of one commercial or industrial entity or entities under
+26 commonownershiporcommoncontrol,includingaparentcorporation,subsidiary,oraffiliate;and
+27 (b) Allelectricutilityaccounts inthegroupareownedorcontrolledbysuchentities.
+28 3 Limited Electrical Energy Producers Act; Alternative Tarrifs. Amend RSA 362-A:9, II-a to
+29 readasfollows:
+30 II-a. Each electric distribution utility shall make available alternative tariffs for net
+31 metering to eligible customer-generators in accordance with order no. 26,029 dated June 23, 2017,
+
+SB204-FN-ASINTRODUCED
+-Page2-
+1 and the net metering rules adopted by the commission. Any eligible customer-generator that [has
+2 submitted an interconnection application to a distribution utility on or before the effective date of
+3 thisactandthatiseitheralow-moderateincomecommunitysolarprojectdesignatedfortheElectric
+4 Assistance Program under RSA 362-A:9, XIV(e) in 2026 or earlier or is used to offset the electricity
+5 requirements of a group consisting exclusively of one or more customers who are political
+6 subdivisions that] first receives compensation under an order no. 26,029 alternative tariff shall
+7 remain eligible to receive that tariff for 20 years from the first day on which compensation is
+8 received. If, at any time, the commission adopts a new net metering tariff through an
+9 adjudicated proceeding, and an eligible customer-generator opts to transition to such new
+10 net metering tariff, an eligible customer-generator shall be eligible to receive that tariff
+11 until the date that is 20 years from the first day on which the eligible customer-generator
+12 receivednetmeteringcompensation.
+13 4 New Paragraph; Limited Electrical Energy Producers Act; Net Energy Metering;
+14 Compensation for Larger Customer-Generators. Amend RSA 362-A:9 by inserting after paragraph
+15 II-athefollowingnewparagraph:
+16 II-b. Customer-generators with a total peak generating capacity of more than 100 kilowatts
+17 thathave submittedinterconnectionapplicationstoadistributionutilityonorafter January1, 2030
+18 shall transition to compensation that includes credit for 25 percent of the distribution rate for every
+19 kilowatt hour generated and actual avoided regional network service transmission costs, but
+20 excludes the cost of customer renewable portfolio standard compliance from the default service rate
+21 credit at such time as the utility is able to offer such a rate and the necessary interval metering.
+22 Avoided regional network service costs the customer-generator produces shall be determined by
+23 generation the customer generator feeds into the electric distribution system during any
+24 transmission coincident peak hour. As used in this paragraph, "transmission coincident peak hour"
+25 means the single hour of highest aggregate load across the applicable distribution utility’s
+26 transmission provider’s local network, as defined in the ISO-New England tariff during a month.
+27 Each distribution utility shall file with the commission a tariff no later than January 1, 2030, to
+28 implementthisparagraph.
+29 5 Limited Electrical Energy Producers Act; Net Energy Metering; Distribution Utility Credits.
+30 AmendRSA362-A:9,IV(b)toreadasfollows:
+31 (b) For facilities with a total peak generating capacity of more than 100 kilowatts,
+32 subject to RSA 362-A:9, II-b, the customer-generator shall pay all applicable charges on all
+33 kilowatt hours supplied to the customer over the electric distribution system, less a credit on default
+34 service charges equal to the metered energy generated by the customer-generator and fed into the
+35 electricdistributionsystemoverabillingperiod.
+36 6 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1108
+12/18/2026
+SB 204-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the participation of customer-generators in net energy metering.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+IndeterminableIncrease
+PotentialCosts $0
+$150,000to$500,000Annually
+GeneralFund,HighwayFund,VariousAgencyFunds,andUtility
+FundingSource(s)
+AssessmentperRSA363-A
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+Indeterminable Indeterminable Indeterminable
+CountyPotentialCosts $0
+Increase Increase Increase
+LocalRevenue $0 $0 $0 $0
+Indeterminable Indeterminable Indeterminable
+LocalPotentialCosts $0
+Increase Increase Increase
+METHODOLOGY
+Thisbill,effective60daysafteritspassage,expandseligibilityfornetmeteringbyestablishinganewcategory
+
+of eligible customer-generator known as a local generation host with a total peak generating capacity greater
+than one megawatt and less than five megawatts used to offset the electricity consumption of a group of
+consumers. The bill also expands eligibility for certain net metering tariffs for 20 years from the date
+compensation is first received and modifies the compensation provided to certain customer-generators with a
+total peak generating capacity greater than 100 kilowatts that submit interconnection applications on or after
+January1,2030.
+TheDepartmentofEnergystatesexpandingeligibilityforgroupnetmeteringtoincludelocalgenerationhosts
+would increase the number of group host registrations with the Department. The Department states it would
+require one full-time Miscellaneous Business Operations Specialist (SOC 13-08, Step 6), starting July 1, 2027,
+toaddresstheincreasedworkload.ThepositionwouldbefundedthroughtheRenewableEnergyFund,Utility
+AssessmentperRSA363-A,oracombinationofboth.Theestimatedcostsassociatedwiththispositionareas
+follows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+BusinessOperationsSpecialist(SOC13-08,Step6)
+Salary $83,000 $87,000 $87,000
+Benefits $47,000 $50,000 $52,000
+MiscellaneousCosts $7,000 $1,000 $1,000
+TotalEstimatedCostsforPosition $137,000 $138,000 $140,000
+Note:thisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+The Department states expanding eligibility for net metering and providing additional transmission-related
+credits to certain customer-generators would increase electric utilities' net metering costs and require
+modificationstotheirbillingsystems.Theseadditionalcostswouldberecoveredfromelectricutilitycustomers
+through electricity rates. The State accounts for approximately 1% of all electricity purchases in New
+Hampshire. Therefore, to the extent the bill increases electricity rates for other customers, the State would
+incur approximately 1% of the associated increase in electricity expenditures. The Department is unable to
+quantify this increase as the additional net metering credits and costs associated with modifying utility billing
+systemsareunknown.
+The Department estimates the total increase in state expenditures, including the additional full-time position
+and the potential increase in the State's electricity expenditures, to be between $150,000 and $500,000
+annually.
+ThePublicUtilitiesCommissionstatesanyadditionalexpenditurescanbeabsorbedwithinitsexistingbudget.
+County and local governments would also experience an indeterminable increase in electricity expenditures.
+The Department states it does not have information on the total electricity consumption of county and local
+
+governmentsandthereforecannotreasonablyestimatethefiscalimpact.
+ItisanticipatedanyfiscalimpactwouldnotbeginuntilFY2028.
+SOURCE(S)
+DepartmentofEnergyandPublicUtilitiesCommission

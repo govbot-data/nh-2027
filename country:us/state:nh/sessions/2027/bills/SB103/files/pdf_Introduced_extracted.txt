@@ -1,0 +1,99 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB103-ASINTRODUCED
+2027SESSION
+27-0945
+06/09
+103
+SENATEBILL
+ANACT prohibiting the intentional addition of per- and polyfluoroalkyl substances in
+firefightingpersonalprotectiveequipment.
+SPONSORS: Sen.Prentiss,Dist 5;Sen.Altschiller, Dist24; Sen.Birdsell,Dist 19;Sen. Carson,
+Dist 14; Sen. Chandley, Dist 11; Sen. Fenton, Dist 10; Sen. Gannon, Dist 23; Sen.
+Harned, Dist 7; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. McLaughlin,
+Dist 9; Sen. Pearl, Dist 17; Sen. Perkins Kwoka, Dist 21; Sen. Rochefort, Dist 1;
+Sen. Watters, Dist 4; Sen. Webber, Dist 2; Rep. Goley, Hills. 21; Rep. Hakken-
+Phillips,Graf.12;Rep.Roy,Rock.31;Rep.Soucy,Merr.21
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines "intentionally added PFAS," requires independent chemical testing of
+firefighting personal protective equipment, and prohibits the sale of firefighting personal protective
+equipmentwithintentionallyaddedPFAS.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB103-ASINTRODUCED
+27-0945
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibiting the intentional addition of per- and polyfluoroalkyl substances in
+firefightingpersonalprotectiveequipment.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle.Thisactshallbeknownasthe"FirefighterChemicalTransparencyAct".
+2 2 IntentionallyAddedPFASDefinition. AmendRSA154:8-c,I(d)-(e).toreadasfollows:
+3 (d) "Intentionally added PFAS" means PFAS knowingly introduced into a
+4 product or its components during manufacturing or processing, including through
+5 coatings,fabrics,membranes,orchemicaltreatments.
+6 [(d)] (e) "Manufacturer" includes any person, firm, association, partnership, corporation,
+7 governmental entity, organization, joint venture, importer, or domestic manufacturer or distributor
+8 of firefighting agents or firefighting equipment. For the purposes of this section, "importer" means
+9 theowneroftheproduct.
+10 [(e)] (f) "Municipalities" means any county, city, town, fire district, regional fire district,
+11 orotherspecialpurposedistrictthatprovidesfirefightingservices.
+12 [(f)] (g) "Perfluoroalkyl and polyfluoroalkyl substances" or "PFAS chemicals" means, for
+13 the purposes of firefighting agents and firefighting equipment, a class of fluorinated organic
+14 chemicalscontainingatleastonefullyfluorinatedcarbonatom.
+15 3 New Paragraphs; Firefighting Personal Protective Equipment; Chemical Testing; PFAS
+16 Prohibition. AmendRSA154:8-cbyinsertingafterparagraphVIthefollowingnewparagraphs:
+17 VII.(a) No manufacturer shall sell or distribute new firefighting personal protective
+18 equipment in this state unless each model has been independently tested by an ISO/IEC 17025
+19 accreditedlaboratory.
+20 (b) Testing shall identify the presence and concentration of PFAS, brominated flame
+21 retardant intentionally added chemicals, and other hazardous substances designated by the
+22 commissionerofsafety.
+23 (c) Testing shall occur before initial sale of each batch of manufactured firefighting
+24 personal protectiveequipment, followingany material change affectingchemical composition, and at
+25 leastannuallywhilethemodelremainsavailableforsale.
+26 VIII.(a) Manufacturers shall submit laboratory reports, a list of intentionally added
+27 chemicals, and a certification of accuracy under penalty of unsworn falsification pursuant to RSA
+28 641:3tothedepartmentofsafetybeforesale.
+29 (b) The department shall maintain a publicly accessible database of laboratory reports
+30 includingchemicalidentitiesandconcentrations.
+
+SB103-ASINTRODUCED
+-Page2-
+1 (c) Each item sold shall bear a durable label identifying the manufacturer, model, most
+2 recent testing date, a QR code linking to its laboratory report, and whether PFAS or other
+3 designatedhazardouschemicalsweredetected.
+4 IX.(a) BeginningJanuary1,2029,nopersonshallmanufactureforsale,sell,offerforsale,or
+5 distribute for sale within the state of New Hampshire any new firefighting personal protective
+6 equipmentcontainingintentionallyaddedPFAS.
+7 (b) This prohibition shall not require the removal or premature replacement of
+8 equipment lawfully acquired before January 1, 2029, provided such equipment otherwise meets
+9 applicablesafetyrequirements.
+10 (c) Nothing in this paragraph shall authorize the use of equipment that fails to meet
+11 applicableNationalFireProtectionAssociationstandardsorotherlegallyrequiredsafetystandards.
+12 X.(a) The commissioner may independently test equipment to verify compliance and require
+13 manufacturerstoreimbursetestingcostswhenmaterialdiscrepanciesareidentified.
+14 (b) Thecommissionermayprohibitthesaleordistributionofnon-compliantequipment.
+15 (c) A manufacturer knowingly submitting false or misleading reports or violating
+16 paragraphIXshallbesubjecttoacivilpenaltynotexceeding$25,000perviolation.
+17 (d) Nothinginthisparagraphshalllimitotherremediesavailableunderlaw.
+18 XI. The commissioner shall adopt rules pursuant to RSA 541-A governing laboratory
+19 accreditation, testing procedures, chemical reporting requirements, public disclosure, labeling, and
+20 enforcement.
+21 4 EffectiveDates.
+22 I. RSA154:8-c,IXasinsertedbysection3ofthisact,shalltakeeffectJanuary1,2029.
+23 II. TheremainderofthisactshalltakeeffectJanuary1,2028.

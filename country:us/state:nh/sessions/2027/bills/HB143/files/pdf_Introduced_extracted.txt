@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB143-FN-ASINTRODUCED
+2027SESSION
+27-0418
+02/09
+143-FN
+HOUSEBILL
+ANACT requiring an official declaration of war for the activation of the New Hampshire
+nationalguardinaforeignstate.
+SPONSORS: Rep.TomMannion,Hills.1;Rep.Haverstock,Hills.38;Rep.Wade,Straf.21;Rep.
+A. Murray, Hills. 20; Rep. Tenczar, Hills. 1; Rep. Newell, Ches. 4; Rep. Granger,
+Straf.2
+COMMITTEE: State-FederalRelationsandVeteransAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill limits the activation of the New Hampshire national guard to only those times where
+the United States Congress has passed an official action pursuant to Article I, Section 8 of the
+UnitedStatesConstitution.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB143-FN-ASINTRODUCED
+27-0418
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring an official declaration of war for the activation of the New Hampshire
+nationalguardinaforeignstate.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Declaration of Purpose. This act follows the principles that guided the writers of our inspired
+2 Constitution,embodiedintheUnitedStatesConstitutionandthewritingsofthefounders. ArticleI,
+3 Section8oftheUnitedStatesConstitutionvestsintheCongresstheexclusive powertodeclarewar,
+4 and by abdicating the war powers to the executive branch, the United States Congress has failed to
+5 followtheUnitedStatesConstitutionandtheintentofthefounders.
+6 2 New Section; Department of Military Affairs and Veterans Services; Deploying National
+7 Guard Into Active National Service. Amend RSA 110-B by inserting after section 5 the following
+8 newsection:
+9 110-B:5-a DeployingNationalGuardIntoActiveNationalService.
+10 I. Thissectionshallbeknownasthe"DefendtheGuardAct".
+11 II. Forthepurposesofthissection:
+12 (a) “Active duty combat” means performing the following services in the active federal
+13 militaryserviceoftheUnitedStates:
+14 (1) Participation in an armed conflict in a foreign state under Title 10 of the United
+15 StatesCode;or
+16 (2) Performanceofahazardousservicethroughaninstrumentalityofwarrelatingto
+17 anarmedconflictinaforeignstateunderTitle10oftheUnitedStatesCode.
+18 (b) "Official declaration of war" means an official declaration of war made by the United
+19 StatesCongresspursuanttoArticleI,Section8,Clause11oftheUnitedStatesConstitution.
+20 III. Notwithstanding any other provisions of New Hampshire law, the New Hampshire
+21 national guard and any member thereof shall not be released from the state into active duty combat
+22 unless the United States Congress has passed an official declaration of war or has taken an official
+23 action pursuant to Article I, Section 8, Clause 15 of the United States Constitution to explicitly call
+24 forth the New Hampshire national guard and any member thereof for the enumerated purposes to
+25 expressly execute the laws of the union, repel an invasion, or suppress an insurrection. The
+26 governorshalltakeallactionsnecessarytocomplywiththerequirementsofthissection.
+27 IV. Nothing in this section shall limit or prohibit the governor from consenting to the
+28 deployment of any New Hampshire national guard member under Title 32 of the United States
+29 Code.
+30 V. Nothing in this section shall limit nor prohibit the participation of the New Hampshire
+
+HB143-FN-ASINTRODUCED
+-Page2-
+1 national guard in training exercises outside of the continental United States under Title 10 of the
+2 UnitedStatesCodeorintrainingwithfriendlyforeigncountriesunder10U.S.C.section321.
+3 VI. Nothing in this section shall limit or prohibit the participation of the New Hampshire
+4 national guard in the capacity of humanitarian and civic assistance provided in conjunction with
+5 militaryoperationspursuantto10U.S.C.section401.
+6 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0418
+12/14/2026
+HB 143-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring an official declaration of war for the activation of the New
+Hampshire national guard in a foreign state.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures, to the extent federal funding is withheld and the State chooses to
+replace such funding. This bill does not include an appropriation for this purpose. The potential impacts are
+outlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Upto
+Upto$55,000,000 Upto$55,000,000
+Revenue $0 $55,000,000
+Decrease Decrease
+Decrease
+RevenueFund(s) FederalFundsIncludedinStateOperatingandCapitalBudgets
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 Indeterminable Indeterminable Indeterminable
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill, effective 60 days after its passage, would prohibit the Governor from releasing any New Hampshire
+National Guard (NHNG) member from the state onto Title 10 Active Duty for overseas combat missions
+unlesstheUSCongresshaspassedanofficialdeclarationofwarortakeactionpursuanttoArticleI,Section8,
+Clause15oftheU.S.Constitution.
+FederallawprovidesauthoritytocalltheNationalGuardtoactivedutywhichmaycauseaconflictwithstate
+lawifthisbillweretotakeeffect.Notcomplyingwithfederallawmayresultinfederalfundingbeingwithheld.
+The Department of Military Affairs and Veterans Services states, if passed, this legislation would put at risk
+$395 million in federal funding annually. Of this amount about $55 million is included in the state operating
+andcapitalbudgetsaspresentedinthetableabove.Thesefundssupporttheoperationsandmaintenanceofthe
+NHNG. To maintain the current levels of operational capability, the State would need to replace the federal
+
+funds. The costs include but are not limited to the operation and maintenance of military equipment, major
+weaponssystems,pay,allowancesandbenefits,andfacilityoperations,maintenanceandconstruction.
+ThefiscalimpactwasdeterminedbysummingthefederalfundingallocatedtotheNHNGannuallyincluding
+funding accounted for in the state biennial budgets and federal funds not passed through the state (i.e. federal
+payandbenefits,equipmentandoperationsandmaintenancecosts).
+Federalfundingnotincludedinstateappropriationsincludes:
+· $200millionperayearforfederalmilitaryandcivilianandbenefits.
+· $140millionperayearforfederalconstruction,operations,andmaintenance.
+Federalfundingincludedinstateoperatingandcapitalbudgetsincludes:
+· ·$33millionfortheoperatingbudgetperyear.
+· ·Approximately$22millionforthecapitalbudgetperyear.
+It is not known if any decrease to Federal Funds that are included in the state operating and capital budgets
+willbereplacedwithGeneralFundstodeterminetheexactfiscalimpact.Additionally,itisassumedanyfiscal
+impactfromthisbillwillnotoccuruntilFY2028.
+SOURCE(S)
+DepartmentofMilitaryAffairsandVeteransServices

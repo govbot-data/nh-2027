@@ -1,0 +1,10 @@
+Title: HR4 — Introduced - NH General Court
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+HR4 — Introduced - NH General Court Skip to bill text HR4 — Introduced New Bill Status Search HOUSE RESOLUTION NO. 4 RESOLVED, that the Speaker may employ such personnel as he may deem necessary and, with the approval of the House subcommittee of the Committee on Legislative Facilities, may fix their compensation in accordance with RSA 17-E:5.

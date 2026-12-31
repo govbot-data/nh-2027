@@ -1,0 +1,61 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB264 -ASINTRODUCED
+2027SESSION
+27-0806
+11/05
+264
+SENATEBILL
+ANACT relativetotherighttocureanunlawfuldiscriminatorypractice.
+SPONSORS: Sen.Reardon,Dist15
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill gives persons accused of unlawful discriminatory practices the opportunity to cure the
+discriminatory conduct or comply with the law within 30 days of receiving notice of the complaint
+againstthem.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB264-ASINTRODUCED
+27-0806
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotherighttocureanunlawfuldiscriminatorypractice.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 State Commission for Human Rights; Procedure on Complaints. Amend RSA 354-A:21, II(a)
+2 toreadasfollows:
+3 II.(a) After the filing of any complaint, one of the commissioners designated by the chair
+4 shall make, with the assistance of the commission's staff, prompt investigation in connection
+5 therewith; during the course of the investigation, the commission shall encourage the parties to
+6 resolve their differences through settlement negotiations; and if such commissioner shall determine
+7 after such investigation that probable cause exists for crediting the allegations of the complaint, the
+8 commissioner shall immediately endeavor to eliminate the unlawful discriminatory practice
+9 complained of by conference, conciliation and persuasion. As a part of the conciliation process,
+10 the respondent shall be given the opportunity to cure the violation or comply with the law.
+11 If the respondent does not cure the violation or comply with the law within 30 days after
+12 receiving the notice, the matter may continue before the commission or as otherwise
+13 provided in this section. The members of the commission and its staff shall not disclose what has
+14 occurred in the course of such endeavors, provided that the commission may publish the facts in the
+15 case of any complaint which has been dismissed, and the terms of conciliation when the complaint
+16 has been so disposed of. When the investigating commissioner finds no probable cause to credit the
+17 allegationsinthecomplaint,thecomplaintshallbedismissed,subjecttoarightofappealtosuperior
+18 court. To prevail on appeal, the moving party shall establish that the commission decision is
+19 unlawfulorunreasonablebyaclearpreponderanceoftheevidence. Thefindingsoftheinvestigating
+20 commissioner upon questions of fact shall be upheld as long as the record contains credible evidence
+21 tosupportthem. Ifitreversesthefindingoftheinvestigatingcommissioner,thesuperiorcourtshall
+22 remand the case for further proceedings in accordance with RSA 354-A:21, II, unless the
+23 complainant or respondent elects to proceed with a hearing in superior court pursuant to RSA 354-
+24 A:21-a.
+25 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB196-FN-ASINTRODUCED
+2027SESSION
+27-0983
+07/05
+196-FN
+SENATEBILL
+ANACT relativetoresortclubmemberships.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. Fenton, Dist 10; Sen. Reardon, Dist 15; Rep. Arnold.
+Davis,Coos2;Rep.Ouellet,Coos3
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill exempts 4-season private resort membership programs from the land sales full
+disclosureactunderRSA356-AandthecondominiumactunderRSA356-B.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB196-FN-ASINTRODUCED
+27-0983
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoresortclubmemberships.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Statement of Purpose. The general court hereby finds that 4-season private resort
+2 membershipprograms,underwhichmembersacquireacontractualentitlementtoutilizeresortclub
+3 properties, including the right to reserve the use of accommodations from a pool of accommodations
+4 on a space-available basis without acquiring a deeded, leasehold, or other exclusive right to occupy
+5 any particular lot, parcel, or unit, differ in character from the fixed-interval interests that RSA 356-
+6 A and RSA 356-B were designed to regulate. The purpose of this act is to clarify that such
+7 membershipsarenottimesharinginterestsorlotssubjecttoregistrationunderthosechapters.
+8 2 LandSalesFullDisclosureAct;Definitions. AmendRSA356-A:1,XVItoreadasfollows:
+9 XVI. "Time sharing interest" means the exclusive right to occupy one or more lots, parcels,
+10 or units, including campground sites, for less than 60 days each year for a period of more than 5
+11 years from the date of execution of an instrument for the disposition of such right, regardless of
+12 whethersuchright isaccompanied byafeesimpleinterestor aleasehold,or neither ofthem, insaid
+13 lots, parcels or units. Time sharing interest shall include "interval ownership interest," "vacation
+14 license," or any other similar term, but shall not include a resort club membership as defined
+15 inparagraphXVIII;
+16 3 New Paragraphs; Land Sales Full Disclosure Act; Definitions. Amend RSA 356-A:1 by
+17 insertingafterparagraphXVIIthefollowingnewparagraphs:
+18 XVIII. "Resort club membership" means a contractual membership, license, or right,
+19 howeverdenominated,foruseofarecreationalfacilityoperatedonayear-roundbasisandproviding,
+20 among other amenities, golf, ski, dining and overnight accommodations, and shall include a right
+21 evidenced by the membership interests offered by the owner of the recreational facility that entitles
+22 theholder touse certain of theamenities as described intheoffered membership, including, without
+23 limitation,reservationsfortheuseofclubaccommodations,providedthat:
+24 (a) The holder does not acquire, by deed, lease, or other instrument, any fee simple
+25 interest,leaseholdinterest,lifeestate,orotherlegalorequitableinterestinrealproperty;
+26 (b) The holder does not acquire an exclusive right to occupy any specific lot, parcel, unit,
+27 orcampgroundsite;
+28 (c) No instrument evidencing the resort club membership is recorded, or is intended to
+29 berecorded,inanyregistryofdeeds;
+30 (d) It is not transferable without the express consent of the owner of the recreational
+31 facility;and
+
+SB196-FN-ASINTRODUCED
+-Page2-
+1 (e) The owner of the recreational facility offering a resort club membership shall, before
+2 the purchaser signs any contract for the membership, deliver to the purchaser a written disclosure
+3 stating that the membership does not convey any ownership or exclusive occupancy right in real
+4 property, that use of club accommodations is subject to availability, and describe the purchaser's
+5 cancellation rights, the membership's duration, and all fees and assessments payable by the
+6 member;
+7 XIX. "Club accommodations" means the lots, parcels, units, campground sites, or other
+8 accommodations, wherever located, that are owned, leased, or otherwise made available by or
+9 through the owner of a resort acting as a sponsor of a resort club membership program or use by its
+10 members.
+11 4 LandSalesFullDisclosureAct;Exemptions. AmendRSA356-A:1,I(g)-(h)toreadasfollows:
+12 (g) Securitiesregisteredwiththeinsurancecommissionerofthisstate;[and]
+13 (h) Any interest in oil, gas or other minerals or any royalty interest therein, if the offer
+14 or disposition of such interests are regulated as securities by any federal agency or by the insurance
+15 commissionerofthisstate;and
+16 (i) Resortclubmemberships,asdefinedinRSA356-A:1,XVIII.
+17 5 CondominiumAct;Definitions. AmendRSA356-B:3,XVIIItoreadasfollows:
+18 XXVIII. "Time sharing interest" means the exclusive right to occupy one or more units for
+19 less than 60 days each year for a period of more than 5 years from the date of execution of an
+20 instrumentforthedispositionofsuchright,regardlessofwhethersuchrightisaccompaniedbyafee
+21 simple interest or a leasehold interest, or neither of them, in a condominium unit. Time sharing
+22 interest shall include "interval ownership interest," "vacation license" or any other similar term, but
+23 shallnotincludearesortclubmembershipasdefinedinparagraphXXVIII-a.
+24 6 New Paragraph; Condominium Act; Definitions. Amend RSA 356-B:3 by inserting after
+25 paragraphXVIIIthefollowingnewparagraph:
+26 XXVIII-a. "Resort club membership" shall have the same meaning as set forth in RSA 356-
+27 A: I, XVIII, and shall include a resort club membership under which the club accommodations
+28 consistinwholeorinpartofcondominiumunits.
+29 7 CondominiumAct;Exemptions. AmendRSA356-B:49,I(c)-(d)toreadasfollows:
+30 (c) Pursuanttocourtorder;[and]
+31 (d) Byanygovernmentorgovernmentagency;and
+32 (e) Consistingofaresortclubmembership,asdefinedinRSA356-B:3,XXVIII-a.
+33 8 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0983
+12/21/2026
+SB 196-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to resort club memberships.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill as it is awaiting information from the Department of
+Justice. The Department was contacted on 12/08/2026 for a fiscal note worksheet. When completed, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

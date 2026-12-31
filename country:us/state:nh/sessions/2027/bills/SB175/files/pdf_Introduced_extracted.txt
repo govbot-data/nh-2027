@@ -1,0 +1,97 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB175 -ASINTRODUCED
+2027SESSION
+27-0632
+09/08
+175
+SENATEBILL
+ANACT relativetothestatefirecode.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Altschiller, Dist 24; Sen. Reardon, Dist 15; Sen.
+Creighton, Dist 8; Sen. Carson, Dist 14; Rep. Goley, Hills. 21; Rep. Moffett, Merr.
+4
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Ratifies all amendments reviewed and approved by the board of fire control as of December
+31,2026.
+II. Amends modular building standards by removing the exemption for single-wide structures
+under750squarefeet.
+III. Permits the state fire marshal to investigate in cases involving the release of carbon
+monoxidefromvehicles.
+IV. Establishes a 60 day timeframe to appeal fire code decisions of local fire chiefs to the state
+firemarshal.
+Thisbillisarequestofthedepartmentofsafety.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB175-ASINTRODUCED
+27-0632
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothestatefirecode.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 State Fire Code; Ratification of Amendments; State Board of Fire Control. Pursuant to RSA
+2 153:5,I,thegeneralcourtherebyratifiesallamendmentsreviewedandapprovedbytheboardoffire
+3 controlasofDecember31,2026.
+4 2 ModularBuildingStandards;Definitions. AmendRSA205-C:1,XItoreadasfollows:
+5 XI. "Modular building" means any building of closed construction, which is made or
+6 assembled in manufacturing facilities off the building site, for installation, or assembly and
+7 installation, on the building site. This definition shall not be construed to include any structure
+8 labeled in accordance with the Federal Manufactured Housing Construction and Safety Standards
+9 Actof1974,[norshallitincludesingle-widestructuresunder750squarefeet,providedthattheyare
+10 not for classroom use,] nor shall it include an innovative housing structure pursuant to RSA 674:82
+11 unless the modular program is chosen by the applicant, nor shall it include any recreational vehicle
+12 or park trailer as defined in American National Standards Institute A119.2, Standard for
+13 Recreational Vehicles, or A119.5, Standard for Park Trailers, or any building type not subject to the
+14 requirementsofnationallyrecognizedmodelbuildingcodes.
+15 3 StateBoardofFireControl;Investigations. AmendRSA153:18toreadasfollows:
+16 153:18 Investigations. The state fire marshal may, in addition to the reports made by any fire
+17 chief, whenever the state fire marshal deems it expedient or advisable, investigate or cause to be
+18 investigated, the cause, circumstances, and origin of any fire or building collapse occurring in the
+19 state, by which property is endangered, damaged, or destroyed, or any incident involving the release
+20 of carbon monoxide [other than from a motor vehicle], and may especially examine and decide
+21 whether the same was the result of carelessness, design, or deliberate act. The state fire marshal
+22 shall have the power vested in a justice of the peace to compel the attendance of witnesses to testify
+23 upon an inquiry. Any fire, building collapse, or release of carbon monoxide occurring where death
+24 results shall be reported immediately to the office of the state fire marshal by the fire chief, and the
+25 office of the state fire marshal shall investigate the fire, building collapse, or release of carbon
+26 monoxide within 48 hours after receiving said report. When the cause, origin, and circumstances of
+27 any fire occurring in any city, town, village district, or precinct in this state indicate that such fire
+28 wastheresultofdesignorofsuspiciousorigin,thefirechiefordesigneeshallimmediatelynotifythe
+29 state fire marshal. The state fire marshal shall have the authority to submit his or her findings of
+30 facts inthecasetothestatepolice, countyattorney, or other local authorities who mayassist him or
+
+SB175 -ASINTRODUCED
+-Page2-
+1 herintheprosecutionofthematter.
+2 4 ApprovalofPlansforConstructionorRevisionofAllStateBuildings. AmendRSA153:8-a,III
+3 toreadasfollows:
+4 III. The state fire marshal shall also be responsible for hearing appeals of any decision
+5 issuedbythelocalfirechief,orthefirechief'sdulyauthorizedsubordinates,inaccordancewithRSA
+6 154:2, II. A party has 60 days from the time of the local decision to file the appeal to the
+7 state fire marshal. The state fire marshal shall hold a hearing within 40 days of the receipt of an
+8 appeal,unlessanextensionoftimehasbeengrantedbythestatefiremarshalatthewrittenrequest
+9 of one of the parties, and shall render a decision in writing within 30 days of the conclusion of the
+10 hearing. The review of the state fire marshal shall be de novo. The hearing shall not be bound by
+11 the formal rules of evidence, and the state fire marshal may consider the evidence in the record
+12 transmitted by the fire chief or such other relevant evidence as may be admitted by the state fire
+13 marshal. In considering the appeal, the state fire marshal may affirm, modify, or reverse any
+14 decision issued pursuant to RSA 154:2, II(b). Any party aggrieved by a decision of the state fire
+15 marshal may appeal that decision to the building code review board in accordance with RSA 155-
+16 A:11.
+17 5 EffectiveDate.
+18 I. Section4ofthisactshalltakeeffectJuly1,2027at12:01a.m.
+19 II. Theremainderofthisactshalltakeeffectuponitspassage.

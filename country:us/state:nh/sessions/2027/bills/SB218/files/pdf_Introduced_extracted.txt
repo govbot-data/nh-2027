@@ -1,0 +1,254 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB218-FN-ASINTRODUCED
+2027SESSION
+27-1225
+04/09
+218-FN
+SENATEBILL
+ANACT relativetocoastalresiliencezones.
+SPONSORS: Sen. Altschiller, Dist 24; Rep. McCoy, Rock. 29; Rep. Riggs, Rock. 29; Rep.
+Balboni,Rock.38
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Adds flood resiliency improvements to the definition of qualifying improvements for the
+purposesofC-PACERandR-PACERfunding.
+II. Enables municipalities to exempt the value of flood resiliency improvements from assessed
+valueandgrantanannualpropertytaxcredit.
+III. Enable municipalities to assess a fee on properties in a flood resilience zone to be deposited
+intoanon-lapsingfloodresilienceinvestmentfund.
+IV. Makes an appropriation to the department of business and economic affairs to fund a
+statewideanalysisofthecostsandbenefitsoffloodriskandfloodriskmitigationefforts.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB218-FN-ASINTRODUCED
+27-1225
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetocoastalresiliencezones.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 District; Energy Efficiency and Clean Energy Districts. Amend RSA 53-F:1, IV to read as
+2 follows:
+3 IV. "District" means an energy efficiency and clean energy, or flood resilience district
+4 establishedunderthischapter.
+5 2 New Subparagraph; Definitions; Qualifying Improvement. Amend RSA 53-F:1, XIII by
+6 insertingaftersubparagraph(d)thefollowingnewsubparagraph:
+7 (e) “Flood resiliency improvement” means providing flood and water damage mitigation
+8 and resiliency improvements, prioritizing repairs, replacement, or improvements that qualify for
+9 reductions in flood insurance premiums, including raising a structure above the base flood elevation
+10 to reduce flood damage; constructing a flood diversion apparatus, drainage gate, or seawall
+11 improvement, including seawall repairs and seawall replacements; purchasing flood damage-
+12 resistant building materials; or making electrical, mechanical, plumbing, or other system
+13 improvementsthatreduceflooddamage.
+14 3 Authority. AmendRSA53-F:3toreadasfollows:
+15 53-F:3 Authority.
+16 To achieve the public benefits of protecting the economic and social well-being by reducing
+17 energy costs and enhancing resiliency in the community and risks to the community associated
+18 with future escalation in energy prices, threats to public and private property from more
+19 frequent and severe flooding, and addressing the threat of global climate change, any
+20 municipality which has adopted the provisions of this chapter and established [an energy efficiency
+21 and clean energy] a district may, upon a finding by the governing body of the municipality, after
+22 notice and hearing, that the [energy conservation and efficiency and clean energy] qualifying
+23 improvements will serve the public purposes as set forth in this chapter and not primarily be for the
+24 benefit of private persons or uses even though such private benefits and uses may incidentally
+25 result,dothefollowing:
+26 I. The authority is designated by the legislature to administer the program for all
+27 municipalitieswithinthestate. The authorityis authorized to,at its direction,contract withathird
+28 party, whether private or governmental, to manage the day-to-day administration of the program.
+29 Anticipated expenses for the administration of the program shall be borne by the owners of eligible
+30 propertiesparticipatingintheprogram.
+
+SB218-FN-ASINTRODUCED
+-Page2-
+1 II. A municipality which adopts this chapter shall thereafter be authorized to establish one
+2 or more [energy efficiency and clean energy] districts. A municipality, at its discretion, may
+3 establishthedistrictwithintheentiretyofitsjurisdictionalboundaries.
+4 III. A municipality may enter into an agreement with a property owner to impose a
+5 voluntary special assessment to repay the financing of qualified projects on commercial property
+6 locatedinaregion.
+7 III-a. An assessment may not be imposed to repay the financing of the purchase or
+8 installationofproductsordevicesnotpermanentlyaffixedtocommercialproperty.
+9 III-b. Amunicipality mayenter intoan agreement to imposea voluntaryspecial assessment
+10 only after a project application is approved. The special assessment is created through a written
+11 contract between the municipality and with the recorded property owner of the commercial property
+12 orthepropertyownerofaleaseholdestatetobeassessed.
+13 III-c. Prior to entering into the written assessment contract, the property owner must
+14 receive and furnish to the program administrator a written statement, executed by each holder of a
+15 mortgage or deed of trust on the property securing indebtedness, consenting to the assessment and
+16 indicating that the assessment does not constitute an event of default under the mortgage or deed of
+17 trust.
+18 III-d. To establish a C-PACER program under this chapter, the municipality shall take
+19 actioninthefollowingorder,andadoptaresolutionthatincludes:
+20 (a) A finding that the financing of qualified projects through special assessments is a
+21 validpublicpurpose;
+22 (b) A statement that the municipality intends to authorize direct financing between
+23 propertyownersandcapitalprovidersasthemeanstofinancequalifiedprojects;
+24 (c) A statement that the municipality intends to authorize special assessments, entered
+25 into voluntarily by a property owner with the municipality by means of the written assessment
+26 contract,asthemeanstorepaythefinancingforqualifiedprojectsavailabletopropertyowners;
+27 (d) A description of the types of qualified projects that may be subject to special
+28 assessments;
+29 (e) Adescriptionoftheboundariesoftheregion;
+30 (f) Thatadministrationoftheprogramshallbebytheauthorityoritsdesignee;and
+31 (g) A statement identifying the appropriate municipal program official or department
+32 responsibleforexecutingtheappropriatedocumentationfortheimpositionofaspecialassessment.
+33 III-e. The authority is authorized to impose fees and charges deemed necessary by the
+34 authority for the purposes of administering the program. To the degree collected from the property
+35 owner,theauthorityshallreimburseamunicipalityforactualexpensesincurredbythemunicipality
+36 intheperformanceofthemunicipalities'dutiespursuanttothischapter.
+
+SB218-FN-ASINTRODUCED
+-Page3-
+1 IV. Participate in state or federal programs providing support for [municipal energy
+2 efficiencyandcleanenergyfinance]qualifyingprogramssuchasthoseauthorizedbythischapter.
+3 V. Enter into agreements with owners of eligible property in which the owners have
+4 consented to make [energy conservation and efficiency] qualifying improvements [or clean energy
+5 improvements] to their properties and to have the municipality include a special assessment to pay
+6 for such improvements on their property tax bills, their bills for water or sewer service or another
+7 municipal service, or separate bills, provided that such agreements shall not affect the tax liability
+8 or municipal services charges of other participating or nonparticipating property owners in the
+9 district.
+10 4 AgreementWithPropertyOwner. AmendRSA53-F:4,I(b)toreadasfollows:
+11 (b) The agreement shall stipulate that all funding for the qualifying improvements shall
+12 be made by private lenders pursuant to a separate financing agreement between the lender and the
+13 property owner, and that the financing is secured by a special assessment lien on the eligible
+14 property. The agreement shall include a payment schedule showing the term over which payments
+15 will be due on the assessment, the frequency with which payments will be billed and the amount of
+16 eachpayment,andtheannualamountdueontheassessment. Theobligationsoftheagreementand
+17 lien will run with the eligible property. If the property is sold, the new owner shall automatically
+18 assume the obligations of the agreement, note, and subject to the special assessment lien and shall
+19 be subject to all liability related to such obligations. Upon full payment of the amount of the special
+20 assessment lien, including all outstanding interest and charges and any penalties that may become
+21 due, the municipality shall provide the then participating property owner with a written statement
+22 certifying that the special assessment lien has been paid in full and shall record a discharge of the
+23 lienfrom theprivatelender. For energy conservation andefficiency improvements agreement
+24 withapropertyownershallrequirethatthepropertyownerreportpost-installationenergy
+25 use data for program evaluation purposes over a period determined by the municipality.
+26 For flood resiliency improvements an agreement with a property owner shall require that
+27 the property owner file a report confirming that all agreed upon improvements have been
+28 completed.
+29 5 New Paragraph; Eligibility of Property Owners. Amend RSA 53-F:5 by inserting after
+30 paragraphIVthefollowingnewparagraph:
+31 V. The municipality shall adopt additional criteria, appropriate to C-PACER and R-PACER
+32 programs.
+33 6 QualifyingImprovements. AmendRSA53-F:6,I(a)toreadasfollows:
+34 (a) That the project provides a benefit to the public in the form of energy or water
+35 resource conservation, reduced public health costs and/or risk, flood resiliency improvements, or
+36 reducedpublicemergencyresponsecostand/orrisk.
+37 7 New Subdivision; Flood Resiliency Improvement Exemption. Amend RSA 72 by inserting
+
+SB218-FN-ASINTRODUCED
+-Page4-
+1 aftersection87thefollowingnewsubdivision:
+2 FloodResiliencyImprovementExemption
+3 72:88 Definition of Flood Resiliency Improvement. For purposes of an exemption under RSA
+4 72:89, in this subdivision "flood resiliency improvement” means providing flood and water damage
+5 mitigation and resiliency improvements, prioritizing repairs, replacement, or improvements that
+6 qualify for reductions in flood insurance premiums, including raising a structure above the base
+7 flood elevation to reduce flood damage; constructing a flood diversion apparatus, drainage gate, or
+8 seawall improvement, including seawall repairs and seawall replacements; purchasing flood
+9 damage-resistant building materials; or making electrical, mechanical, plumbing, or other system
+10 improvementsthatreduceflooddamage.
+11 72:89 Exemption for Flood Resiliency Improvement. Each city and town may adopt under RSA
+12 79-E an exemption from the assessed value, for property tax purposes, for real property which is
+13 includes a flood resiliency improvement as defined in RSA 72:88. The value of such exemption shall
+14 not exceed the value of the flood resiliency improvement made and shall attach to the property and
+15 notthepropertyowner.
+16 72:90 Flood Resiliency Improvement Credit. In addition to or in place of an exemption for flood
+17 resiliency improvement as provided under RSA 72:89, each city and town may, upon adoption
+18 pursuanttoRSA72:27-a,offeranannualpropertytaxcreditofbetween$100and$1,000foraperiod
+19 of not to exceed 5 years. The accumulated value of such credit over the period it is offered shall not
+20 exceed the value of the flood resiliency and the credit shall attach to the property and not the
+21 propertyowner.
+22 8 Application for Exemption or Tax Credit. Amend the introductory paragraph of RSA 72:33, I
+23 toreadasfollows:
+24 I. No person shall be entitled to the exemptions or tax credits provided by RSA 72:28, 28-b,
+25 28-c, 29-a, 30, 31, 32, 35, 36-a, 37, 37-a, 37-b, 38-b, 39-b, 62, 66, [and] 70, and 89 unless the person
+26 has filed with the selectmen or assessors, by April 15 preceding the setting of the tax rate, a
+27 permanent application therefor, signed under penalty of perjury, on a form approved and provided
+28 by the commissioner of revenue administration, showing that the applicant is the true and lawful
+29 owner of the property on which the exemption or tax credit is claimed and that the applicant was
+30 dulyqualifieduponApril1oftheyearinwhichtheexemptionortaxcreditisfirstclaimed,or,inthe
+31 case of financial qualifications, that the applicant is duly qualified at the time of application. The
+32 formshallincludethefollowingandsuchotherinformationdeemednecessarybythecommissioner:
+33 9 Procedure for Adoption Modification, or Rescission. Amend the introductory paragraph of
+34 RSA72:27-a,Itoreadasfollows:
+35 I. Any town or city may adopt the provisions of RSA 72:28, RSA 72:28-b, RSA 72:29-a, RSA
+36 72:35, RSA 72:37, RSA 72:37-b, RSA 72:38-b, RSA 72:39-a, RSA 72:62, RSA 72:66, RSA 72:70, RSA
+37 72:76,RSA72:82,RSA72:85,[or]RSA72:87,RSA72:89,orRSA72:90inthefollowingmanner:
+
+SB218-FN-ASINTRODUCED
+-Page5-
+1 10 Appeal from Refusal to Grant Exemption, Deferral, or Tax Credit. Amend RSA 72:34-a to
+2 readasfollows:
+3 72:34-a Appeal From Refusal to Grant Exemption, Deferral, or Tax Credit. Whenever the
+4 selectmenorassessorsrefusetograntanapplicantanexemption,deferral,ortaxcredittowhichthe
+5 applicant may be entitled under the provisions of RSA 72:23, 23-d, 23-e, 23-f, 23-g, 23-h, 23-i, 23-j,
+6 23-k,28, 28-b, 28-c, 29-a,30, 31, 32, 35,36-a, 37, 37-a, 37-b,38-a, 38-b, 39-a, 39-b,41, 42, 62, 66, [or]
+7 70, 89, or 90 the applicant may appeal in writing, on or before September 1 following the date of
+8 noticeoftaxunderRSA72:1-d,totheboardoftaxandlandappealsorthesuperiorcourt,whichmay
+9 orderanexemption,deferral,ortaxcredit,oranabatementifataxhasbeenassessed.
+10 11 New Section; Flood Resilience Investment Funds. Amend RSA 72 by inserting after section
+11 11-athefollowingnewsection:
+12 72:11-b FloodResilienceInvestmentFunds.
+13 I. The legislative body of a municipality may vote to apply and collect a municipal flood
+14 resilience fee on each property within the entire town or city or within only a designated flood
+15 resiliencydistrictasdefinedinRSA53-F,fordepositintoafloodresilienceinvestmentfund. Thefee
+16 may be collected as an additional assessment on the assessed value of all property in the designated
+17 flood resilience district of up to $0.50 per $1,000 assessed valuation. Enforcement powers for
+18 nonpayment shall be the same as those provided under RSA 31:39-c, RSA 31:39-d, and RSA 47:17-b,
+19 relativetoenforcementofordinances.
+20 II. The revenues collected shall be deposited in a flood resilience investment fund
+21 established by the municipality under the provisions of RSA 31:95-c or RSA 47:1-b. Such flood
+22 resilience investment fund shall bestructured in such away that other sources of public and private
+23 funding intended to address risks from flooding in the flood resilience district may be deposited into
+24 it and so that funding (through grants or below market loans) can be provided to individuals and
+25 businesses within the flood resiliency districts who are intending to invest in qualifying flood
+26 resilienceimprovements.
+27 12 Appropriation; Statewide Economic Impact Study. The sum of $500,000 for the fiscal year
+28 ending June 30, 2027 is hereby appropriated to the department of business and economic affairs to
+29 fund a statewide analysis of the costs and benefits of flood risk and flood risk mitigation efforts.
+30 This study shall include a comprehensive analysis of the fiscal and economic impacts of flood risk
+31 mitigation across all flood-prone properties in New Hampshire; an assessment of statewide property
+32 elevationstrategies,examiningvaryingfloodrisks, propertyvalues,and climateprojectionslike sea-
+33 level rise; quantifying benefits such as reduced damages, increased property values, and enhanced
+34 tax revenues, while highlighting the costs of inaction, including displacement and economic decline;
+35 equipping policymakers with data to guide flood mitigation investments using GIS mapping, climate
+36 modeling, and economic forecasting; forecasting the economic ripple effects of mitigation measures—
+37 such as job creation and insurance premium savings—and prioritizing high-risk areas for targeted
+
+SB218-FN-ASINTRODUCED
+-Page6-
+1 action;andemphasizingthelong-termeconomicbenefits ofproactiveadaptation. Thiseffortaims to
+2 position New Hampshire as a leader in climate resilience and sustainable growth. This
+3 appropriationshallbeoffsetbyanyfederalorprivategrantsthedepartmentisabletosecureforthis
+4 purpose. The governor is authorized to draw a warrant for said sum out of any money in the
+5 treasurynototherwiseappropriated.
+6 13 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-1225
+12/17/2026
+SB 218-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to coastal resilience zones.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislation service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/14/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

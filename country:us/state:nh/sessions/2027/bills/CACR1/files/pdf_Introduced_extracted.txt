@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+CACR1-ASINTRODUCED
+2027SESSION
+27-0280
+12/08
+CONSTITUTIONALAMENDMENT
+1
+CONCURRENTRESOLUTION
+RELATINGTO: theNewHampshirepresidentialprimary.
+PROVIDINGTHAT: the New Hampshire presidential primary shall be the first presidential
+primaryofapresidentialelectioncycle.
+SPONSORS: Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Creighton, Dist 8; Sen.
+Gannon,Dist23;Sen.Pearl,Dist17
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This constitutional amendment concurrent resolution establishes the New Hampshire
+presidentialprimaryasthefirstsuchelectoralcontestinthenation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype
+
+CACR1-ASINTRODUCED
+27-0280
+12/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+CONCURRENTRESOLUTIONPROPOSINGCONSTITUTIONALAMENDMENT
+RELATINGTO: theNewHampshirepresidentialprimary.
+PROVIDINGTHAT: the New Hampshire presidential primary shall be the first presidential
+primaryofapresidentialelectioncycle.
+BeitResolvedbytheSenate,theHouseofRepresentativesconcurring,thatthe
+ConstitutionofNewHampshirebeamendedasfollows:
+1 I. That the second part of the constitution be amended by inserting after article 100 the
+2 followingnewarticle:
+3 [Art] 100-a. [Presidential Primary]. The New Hampshire presidential primary shall be at least
+4 oneweekbeforeanysimilarnominatingcontest.
+5 II. That the above amendment proposed to the constitution be submitted to the qualified
+6 votersofthestateatthestategeneralelectiontobeheldinNovember,2028.
+7 III. That the selectmen of all towns, cities, wards and places in the state are directed to
+8 insert in their warrants for the said 2028 election an article to the following effect: To decide
+9 whether the amendments of the constitution proposed by the 2027 session of the general court shall
+10 beapproved.
+11 IV. Thatthewordingofthequestionputtothequalifiedvotersshallbe:
+12 “Are you in favor of amending the second part of the constitution by inserting after article 100 the
+13 followingnewarticle:
+14 [Art] 100-a. [Presidential Primary]. The New Hampshire presidential primary shall be at least
+15 oneweekbeforeanysimilarnominatingcontest.”
+16 V. That the secretary of state shall print the question to be submitted on a separate ballot
+17 with other constitutional questions or on the official ballot. The ballot containing the question shall
+18 include2ovalsnexttothequestionallowingthevotertovote“Yes”or“No.” Ifnoovalismarked,the
+19 ballotshallnotbecountedonthequestion. Theoutsideoftheballotshallbethesameastheregular
+20 official ballot except that the words “Questions Relating to Constitutional Amendments proposed by
+21 the2027GeneralCourt”shallbeprintedinboldtypeatthetopoftheballot.
+22 VI. Thatiftheproposedamendmentisapprovedby2/3ofthosevotingontheamendment,it
+23 becomeseffectivewhenthegovernorproclaimsitsadoption.
+24 VII. Voters'Guide.
+25 AT THE PRESENT TIME, the first in the nation presidential primary is not
+26 prescribedintheNewHampshireconstitution.
+27 IF THE AMENDMENT IS ADOPTED, the first in the nation presidential primary
+
+CACR1-ASINTRODUCED
+-Page2-
+1 shallbeestablishedintheNewHampshireconstitution.

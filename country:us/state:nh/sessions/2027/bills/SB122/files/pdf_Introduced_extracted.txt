@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB122-FN-ASINTRODUCED
+2027SESSION
+27-1475
+07/05
+122-FN
+SENATEBILL
+ANACT extendingtheCooscountyjobcreationtaxcredit.
+SPONSORS: Sen.Rochefort,Dist1;Rep.S.King,Coos4
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbillextendstheCooscountyjobcreationtaxcredituntil2037.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB122-FN-ASINTRODUCED
+27-1475
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT extendingtheCooscountyjobcreationtaxcredit.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Business Enterprise Tax; Coos County Job Creation Tax Credit. Amend RSA 77-E:3-c, II to
+2 readasfollows:
+3 II. After being initially granted, the tax credit shall be renewable for 4 consecutive
+4 additional years, provided that no additional tax credit shall be granted under this chapter for any
+5 taxperiodafterDecember31,[2027]2037.
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1475
+12/03/2026
+SB 122-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT extending the Coos county job creation tax credit.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Theestimatedimpactmay be overstatedor understatedforfuture years dependingonthe actualutilizationof
+theCoosCountyJobCreationTaxCredit. Thepotentialfiscalimpactisoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Average Average Average
+Estimated Estimated Estimated
+Revenue $0
+Decreaseof Decreaseof Decreaseof
+$181,600 $181,600 $181,600
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill extends the Coos County Job Creation Tax Credit. Under current law, the credit is not allowed for
+any tax period after December 31, 2027, however this bill changes it to be for tax periods after December 31,
+2037.ChangingthesunsetdateofthecreditwillresultinacontinueddecreaseofGeneralFundandEducation
+Trust Fund revenue due to the credit being applied to the Business Profits Tax and Business Enterprise Tax.
+The average of total Coos County Job Creation tax credits used for the period of FY 2021 through FY 2025
+was$181,600.Seetable1below:
+Table1:CoosCountyJobCreationTaxCreditUtilization
+FY2021 FY2022 FY2023 FY2024 FY2025
+
+CreditUsed $165,000 $96,000 $193,000 $240,000 $214,000
+# of Taxpayers 38 24 45 52 53
+UtilizingCredit
+Source:TaxExpenditureandPotentialLiabilityReport,FiscalYear2025.
+SOURCE(S)
+None

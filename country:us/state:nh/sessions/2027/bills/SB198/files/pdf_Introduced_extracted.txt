@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB198 -ASINTRODUCED
+2027SESSION
+27-1021
+06/09
+198
+SENATEBILL
+ANACT relativetotheuniformityofstateenvironmentalrequirements.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Birdsell, Dist 19; Sen. Reardon, Dist 15; Sen. McConkey,
+Dist3
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes uniform state environmental requirements and prohibits municipalities
+fromimposingcertainenvironmentalrequirements.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB198-ASINTRODUCED
+27-1021
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheuniformityofstateenvironmentalrequirements.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Uniform State Environmental Requirements. Amend RSA 21-O by inserting
+2 aftersection1-bthefollowingnewsection:
+3 21-O:1-c UniformStateEnvironmentalRequirements.
+4 I. Inthissection:
+5 (a) "Department"meansthedepartmentofenvironmentalservices.
+6 (b) "State environmental requirement" means an environmental standard or permitting,
+7 approval, inspection, testing, monitoring, reporting, or certification requirement expressly
+8 established by a statute administered by the department or a rule adopted by the department
+9 pursuanttoRSA541-A.
+10 (c) "Municipality" means any city, town, village district, or other municipal corporation
+11 anditsboards,commissions,departments,officers,employees,andagents.
+12 II. Except as provided in this section, and notwithstanding any other provision of law, a
+13 municipalityshallnot:
+14 (a) Impose an environmental requirement more stringent than a state environmental
+15 requirementaddressingthesameparticulartechnicalissueorenvironmentalimpact.
+16 (b) Require a separate municipal environmental permit or approval, or additional
+17 environmental inspection, testing, monitoring, reporting, certification, or technical review,
+18 addressingthatsameissueorimpact.
+19 (c) Charge a fee for, or deny or impose a condition for approval, any requirement that is
+20 prohibitedbythissection.
+21 (d) Require a new or amended department approval solely to satisfy a requirement
+22 prohibitedbythissection.
+23 III. State regulation of a general environmental subject shall not, by itself, prohibit
+24 municipalrequirementsaddressingadifferenttechnicalissueorenvironmentalimpact.
+25 IV.(a) Nothinginthissectionshalllimit:
+26 (1) Municipal authority to establish and enforce permitted uses, density, minimum
+27 lotarea,frontage,buildingheight,lotcoverage,andbuildingsetbacksfrompropertyboundaries.
+28 (2) Municipal authority over other land-use matters not expressly regulated by a
+29 statuteadministeredbythedepartmentoraruleadoptedbythedepartment.
+30 (3) Municipal review reasonably necessaryto administer the standards preserved by
+31 subparagraph(a).
+
+SB198 -ASINTRODUCED
+-Page2-
+1 (4) Receipt of department applications and approvals, comments or participation in
+2 departmentproceedings,orinspectionsandotherdutiesexpresslyauthorizedbystatelaw.
+3 (5) Municipalenvironmentalrequirements addressingaparticulartechnicalissue or
+4 environmentalimpactforwhichnostateenvironmentalrequirementhasbeenexpresslyestablished.
+5 (b) Municipal review shall not require a separate environmental approval or
+6 independently reconsider the department’s determination on an issue or impact governed by
+7 paragraphII.
+8 V. Thissectionshallnotprohibit:
+9 (a) Enforcement of stateenvironmental requirements totheextent otherwiseauthorized
+10 bylaw.
+11 (b) Requirements necessary to comply with federal law or an enforceable condition of a
+12 federalpermit.
+13 (c) Connection requirements, service requirements, or charges reasonably necessary to
+14 operateamunicipallyownedwaterorwastewatersystem.
+15 (d) Actions otherwise authorized by law to abate a specifically identified actual nuisance
+16 or imminent and substantial threat to public health or safety, provided such action is limited to
+17 correcting the identified condition and does not establish a generally applicable requirement
+18 prohibitedbythissection.
+19 VI. This section shall apply to applications pending on or submitted after the effective date
+20 of this section regardless of when an applicable municipal requirement was adopted. It shall not
+21 invalidate or modify a condition of a municipal approval issued prior to the effective date of this
+22 section.
+23 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

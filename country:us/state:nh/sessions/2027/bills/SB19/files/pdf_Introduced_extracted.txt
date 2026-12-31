@@ -1,0 +1,98 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB19-ASINTRODUCED
+2027SESSION
+27-0288
+09/07
+19
+SENATEBILL
+ANACT relative to the procedures of the housing appeals board and the board of tax and
+landappeals.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires that the housing appeals board remand a matter back to a municipality for further
+factfindingshouldjusticesorequire.
+II. Makes changes to the authority and procedures of the board of tax and land appeals,
+includingeliminatingauthorityfortechnicalstaff.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB19-ASINTRODUCED
+27-0288
+09/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the procedures of the housing appeals board and the board of tax and
+landappeals.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 HousingAppealsBoard;HearingProcedure. AmendRSA679:9,Itoreadasfollows:
+2 I. Appeals to the board shall be consistent with appeals to the superior court pursuant to
+3 RSA677:4throughRSA677:16. Appealsshallbeonthecertifiedrecord,andexceptinsuchcasesas
+4 justicemaywarrant,inthesolediscretionoftheboard,no additionalevidencewill beintroduced. If
+5 justice requires the record be further developed, the board shall remand the matter to the
+6 municipality for further fact finding. Consistent with the contested case provisions of RSA 541-
+7 A, the rules of evidence shall not strictly apply. In addition to the provisions of RSA 91-A, the board
+8 shall record the proceedings of any hearing before it and shall make such recording available to the
+9 public for inspection and recording from the date of the hearing to a date which is 15 working days
+10 after the board has made a final decision on the matter which is the subject of the hearing, or, if an
+11 appeal is made from such decision, the date upon which the matter has been finally adjudicated,
+12 whicheverdateislater.
+13 2 BoardofTaxandLandAppeals;Authority. AmendRSA71-B:5,Itoreadasfollows:
+14 I. Tohear and determineall matters involvingquestions of taxationproperlybrought before
+15 it. Such matters may be brought before the board at the pleasure of the taxpayer or as otherwise
+16 provided by law. In determining matters before it, the board [may] shall not institute its own
+17 investigation[,orholdhearings,ortakesuchotheractionasitshalldeemnecessary].
+18 3 BoardofTaxandLandAppeals;HearingProcedure. AmendRSA71-B:7toreadasfollows:
+19 71-B:7 HearingProcedure. Whenevertheboardshallholdhearings,itshallnotbeboundbythe
+20 strictrulesofevidenceadheredtointhesuperiorcourtsinthisstate. Theboardshallintroduceinto
+21 evidence and may take into consideration in determining any question any information [obtained
+22 through its own investigation, including information] obtained by persons employed under RSA 71-
+23 B:14. In addition to the provisions of RSA 91-A, the board shall tape record the proceedings of any
+24 taxation hearing before it and shall make such tape recording available to the public for inspection
+25 and recording from the date of the hearing to a date which is 15 working days after the board has
+26 madeafinal decisionon thematter whichis the subject of thehearing, or, if anappeal is made from
+27 suchdecision,thedateuponwhichthematterhasbeenfinallyadjudicated,whicheverdateislater.
+28 4 BoardofTaxandLandAppeals;Staff. AmendRSA71-B:14toreadasfollows:
+29 71-B:14 Staff. The board shall have such clerical [and technical] staff as may be necessary
+30 withinthelimitsofappropriationmadetherefor.
+
+SB19-ASINTRODUCED
+-Page2-
+1 5 AppealtoBoardofTaxandLandAppeals. AmendRSA79-A:9,II-IVtoreadasfollows:
+2 II. The board of tax and land appeals shall [investigate] review the matter and, if
+3 necessary, shall hold a hearing if requested as herein provided. The board shall make such order
+4 thereonasjusticerequires,andsuchordershallbeenforceableasprovidedhereafter.
+5 III. Upon receipt of an application under the provisions of paragraph I, the board of tax and
+6 land appeals shall give notice in writing to the affected town or city of the receipt of the application
+7 by mailing such notice to the town or city clerk thereof by certified mail. Such town or city may
+8 request in writing a hearing on such application within 30 days after the mailing of such notice and
+9 not thereafter. If a hearing is requested by a town or city, the board shall, not less than 30 days
+10 prior to the date of hearing upon such application, give notice of the time and place of such hearing
+11 totheapplicantandthetownorcityinwriting. Nothingcontainedhereinshallbeconstruedtolimit
+12 therightsoftaxpayerstoahearingbeforetheboardoftaxandlandappeals.
+13 IV. The applicant and the town or city shall be entitled to appear by counsel, may present
+14 evidence to the board of tax and land appeals and may subpoena witnesses. Either party may
+15 request that a stenographic record be kept of the hearing at their expense. Any [investigative]
+16 reportfiledbythestaffoftheboardshallbemadeapartofsuchrecord.
+17 6 Board of Tax and Land Appeals; Determination of Just Compensation. Amend RSA 498-A:25
+18 toreadasfollows:
+19 498-A:25 Method of Determination. The board shall proceed to a determination of just
+20 compensation and shall hear evidence in that regard offered by the parties. The board shall first
+21 determine total compensation to be awarded on account of the taking and, if there is more than one
+22 person entitled to compensation, the award shall be apportioned among such persons, to each his
+23 proportionate share of the total compensation so found. [The board may use its staff appraisers in
+24 evaluatingacasebeforeit.]
+25 7 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

@@ -1,0 +1,75 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB221-FN-A-ASINTRODUCED
+2027SESSION
+27-1244
+07/05
+221-FN-A
+SENATEBILL
+ANACT appropriating funds from the education trust fund to the department of education
+forthepurposeofprovidingeducationallearningplatformsinschools.
+SPONSORS: Sen.McCarthy,Dist16;Sen.McLaughlin,Dist9;Sen.Webber,Dist2
+COMMITTEE: EducationFinance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillappropriatesfundsfromtheeducationtrustfundtothedepartmentofeducationforthe
+purposeofprovidingeducationallearningplatformsinschools.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB221-FN-A-ASINTRODUCED
+27-1244
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT appropriating funds from the education trust fund to the department of education
+forthepurposeofprovidingeducationallearningplatformsinschools.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation; Department of Education. Notwithstanding RSA 198:39, I, there is hereby
+2 appropriated to the department of education the sum of $2,500,000 for the fiscal year ending June
+3 30, 2028, and the sum of $2,500,000 for the fiscal year ending June 30, 2029, for the purpose of
+4 providing learning platforms that provide high-quality instructional materials across all content
+5 areas, including career pathways that connect classroom learning with real-world career
+6 opportunities,toensurethatallK-12studentsinNewHampshirehaveaccesstoevidence-basedand
+7 content-rich learning outcomes. The governor is authorized to draw a warrant for said sums out of
+8 anymoneyintheeducationtrustfundnototherwiseappropriated.
+9 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1244
+Revised12/29/2026
+SB 221-FN-A- Fiscal Note
+Bill As Introduced
+AN ACT appropriating funds from the education trust fund to the department of
+education for the purpose of providing educational learning platforms in
+schools.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state education trust fund expenditures and includes an appropriation. The potential
+impactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $2,500,000 $2,500,000 $0
+FundingSource(s) EducationTrustFund
+PotentialCosts $0 $2,500,000 $2,500,000 $0
+FundingSource(s) EducationTrustFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill appropriates $2,500,000 in each of FY 2028 and FY 2029 from the Education Trust Fund to the
+Department of Education to provide K-12 students with access to educational learning platforms across all
+subjectareas,includingcareer pathways.Itis assumed$2,500,000wouldbeexpendedineachfiscalyear.For
+informationalpurposes,$1,500,000wasprovidedforthispurposeineachofFY2026andFY2027.
+SOURCE(S)
+DepartmentofEducation

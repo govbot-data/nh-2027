@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB259 -ASINTRODUCED
+2027SESSION
+27-0653
+11/05
+259
+SENATEBILL
+ANACT relativetothemechanicallicensingboard.
+SPONSORS: Sen.Reardon,Dist15;Sen.Long,Dist20;Rep.Hakken-Phillips,Graf.12
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the number of licensed fuel gas fitters on the mechanical licensing board and
+increasesthenumberofvotesneededtoobtainanaffirmativevoteofappointedmechanicallicensing
+boardmembers.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB259-ASINTRODUCED
+27-0653
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothemechanicallicensingboard.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 MechanicalLicensing;Board. AmendRSA153:27-a,III(b)toreadasfollows:
+2 (b) [One] Two licensed fuel gas [fitter] fitters, one of whom shall represent the
+3 propane fuel industry, who are not plumbers and are actively working in the trade as [a] fuel
+4 gas[fitter]fitters.
+5 2 Mechanical Licensing; Rulemaking. Amend the introductory paragraph of RSA 153:28, I to
+6 readasfollows:
+7 I. Notwithstanding RSA 21-G:9, the board, with an affirmative vote of at least [4] 5 of the
+8 appointed board members, in consultation with the office of professional licensure and certification
+9 and with the approval of the executive director of the office of professional licensure and
+10 certification, shall adopt rules, pursuant to under RSA 541-A, necessary for the proper
+11 implementation of the licensure requirements established in this subdivision, which shall include
+12 thefollowing:
+13 3 MechanicalLicensing;Rulemaking. AmendRSA153:28,IIItoreadasfollows:
+14 III. Notwithstanding RSA 21-G:9, the board, with an affirmative vote of at least [4] 5 of the
+15 appointed board members, in consultation with the office of professional licensure and certification
+16 and with the approval of the executive director of the office of professional licensure and
+17 certification, shall adopt technical standards for fuel gas fitting and plumbing by rule under RSA
+18 541-A. TheboardshalluseapplicablecodesasadoptedbythestateofNewHampshire.
+19 4 MechanicalLicensing;Examinations;Licenses. AmendRSA153:29,Itoreadasfollows:
+20 I. Notwithstanding RSA 21-G:9, the board, with an affirmative vote of at least [4] 5 of the
+21 appointed board members, shall establish, through rulemaking pursuant to RSA 541-A, the nature
+22 oftheexaminationsrequiredforissuanceoffuelgasfitterlicensesandplumberslicenses. Thescope
+23 of such examinations and the methods of procedure shall be prescribed by the board. This may
+24 includeanoutsideorganizationapprovedbytheboard.
+25 5 MechanicalLicensing;BusinessEntities. AmendRSA153:29-a,IIItoreadasfollows:
+26 III. The board, with an affirmative vote of at least [4] 5 of the appointed board members,
+27 shall adopt rules, pursuant to RSA 541-A, relative to the application and renewal eligibility
+28 requirements in addition to those in this subdivision for a fuel gas fitter license or plumber for
+29 businessentitiesissuedpursuanttothissection.
+30 6 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

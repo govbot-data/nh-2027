@@ -1,0 +1,95 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB260-FN-ASINTRODUCED
+2027SESSION
+27-0657
+12/07
+260-FN
+SENATEBILL
+ANACT authorizingtheGreaterConcordChamberofCommerce,oritssuccessorentity,to
+installandmaintainanadvertisingdevicenearexit12NorthonInterstate93.
+SPONSORS: Sen.Reardon,Dist15
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes tho Greater Concord Chamber Of Commerce, or its successor entity, to
+install and maintain one advertising device near exit 12 on Interstate 93 for the sole purpose of
+promotingcertaineventsanddestinationsindowntownConcord.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB260-FN-ASINTRODUCED
+27-0657
+12/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT authorizingtheGreaterConcordChamberofCommerce,oritssuccessorentity,to
+installandmaintainanadvertisingdevicenearexit12NorthonInterstate93.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Regulation of Erection and Maintenance Of Certain Advertising Devices;
+2 Federal Highway or Turnpike Adjacent Areas; Permissible Location Added. Amend RSA 236:74, IV
+3 byinsertingaftersubparagraph(g)thefollowingnewsubparagraph:
+4 (h) Notwithstanding any provision of this paragraph to the contrary, the Greater
+5 Concord Chamber of Commerce, or any successor nonprofit organization that exists to promote
+6 visitation and commerce in the downtown area of Concord, may erect and maintain one advertising
+7 device in the current location of existing offsite signage that is within 500 feet of exit 12 North on
+8 Interstate 93 in Concord for the sole purpose of promoting nonprofit events and places of interest in
+9 thedowntownareaofConcord. Suchdeviceshall:
+10 (1) Be located in the parcel already in existence as of the effective date of this
+11 subparagraph;
+12 (2) Comply with the structural and design standards in the zoning ordinance of the
+13 cityofConcord,providedthattheadvertisingdevicemaybeaslargeasthelargestsignpermittedby
+14 the sign ordinance of Concord, may be internally lit, and may allow for a change in message or
+15 promotiononly4timesinany24-hourperiod;
+16 (3) Display and promote any events and destinations sponsored by Concord based
+17 not-for-profit entities, subject to the right of the Greater Concord Chamber of Commerce or its
+18 successor organization, to include up to 20 percent of any display for for-profit entities to offset the
+19 costsoferectionandmaintenanceofthedeviceorsuchlesseramountasmaybenecessary;
+20 (4) Promote only events that occur in the downtown area of Concord between exits
+21 13and15ofInterstate93;
+22 (5) SpecificallyexcludethecityofConcordasaneligiblesponsor;and
+23 (6) BefundedandmaintainedonlybytheGreaterConcordChamberofCommerceor
+24 itssuccessororganization.
+25 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0657
+12/15/2026
+SB 260-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT authorizing the Greater Concord Chamber of Commerce, or its successor
+entity, to install and maintain an advertising device near exit 12 North on
+Interstate 93.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillcouldimpactstateexpendituresandfederalfundrevenue.Seemethodologybelow.
+METHODOLOGY
+This bill creates an exception to RSA 236:74, IV, which generally prohibits off-premise advertising devices
+within 500 feet of an interstate interchange. The exception allows the Greater Concord Chamber of
+Commerce,or its successor, toerect andmaintain one sign atan existingsign locationnear Exit12 North on
+Interstate 93 in Concord. The Chamber would fund and maintain the sign to promote nonprofit events and
+placesofinterestindowntownConcord.Allotheroutdooradvertisingrequirementsareassumedtoapply.
+The Department of Transportation states the existing Courtyard by Marriott sign, authorized under Chapter
+74, Laws of 2003, may violate the State’s agreement with the Federal Highway Administration (FHWA)
+under the federal Highway Beautification Act. Authorizing a new sign at this location could constitute a
+separate violation and increase the likelihood of federal enforcement action. Under 23 U.S.C. § 131(b), if the
+U.S. Secretary of Transportation determines the State has failed to provide effective control of outdoor
+advertising, the State’s annual federal highway apportionment would be reduced by 10 percent, estimated at
+$20millionto$23millionannually.TheSecretarymaysuspendthereductionifdeemedinthepublicinterest.
+Whilethisriskexistsundercurrentlaw,theextenttowhichthisbillwouldincreaseitisunknown.
+A new permit would be issued in FY 2028 due to the ownership change, regardless of whether the existing
+structure is retained. Processing costs would be absorbed within the Department’s existing budget. Permit
+revenue and ongoing inspection and renewal costs would remain unchanged. Highway Fund expenditures
+couldincreaseiflegalproceedingsariseovercompliancewiththefederalagreement.
+SOURCE(S)
+DepartmentofTransportation

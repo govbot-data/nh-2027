@@ -1,0 +1,209 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB150-FN-ASINTRODUCED
+2027SESSION
+27-0655
+08/05
+150-FN
+SENATEBILL
+ANACT relativetolicenseddirectshippersoftobacco.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Reardon, Dist 15; Sen. Telerski, Dist 13; Sen. Fenton,
+Dist10;Rep.Hunt,Ches.14;Rep.Stringham,Graf.3;Rep.Malloy,Rock.24;Rep.
+J.Sullivan,Graf.2
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines "tobacco direct shipper" and creates a permit and fee for tobacco direct shippers
+withintheliquorcommission.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB150-FN-ASINTRODUCED
+27-0655
+08/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetolicenseddirectshippersoftobacco.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Tobacco Direct Shipper; Definition. Amend RSA 175:1 by inserting after
+2 paragraphLXIV-ccthefollowingnewparagraph:
+3 LXIV-ccc. "Tobacco direct shipper" means any licensee who accepts orders placed from New
+4 Hampshire by mail, telephone, Internet, or any electronic or other means for tobacco products, and
+5 who sells and ships, packages for shipment, or facilitates in any way the sale and shipment of said
+6 tobaccoproductsbyalicensedcarriertoaNewHampshireconsumer.
+7 2 CarrierLicenses. AmendRSA178:14toreadasfollows:
+8 178:14 CarrierLicenses.
+9 I. Acarrierlicenseshallauthorizethelicenseetotransportanddeliver:
+10 (a) [beverage] Beverage and liquor withinthis state and topick up from theholder of a
+11 rectifier license or a beverage, liquor, or wine manufacturer license for delivery outside the state;
+12 and
+13 (c) Tobaccoproductswithinthisstate.
+14 II. A copy of the carrier license shall be carried in each vehicle used to transport beverage,
+15 [or]liquor,ortobaccoproducts.
+16 III. A licensed carrier shall not transport any liquor, wine, [or] beverage, or tobacco
+17 product that has been identified by the commission as originating from a person who does not hold
+18 a valid New Hampshire direct shipper permit or tobacco direct shipper permit, provided that
+19 such identification has first been provided to and received by the licensed carrier in writing. The
+20 commission shall notify carriers by mail on a monthly basis of the identity of unauthorized shippers,
+21 which notification shall be effective 15 days after such mailing. The commission may impose a fine
+22 byruleforviolationswithinthereportingmonthpershipper.
+23 IV. A licensed carrier shall authorize the licensee to pick up, transport, and deliver beer,
+24 [and] alcoholic beverages, and tobacco products from a business holding a direct to consumer
+25 shippingpermitasprovidedinRSA178:27-band178:27-c,asapplicable.
+26 3 New Paragraph; Tobacco Direct Shipping Permit; Fee. Amend RSA 178:29 by inserting after
+27 paragraphV-bthefollowingnewparagraph:
+28 V-c. Annualtobaccodirectshipper,$250.
+29 4 New Section; Tobacco Direct Shipper Permit. Amend RSA 178 by inserting after section 27-b
+30 thefollowingnewsection:
+31 178:27-c TobaccoDirectShippers.
+
+SB150-FN-ASINTRODUCED
+-Page2-
+1 I.(a) Notwithstanding any other provision of law to the contrary, and business currently
+2 licensed in its state of domicile or under this chapter as a tobacco products manufacturer, tobacco
+3 products wholesaler, or tobacco products retailer may apply for a tobacco direct shipper permit from
+4 thecommission.
+5 (b) Applicants for a tobacco direct shipper permit shall be exempt from the provisions of
+6 RSA 178:1, VI, requiring registration with the secretary of state, if the applicant is duly organized
+7 andregisteredtodobusinessunderthelawsofthestateinwhichtheapplicantisdomiciled.
+8 II.(a) A tobacco direct shipper permitted under this section may sell and ship tobacco
+9 products directly to New Hampshire consumers over 21 years of age or licensees in packages clearly
+10 marked “Tobacco Products, adult signature (over 21 years of age) required.” All shipments from
+11 tobacco direct shippers shall be delivered by a licensed carrier and such carriers shall obtain an
+12 adult signature. Tobacco direct shippers or carriers shall not ship into areas of the state where
+13 tobaccoproductsmaynotbelawfullysold.
+14 (b) A tobacco direct shipper separately licensed under this chapter may deliver tobacco
+15 products to consumers 21 years of age or older residing in New Hampshire by means of vehicles
+16 registered to the New Hampshire licensee and holding a carrier license under RSA 178:14; provided,
+17 however, that the individual engaged in the delivery of tobacco products pursuant to this section
+18 shallbeanemployeewhoregularlyreceivesaW-2fromthelicenseeandareatleast21yearsofage.
+19 III.(a) Tobacco direct shippers shall file reports for each shipment with the commission, and
+20 shall pay a fee equal to the rate imposed under RSA 78:2, II for shipments of tobacco products to the
+21 commission. Such reports shall be filed once per month for any month in which a shipment was
+22 made,inamannerandformrequiredbythecommission.
+23 (b) The commission may assess a $250 penalty for failure to report to the commission by
+24 the15thofthemonthforanyactivityoccurringthepreviousmonth.
+25 (c) Tobacco direct shippers shall maintain complete and accurate records of all tobacco
+26 products shipped to New Hampshire consumers for at least 3 years and shall make such records
+27 availabletothecommissionforinspectionandaudituponreasonablerequest.
+28 IV. Thecommissionshalladoptrules,pursuanttoRSA541-A,relativeto:
+29 (a) The applicationproceduresand formfor thetobaccodirect shipperpermit authorized
+30 underparagraphI.
+31 (b) The signature form or other identification procedures to be used by tobacco direct
+32 shippers to ensure that consumers to which tobacco products are being shipped are over 21 years of
+33 age.
+34 (c) FilingsoftobaccodirectshippersunderparagraphIII.
+35 V. Notwithstanding the provisions of RSA 179:58, any person holding a tobacco direct
+36 shipper permit under this sectionwho ships tobacco products to a person under 21 years of age shall
+37 beguiltyofaclassBfelonyandshallhavesuchpermitpermanentlyrevoked.
+
+SB150-FN-ASINTRODUCED
+-Page3-
+1 VI. Uponnotificationbyauthoritiesinanotherstatewhichimposesareciprocalenforcement
+2 policy, a New Hampshire licensee proved to be making illegal direct shipments to consumers and
+3 licensees in said state shall be subject to action by the commission. Such actions may include fines
+4 andsuspensionandrevocationofNewHampshiretobaccolicenses.
+5 5 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0655
+12/21/2026
+SB 150-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to licensed direct shippers of tobacco.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill increase state expenditures and revenues but it does not include an appropriation or authorize new
+positions. Any fiscal impact would need to be addressed either through the reallocation of existing resources,
+amending this bill to add funding, or through new future budget requests as part of the operating budget
+process.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Estimated Estimated
+Estimated
+Revenue $0 $2,5000,000to $2,500,000to
+$2,000,000
+$4,000,000 $4,000,000
+LiquorFund/GeneralFund-LiquorrevenueiscreditedtotheLiquor
+RevenueFund(s) Fund,withnetrevenuesafterexpendituresbeingcreditedtotheState
+GeneralFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $734,000 $606,000 $632,000
+LiquorFund/GeneralFund-LiquorrevenueiscreditedtotheLiquor
+FundingSource(s) Fund,withnetrevenuesafterexpendituresbeingcreditedtotheState
+GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 IndeterminableIncrease
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+This bill, effective January 1, 2028, establishes a tobacco direct shipper permit with an annual permit fee of
+$250.ThebillrequirestobaccodirectshipperstosubmitmonthlyreportstotheLiquorCommissionandremit
+
+a fee equal to the rate imposed under RSA 78:2, II, for tobacco products shipped into New Hampshire. The
+bill also establishes reporting, recordkeeping, age verification, and delivery requirements and extends the
+existingcarrierlicensetoincludethetransportationanddeliveryoftobaccoproducts.
+The Liquor Commission states the bill may result in an increase in annual revenues exceeding $2,500,000,
+with its best estimate being approximately $4,000,000 annually. This estimate is based on information
+provided by an out-of-state company currently engaged in the direct shipment of tobacco products to New
+Hampshire consumers. The company estimates its current sales could generate approximately $2,400,000 in
+annual revenue to the State under the provisions of this bill. The Commission anticipates additional revenue
+fromothercompaniesengagedinsimilarsales,annualpermitfees,andpenaltiesfornoncompliance.
+Basedontheeffectivedateofthebill,revenuescouldbeapproximately$2,000,000inFY2028and$4,000,000
+annually thereafter. Actual revenues will depend on the number of companies obtaining permits, the volume
+andvalueoftobaccoproducts shippedintoNew Hampshire,andcompliancewiththe reportingandpayment
+requirementsestablishedinthebill.
+The Commission states it would require six additional full-time positions within its Division of Enforcement
+and Licensing to identify and license tobacco direct shippers, review monthly reports, conduct audits, and
+enforce compliance with the provisions of the bill. These positions include two Investigators, two Tax
+Examiners,andtwoLicensingSpecialists.TheCommissionanticipatesthesepositionswouldbefilledpriorto
+the effective date of the bill to allow for implementation of the program. Assuming a July 1, 2027 start date,
+theestimatedcostsassociatedwiththesepositionsareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+Investigator(SOC33P1-04,Step2)
+Salary $61,000 $63,000 $65,000
+Benefits $54,000 $57,000 $60,000
+MiscellaneousCosts $80,000 $3,000 $3,000
+TotalInvestigatorCosts $195,000 $123,000 $128,000
+TotalInvestigatorCostsforTwoPositions $390,000 $246,000 $256,000
+TaxExaminator(SOC13-04,Step2)
+Salary $46,000 $48,000 $50,000
+Benefits $40,000 $42,000 $44,000
+MiscellaneousCosts $0 $0 $0
+TotalTaxExaminerCosts $86,000 $90,000 $94,000
+TotalTaxExaminerCostsforTwoPositions $172,000 $180,000 $188,000
+EstimatedCosts FY2028 FY2029 FY2030
+
+StartDateJuly1,2027
+LicensingSpecialist(SOC13-04,Step4)
+Salary $46,000 $48,000 $50,000
+Benefits $40,000 $42,000 $44,000
+MiscellaneousCosts $0 $0 $0
+TotalLicensingSpecialistCosts $86,000 $90,000 $94,000
+TotalLicensingSpecialistCostsforTwoPositions $172,000 $180,000 $188,000
+TotalEstimatedCostsforSixPositions $734,000 $606,000 $632,000
+The Commission states the additional expenditures cannot be absorbed within its existing budget and
+anticipatesthepositionswouldbefundedthroughtheLiquorCommissionFund.
+JudicialandCorrectionalSystemImpact
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Liquor Commission, Judicial Branch, Judicial Council, Department of Justice, Department of Corrections,
+NewHampshireAssociationofCounties,andNewHampshireMunicipalAssociation

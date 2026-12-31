@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB95 -ASINTRODUCED
+2027SESSION
+27-0037
+05/08
+95
+HOUSEBILL
+ANACT relativetothetransferofstate-ownedrealpropertytomunicipalities.
+SPONSORS: Rep. N. Murphy, Hills. 12; Rep. Rung, Hills. 12; Rep. W. Thomas, Hills. 12; Rep.
+Veilleux, Hills. 34; Rep. Bordes, Belk. 5; Rep. J. MacDonald, Carr. 6; Rep. M.
+Brown, Hills. 12; Rep. Dargie, Hills. 43; Sen. Fenton, Dist 10; Sen. Altschiller,
+Dist24;Sen.Chandley,Dist11
+COMMITTEE: PublicWorksandHighways
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the stateof New Hampshire toseek approval from municipal legislative bodies
+priortotransferringstate-ownedclassIorIIhighways.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB95-ASINTRODUCED
+27-0037
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothetransferofstate-ownedrealpropertytomunicipalities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Disposal of Highway, Federal, or Turnpike Funded Real Estate. Amend RSA 4:39-c, I to read
+2 asfollows:
+3 I. Upon recommendation of the commissioner of the department of transportation to dispose
+4 of or lease property purchased with state or federal highway funds or both, or turnpike funds, the
+5 request for disposal or leasing shall be reviewed and approved by the long range capital planning
+6 and utilization committee before submission to the governor and council for approval. Upon
+7 determinationthat thepropertyis no longer needed bythestate, thegovernor and council shall first
+8 offer it to the government of the town, city, or county in which the property is located. If the town,
+9 city, or countyrefuses the offer, the governor and council may sell, convey, transfer, or lease the real
+10 property. ThestateshallnotdisposeofclassIorclassIIhighwaypropertyifthehighwayis
+11 stillinusebythepublicformotorvehicletravelandtheselectmenofthetowninwhichthe
+12 highway is situate object to the discontinuance, reclassification, or reversion of the
+13 highwaypursuanttoRSA230:57.
+14 2 Bulk Disposal of Highway or Turnpike Funded Real Estate. Amend RSA 4:39-f, I to read as
+15 follows:
+16 I. The commissioner of the department of transportation may recommend the bulk disposal
+17 ofreal estatepurchased withstateor federal highwayfunds or both, or turnpike funds. The request
+18 for bulk disposal shall be presented for review and approval by the long range capital planning and
+19 utilization committee before submission to the governor and council for approval. Upon
+20 determinationthat thepropertyis no longer needed bythestate, thegovernor and council shall first
+21 offer it to the government of the town, city, or county in which the property is located. If the town,
+22 city, or countyrefuses the offer, the governor and council may sell, convey, transfer, or lease the real
+23 property. ThestateshallnotdisposeofclassIorclassIIhighwaypropertyifthehighwayis
+24 stillinusebythepublicformotorvehicletravelandtheselectmenofthetowninwhichthe
+25 highway is situate object to the discontinuance, reclassification, or reversion of the
+26 highwaypursuanttoRSA230:57.
+27 3 DisposalofRealEstate. AmendRSA4:40,Itoreadasfollows:
+28 I. Except as provided inRSA 4:39-c, RSA 4:39-f,RSA 162-Y, RSA228:31-b, and RSA 204-D,
+29 upon recommendation of the head of any state department having jurisdiction over the same, all
+30 requests for the disposal or leasing of state-owned properties shall be reviewed and approved by the
+31 longrangecapitalplanningandutilizationcommittee,withadvicefromthecouncilonresourcesand
+
+HB95 -ASINTRODUCED
+-Page2-
+1 development,prior tosubmissiontothegovernor and councilfor approval. Upondeterminationthat
+2 thepropertyisnolongerneededbythestate,thegovernorandcouncilshallfirstofferittothetown,
+3 city, or county in which the property is located. If the town, city, or county refuses the offer, the
+4 governor and council may sell, convey, transfer, or lease the real property. The state shall not
+5 dispose of class I or class II highway property if the highway is still in use by the public for
+6 motor vehicle travel andthe selectmenof the towninwhichthe highway issituate object to
+7 thediscontinuance,reclassification,orreversionofthehighwaypursuanttoRSA230:57.
+8 4 Discontinuance of Relocated Portions of Class I and Class II Highways; Reversion to Town.
+9 AmendRSA230:57toreadasfollows:
+10 230:57 Reversion to Town. Upon the filing of notice with the commissioner of transportation
+11 that such occasion exists, or, in the event that the selectmen fail to take any action or notify the
+12 commissioner of transportation in writing of their determination within 60 days after the receipt of
+13 notice from the commissioner regarding property acquired by the state in 1945 or earlier, the right-
+14 of-way over such portion of land and title to any interest held by the state in such portion shall
+15 thereupon revert to or vest in such town, and the commissioner of transportation shall so certify in
+16 writing under oath to the selectmen, and the highway shall thereupon become a class V or class VI
+17 highway. The commissioner of transportation shall not discontinue, reclassify to a class V
+18 orclassVI highway,orrevertto the town,classI or classII highwaysif the highway isstill
+19 in use by the public for motor vehicle travel and the selectmen of the town in which the
+20 highway issituateobjecttothediscontinuance,reclassification,orreversion.
+21 5 EffectiveDate. Thisactshalltakeeffectuponitspassage.

@@ -1,0 +1,59 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB124 -ASINTRODUCED
+2027SESSION
+27-1480
+07/05
+124
+SENATEBILL
+ANACT renaming the investor education fund to the securities administration and
+investoreducationfund.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill renames the investor education fund as the securities administration and investor
+educationfund.
+Thisbillisarequestofthebureauofsecuritiesregulation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB124-ASINTRODUCED
+27-1480
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT renaming the investor education fund to the securities administration and
+investoreducationfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 StateTreasurer;ApplicationofReceipts. AmendRSA6:12,I(b)(53)toreadasfollows:
+2 (53) Moneys that are credited to the securities administration and investor
+3 educationfundpursuanttoRSA421-B:6-601(h).
+4 2 Uniform Securities Act; Administration of Chapter. Amend RSA 421-B:6-601, (h) to read as
+5 follows:
+6 (h) Securities administration and investor education fund. All moneys collected as
+7 an administrative penalty under this chapter and all moneys collected pursuant to RSA 421-B:6-
+8 614(a)(4), and (5), shall be credited to [an] the securities administration and investor education
+9 fund to be maintained by the state treasurer. Funds in excess of $725,000 at the end of each fiscal
+10 year shall be credited to the general fund. The secretary of state[, after deducting administrative
+11 costs,] shall use moneys credited to that fund to pay administrative costs and to provide
+12 information to residents of this state about investments in securities, to help investors and potential
+13 investors evaluate their investment decisions, protect themselves from unfair, inequitable, or
+14 fraudulent offerings, choose their broker-dealers, agents, or investment advisers more carefully, be
+15 alert for false or misleading advertising or other harmful practices, and know their rights as
+16 investors. The state treasurer shall pay the expenses of investor education out of the securities
+17 administration and investor education fund consisting of the funds. The securities
+18 administration and investor education fund shall be nonlapsing and continually appropriated for
+19 the purpose of paying the expenses of investor education, except that the fund shall at no time
+20 exceed$725,000.
+21 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

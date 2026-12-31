@@ -1,0 +1,119 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB119-FN-ASINTRODUCED
+2027SESSION
+27-0008
+06/09
+119-FN
+HOUSEBILL
+ANACT relativetoPFASfacilityliability.
+SPONSORS: Rep. N. Murphy, Hills. 12; Rep. W. Thomas, Hills. 12; Rep. Rung, Hills. 12; Rep.
+Lascelles, Hills. 14; Rep. Bordes, Belk. 5; Rep. Burroughs, Carr. 2; Sen. Watters,
+Dist4;Sen.Altschiller,Dist24;Sen.Chandley,Dist11
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides for perfluoroalkyls (PFAS) facility liability for contaminations of groundwater
+qualitystandardsaccordingtofederalregulations.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB119-FN-ASINTRODUCED
+27-0008
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoPFASfacilityliability.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 HazardousWasteCleanupFund;Definitions. AmendRSA147-B:2,VIII-otoreadasfollows:
+2 VIII-o. "PFAS facility" for closure, removal from service, or decommissioning under [RSA
+3 147-B:10, X] RSA 147-B:10, IX means any site, area, or location where PFAS is or has been used,
+4 treated,stored,generated,disposedof,orotherwisecometobelocated.
+5 2 New Paragraph; Hazardous Waste Cleanup Fund; Strict Liability; Civil Action. Amend RSA
+6 147-B:10byinsertingafterparagraphVIIIthefollowingnewparagraph:
+7 IX. Any person who owns or operates a PFAS facility where a release of PFAS at or from
+8 such PFAS facility has resulted in total combined concentrations in groundwater or surface water of
+9 500 parts per trillion or greater of PFAS compounds for which ambient groundwater quality
+10 standards have been established pursuant to RSA 485-C, or who owned or operated a PFAS facility
+11 at thetimeof sucharelease, shall besubject totheprovisions of thefederal regulations in40 C.F.R.
+12 sections 265.111 and 265.114. Such provisions shall apply to the closure, removal from service, or
+13 decommissioningof:
+14 (a) All tanks, piping, containers, manufacturing equipment, waste or wastewater
+15 treatment infrastructure, and air pollution control devices used to handle, convey, or otherwise
+16 managematerialsorwastescontainingPFAS;and
+17 (b) The interior and exterior surfaces of PFAS facility buildings and structures where
+18 materials or wastes containing PFAS are or have been used, stored, treated, or otherwise managed.
+19 NothinginthisparagraphshallbeinterpretedtolimittheapplicabilityofRSA147-B:10orRSA147-
+20 B:10-atoreleasesofPFASotherwisesubjecttosuchsections.
+21 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0008
+12/07/2026
+HB 119-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to PFAS facility liability.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation. Any
+fiscal impact would need to be addressed either through the reallocation of existing resources, amending this
+bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+$10,000to $10,000to $10,000to
+PotentialCosts $0
+$100,000 $100,000 $100,000
+FundingSource(s) VariousOtherFunds
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+$10,000to $10,000to $10,000to
+CountyPotentialCosts $0
+$100,000 $100,000 $100,000
+LocalRevenue $0 $0 $0 $0
+$10,000to $10,000to $10,000to
+LocalPotentialCosts $0
+$100,000 $100,000 $100,000
+METHODOLOGY
+The bill requires current and certain former owners and operators of PFAS facilities with combined PFAS
+concentration in groundwater or surface water of 500 parts per trillion or greater, for compounds with
+
+established ambient groundwater quality standards to comply with certain federal regulations when closing,
+removing from service, or decommissioning infrastructure, buildings, and structures where PFAS containing
+materialsorwasteshavebeenmanaged.
+The Department of Environmental Services states, based on the data currently available, there are
+approximately 10 to 20 facilities that may meet the threshold established in the bill. However, not all of these
+facilities would necessarily have infrastructure subject to the provisions of the bill. The Department has
+identified two state facilities that may be impacted: the Winnipesaukee River Basin Wastewater Treatment
+Plant in Franklin, operated by the Department of Environmental Services, and the New Hampshire Fire
+Training facility in Concord, operated by the Department of Safety. Additional expenditures would likely
+consist of staff time and contracted services associated with the decontamination of piping and other
+infrastructure. The Department notes expenditures incurred by the Winnipesaukee River Basin Wastewater
+TreatmentPlantwouldlikelybebornebyitsmembermunicipalities.
+At the county level, the Department has identified a former fire training facility located at the Rockingham
+CountycomplexinBrentwoodbutisuncertainwhetheranyinfrastructureremainsthatwouldbesubjecttothe
+provisionsofthebill.Atthelocallevel,certainmunicipalfirestationsandwastewatertreatmentfacilitiesmay
+beimpacted.
+The Department estimates an indeterminable increase in state, county, and local expenditures of between
+$10,000and$100,000annuallyforeachlevelofgovernmentbeginninginFY2028.Theactualfiscalimpactis
+dependentuponwhenfacilitiesareclosed,removedfromservice,ordecommissionedandwhethercompliance
+withthefederalregulationswouldresultinexpendituresbeyondthosethatwouldotherwisebeincurred.Such
+costsaredeterminedonacase-by-casebasis.
+SOURCE(S)
+DepartmentofEnvironmentalServices

@@ -1,0 +1,215 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB144-FN-ASINTRODUCED
+2027SESSION
+27-0471
+07/05
+144-FN
+HOUSEBILL
+ANACT prohibitingtheuseofsurveillancepricinginmostinstances.
+SPONSORS: Rep. Miller, Straf. 21; Rep. Foss, Hills. 41; Rep. Lloyd, Hills. 8; Rep. W. Thomas,
+Hills. 12; Rep. Colbath, Carr. 1; Rep. P. Jones, Ches. 3; Rep. McGhee, Hills. 35;
+Sen.Telerski,Dist13
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Prohibitssurveillancepricingbyretailorthird-partysellers.
+II. Requiresthedisclosureofsurveillancepricingbyonlineretailsellers.
+III. Constitutes a violations of a surveillance pricing statute as an unfair or deceptive business
+practiceunderRSA358-A:2.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB144-FN-ASINTRODUCED
+27-0471
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibitingtheuseofsurveillancepricinginmostinstances.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Regulation of Surveillance Pricing. Amend RSA 358-A by inserting after
+2 section13thefollowingnewsubdivision:
+3 RegulationofSurveillancePricing
+4 358-A:14 Definitions. Asusedinthissubdivision:
+5 I. "Bonafidemarketprice"meansthepriceatwhichaconsumergoodorconsumerserviceis
+6 advertised to the public on a regular basis by the retail seller or third-party delivery service for a
+7 reasonablysubstantialperiodoftime.
+8 II. "Consumer"hasthesamemeaningasprovidedinRSA417:18,II.
+9 III. "Consumer good" means any article that is purchased, leased, exchanged or received
+10 primarilyforpersonal,family,orhouseholdpurposes.
+11 IV. "Consumer service" means any service that is purchased, leased, exchanged or received
+12 primarilyforpersonal,family,orhouseholdpurposes;
+13 V. "Discountedprice"meansanypriceforaconsumergoodorconsumerservicethatis:
+14 (a) Establishedfor,orofferedto,aconsumerorgroupofconsumers;and
+15 (b) Verifiablylowerthanthegenerallyavailable,publiclydisclosedandbonafidemarket
+16 priceestablishedfortheconsumergoodorconsumerservice.
+17 VI. "Person" means any individual, association, corporation, limited liability company,
+18 partnership,trust,orotherlegalentity.
+19 VII. "Personaldata"hasthesamemeaningasprovidedinRSA507-H:1,XIX.
+20 VIII. "Retail seller" means a retailer engaged in making sales of tangible personal property,
+21 andincludesretailfoodestablishments.
+22 IX. "Surveillance pricing" means the practice of establishing a customized price for a
+23 consumer good or consumer service that is specific to a consumer or group of consumers based, in
+24 wholeorinpart,ontheconsumer'spersonaldatacollected:
+25 (a) Through any technology or technological method, system or tool, including any
+26 biometric monitoring, camera, device tracking or sensor, that is used to gather personal data in a
+27 physicalordigitalenvironment;and
+28 (b) By the person establishing the customized price, either directly or indirectly, by
+29 gathering,purchasing,orotherwiseacquiringsuchpersonaldatafromathirdparty.
+30 X. "Third-party delivery service" means a company, organization, or entity, outside of the
+31 operation of a retail food establishment's business, that facilitates delivery or online ordering
+
+HB144-FN-ASINTRODUCED
+-Page2-
+1 servicestocustomersofaretailfoodestablishment.
+2 358-A:15 RegulationofSurveillancePricing.
+3 I.(a) ExceptasprovidedinparagraphIII,anypersonwhoengagesinsurveillancepricingfor
+4 any reason other than to establish a discounted price for a consumer good or service to be sold,
+5 leased, exchanged, or provided as part of an online transaction, and who advertises or promotes
+6 online a price established for a consumer good or consumer service by using surveillance pricing,
+7 labels a consumer good with such price online or publishes an online statement, display, image,
+8 offer, or announcement disclosing such price, shall include in such online advertisement, promotion,
+9 label, statement, display, image, offer or announcement the following disclosure, or a substantially
+10 similar disclosure: "THIS PRICE WAS INCREASED USING YOUR PERSONAL DATA". No
+11 disclosure shall be required under this subdivision if the advertised, promoted, labeled, or published
+12 priceisthebonafidemarketprice.
+13 (b) The disclosure required under subparagraph (a) shall be readily visible to the
+14 averageconsumer.
+15 II.(a) Except as provided in paragraph III of this section, no retail seller or third-party
+16 deliveryservicedoingbusinessinthestateshallengageinsurveillancepricing.
+17 (b) Notwithstanding the provisions of subparagraph (a), the following shall not be
+18 deemedtoconstitutesurveillancepricing:
+19 (1) Establishing for, or offering to, a consumer a discounted price for a consumer
+20 good or consumer service for purposes such as retaining a consumer as a customer, reestablishing a
+21 consumer as a customer, attracting a consumer as a new customer, cross-selling an item to a
+22 consumer,orreengagingalapsedcustomer;
+23 (2) Establishing for, or offering to, different consumers different prices for the same
+24 consumergoodorconsumerservicedueto:
+25 (A) Justifiable differences in the costs incurred in providing such consumer good
+26 or consumer service to such consumers, including justifiable differences in consumers' physical
+27 locations,consumerselections,deliverydistancesordeliverytimes;or
+28 (B) Justifiable temporal differences, including justifiable temporal differences
+29 duetopricefluctuationsbasedonsupplyanddemand;
+30 (3) Establishing for, or offering to, a consumer or group of consumers a discounted
+31 priceforaconsumergoodorconsumerservice:
+32 (A) Based on publicly disclosed discounted prices and uniform terms and
+33 conditions that may be satisfied by any consumer, including by signing up for a mailing list,
+34 registeringforpromotionalcommunications,orparticipatinginapromotionaleventthatis available
+35 to all consumers who are members of a broadly defined group, including veterans or members of the
+36 armed forces, senior citizens, students, teachers or residents of a specific area, based on publicly
+37 discloseddiscountsanduniformtermsandconditions;or
+
+HB144-FN-ASINTRODUCED
+-Page3-
+1 (B) Through a loyalty, membership, or rewards program in which consumers
+2 must affirmativelyenroll. The retail seller or third-partydeliveryserviceshall prominentlypost the
+3 discount and discounted price, and the uniform terms and conditions for such discount and
+4 discountedprice,onsuchretailseller'sorthird-partydeliveryservice'sInternetwebsiteinlanguage
+5 thatisreadilyunderstandablebytheaverageconsumer;or
+6 (4) Correcting a price resulting from a pricing error or resetting a price following a
+7 systemornetworkoutage.
+8 III. TheprovisionsofparagraphsIandIIofthissectionshallnotapplyto:
+9 (a) Any person licensed, authorized to operate or registered, or required to be licensed,
+10 authorizedtooperateorregistered,pursuanttotheinsurancelawsofthisstate;or
+11 (b) Any person who can demonstrate that any refusal to extend credit, the terms, rates
+12 or pricing on which any credit or financial services are extended or any refusal to enter into a
+13 transactionwithaspecificconsumerisbasedon:
+14 (1) Data provided in a consumer report covered by the Fair Credit Reporting Act, 15
+15 USC1681etseq.,asamendedfromtimetotime;or
+16 (2) Data reflecting factors a creditor is permitted to consider under the Equal Credit
+17 Opportunity Act, 15 USC 1681 et seq., as amended from time to time, and the regulations
+18 promulgatedundersaidact.
+19 IV. Any violation of paragraphs I through III of this section shall constitute an unfair or
+20 deceptive business practice for the purposes of RSA 358-A:2 and shall be enforced by the attorney
+21 general.Nothinginthissectionshallbeconstruedtocreateaprivaterightofaction.
+22 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0471
+12/11/2026
+HB 144-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT prohibiting the use of surveillance pricing in most instances.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+DoJPosition: DoJPosition: DoJPosition:
+$132,000/ $238,000/ $243,000/
+Indeterminable Indeterminable Indeterminable
+PotentialCosts $0
+Impactonjudicial Impactonjudicial Impactonjudicial
+andcorrectional andcorrectional andcorrectional
+systems systems systems
+FundingSource(s) ConsumerProtectionFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+This bill, effective upon passage, inserts a new section into RSA 358-A that prohibits surveillance pricing by
+
+retailers and other third-party sellers, and requires the disclosure of surveillance pricing practices by online
+retail sellers. The bill further clarifies what does and does not constitute surveillance pricing, and outlines
+exceptionsforinsuranceandcertainfinancialservices.Thebillregulatessurveillancepricing,requiringentities
+thatengageinsurveillancepricing,viaraisingapriceabovethatwhichisadvertisedtothepublicregularly,to
+label that the price increased due to the use of personal data. Under this bill, engaging in surveillance pricing
+wouldbeanunfairordeceptiveactenforceablebytheAttorneyGeneral'sOffice.
+TheDepartmentofJusticewouldbesolelyresponsibleforinvestigatingandbringlegalactionforviolations,as
+there is no private right of action. The Department states that noncompliant entities may be ordered to pay
+restitution,attorneys'fees,and/orupto$10,000perviolationunderthestate'sConsumerProtectionAct,RSA
+358-A.
+DepartmentofJusticeImpact
+The Department of Justice states this bill would likely increase the number of consumer complaints,
+investigations, and litigation actions handled by its Consumer Protection and Antitrust Bureau. While the
+Department cannot determine the number of additional complaints, investigations, and litigation matters that
+may result from this bill, it estimates it would need at least one additional unclassified attorney and one
+investigative paralegal(SOC 23-05,Step 3),starting on01/01/28, toadequately enforce the provisions of this
+bill.Theestimatedcostsassociatedwiththesepositionsareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJanuary1,2028
+Attorney(Unclassified)
+Salary $53,000 $105,000 $105,000
+Benefits $10,000 $20,000 $20,000
+MiscellaneousCosts $11,000 $8,000 $8,000
+TotalAttorneyCosts $74,000 $133,000 $133,000
+InvestigativeParalegal(SOC23-05,Step3)
+Salary $27,000 $55,000 $58,000
+Benefits $21,000 $44,000 $46,000
+MiscellaneousCosts $10,000 $6,000 $6,000
+TotalInvestigativeParalegalCosts $58,000 $105,000 $110,000
+TotalEstimatedCostsforTwoPositions $132,000 $238,000 $243,000
+Note:thisbillprovidesneitherauthorizationorfundingfornewpersonnel.
+TheDepartmentanticipatestheseexpenditureswouldbepaidfromtheConsumerProtectionFund.Theactual
+fiscalimpactisindeterminable,asthenumberofadditionalcomplaintsandenforcementactionsisunknown.
+JudicialandCorrectionalSystemImpact
+
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Department of Justice, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

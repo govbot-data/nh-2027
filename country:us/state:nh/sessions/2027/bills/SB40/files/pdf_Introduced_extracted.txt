@@ -1,0 +1,142 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB40-FN-ASINTRODUCED
+2027SESSION
+27-0905
+05/09
+40-FN
+SENATEBILL
+ANACT relative to workers' compensation for firefighters diagnosed with cancer and the
+presumption that the disease is occupationally related under certain
+circumstances.
+SPONSORS: Sen. Carson, Dist 14; Sen. Birdsell, Dist 19; Sen. Harned, Dist 7; Sen. Prentiss,
+Dist5;Rep.Foote,Rock.13;Rep.Glavin,Rock.13
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill extends the presumption that heart or lung disease is occupationally related for
+firefighters absent clear and convincing evidence to the contrary, and requires payment of workers'
+compensationbenefitswithinaspecifiedperiodoftimeinsuchcases.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB40-FN-ASINTRODUCED
+27-0905
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to workers' compensation for firefighters diagnosed with cancer and the
+presumption that the disease is occupationally related under certain
+circumstances.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Workers' Compensation; Firefighter and Heart, Lung, or Cancer Disease; Presumption that
+2 DiseaseisOccupationallyRelated. AmendRSA281-A:17,IItoreadasfollows:
+3 II. Notwithstanding the provisions of RSA 281-A:2, XI and XIII, 16 and 27, there shall exist
+4 a prima facie presumption that cancer disease in a firefighter, whether a regular, call, volunteer, or
+5 retiredmemberofafiredepartment,isoccupationallycaused. However:
+6 (a) A firefighter who has been a firefighter for 10 years shall have the benefit of this
+7 primafaciepresumptionasfollows:
+8 (1) If a fire department follows the medical examination as outlined by the National
+9 Fire Protection Association standard 1582, the firefighter shall provide this report as evidence that
+10 the firefighter was free of such disease at the beginning of his or her employment and shall
+11 guaranteethatheorshehaslivedatobaccofreelifestyle. Theemployerofafirefightershallprovide
+12 the required reasonable medical evidence to the workers' compensation carrier and to the firefighter
+13 to present as part of his or her claim. If the employer fails to do so, the firefighter shall have
+14 the benefit of the prima facie presumption regardless of the absence of the reasonable
+15 medicalevidence.
+16 (2) If the fire department does not follow the medical examination standard, the
+17 firefighter shall guarantee that he or she has lived a tobacco free lifestyle and has been a firefighter
+18 for 10 years and shall be required to present after action reports filed after fire incidents which
+19 demonstrate exposure to the known carcinogens as part of the claim[, but shall not have the benefit
+20 oftheprimafaciepresumption].
+21 (b) A retired firefighter who has been retired between 6 and 20 years who guarantees
+22 that he or she has lived a tobacco free lifestyle and who is receiving a pension subject to RSA 100-A,
+23 shall be eligible for medical payments only under this section. If a new claim is being filed, the
+24 firefighter shall be responsible for filing applicable data and after action reports if no medical
+25 examination report can be provided. A retired firefighter who agrees to submit to any medical
+26 examination requested by the employing city, town, or precinct shall have the benefit of the prima
+27 facie presumption for a period of 20 years from the effective date of the firefighter's retirement,
+28 during which time the firefighter shall be eligible to have his or her medical expenses paid for this
+29 period.
+
+SB40-FN-ASINTRODUCED
+-Page2-
+1 (c) [No active or retired firefighter shall receive the presumption benefit unless the
+2 employer voluntarily has in effect a policy that follows the fire standards and training commission
+3 curriculumrequirementforbestpracticesforuseandcleaningofequipment.
+4 (d)] For active, regular firefighters whose employment began prior to January 1, 1997, a
+5 medical examination as outlined by the National Fire Protection Association standard 1582 may be
+6 reimbursed by the department of safety, division of fire standards and training and emergency
+7 medicalservices,andprovidedasevidencethatthefirefighterwasfreeofsuchdisease.
+8 [(e)] (d) For the purposes of this section, a person lives a "tobacco free lifestyle" if he or
+9 she has not, within the past 6 months, used any tobacco product, including cigarettes, cigars,
+10 chewing tobacco, snuff, or pipe tobacco 4 or more times in a week, except in the case of religious or
+11 ceremonialuseoftobacco,suchasbyAlaskanativesorNativeAmericans.
+12 (e) Firefighters covered under this section shall have their claims paid within
+13 21 days of notice to the carrier and claims shall continue to be paid until such time that it
+14 is determined that the cancer disease is not occupationally related and all appeals have
+15 beenexhausted.
+16 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0905
+12/06/2026
+SB 40-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to workers' compensation for firefighters diagnosed with cancer
+and the presumption that the disease is occupationally related under certain
+circumstances.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable
+RevenueFund(s) GeneralFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 Indeterminable
+FundingSource(s) VariousAgencyFunds
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+Thisbillrequiresthepaymentofworkers'compensationbenefitsforcertainfirefightercancerclaimswithin21
+daysofnoticetothecarrierandrequirescontinuedpaymentofbenefitsuntilafinaldeterminationismadethat
+thecancerisnotoccupationallyrelatedandallappealshavebeenexhausted.
+The Department of Administrative Services indicates the state workers' compensation program could face
+
+significantcostsduetothehighexpensesassociatedwithcancertreatment. Theprojectedcostforacomplete
+courseofcancertreatmentrangesfrom$500,000toover$2,500,000+. Inadditiontothesetreatmentcosts,the
+program would also need to cover workers' compensation indemnity benefits, which can further increase
+expenses.
+Moreover, there is a possibility that some medical costs, which are typically covered under the state's health
+benefit plan, might be transferred to the workers' compensation program. This shift could occur when
+treatment for work-related illnesses or injuries, like cancer, falls under the workers' compensation coverage
+insteadofthestandardhealthbenefits.
+It's important to note that workers' compensation reimbursement rates to health care providers are generally
+highercomparedtotheratesundermanagedhealthplans,suchasthoseprovidedbythestate. Thisdifference
+in reimbursement rates can lead to increased costs for the workers' compensation program, as it would be
+payingmoreforthesamemedicalservicesthanthestate'shealthbenefitplanwould.
+To the extent the bill results in additional cancer claims, expenditures for state, county, and municipal
+employersmayincrease.However,thenumberofclaimsthatmayqualifycannotbepredicted.Therefore,the
+fiscalimpactisindeterminable.
+SOURCE(S)
+DepartmentofAdministrativeServices

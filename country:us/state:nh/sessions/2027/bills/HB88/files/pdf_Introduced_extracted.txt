@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB88 -ASINTRODUCED
+2027SESSION
+27-0090
+12/05
+88
+HOUSEBILL
+ANACT naming a section of Route 3 between the Meredith town line and Weirs Beach in
+LaconiaafterCharlieSt.Clair.
+SPONSORS: Rep.Baroody,Hills.16;Rep.Simpson,Rock.33;Rep.Ebel,Merr.7;Rep.Cloutier,
+Sull.6;Rep.T.Walsh,Merr.10;Rep.S.Smith,Sull.3
+COMMITTEE: PublicWorksandHighways
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill names a portion of Route 3 in Laconia between the Meredith town line and the end of
+WeirsChannelBridgeastheCharlieSt.ClairHighway.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB88-ASINTRODUCED
+27-0090
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT naming a section of Route 3 between the Meredith town line and Weirs Beach in
+LaconiaafterCharlieSt.Clair.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Town of Laconia; Charlie St. Clair Highway. Pursuant to RSA 4:43, the portion of Route 3 in
+2 Laconiafrom theMeredith town line to the end of Weirs Channel Bridge shall benamed the Charlie
+3 St. Clair Highway. The commissioner of the department of transportation shall erect a suitable
+4 memorialmarkerintheright-of-waydesignatedsection.
+5 2 Signage. The cost of design, construction, maintenance, and installation of any signage, or
+6 other markers required under this act shall not be a charge to the state. However the design,
+7 construction, and installation of any signage or other markers required under this act shall be
+8 approvedbythedepartmentoftransportation.
+9 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

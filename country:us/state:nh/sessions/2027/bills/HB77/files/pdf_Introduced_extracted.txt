@@ -1,0 +1,71 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB77 -ASINTRODUCED
+2027SESSION
+27-0158
+06/09
+77
+HOUSEBILL
+ANACT relativetocampaigndisclosuresforlimitedliabilitycompanies.
+SPONSORS: Rep.Lane,Merr.16;Rep.McGhee,Hills.35;Sen.Watters,Dist4
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines how political contributions received from limited liability companies are divided
+amongst members of the limited liability company for the purpose of determining compliance of
+donorswithcontributionlimits.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB77-ASINTRODUCED
+27-0158
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetocampaigndisclosuresforlimitedliabilitycompanies.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Limited Liability Company Status; Political Contribution Allocation. Amend RSA 304-C:19, I
+2 toreadasfollows:
+3 I. A limited liability company formed under this act shall be a legal entity separate and
+4 distinct from its members, except that political contributions made by a domestic or foreign
+5 limited liability company shall be allocated to the members of the limited liability
+6 company, as provided in RSA 664:4-c, for the purpose of determining compliance of donors
+7 withthecontributionlimitssetforthinRSA664:4,IV.
+8 2 New Section; Political Contribution by Limited Liability Company. Amend RSA 664 by
+9 insertingaftersection4-bthefollowingnewsection:
+10 664:4-c ContributionbyLimitedLiabilityCompany.
+11 I. For the purpose of reporting contributions and determining whether a member of a
+12 limited liability company, as defined in RSA 304-C:14, has exceeded the contribution limits set forth
+13 in RSA 664:4, IV, a contribution made by a domestic or foreign limited liability company shall be
+14 attributed to its member or members as if the contribution were made by those members on the
+15 basis of their percentage membership interests, and shall be attributed to those members for the
+16 purpose of reporting contributions and determining whether those members have exceeded the
+17 contribution limits set forth in RSA 664:4, IV. For a single member limited liability company, the
+18 entirecontributionshallbeattributedtothemember.
+19 II. If a member of a limited liability company is itself a limited liability company, then the
+20 portion of the contribution allocated to that member shall be allocated among its members on the
+21 basis of their percentage membership interests, and shall be attributed to those members for the
+22 purpose of reporting contributions and determining whether those members have exceeded the
+23 contributionlimitssetforthinRSA664:4,IV.
+24 III. If a member of a limited liability company is a corporation, then the portion of the
+25 contribution allocated to the corporation shall be attributed to the corporation for the purpose of
+26 reporting contributions and determining whether that corporation has exceeded its contribution
+27 limitsunderRSA664:4,IV.
+28 IV. When a limited liability company contributes, it shall provide the recipient of the
+29 contribution with the names and addresses of all members, and the names and addresses of all
+30 members of any member, and the amount of the contribution attributed to each member, or the
+31 member'smembers,asapplicable.
+
+HB77 -ASINTRODUCED
+-Page2-
+1 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

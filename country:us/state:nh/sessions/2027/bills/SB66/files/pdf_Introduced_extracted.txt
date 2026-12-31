@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB66-FN-ASINTRODUCED
+2027SESSION
+27-0476
+05/07
+66-FN
+SENATEBILL
+ANACT increasing the death benefit for law enforcement, emergency medical, and public
+worksemployeeskilledinthelineofduty.
+SPONSORS: Sen. Fenton, Dist 10; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Harned, Dist 7; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. McLaughlin,
+Dist 9; Sen. Perkins Kwoka, Dist 21; Sen. Prentiss, Dist 5; Sen. Reardon, Dist 15;
+Sen. Telerski, Dist 13; Sen. Webber, Dist 2; Rep. Roy, Rock. 31; Rep. Berch, Ches.
+6;Rep.D.Paige,Carr.1
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the death benefit for police officers, firefighters, emergency medical
+technicians,rescuesquadmembers,andpublicworksemployeeskilledinthelineofduty.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB66-FN-ASINTRODUCED
+27-0476
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT increasing the death benefit for law enforcement, emergency medical, and public
+worksemployeeskilledinthelineofduty.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Death Benefit for Employees Killed in Line of Duty. Amend RSA 21-I:29-a, II to read as
+2 follows:
+3 II. In addition to any other benefits provided under this chapter, the state treasurer shall
+4 pay a [$100,000] $250,000 death benefit to the family of a police officer, firefighter, emergency
+5 medical technician, rescue squad member, or public works employee killed in the line of duty.
+6 Payment to a dependent child under the age of 18 shall be made to the child's trustee for the benefit
+7 ofthechild. Thegovernor,withtheconsentoftheexecutivecouncil,isauthorizedtodrawawarrant
+8 forsaidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+9 2 Applicability. RSA 21-I:29-a, II, as amended by section 1 of this act, shall apply to deaths
+10 occurringonoraftertheeffectivedateofthisact.
+11 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0476
+12/02/2026
+SB 66-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT increasing the death benefit for law enforcement, emergency medical, and
+public works employees killed in the line of duty.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 IndeterminableIncrease
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill increases the death benefit to a family of a police officer, firefighter, emergency medical technician,
+rescue squad member, or public works employee killed in the line of duty from $100,000 to $250,000. As a
+result, state costs would increase by $150,000 for each eligible death, however, the total fiscal impact is
+indeterminablebecausethenumberofeligibledeathsthatmayoccurcannotbepredicted.
+SOURCE(S)
+None

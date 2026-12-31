@@ -1,0 +1,95 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB198 -ASINTRODUCED
+2027SESSION
+27-0881
+04/08
+198
+HOUSEBILL
+ANACT relative to electric utility rate classification and cost allocation for condominium
+associations.
+SPONSORS: Rep. Manos, Rock. 12; Rep. Cormen, Graf. 17; Rep. Bernardy, Rock. 36; Rep.
+McGhee,Hills.35;Rep.Knab,Rock.12;Sen.Altschiller,Dist24
+COMMITTEE: Science,TechnologyandEnergy
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill clarifies condominium use restrictions and establishes utility billing procedures for
+sharedresidentialservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB198-ASINTRODUCED
+27-0881
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to electric utility rate classification and cost allocation for condominium
+associations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 CondominiumInstruments;CommercialUse. AmendRSA356-B:16,I(h)toreadasfollows:
+2 (h) A statement of the purposes for which the condominium and each of the units are
+3 intended and restricted as to use and whether any commercial or business enterprises are
+4 permitted;
+5 2 New Paragraph; Submetering. Amend RSA 356-B:45 by inserting after paragraph II the
+6 followingnewparagraph:
+7 II-a. Regardless of the condominium instruments, the cost for shared residential meter
+8 usageforsepticsystemsandwellpumpsshallbechargedbackbytheunitownersassociationonlyto
+9 the residential units that share each meter, even if the association is the customer of the public
+10 utility or rural electric cooperative. The chargeback shall be divided by the association among these
+11 units,ensuringthatthecostisequallysplitaccordingtothenumberofunitssharingthemeter. The
+12 utility shall provide only one bill per metered service no matter what the billing or payment
+13 arrangementisbetweentheassociationanditsunitowners.
+14 3 New Section; Public Utility Rates; Condominium Charges. Amend RSA 378 by inserting after
+15 section6thefollowingnewsection:
+16 378:6-a Condominium Charges. A condominium association under RSA 356-B, which does not
+17 permit commercial or business enterprises, may request that the public utility charge the same
+18 electricrateascondominiumresidentialunitsfordomesticsepticandwellpumpsservedbyasingle-
+19 phase electric meter. A public utility in receipt of the association request shall charge the requested
+20 rate to the residential rate effective for the next billing cycle after the request is received. Neither
+21 thepublicutilitynorthedepartmentofenergyisresponsibleforverifyingthattheassociationmeets
+22 the requirements under RSA 356-B:45 II-a or that the meter is serving domestic septic and well-
+23 pumpusageandisnotbeingusedforcommercialorbusinessenterprises.
+24 4 PublicUtility. AmendRSA362:2,IItoreadasfollows:
+25 II. For the purposes of this title only, rural electric cooperatives for which a certificate of
+26 deregulation is on file with the public utilities commission pursuant to RSA 301:57 shall not be
+27 considered public utilities; provided, however, that the provisions of RSA 362-A:1, 362-A:2, 362-A:3,
+28 362-A:4, 362-A:5, 362-A:6, 362-A:7, 362-A:8, 363-B, 371, 374:2-a, 374:26, 374:48-56, 374-A, 374-C,
+29 374-F, 378:6-a, and 378:37 shall, unless otherwise provided herein, be applicable to rural electric
+30 cooperatives, without regard to whether a certificate of regulation or deregulation is on file with the
+
+HB198 -ASINTRODUCED
+-Page2-
+1 public utilities commission. The provisions of RSA 374-A and the provisions of RSA 374-F:3, V(b)
+2 and (f) and RSA 374-F:7 shall be applicable to rural electric cooperatives for which a certificate of
+3 deregulationisonfilewiththepublicutilitiescommissiontothesameextentasmunicipalutilities.
+4 III. A condominium association under RSA 356-B, which does not permit
+5 commercial or business enterprises, may request that the rural electric cooperative charge
+6 the same electric rate as condominium residential units for domestic septic and well
+7 pumpsservedby asingle-phase electricmeter. Arural electriccooperativeinreceiptof the
+8 association request shall charge the requested rate to the residential rate effective for the
+9 next billing cycle after the request is received. Neither the rural electric cooperative nor
+10 the department of energy is responsible for verifying that the association meets the
+11 requirementsunderRSA356-B:45II-aor thatthemeter isservingdomesticsepticandwell-
+12 pumpusageandisnotbeingusedforcommercialorbusinessenterprises.
+13 5 NewSection;MunicipalElectricUtilities;CondominiumCharges. AmendRSA38byinserting
+14 aftersection35thefollowingnewsection:
+15 38:35-a Condominium Charges. A condominium association under RSA 356-B, which does not
+16 permit commercial or business enterprises, may request that the municipal electric utility charge
+17 the same electric rate as condominium residential units for domestic septic and well pumps served
+18 by a single-phase electric meter. A municipal electric utility in receipt of the association request
+19 shall charge the requested rate to the residential rate effective for the next billing cycle after the
+20 request is received. Neither the municipal electric utility nor the department of energy is
+21 responsible for verifying that the association meets the requirements under RSA 356-B:45 II-a or
+22 that the meter is serving domestic septic and well-pump usage and is not being used for commercial
+23 orbusinessenterprises.
+24 6 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
