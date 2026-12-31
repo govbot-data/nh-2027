@@ -1,0 +1,113 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB177 -ASINTRODUCED
+2027SESSION
+27-0670
+02/09
+177
+SENATEBILL
+ANACT relative to the value of gifts certain commissioners may accept, nonjudicial
+punishment for members of the New Hampshire national guard, and the national
+guardenlistmentincentiveprogram.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Creighton, Dist 8; Sen. Bell, Dist 18; Sen. Birdsell, Dist
+19; Sen. Carson, Dist 14; Sen. Gray, Dist 6; Sen. McLaughlin, Dist 9; Sen.
+Reardon,Dist15;Sen.Watters,Dist4;Sen.Webber,Dist2;Rep.Moffett,Merr.4
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Permitsthecommissionerofthedepartmentofmilitaryaffairsandveteransservicestoaccept
+giftsofpersonalpropertyuptoacertainvalueforthebenefitofservicemembers,veterans,andtheir
+families.
+II. Increases the value of gifts the commissioner of the department of corrections and the
+commissionerofthedepartmentofhealthandhumanservicesmayaccept.
+III. Permits the New Hampshire national guard to use nonjudicial punishment actions to
+address offenses that occur at New Hampshire national guard facilities, workplaces, or official
+events, or if theoffense is to theprejudiceof thegood order and disciplineof the armed forces or of a
+naturetobringdiscredituponthearmedforces.
+IV. Amendsthenationalguardenlistmentandreenlistmentincentiveprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB177-ASINTRODUCED
+27-0670
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the value of gifts certain commissioners may accept, nonjudicial
+punishment for members of the New Hampshire national guard, and the national
+guardenlistmentincentiveprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 GiftstotheState. AmendRSA4:8toreadasfollows:
+2 4:8 GiftstotheState.
+3 I. The governor is authorized to accept in the name of the state gifts of personal property
+4 made to the state or for the benefit of its inhabitants, and to execute such instruments as are
+5 necessarytocarryoutthetermsandconditionsofgiftsintrustofpersonalpropertyforthebenefitof
+6 theinhabitantsofthestate.
+7 II. Notwithstanding paragraph I, the commissioner of corrections may accept gifts of
+8 personalpropertyforthebenefitofthedepartmentofcorrectionsvaluedat[$1,000]$5,000orless.
+9 III. NotwithstandingparagraphI, thecommissionerof thedepartmentof healthand human
+10 servicesmayacceptgiftsofpersonalpropertyvaluedat[$1,000]$5,000orlessforthebenefitofNew
+11 Hampshirehospital, Hampstead hospital residential treatment facility, Glencliff home, and the New
+12 Hampshireyouthdevelopmentcenter.
+13 IV. Notwithstanding paragraph I, the commissioner of the department of military
+14 affairs and veterans services may accept gifts of personal property valued at $5,000 or less
+15 forthebenefitofservicemembers,veterans,andtheirfamilies.
+16 2 MilitaryDiscipline. AmendRSA110-B:39toreadasfollows:
+17 110-B:39 MilitaryDiscipline.
+18 I. Thesystemofdisciplineofthenationalguardshallconformgenerallytothatofthearmed
+19 forcesoftheUnitedStates,andallpersonnelondutyorinactivestateserviceshallbesubjecttothe
+20 punitive and disciplinary provisions of this chapter. Trial and punishment by civil authorities shall
+21 not bar trial and punishment or dismissal from the service by court-martial for any military offense
+22 involved. Reductions in rank and pay grade for judicial punishment shall be in accordance with the
+23 provisionsoftheUniformCodeofMilitaryJustice.
+24 II. The punitive and disciplinary provisions of this chapter shall also apply to New
+25 Hampshirenationalguardservicememberswheneitherorbothofthefollowingapplies:
+26 (a) The offense is committed at an actual or extended New Hampshire national
+27 guardfacilityoratanofficialevent.
+28 (b) The conduct of a national guard service member is to the prejudice of good
+29 order and discipline in the armed forces or of a nature which brings discredit upon the
+
+SB177 -ASINTRODUCED
+-Page2-
+1 armedforces.
+2 3 New Hampshire National Guard Enlistment and Reenlistment Incentive Program. Amend
+3 RSA110-B:60toreadasfollows:
+4 110-B:60 New Hampshire National Guard Enlistment and Reenlistment Incentive Program
+5 Established.
+6 I. Forthepurposeofencouragingenlistmentandreenlistmentinthenationalguardthereis
+7 hereby established a New Hampshire national guard enlistment incentive program. This program
+8 authorizes a cash incentive [up to $1000] to any current or former members of the New Hampshire
+9 national guard [in the pay grades of E-1 to O-3 or any former member of the New Hampshire
+10 national guard] or to any current serving service member for each new or prior service recruit
+11 that they bring into the New Hampshire national guard. The program also authorizes a cash
+12 incentive [up to $6,000] to current members of the New Hampshire national guard who [are not
+13 eligible for a federal reenlistment bonus and who] reenlist for service in the New Hampshire
+14 nationalguard,orwhoreclassifyintoacritical,unfilledvacancy.
+15 II. The program authorizes reimbursement of expenses and fees associated with
+16 achieving or recertification of credentials, or paid training, in support of RSA 110-B:6,
+17 applicable with the New Hampshire national guard service member's military specialty
+18 job. The funds for this program shall be nonlapsing, continually appropriated to the
+19 department of military affairs and veterans services and, if needed, are transferable to
+20 supporttraininginaccordancewithRSA110-B:6.
+21 4 RevenueforEnlistmentIncentiveProgram. AmendRSA110-B:61,Itoreadasfollows:
+22 I. There is hereby established a fund to be known as national guard enlistment and
+23 reenlistment incentive program fund. Any appropriations received shall be deposited in the fund.
+24 Moneysinthefundandanyinterestearnedonthefundshallbeusedforthepurposeofencouraging
+25 enlistment and reenlistment in the national guard and shall not be used for any other purpose
+26 except to support training in accordance with RSA 110-B:6, if needed. The adjutant general
+27 shall oversee expenditures from the fund. The moneys in the fund shall be continually appropriated
+28 andnonlapsing.
+29 5 EffectiveDate.
+30 I. Section1ofthisactshalltakeeffectJuly1,2027.
+31 II. Theremainderofthisactshalltakeeffect60daysafteritspassage.

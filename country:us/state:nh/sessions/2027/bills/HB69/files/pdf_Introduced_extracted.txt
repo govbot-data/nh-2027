@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB69 -ASINTRODUCED
+2027SESSION
+27-0198
+07/08
+69
+HOUSEBILL
+ANACT repealingprohibitionsondiversity,equity,andinclusion.
+SPONSORS: Rep.Burton,Straf.10
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrepealsprohibitionsondiversity,equity,andinclusion.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB69-ASINTRODUCED
+27-0198
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealingprohibitionsondiversity,equity,andinclusion.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeals. Thefollowingarerepealed:
+2 I. RSA21-I:112,relativetothedefinitionsofDEIterms.
+3 II. RSA21-I:113,relativetoprohibitionsonDEIinitiatives.
+4 III. RSA21-I:114,relativetoprohibitionsonDEI-relatedcontractprovisions.
+5 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

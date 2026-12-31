@@ -1,0 +1,125 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB165-FN-ASINTRODUCED
+2027SESSION
+27-0216
+07/08
+165-FN
+HOUSEBILL
+ANACT relativetoexcessfundspaidtomunicipalitiesforuseinschooldistricts.
+SPONSORS: Rep.Spilsbury,Sull.3
+COMMITTEE: EducationFunding
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires municipalities to remit any excess statewide education property tax to the
+statefordepositintheeducationtrustfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB165-FN-ASINTRODUCED
+27-0216
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoexcessfundspaidtomunicipalitiesforuseinschooldistricts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Sections; Adequate Education; Excess Statewide Education Property Tax Payment.
+2 AmendRSA198byinsertingaftersection47thefollowingnewsections:
+3 198:47-a ExcessStatewideEducationPropertyTaxPayment.
+4 I. Any excess statewide education property tax shall be remitted to the department of
+5 revenueadministrationonorbeforeMarch15ofthetaxyearinwhichtheexcessoccurs.
+6 II. The commissioner of the department of revenue administration shall collect from the
+7 municipality the excess tax and pay the excess tax over to the state treasurer for deposit in the
+8 educationtrustfund.
+9 III. The amount of such excess to be remitted shall not include any income derived from the
+10 investment of funds by the municipal treasurers under RSA 41:29 and RSA 48:16. Any funds
+11 remaining after full payment of the excess tax required in paragraph I shall become available for
+12 unrestrictedusebythemunicipality.
+13 198:47-b Forms. The commissioner shall approve and provide forms relative to the reporting
+14 andremittingofexcessstatewideeducationpropertytaxbythemunicipalities.
+15 2 Education; School Money; Adequate Education; Education Trust Fund; Determination of
+16 EducationGrants. AmendRSA198:41,I(b)toreadasfollows:
+17 (b) Subtract the amount of the education tax warrant to be issued by the commissioner
+18 ofrevenueadministrationforsuchmunicipalityreportedpursuanttoRSA76:8forthenexttaxyear,
+19 not including the amount of the education tax payment remitted back to the department of
+20 revenueadministrationunder198:47-a;and
+21 3 Assessment of Education Tax; Commissioner's Warrant. Amend RSA 76:8, II to read as
+22 follows:
+23 II. The commissioner shall issue a warrant under the commissioner's hand and official seal
+24 for the amount computed in paragraph I to the selectmen or assessors of each municipality by
+25 December 15 directing them to assess such sum and pay it to the municipality for the use of the
+26 schooldistrictordistricts,and,ifthereisanexcessstatewideeducationpropertytax payment
+27 due pursuant to RSA 198:47-a, directing them to assess the amount of the excess payment
+28 and pay it to the department of revenue administration for deposit in the education trust
+29 fund. Such sums shall be assessed at such times as may be prescribed for other taxes assessed by
+30 suchselectmenorassessorsofthemunicipality.
+31 4 EducationTrustFundCreatedandInvested. AmendRSA198:39,II(k)toreadasfollows:
+
+HB165-FN-ASINTRODUCED
+-Page2-
+1 (k) Funds collected and paid over to the to the state treasurer by the department
+2 ofrevenueadministrationpursuanttoRSA198:47-a.
+3 (l) Anyothermoneysappropriatedfromthegeneralfund.
+4 5 Applicability. ThefirstexcessSWEPTpaymentshallberemittedonorbyMarch15,2029.
+5 6 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0216
+12/22/2026
+HB 165-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to excess funds paid to municipalities for use in school districts.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+AdequateEducationGrants
+DecreaseofApproximately
+$28.5MillionPerYear
+PotentialCosts $0 $0
+DRASystemCosts
+Approximately$300,000-$500,000
+inFY2028
+FundingSource(s) GeneralFundandEducationTrustFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+DecreaseofApproximately
+LocalRevenue $0 $0
+$28.5MillionPerYear
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+Thisbillrequiresmunicipalitiestoremitanyexcessstatewideeducationpropertytax(SWEPT)tothestatefor
+deposit in the education trust fund (ETF). The term “excess SWEPT” is assumed to mean the amount of a
+municipality’sSWEPTcollectionthatexceedsitscalculatedcostofanopportunityforanadequateeducation.
+Under current law, municipalities collect approximately $363 million in SWEPT annually on behalf of the
+state and retain these funds locally as part of state education funding. Although retained locally, the full
+amountofSWEPTisrecognizedbythestateasrevenueto,anddistributionsfrom,theETF.Accordingly,this
+billwoulddecreaseETFexpendituresandlocalrevenuesbyequalamountswithoutimpactingstaterevenues.
+
+Based on the Department of Education’s November 15th estimate for FY 2028, total adequacy and SWEPT
+grants under current law are estimated at $1,003,430,780. Removing excess SWEPT from the calculation
+wouldreducethisamountto$974,934,206,adecreaseof$28,496,574.WhilethisbilliseffectiveJuly1,2027,
+the first remittance of excess SWEPT is due by March 15, 2029. Based on the FY 2028 estimate, ETF
+expenditures and local revenues would decrease by approximately $28.5 million annually beginning in FY
+2029,withactualamountsdependentuponfutureadequacycalculations.
+The Department of Revenue Administration can absorb some additional personnel and administrative costs
+associated with implementing this bill. However, establishing an electronic filing and payment mechanism
+withintheDepartment’sRevenueInformationSystem(RIMS)andGraniteTaxConnectportal(GTC)would
+resultinaone-timegeneralfundexpenditureof$300,000to$500,000inFY2028.
+SOURCE(S)
+DepartmentofEducationandDepartmentofRevenueAdministration

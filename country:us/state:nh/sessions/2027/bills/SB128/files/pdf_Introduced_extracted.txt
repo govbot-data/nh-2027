@@ -1,0 +1,188 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB128-FN-ASINTRODUCED
+2027SESSION
+27-0499
+11/07
+128-FN
+SENATEBILL
+ANACT allowing the department of environmental services to sell lots around Lake
+Francistoleaseholders.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. McConkey, Dist 3; Sen. Watters, Dist 4; Rep. Arnold.
+Davis,Coos2;Rep.Ouellet,Coos3;Rep.Gilmore,Straf.16
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. ProspectivelyterminatesthepropertyleasingprogramforLakeFrancis.
+II. Authorizes the department of environmental services to sell lots currently being leased on
+LakeFrancisimpoundmentproperty.
+III. Requires the funds derived from selling the land be deposited into the Connecticut Coos
+projectaccount.
+Thisbillisarequestofthedepartmentofenvironmentalservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB128-FN-ASINTRODUCED
+27-0499
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT allowing the department of environmental services to sell lots around Lake
+Francistoleaseholders.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 StatementofPurpose. Thepurposeofthisactisto:
+2 I. Terminate the property leasing program upon those lands under the jurisdiction of the
+3 departmentofenvironmentalservicesontheLakeFrancisimpoundmentproperty.
+4 II. Authorize the department of environmental services to sell lots currently being leased on
+5 LakeFrancisimpoundmentproperty.
+6 III. MakeasolidcontributiontotheeconomicvitalityofthePittsburg-Clarksvilleregion.
+7 IV. Engender an appreciation for the appeal of northern New Hampshire for the people of
+8 NewHampshire.
+9 2 Water Management and Protection; Lease Program for Lake Francis. Amend RSA 481:3-a, II
+10 toreadasfollows:
+11 II. The termof theleases, subjecttoappropriatebehavior asdetermined bythedepartment,
+12 shall be 25 years and shall be renewable at the option of the lessee. The rental payment shall be
+13 [recalculated and adjusted no later than 5 years following its last determination] $2,500 annually.
+14 The lease program under this section shall terminate on June 30, 2035. The owners of any
+15 structures located on lots leased under this section and not sold to the lessee pursuant to
+16 RSA481:3-bshallremoveallstructuresownedbythelesseebeforeJune30,2035.
+17 3 NewParagraph;WaterManagementandProtection;LeaseProgramforLakeFrancis. Amend
+18 RSA481:3-abyinsertingafterparagraphIIthefollowingnewparagraph:
+19 III. Allleaseagreementsbetweenthedepartmentandleaseholdersshallremaininfullforce
+20 and effect until the lessee purchases the land pursuant to RSA 481:3-b, or until June 30, 2035,
+21 whicheveroccursfirst.
+22 4 New Section; Water Management and Protection; Lake Francis Impound Property. Amend
+23 RSA481byinsertingaftersection3-athefollowingnewsection:
+24 481:3-b Lake Francis Impound Property. The administration of the property sales under RSA
+25 481:3-ashallbeaccomplishedsubjecttothefollowingconditions:
+26 I. The governor, with the consent of the executive council and upon the recommendation of
+27 the commissioner of the department of environmental services, is hereby authorized to convey camp
+28 lotsinfeetothelots'currentlesseesofrecordwhoelecttopurchaseunderthissection.
+29 II.(a) The terms of the sale shall be based upon fair market value of the lot only and shall
+30 not include the value of any structures currently owned by the lessee. Fair market value for
+
+SB128-FN-ASINTRODUCED
+-Page2-
+1 purposesofthissectionshallmeanthelowestof:
+2 (1) Thestate’sappraisedvalueofeachlotat$135,000;
+3 (2) ThetowntaxassessmentsasofJuly1,2027;or
+4 (3) The value determined by an independent appraiser performed by a New
+5 Hampshire certified general appraiser in accordance with the Uniform Standards of Professional
+6 Appraisal Practice, accounting for the absence of utilities, seasonal access limitations, absence of
+7 frontage,andtheeasementsreservedunderparagraphV.
+8 (b) All independent appraisal expenses under subparagraph (a)(3) shall be the
+9 responsibilityofthelessee.
+10 III. TheprovisionsofRSA4:40and204-Dshallnotapplytothissection.
+11 IV. All lease payments made beginning in 2026 until transfer of ownership shall be credited
+12 toward the final sale price of the lot. If a lessee does not purchase their lot on or before June 30,
+13 2035,allleasepaymentsshallbeforfeitedtothestate.
+14 V. Where a lot conveyed under this section lacks direct frontage on, or utility access from,
+15 the state-owned right of way, the conveyance shall include an appurtenant easement over adjacent
+16 state land sufficient to provide legal vehicular access and utility service to the lot of a width not less
+17 than 30 feet, or as otherwise reasonably necessary. Where a lot currently crosses the state roadway
+18 right of way, the lot line will be adjusted to the lake-side edge of the state owned right of way and
+19 anyleaselandlocatedwithinandoppositesideoftherightofwayshallnotbeincludedinthesale.
+20 VI. Each lot with frontage on Lake Francis shall be subject to the perpetual flowage rights
+21 retained by the state for the operation, maintenance, and inspection of Murphy Dam, including the
+22 right and easement to hold back and raise the waters of Lake Francis to elevation 1,400 feet
+23 National Geodetic Vertical Datum of 1929 (NGVD 29), thereby inundating portions of the lot. The
+24 lotownershallreleasethestatefromanypresentorfuturedamagesresultingfromsuchinundation,
+25 waterlevelfluctuation,oranyotherunusualcausearisingfromdamoperations.
+26 VII. Each lot shall be conveyed free of any restriction limiting its use to personal use. No
+27 deed under this act shall prohibit the lawful rental of the premises, provided that nothing in this
+28 section shall exempt a conveyed lot from applicable municipal or state land use, shoreland, or short-
+29 termrentalregulation.
+30 VIII. For lots on or adjacent to the shores of Lake Francis, owners shall have full littoral
+31 rights subject to the state’s flowage rights and federal, state, and local laws and rules governing
+32 shoreland and wetland permitting requirements. Owners shall have the right to use land on the lot
+33 located below elevation 1,400 feet NGVD 29 at any time and for any lawful purpose not inconsistent
+34 with the state’s flowage rights, except for any legally existing structures and necessary repairs to
+35 such existing structures. No use or structure shall be permitted within the flowage area that would
+36 otherwise interfere with the storage or movement of water, including, but not limited to, permanent
+37 fixtures such as buildings, earth fill, stairs, decks, docks, septic systems, or similar improvements.
+
+SB128-FN-ASINTRODUCED
+-Page3-
+1 Constructionorinstallationofnon-permanentfixturesshallrequireapprovalfromthedepartment.
+2 IX. All lots under the jurisdiction of the department not currently leased to another shall
+3 remain Lake Francis impoundment property and remain undeveloped while owned by the state. In
+4 the event the state sells or otherwise transfers its ownership and control of non-leased property on
+5 Lake Francis, it shall do so with an agreement stating that there will be no lot development below
+6 elevation 1,500 feet NGVD 29, or south of U.S. Route 3 between Back Lake Brook and Hollow Brook
+7 inPittsburg.
+8 X. Each conveyance shall be conditioned on a recorded survey or subdivision plan and
+9 required approval for the lot and its easements. Final conveyance shall occur on or before June 30,
+10 2035.
+11 XI. All state-maintained roads providing access to lots conveyed under this section shall be
+12 managed inaccordancewiththeestablished easement and road and recreationmanagement policies
+13 fortheConnecticutLakes headwatersworkingforest,includingseasonalgating,temporaryclosures,
+14 and permitted motorized and non-motorized uses. The department, state agency, or other
+15 governmental subdivision with appropriate jurisdiction shall perform routine road maintenance as
+16 needed, including, but not limited to, grading, culvert repair, and vegetation control, on those
+17 sectionsofRiverRoadinthetownofPittsburgandCedarStreamRoadinthetownofClarksville.
+18 XII. The income from any sale of land under this section shall be deposited into the
+19 Connecticut Coos project account, accounting unit 03-00044-044-4420-38120000, established for the
+20 benefitofoperation,repair,andmaintenanceofMurphyDam.
+21 5 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0499
+Revised12/30/2026
+SB 128-FN- Fiscal Note
+AN ACT allowing the department of environmental services to sell lots around Lake
+Francis to leaseholders.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase or decrease state revenues and increase state and local expenditures and local revenues
+byindeterminableamounts.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable
+RevenueFund(s) ConnecticutCoosProjectAccount
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts Indeterminable
+FundingSource(s) GeneralFundandConnecticutCoosProjectAccount
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 IndeterminableIncrease
+LocalPotentialCosts $0 Lessthan$10,000 Lessthan$10,000 Lessthan$10,000
+METHODOLOGY
+This bill authorizes the sale of currently leased camp lots on the Lake Francis impoundment property to their
+existing leaseholders, increases annual lease payments to $2,500, and terminates the leasing program on June
+30, 2035. Proceeds from lot sales would be deposited into the Connecticut Coos project account for the
+operation,repair,andmaintenanceofMurphyDam.
+The Department of Environmental Services states there are 36 eligible lots. Based on municipal property
+assessments as of December 1, 2026, and the bill's $135,000 maximum valuation per lot, gross proceeds from
+the sale of all 36 lots could total approximately $3.7 million. However, the actual purchase price would be
+based on the lowest of the state's appraised value, the July 1, 2027 municipal assessment, or an independent
+appraisal,lessleasepaymentsmadebeginningin2026.TheDepartmentcannotestimatethenumberortiming
+
+ofsalesortheamountofleasepaymentcredits.Consequently,theactualsalesrevenueisindeterminable.
+The Department currently receives $72,000 annually from lease payments of $2,000 per lot. Increasing the
+annual payment to $2,500 would generate up to $90,000 annually if all lots remain leased. Lease revenues
+would decline as lots are sold and would cease upon termination of the program. The Department would no
+longerincurtheadministrativecostsofmaintainingtheleasingprogramafteritstermination.
+TheDepartmentanticipatesexpendituresassociatedwithsurveys,deedpreparation,legalreviewandproperty
+transfers beginning in FY 2027. The Department estimates this workload would cost less than $100,000
+annually and can be absorbed within its existing budget. The Department currently owns and maintains the
+roads serving the properties. Should additional capital expenditures be necessary to rehabilitate these roads,
+theDepartmentwouldseekfundingthroughthecapitalbudgetprocess.
+TheDepartmentcurrentlymakespaymentsinlieuoftaxestoPittsburgandClarksvillefortheland.Aslotsare
+sold, municipal property tax revenues may replace these payments; any net increase in municipal revenues is
+indeterminable. Municipal administrative expenditures related to property transfers are estimated to be less
+than$10,000annually.Nocountyfiscalimpactisanticipated.
+SOURCE(S)
+DepartmentofEnvironmentalServices

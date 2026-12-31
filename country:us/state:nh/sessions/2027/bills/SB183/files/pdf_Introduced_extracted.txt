@@ -1,0 +1,189 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB183 -ASINTRODUCED
+2027SESSION
+27-0810
+08/09
+183
+SENATEBILL
+ANACT relativetocertainchangestodefinitionsofalcoholicbeverages,liquorlicensesand
+fees,andenforcement,requirements,andpenalties.
+SPONSORS: Sen.Pearl,Dist17;Sen.Carson,Dist14
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Definessamplingandtastingrelativetoalcoholandtobacco.
+II. Establishesfeesforrectifiersandbrewpubs.
+III. Allowsfortheextensionofexistinglicensesissuedbytheliquorcommission.
+Thisbillisarequestoftheliquorcommission.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB183-ASINTRODUCED
+27-0810
+08/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetocertainchangestodefinitionsofalcoholicbeverages,liquorlicensesand
+fees,andenforcement,requirements,andpenalties.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Brew Pub License. Amend RSA 178:13 by inserting after paragraph XV the
+2 followingnewparagraph:
+3 XVI. ThefeeforabrewpublicenseshallbeasrequiredunderRSA178:29.
+4 2 New Subparagraph; Brew Pub License. Amend RSA 178:29, III by inserting after
+5 subparagraph(c)thefollowingnewsubparagraph:
+6 (d) Brewpublicense,$1,200.
+7 3 New Paragraph; Rectifier License. Amend RSA 178:7 by inserting after paragraph VI the
+8 followingnewparagraph:
+9 VII. ThefeeforarectifierlicenseshallbeasrequiredunderRSA178:29.
+10 4 New Subparagraph; Rectifier License Fee. Amend RSA 178:29, V by inserting after
+11 subparagraph(e)thefollowingnewsubparagraph:
+12 (f) Rectifierlicense,$840.
+13 5 Sampling;Definition. RSA175:1,LX-bisrepealedandreenactedtoreadasfollows:
+14 LX-b. “Sampling" means the giving to the public, free of charge or for a fee, samples of
+15 beverages, wine, or liquor by a licensee as authorized under their license and produced or
+16 representedbythatlicensee,onthelicensee’sownlicensedpremises,forpromotionalpurposes.
+17 6 New Paragraph; Tasting; Definition. Amend RSA 175:1 by inserting after paragraph LXIV-cc
+18 thefollowingnewparagraph:
+19 LXIV-ccc. “Tasting” means the giving of sample size portions, free of charge or for a fee, of
+20 beverages, wine, or liquor, as authorized by the licensee’s license, by a licensee to persons of legal
+21 drinking age, for evaluation purposes, conducted not on the licensee’s licensed premises, but on
+22 anotherlicensedpremisesapprovedbythecommission.
+23 7 New Paragraph; Tobacco Sampling. Amend RSA 175:1 by inserting after paragraph LXIV-f
+24 thefollowingnewparagraph:
+25 LXIV-ff. Tobacco Sampling" means distributing free tobacco products to consumers for
+26 promotionalpurposes.
+27 8 WholesaleDistributor;Definition;Sampling. AmendRSA175:1,LXVItoreadasfollows:
+28 LXVI. "Wholesale distributor" means a person licensed by the commission to engage in the
+29 purchase of beverages only from the holders of wholesale distributor licenses, beverage
+30 manufacturer licenses, beverage vendor licenses, or brew pub licenses. Wholesale distributors may
+
+SB183 -ASINTRODUCED
+-Page2-
+1 resell, to other licensees, beverages in their original containers, as prepared for the market by the
+2 manufacturer, but not for consumption, except for [tasting] sampling on the premises of the
+3 wholesaler.
+4 9 LiquorManufacturerLicense;Sampling. AmendRSA178:6,IV(a)toreadasfollows:
+5 IV.(a) A liquor manufacturer may provide to visitors of legal drinking age at its facility
+6 samples of liquor manufactured on the premises for [tasting] sampling. Samples may be provided
+7 either free or for a fee and shall be limited to one 1/2-ounce sample per label per person. Samples
+8 sold under this section shall be subject to fees as established in paragraph VI. A liquor
+9 manufacturer that operates and produces liquor solely within the state may transport to and sell up
+10 to 830 9-liter cases of its products in a calendar year at a farmers market at retail in the original
+11 sealedcontainersandmayoffersamplesasprovidedinthissubparagraph.
+12 10 RectifierLicense;Sampling. AmendRSA178:7,IVtoreadasfollows:
+13 IV. A rectifier may provide samples of liquor rectified on the premises for [tasting]
+14 sampling to visitors of legal drinking age at its licensed rectifier facility. Samples may be provided
+15 either free or for a fee and shall be limited to one 1/2-ounce sample per label per person. Samples
+16 soldunderthissectionshallbesubjecttofeesasestablishedinparagraphVI.
+17 11 WineManufacturerLicense;Sampling. AmendRSA178:8,IIItoreadasfollows:
+18 III. Each wine manufacturer shall have the right to sell at retail or wholesale at its winery,
+19 and at retail at one wine manufacturer retail outlet, for off-premises consumption any of its wines.
+20 Thewinemanufacturershallpayanannualfeeof$216tothecommissionforthewinemanufacturer
+21 retailoutlet. Thewinemanufacturermaytransportwinesitmanufacturestoitswinemanufacturer
+22 retail outlet for sample or sale. Visitors of legal drinking age at the manufacturing location or wine
+23 manufacturer retail outlet may be provided with samples of wine manufactured by the licensee in
+24 this state for [tasting] sampling. A wine manufacturer may either provide samples for free or for a
+25 fee which shall be limited to one 2-ounce sample per label or one 5-ounce glass per person. At such
+26 timesasfoodisavailable,awinemanufacturermayservenomorethan25-ounceglassesperperson
+27 in any areas approved by the commission. For the purpose of this section, food and non-alcoholic
+28 beverages may be provided by a properly-licensed third party food vendor, prepared on or off the
+29 premises. Pursuant to rules adopted by the commission, a wine manufacturer may transport its
+30 products to a farmers' market or a wine festival licensed under RSA 178:31, and may sell such
+31 productsatretailintheoriginalcontainer.
+32 12 BeverageManufacturerLicense; Sampling. AmendRSA178:12,II-btoreadasfollows:
+33 II-b. Each beverage manufacturer shall have the right to manufacture beverages and
+34 specialty beer as defined by RSA 175:1 at the beverage manufacturer's New Hampshire licensed
+35 premises, to sell those beverages and specialty beers to New Hampshire wholesalers and at one
+36 beveragemanufacturer retail outlet as defined in RSA 175:1, IX-a, in quantities provided by statute,
+37 and transport said beverages and specialty beer to the state line. The beverage manufacturer shall
+
+SB183 -ASINTRODUCED
+-Page3-
+1 pay an annual fee of $336 to the commission for the beverage manufacturer retail outlet. The
+2 beveragemanufacturermaytransportbeveragesitmanufacturestoitsbeveragemanufacturerretail
+3 outlet for sample or sale. Visitors of legal drinking age at the beverage manufacturer retail outlet
+4 may be provided with samples of beverages manufactured by the licensee in this state for [tasting]
+5 sampling. A beverage manufacturer may either provide samples for free or for a fee which shall be
+6 limited to one 4-ounce sample per label or one 16-ounce glass per person. At such times as food is
+7 available, a beverage manufacturer may serve no more than one additional 16-ounce glasses per
+8 person in any areas approved by the commission. For the purpose of this section, food and non-
+9 alcoholic beverages may be provided by a properly-licensed third party food vendor, prepared on or
+10 offthepremises.
+11 13 ConsumptionbyMinors;EducationalSettings. AmendRSA179:10-b,II(d)toreadasfollows:
+12 (d) Qualified students shall not be charged for alcoholic beverages provided for
+13 [sampling]tastings.
+14 14 TobaccoVendingMachines. AmendRSA178:19-b,IItoreadasfollows:
+15 II. Tobacco vending machine licensees shall [register] license each vending machine with
+16 the commission [and obtain a permit for each machine. Such permit shall be displayed on the
+17 machine, and each machine shall have a separate permit] regardless of the fact that one or more
+18 machinesmaybeownedorcontrolledbyasinglelicensee.
+19 15 New Paragraphs; Tobacco Vending Licensee. Amend RSA 178:19-b by inserting after
+20 paragraphIIthefollowingnewparagraphs:
+21 III. A tobacco vending licensee shall have a business held out and advertised to the public
+22 which has a permanent non-residential business office with securable tobacco products storage
+23 areas.
+24 IV. The commission shall adopt rules pursuant to RSA 541-A relative to the placement and
+25 age verification requirements of a tobacco vending machine on a premises licensed under this
+26 chapter.
+27 16 Annual Tobacco Licenses; Tobacco Vending Machine License. Amend RSA 178:29, V-a(b) to
+28 readasfollows:
+29 (b) Tobaccovendingmachinelicense,[$35,plus$6foreachmachine]$41.
+30 17 New Subparagraph; Beverage Manufacturer License. Amend RSA 178:12, XIV by inserting
+31 aftersection(d)thefollowingnewsubparagraph:
+32 (e) For the purposes of this section, a wholesale distributor may sell and deliver
+33 beverages and specialty beverages from a beverage manufacturer to a wine manufacturer, another
+34 beveragemanufacturer,orabeveragemanufacturerretailoutlet.
+35 18 NewSection;ExtendedLicenses. AmendRSA178byinsertingaftersection2-athefollowing
+36 newsection:
+37 178:2-b ExtendedLicenses.
+
+SB183 -ASINTRODUCED
+-Page4-
+1 The director of licensing may issue an extension of any license authorized by this chapter.
+2 Extended licenses shall be valid for the period specified by the director, which shall not exceed 90
+3 days. Persons seekinganextendedlicense underthis sectionshall fileapetitionwiththedirector of
+4 licensing which is in such form and contains such information as the commission may establish by
+5 ruleconsistentwiththepurposesofthischapter.
+6 19 AdditionalFees. AmendRSA178:26,Itoreadasfollows:
+7 I. Inadditiontotheannuallicense feesprovided inthis chapter,afeeof $.30for eachgallon
+8 of beverage sold or transferred for retail sale or to the public shall be required for licenses issued to
+9 wholesale distributors, beverage manufacturers, and brew pubs[, and nano breweries]; provided,
+10 however, that if beverage container mandatory deposit legislation is enacted, such fee shall be $.18
+11 per gallon as of the effective date of such legislation. A fee of 5 percent of the wholesale price per
+12 case of any specialty beverage sold or transferred for retail sale or to the public shall be required for
+13 licenses issued to wholesale distributors or beverage manufacturers. For failure to pay any part of
+14 thefeesprovidedorunderthissectionwhendue,10percentofsuchfeesshallbeaddedandcollected
+15 bythecommissionfromthelicensee.
+16 20 LimitedCredit;ProofofNotification. AmendRSA179:13,Vtoreadasfollows:
+17 V. Each wholesale distributor, brew pub licensee, or beverage manufacturer shall notify any
+18 retailer reported to thecommission pursuant toRSA 179:13, I who is delinquent inmaking payment
+19 of accounts. Notification shall be delivered in writing to the licensee by a representative of the
+20 wholesaler, brew pub licensee, or beverage manufacturer. [Proof of notification shall be forwarded to
+21 the commission, whose enforcement division shall issue an administrative notice for a violation of
+22 the provisions of RSA 179:13, I and shall forward a report of violation for administrative action. Any
+23 license issued to any business violating the provisions of RSA 179:13, I may be suspended by the
+24 commissionfornonpaymentofaccountswhicharedelinquentmorethan15daysfromthedateofthe
+25 wholesale distributor's, brew pub licensee's, or beverage manufacturer's notification, providing the
+26 requirementsofthissectionhavebeenmet.]
+27 21 BrewPubLicenses. AmendRSA178:13,Itoreadasfollows:
+28 I. A brew pub license shall authorize the licensee to manufacture [beer] beverages,
+29 specialty beverages, or cider in quantities not to exceed 2,500 barrels annually primarily for
+30 consumptiononthelicensedpremises.
+31 22 New Subparagraph; Wine Manufacturer License. Amend RSA 178:8, XIII by inserting after
+32 subparagraph(d)thefollowingnewsubparagraph:
+33 (e) For the purposes of this section, a wholesale distributor may sell and deliver
+34 beverages and specialty beverages from a beverage manufacturer to a wine manufacturer, another
+35 beveragemanufacturer,orabeveragemanufacturerretailoutlet.
+36 23 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

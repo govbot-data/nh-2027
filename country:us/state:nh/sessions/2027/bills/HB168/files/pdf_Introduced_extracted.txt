@@ -1,0 +1,68 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB168 -ASINTRODUCED
+2027SESSION
+27-0375
+12/05
+168
+HOUSEBILL
+ANACT modifying the definition of number plate scanning device and the purposes for
+whichsuchdevicesaretobeused.
+SPONSORS: Rep.Scherr,Rock.26
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Modifies the definition of number plate scanning device to include devices which may be
+affixedtothegroundorotherwiselocated.
+II. Clarifies that the purpose for the use of number plate scanning devices is limited to the
+recordingandcheckinglicenseplatesagainstalistoflicenseplatesforwhichadeviceisscanning.
+III. Limits access to number plate scanning device records to only certain law enforcement
+personnelandclarifiesaccesstosuchrecordsobtainedbyin-stateandout-of-statedevices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB168-ASINTRODUCED
+27-0375
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT modifying the definition of number plate scanning device and the purposes for
+whichsuchdevicesaretobeused.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 MotorVehicles;WordsandPhrasesDefined;NumberPlateScanningDeviceModified. Amend
+2 RSA259:68-atoreadasfollows:
+3 259:68-a Number Plate Scanning Device. "Number plate scanning device" or "LPR" means a
+4 licenseplatereadingdevicethatis:
+5 (a)(1) Mounted to a vehicle, that is attended to and operated by a law enforcement
+6 officer[,];or
+7 (2) Affixedtothegroundorotherwiselocated;and
+8 (b) [that] Uses automated high speed camera and optical character recognition
+9 technology to passively read, instantaneously identify against a list or lists, check, send an audible
+10 orvisualalarm totheoperator,[and] orstoreonthe device or elsewhere foraprescribedperiod of
+11 time,arecordofeachnumberplateread.
+12 2 Number Plates; Use of Number Plate Scanning Devices Regulated; Purpose Modified. Amend
+13 RSA261:75-b,Itoreadasfollows:
+14 I. An LPR shall be installed for the sole purpose of recording and checking license plates
+15 against a list of license plates for which the device is scanning and shall not be capable of
+16 photographingorrecordingorproducingimagesoftheoccupantsofamotorvehicle.
+17 3 Number Plates; Use of Number Plate Scanning Devices Regulated; Access to Records
+18 Modified. AmendRSA261:75-b,IXtoreadasfollows:
+19 IX.(a) Access to New Hampshire LPR records shall [only] be allowed by local, state, and
+20 national law enforcement personnel only, on a case-by-case basis only, and only for legitimate
+21 law enforcement investigative, prosecution, or audit verification purposes. All inquiries of LPR
+22 records shall be recorded for purposes of an audit trail and maintained by the law enforcement
+23 agencyinthesamemannerascriminalhistorylogs.
+24 (b) Local and state law enforcement personnel may access out-of-state LPR
+25 recordsonlyonthesamebasisastheymayaccessNewHampshireLPRrecords.
+26 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

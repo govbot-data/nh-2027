@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB192 -ASINTRODUCED
+2027SESSION
+27-0970
+02/09
+192
+SENATEBILL
+ANACT relativetonationalguardfacilities.
+SPONSORS: Sen. McLaughlin, Dist 9; Sen. Altschiller, Dist 24; Sen. Reardon, Dist 15; Sen.
+Webber,Dist2
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill amends the procedures and requirements for the adjutant general to enter into
+contractsoragreementsrelatingtonationalguardfacilities.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB192-ASINTRODUCED
+27-0970
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetonationalguardfacilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NationalGuardFacilities. AmendRSA110-B:28,IVtoreadasfollows:
+2 IV.(a) The adjutant general maycooperatewithand enter intocontracts or agreements with
+3 the federal government, or any agency thereof, as he or she deems desirable to secure the
+4 participationoftheUnitedStatesgovernment,throughtheallotmentoffederalfunds,inthecostsof
+5 [constructing, enlarging, or altering] maintaining existing armories, the state veterans cemetery,
+6 or other military facilities. The adjutant general may contract with the federal government to
+7 perform [construction for] building renovations or site improvements to existing state-owned
+8 facilities or land, subject to funding limitations established in RSA 21-I:80. [the approval of the
+9 capitalprojectoverviewcommitteeestablishedinRSA17-J.Anyaffectedmunicipalitiesshallreceive
+10 noticeatleast14dayspriortothecapitalprojectoverviewcommitteemeetingatwhichsuchprojects
+11 are slated to be approved. Such federally contracted and completely federally funded projects shall
+12 either:
+13 (1) Within 90 days prior to the end of the federal fiscal year, be designed and ready
+14 forbidding;or
+15 (2) Where such project design is incomplete and not ready for bid, a contract may be
+16 enteredintowithin210dayspriortotheendofthefederalfiscalyear.]
+17 (b) Theadjutant generalmayadoptprocedures relativetothissectiontoensurethebest
+18 interest of the federal and state of New Hampshire governments and the national guard, including
+19 noticeproceduresthatsimultaneouslyprovideprojectdetailstoallinterestedparties.
+20 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

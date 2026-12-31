@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB59-ASINTRODUCED
+2027SESSION
+27-0497
+05/09
+59
+SENATEBILL
+ANACT relativetoprotectiveservicesforvulnerableadults.
+SPONSORS: Sen.Rochefort,Dist1;Sen.Birdsell,Dist19;Sen.Prentiss,Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Clarifies that the definition of "exploitation" of vulnerable adults applies not only in the
+context of administration of trusts but also to persons acting under an appointment as a
+representativepayeeorexercisingpowerofattorneyforthevulnerableadult.
+II. Distinguishes the process for handling “self-neglect cases” from “neglect cases” under
+protectiveservicesforvulnerableadults.
+III. Clarifies the department of health and human services' authority to access financial and
+medicalinformationinthecourseofinvestigatingacaseofsuspectedexploitation.
+Thebillisarequestofthedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB59-ASINTRODUCED
+27-0497
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoprotectiveservicesforvulnerableadults.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Public Safety and Welfare; Protective Services to Adults; Definition of Exploitation. Amend
+2 RSA161-F:43,IVtoreadasfollows:
+3 IV. "Exploitation" means the illegal use of a vulnerable adult's person or property for
+4 another person's profit or advantage, or the breach of a fiduciary relationship through the use of a
+5 person or a person's property for any purpose not in the proper and lawful execution of a trust[,
+6 including, but not limited to, situations where a] by a trustee, or otherwise through an
+7 appointment as a representative payee or while exercising power of attorney, or in any
+8 situation in which any person obtains money, property, or services from a vulnerable adult
+9 throughtheuseofundueinfluence,harassment,duress,deception,orfraud.
+10 2 Public Safety and Welfare; Protective Services to Adults; Self-Neglect. Amend RSA 161-F:44
+11 toreadasfollows:
+12 161-F:44 Self-Neglect. For the purposes of this subdivision, instances of suspected self-neglect
+13 shall be construed and acted upon [in the same manner as instances of suspected neglect] through
+14 acomprehensiveassessmentoftheindividual'ssafety,health,andfunctionalneeds.
+15 3 Public Safety and Welfare; Protective Services to Adults; Access to Information. Amend RSA
+16 161-F:56toreadasfollows:
+17 161-F:56 Access to Information. In the course of an investigation conducted pursuant to this
+18 subdivision, the department's authorized representative may make any inquiries and obtain such
+19 information as is necessary to further such investigation. The department's authorized
+20 representative may review and photocopy any books, files, medical records, financial records,
+21 photographs or other records on any medium of an alleged victim of abuse, neglect, or exploitation.
+22 Any person, agency, medical provider, or qualified individual, as defined in RSA 421-B:5-
+23 507(1)(C), shall provide the department's authorized representative with access to those
+24 materials upon written confirmation from the department that the records are necessary
+25 for an investigation under this subdivision. In the event any person or agency refuses to allow
+26 the department access to materials necessary to further its investigation, the probate court, upon a
+27 findingofprobablecause,mayorderthepersonoragencytoreleaseitsrecordstothedepartment.
+28 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

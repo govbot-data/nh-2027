@@ -1,0 +1,321 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB135-FN-ASINTRODUCED
+2027SESSION
+27-0087
+07/05
+135-FN
+HOUSEBILL
+ANACT relative to the renewal of free-to-pay or paid subscription services and business
+practicesrelatedthereto.
+SPONSORS: Rep. Colby, Merr. 9; Rep. Darby, Hills. 11; Rep. Wade, Straf. 21; Rep. Erskine,
+Hills.22;Rep.Faulconer,Rock.20;Rep.Harb,Rock.20
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Defines“automaticrenewals”toincludefreetrials.
+II. Requires companies to offer same-medium cancellation and click-to-cancel buttons for online
+cancellations.
+III. Imposesanannualreminderrequirementforallsubscriptions.
+IV. Requires an initial notice and notice for price changes tied to subscriptions and automatic
+renewals.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB135-FN-ASINTRODUCED
+27-0087
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the renewal of free-to-pay or paid subscription services and business
+practicesrelatedthereto.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Automatic Renewal and Continuous Service Offers. Amend RSA by inserting
+2 afterchapter358-Uthefollowingnewchapter:
+3 CHAPTER358-V
+4 AUTOMATICRENEWALANDCONTINUOUSSERVICEOFFERS
+5 358-V:1 Definitions. Asusedinthischapter:
+6 I. “Automaticrenewal”meansaplan,arrangement,orprovisionofacontractthatcontainsa
+7 free-to-pay conversion or in which a paid subscription or purchasing agreement is automatically
+8 renewedattheendofadefinitetermforasubsequentterm.
+9 II. “Automatic renewal offer terms” and “continuous service offer terms” mean the following
+10 clearandconspicuousdisclosures:
+11 (a) That the subscription or purchasing agreement will continue until the consumer
+12 cancels.
+13 (b) Thedescriptionofthecancellationpolicythatappliestotheoffer.
+14 (c) The recurring charges that will be charged to the consumer’s credit or debit card or
+15 payment account with a third party as part of the automatic renewal plan or arrangement, and that
+16 the amount of the charge may change, if that is the case, and the amount to which the charge will
+17 change,ifknown.
+18 (d) The length of the automatic renewal term or that the service is continuous, unless
+19 thelengthofthetermischosenbytheconsumer.
+20 (e) Theminimumpurchaseobligation,ifany.
+21 III. “Clear and conspicuous” or “clearly and conspicuously” means in larger type than the
+22 surroundingtext,orincontrastingtype,font,orcolortothesurroundingtextofthesamesize,orset
+23 off from the surrounding text of the same size by symbols or other marks, in a manner that clearly
+24 calls attention to the language. In the case of an audio disclosure, “clear and conspicuous” and
+25 “clearly and conspicuously” mean in a volume and cadence sufficient to be readily audible and
+26 understandable.
+27 IV. “Consumer” means any individual who seeks or acquires, by purchase or lease, any
+28 goods,services,money,orcreditforpersonal,family,orhouseholdpurposes.
+29 V. “Continuous service” means a plan, arrangement, or provision of a contract that contains
+30 afree-to-payconversionor inwhichapaid subscriptionor purchasingagreement continues until the
+
+HB135-FN-ASINTRODUCED
+-Page2-
+1 consumercancelstheservice.
+2 VI. “Free-to-pay conversion” means, in an offer or agreement to sell or provide any goods or
+3 services, a provision under which a customer receives a product or service for free for an initial
+4 period and will incur an obligation to pay for the product or service if they do not take affirmative
+5 actiontocancelbeforetheendofthatperiod.
+6 358-V:2 UnfairTradePractices.
+7 I. It is unlawful for any business that makes an automatic renewal offer or continuous
+8 serviceoffertoaconsumertodoanyofthefollowing:
+9 (a) Failtopresenttheautomaticrenewaloffertermsorcontinuousserviceoffertermsin
+10 a clear and conspicuous manner before the subscription or purchasing agreement is fulfilled and in
+11 visual proximity, or, in the case of an offer conveyed by voice, in temporal proximity to the request
+12 forconsenttotheoffer. Iftheofferalsoincludesafreegiftortrial,theoffershallincludeaclearand
+13 conspicuous explanation of theprice that will be charged after thetrial ends or the manner in which
+14 thesubscriptionorpurchasingagreementpricingwillchangeuponconclusionofthetrial.
+15 (b) Charge the consumer’s credit or debit card, or the consumer’s account with a third
+16 party, for an automatic renewal or continuous service without first obtaining the consumer’s
+17 affirmative consent to the agreement containing the automatic renewal offer terms or continuous
+18 serviceofferterms,includingthetermsofanautomaticrenewalofferorcontinuousserviceofferthat
+19 ismadeatapromotionalordiscountedpriceforalimitedperiodoftime.
+20 (c) Fail to provide an acknowledgment that includes the automatic renewal offer terms
+21 or continuous service offer terms, cancellation policy, and information regarding how to cancel in a
+22 manner that is capable of being retained by the consumer. If the automatic renewal offer or
+23 continuous service offer includes a free gift or trial, the business shall also disclose in the
+24 acknowledgment how to cancel, and allow the consumer to cancel, the automatic renewal or
+25 continuousservicebeforetheconsumerpaysforthegoodsorservices.
+26 (d) Failtoobtaintheconsumer’sexpressaffirmativeconsenttotheautomaticrenewalor
+27 continuousserviceofferterms.
+28 (e) Include any information in the contract that interferes with, detracts from,
+29 contradicts, or otherwise undermines the ability of consumers to provide their affirmative consent to
+30 theautomaticrenewalorcontinuousservice.
+31 (f) Failtomaintainverificationoftheconsumer’saffirmativeconsentforatleast3years,
+32 oroneyearafterthecontractisterminated,whicheverperiodislonger.
+33 (g) Misrepresent, expressly or by implication, any material fact related to the
+34 transaction, including the inclusion of an automatic renewal or continuous service, or any material
+35 factrelatedtotheunderlyinggoodorservice.
+36 (h) Fail to provide a consumer with a notice, before confirming the consumer’s billing
+37 information and as may be required by paragraph II, that clearly and conspicuously states all of the
+
+HB135-FN-ASINTRODUCED
+-Page3-
+1 following:
+2 (1) That the automatic renewal or continuous service will automatically renew
+3 unlesstheconsumercancels.
+4 (2) Thelengthandanyadditionaltermsoftherenewalperiod.
+5 (3) The amount or range of costs theconsumer will becharged and, if applicable, the
+6 frequency of those charges a consumer will incur unless the consumer takes timely steps to prevent
+7 orstopthosecharges.
+8 (4) One or more methods by which a consumer can cancel the automatic renewal or
+9 continuousservice.
+10 (5) If the notice is sent electronically, the notice shall include either a link that
+11 directs the consumer to the cancellation process or another reasonably accessible electronic method
+12 thatdirectstheconsumertothecancellationprocessifnolinkexists.
+13 (6) Contactinformationforthebusiness.
+14 II. A business shall provide a consumer with a notice as specified in RSA 358-V:2, I(h) if
+15 either of the following is true, provided that if an automatic renewal offer or a continuous service
+16 offer requires a notice under both subparagraphs (a) and (b), only the notice specified in
+17 subparagraph(b)shallberequired:
+18 (a) The consumer accepted a free gift or trial, lasting for more than 31 days, that was
+19 included in an automatic renewal offer or continuous service offer, or the consumer accepted an
+20 automatic renewal offer or continuous service offer at a promotional or discounted price, and the
+21 applicabilityofthatpricewasmorethan31days.
+22 (1) Thenoticeshallbeprovidedatleast3daysbeforeandatmost21daysbeforethe
+23 expiration of the predetermined period of time for which the free gift or trial, or promotional or
+24 discountedprice,applies.
+25 (2) An offer shall be exempt from the requirements under this paragraph if the
+26 consumer does not enter into the contract electronically and the business has not collected or
+27 maintained the consumer’s valid email address, phone number, or another means of notifying the
+28 consumerelectronically.
+29 (3) For purposes of this paragraph, “free gift” shall not include a free promotional
+30 itemorgiftgivenbythebusinessthatdiffersfromthesubscribedproduct.
+31 (b) The consumer accepted an automatic renewal offer or continuous service offer with
+32 an initial term of one year or longer that automatically renews unless the consumer cancels the
+33 automatic renewal or continuous service. In this case, the notice shall be provided at least 15 days
+34 andnotmorethan45daysbeforetheautomaticrenewalofferorcontinuousserviceofferrenews.
+35 III.(a) A business that makes an automatic renewal offer or continuous service offer shall
+36 providea toll-freetelephone number, email address, and postal address if the seller directly bills the
+37 consumer, or it shall provide another cost-effective, timely, and easy-to-use mechanism for
+
+HB135-FN-ASINTRODUCED
+-Page4-
+1 cancellationthatshallbedescribedintheacknowledgmentspecifiedinRSA358-V:2,I(c).
+2 (b)(1) Subject to subparagraph (2), if a business provides a mechanism for cancellation
+3 by toll-free telephone number, the business shall answer calls promptly during normal business
+4 hours and shall not obstruct or delay the consumer’s ability to cancel the automatic renewal or
+5 continuousservice.
+6 (2) If a consumer leaves a voicemail with a business requesting cancellation, the
+7 business shall, within one business day, either process the requested cancellation or call the
+8 consumerbackregardingthecancellationrequest.
+9 IV.(a) Inaddition tothe requirements of RSA358-V:2, II, a business that allows a consumer
+10 to accept an automatic renewal or continuous service offer online shall allow a consumer to
+11 terminate the automatic renewal or continuous service exclusively online, at will, and without
+12 engaging any further steps that obstruct or delay the consumer’s ability to terminate the automatic
+13 renewalorcontinuousserviceimmediately. Thebusinessshallprovideamethodofterminationthat
+14 isonlineintheformofeitherofthefollowing:
+15 (1) A prominently located direct link or button that may be located within either a
+16 customeraccountorprofileorwithineitherdeviceorusersettings.
+17 (2) By an immediately accessible termination email formatted and provided by the
+18 businessthataconsumercansendtothebusinesswithoutadditionalinformation.
+19 (b) The termination requirements of this subdivision apply to the automatic renewal
+20 terms and continuous service terms of the contract, and the remaining provisions of the contract
+21 continuetobegovernedbyallapplicablelawsandregulations.
+22 (c) Notwithstanding subparagraph (a), a business may require a consumer to enter
+23 account informationor otherwiseauthenticateonline beforeterminationof theautomatic renewal or
+24 continuous service online if the consumer has an account with the business. A consumer who is
+25 unwillingorunabletoenteraccountinformationorotherwiseauthenticateonlinebeforetermination
+26 of the automatic renewal or continuous service online shall not be precluded from authenticating or
+27 terminating the automatic renewal or continuous service offline using another method pursuant to
+28 paragraphIII.
+29 V. For purposes of paragraphs III and IV, providing a discount offer or other consumer
+30 benefit or informing a consumer of the effect of the cancellation shall not be considered an
+31 obstruction or delay, provided that the consumer remains able to cancel or terminate the automatic
+32 renewalorcontinuousservice,asfollows:
+33 (a) Ifaconsumerconveysarequesttocancelbytelephone,thebusinessmaypresent the
+34 consumer with a discounted offer, retention benefit, or information regarding the effect of
+35 cancellation, provided that the business first clearly and conspicuously informs the consumer that
+36 they may complete the cancellation process at any time by stating that they want to “cancel” or
+37 words to that effect. If the consumer states their intention to “cancel” or words to that effect, the
+
+HB135-FN-ASINTRODUCED
+-Page5-
+1 business shall promptly process the cancellation and shall not otherwise obstruct or delay the
+2 consumer’sabilitytocancel.
+3 (b) If a consumer conveys a request to cancel by an online system, the business may
+4 display a discounted offer, retention benefit, or information regarding the effects of cancellation,
+5 provided that the business simultaneously displays a prominently located and continuously and
+6 proximatelydisplayed direct link or button entitled “click to cancel,” or words to that effect, with the
+7 presentationofthediscountedoffer,otherconsumerbenefit,orinformation. Iftheconsumerutilizes
+8 this direct link or button, the business shall promptly process the cancellation and shall not
+9 otherwiseobstructordelaytheconsumer’sabilitytoproceedtocancellation.
+10 VI. The ability to cancel or terminate an automatic renewal or continuous service pursuant
+11 to paragraphs III and IV shall be available to the consumer in the same medium that the consumer
+12 used in the transaction that resulted in the activation of the automatic renewal or continuous
+13 service, or the same medium in which the consumer is accustomed to interacting with the business,
+14 including, but not limited to, in person, by telephone, by mail, or by email. If the activation was by
+15 telephone, a telephone number that is capable of being retained by the consumer shall be available
+16 to the consumer to cancel or terminate the automatic renewal or continuous service. The telephone
+17 numbershallbeclearlyandconspicuouslydisplayedonthecompany’swebsite,ifapplicable.
+18 VII.(a) In the case of a material change in the terms of the automatic renewal or continuous
+19 service that has been accepted by a consumer in this state, the business shall provide the consumer
+20 withaclearandconspicuousnoticeofthematerialchangeandprovideinformationregardinghowto
+21 cancelinamannerthatiscapableofbeingretainedbytheconsumer.
+22 (b) In the case of a change in the fee charged under an existing automatic renewal or
+23 continuous service offer that has been accepted by a consumer in this state, including changes the
+24 consumer affirmatively consented to in an existing plan or arrangement, the business shall provide,
+25 no less than 7 days and no more than 30 days before the fee change takes effect, the consumer with
+26 bothofthefollowing:
+27 (1) Aclearandconspicuousnoticeofthefeechange.
+28 (2) Information regarding how to cancel in a manner that is capable of being
+29 retainedbytheconsumer.
+30 VIII.(a) Abusinessshallsendanannualremindertoaconsumerunderanannualautomatic
+31 renewal agreement or continuous service agreement with the business in the same medium that
+32 resulted in the activation of the automatic renewal or continuous service, or the same medium in
+33 which the customer is accustomed to interacting with the business, including, but not limited to, by
+34 telephone, mail, or email. For originally in-person or voice-based transactions, the business shall
+35 sendthereminderbytelephone,mail,oranyinternet-basedcommunication.
+36 (b) Theremindersentpursuanttothissubdivisionshalldiscloseallofthefollowing:
+37 (1) The product or service to which the automatic renewal or continuous service
+
+HB135-FN-ASINTRODUCED
+-Page6-
+1 applies.
+2 (2) The frequency and amount of charges associated with the automatic renewal or
+3 continuousservice.
+4 (3) Themeanstocanceltheautomaticrenewalorcontinuousservice.
+5 IX. The requirements of this article shall apply only prior to the completion of the initial
+6 orderfortheautomaticrenewalorcontinuousservice,exceptasfollows:
+7 (a) TherequirementsinRSA358-V:2,I(c)and(h)maybefulfilledaftercompletionofthe
+8 initialorder.
+9 (b) The requirements in RSA 358-V:2, II may be fulfilled after completion of the initial
+10 order.
+11 (c) The requirement in RSA 358-V:2, VII shall be fulfilled prior to implementation of the
+12 materialchangeorfeechange.
+13 (d) TherequirementsinRSA358-V:2,VIIIshallbefulfilledannually.
+14 358-V:3 Enforcement. Any violation of the provisions of this chapter shall constitute an unfair
+15 or deceptive act or practice within the meaning of RSA 358-A:2. Any right, remedy, or power set
+16 forth in RSA 358-A may be used to enforce the provisions of this chapter. The department of justice
+17 shallmaintainandmakeavailableforinspectionarecordoftheviolationsofthischapter.
+18 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0087
+12/10/2026
+HB 135-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the renewal of free-to-pay or paid subscription services and
+business practices related thereto.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $148,00 $277,000 $284,000
+FundingSource(s) ConsumerProtectionFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+EstimatedPoliticalSubdivisionImpact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill, effective January 1, 2028, establishes new consumer protections relative to automatic renewals and
+continuous service offers, including requirements for consumer consent, notification, and cancellation.
+ViolationsoftheserequirementswouldconstituteanunfairordeceptiveactorpracticeunderRSA358-A,the
+Consumer Protection Act, and would be subject to enforcement by the Department of Justice. The bill also
+requirestheDepartmenttomaintainandmakeavailableforinspectionarecordofsuchviolations.
+
+DepartmentofJusticeImpact
+The Department of Justice states this bill would likely increase the number of consumer complaints,
+investigations, prosecutions, and enforcement actions handled by its Consumer Protection and Antitrust
+Bureau. While the Department cannot determine the number of additional complaints, investigations, and
+litigation matters that may result from this bill, it estimates it would need at least one additional unclassified
+attorneyandoneinvestigativeparalegal(SOC23-05,Step5),bothstartingon01/01/28,toadequatelyenforce
+theprovisionsofthisbill.Theestimatedcostsassociatedwiththesepositionsareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJanuary1,2028
+Attorney(Unclassified)
+Salary $52,000 $105,000 $105,000
+Benefits $25,000 $53,000 $55,000
+MiscellaneousCosts $11,000 $8,000 $8,000
+TotalAttorneyCosts $88,000 $166,000 $168,000
+InvestigativeParalegal(SOC23-05,Step5)
+Salary $30,000 $60,000 $63,000
+Benefits $21,000 $45,000 $47,000
+MiscellaneousCosts $9,000 $6,000 $6,000
+TotalInvestigativeParalegalCosts $60,000 $111,000 $116,000
+TotalEstimatedCostsforTwoPositions $148,000 $277,000 $284,000
+Note:thisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+The Department anticipates these expenditures would be paid from Consumer Protection Funds. The actual
+fiscalimpactisindeterminableasthenumberofadditionalcomplaintsandenforcementactionsisunknown.
+JudicialandCorrectionalSystemImpact
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Department of Justice, Judicial Branch, Judicial Council, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

@@ -1,0 +1,161 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB188 -ASINTRODUCED
+2027SESSION
+27-0736
+05/09
+188
+HOUSEBILL
+ANACT requiring continuing education for health care professionals to include
+informationregardingautismspectrumdisorders.
+SPONSORS: Rep.Stringham,Graf.3;Rep.Lucas,Graf.7
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill creates a requirement for health care professionals to complete one hour of autism
+spectrum disorder continuing education and authorizes the office of professional licensure and
+certificationandhealthcareprofessionalboardstoadoptrulesrelatedtotherequirement.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB188-ASINTRODUCED
+27-0736
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring continuing education for health care professionals to include
+informationregardingautismspectrumdisorders.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Office of Professional Licensure and Certification; Definitions. Amend RSA 310:2, I to read as
+2 follows:
+3 I. Inthischapter,andasappropriatewhenusedinanychapterlistedinparagraphII:
+4 (a) "Autism spectrum disorder" or "ASD" means the same as defined by 34 C.F.R.
+5 section300.8(c)(1)andasrecognizedbycurrentclinicaldiagnosticstandards.
+6 [(a)](b) "Board"shallmeanaboard,council,commission,committee,orotherregulatory
+7 bodywithjurisdictionoverprofessionslistedinparagraphII.
+8 [(b)] (c) "Expire" shall mean a license has not been renewed within the term of the
+9 license from the date of issuance in accordance with RSA 310:8. An individual with an expired
+10 licensemaynotpracticeuntiltheirlicensehasbeenreinstated,ortheyhaveappliedforandreceived
+11 anewlicensetopractice.
+12 (d) "Health care professional" means a person who holds an active license or
+13 certificationas:
+14 (1) AnalcoholanddruguseprofessionalunderRSA330-C;
+15 (2) AdentalexaminerunderRSA317-A;
+16 (3) AdietitianunderRSA326-H;
+17 (4) AgeneticcounselorunderRSA328-FandRSA326-K;
+18 (5) AmedicalimagingandradiationtherapistunderRSA328-J;
+19 (6) AmedicaltechnicianunderRSA328-I;
+20 (7) AmedicalpractitionerunderRSA329;
+21 (8) AmentalhealthpractitionerunderRSA330-A;
+22 (9) AmidwifeunderRSA326-D;
+23 (10) AnurseunderRSA326-B;
+24 (11) AnoccupationaltherapistunderRSA328-Fand326-C;
+25 (12) AnoptometristunderRSA327;
+26 (13) ApharmacistunderRSA318;
+27 (14) AphysicaltherapistunderRSA328-FandRSA328-A;
+28 (15) ApodiatristunderRSA315,
+29 (16) ApsychologistunderRSA329-B;
+30 (17) ArespiratorycarepractitionerunderRSA326-E;or
+
+HB188 -ASINTRODUCED
+-Page2-
+1 (18) A speech language pathologist or hearing care provider under RSA 328-
+2 FandRSA326-F.
+3 [(c)] (e) "Investigation" shall mean investigation of allegations and complaints of
+4 misconductinaccordancewithRSA310:9.
+5 [(d)] (f) "Good standing" as applied to licensure shall mean a license that is active and
+6 hasnotbeensuspended,revoked,surrendered,conditioned,orrestrictedinanyway.
+7 [(e)](g) "Lapse"whenreferringtolicensesshallmeanalicensethathasbeenexpiredfor
+8 one or more years. A licensee may no longer reinstate a lapsed license and must apply for a new
+9 license.
+10 [(f)] (h) "License" shall have the same meaning as license under RSA 541-A:1, VIII, and
+11 include licenses, certifications, or registrations required to practice a regulated profession, and shall
+12 includeapprenticeregistrations,orthoselicensedpursuanttoRSA332-G:14.
+13 [(g)] (i) "Office" or "OPLC" shall mean the office of professional licensure and
+14 certification.
+15 [(h)] (j) "Reinstate" means reactivation of a license for an individual whose license has
+16 expired, and has not yet lapsed, or the reactivation of a license to an individual who was unable to
+17 practicebecauseoflicenserevocation.
+18 [(i)] (k) "Renewal" shall mean the continuation of an existing license in accordance with
+19 RSA310:8.
+20 2 New Paragraph; Office of Professional Licensure and Certification; Rulemaking Authority.
+21 AmendRSA310:6byinsertingafterparagraphVthefollowingnewparagraph:
+22 VI. Rules reasonable and necessary to implement the provisions of RSA 310:8-a. Such rules
+23 shall,ataminimum,includethefollowing:
+24 (a) Criteria for approval of autism spectrum disorder continuing education under RSA
+25 310:8-a. The office shall consult with the department of health and human services and the New
+26 Hampshire council on autism spectrum disorders, established in RSA 171-A:32, to develop such
+27 standards. Criteriaforapprovalmayinclude:
+28 (1) Recognition of the diverse presentations of autism spectrum disorder across
+29 lifespans;
+30 (2) Communication strategies for individuals with autism spectrum disorder,
+31 includingdifferencesincommunicationandalternativeoraugmentativecommunication;
+32 (3) Sensoryconsiderationsandreasonableaccommodationsinhealthcaresettings;
+33 (4) Patientandfamilycenteredcare;
+34 (5) Current evidence-based practices relating to assessment, diagnosis, treatment,
+35 referral,andsupport;
+36 (6) Recognitionoftheco-occurrenceofmedicalandbehavioralhealthconditions;
+37 (7) Identification and reduction of stigma, misconceptions, and barriers that may
+
+HB188 -ASINTRODUCED
+-Page3-
+1 interferewithappropriatehealthcare;
+2 (8) Strategies for improving access to preventive, diagnostic, and ongoing health
+3 care;and
+4 (9) Resources within the state that are available to individuals with autism
+5 spectrumdisorderandtheirfamilies.
+6 (b) Procedures for obtaining office approval of autism spectrum disorder continuing
+7 educationforhealthcareprofessionalsasdefinedinRSA310:2,I(d).
+8 (c) Appropriate sources of autism spectrum disorder continuing education, including
+9 accredited educational institutions, nationally recognized professional organizations, and other
+10 providersdeterminedbytheofficetoprovidesatisfactoryeducation.
+11 3 New Section; Autism Spectrum Disorder Continuing Education Required; Rulemaking.
+12 AmendRSA310byinsertingaftersection8thefollowingnewsection:
+13 310:8-a AutismSpectrumDisorderContinuingEducationRequired;Rulemaking.
+14 I. Health care professionals under RSA 310:2, I(d) shall complete at a minimum one hour of
+15 autism spectrum disorder continuing education for each renewal period in which the licensee holds
+16 an active license. Such autism spectrum disorder continuing education shall be approved by either
+17 the health care professional's licensing board or the office in a manner consistent with the rules
+18 adoptedpursuanttoRSA310:6,VI.
+19 II. ProfessionallicensingboardsunderRSA315,RSA317-A,RSA318,RSA326-B,RSA326-
+20 C, RSA 326-D, RSA 326-E, RSA 326-F, RSA 326-H, RSA 326-K, RSA 327, RSA 328-A, RSA 328-I,
+21 RSA328-J,RSA329,RSA329-B,RSA330-A,andRSA330-Cshalladoptrulesrequiringatleastone
+22 hourofautism spectrumdisordercontinuingeducationforeachrenewalperiodinwhichthelicensee
+23 holds an active license. Such continuing education shall include information designed to improve or
+24 expand upon the licensee's knowledge or skills related to the treatment and care of individuals with
+25 autismspectrumdisorder.
+26 III. Professional licensing boards under RSA 315, RSA 317-A, RSA 318, RSA 326-B, RSA
+27 326-C, RSA 326-D, RSA 326-E, RSA 326-F, RSA 326-H, RSA 326-K, RSA 327, RSA 328-A, RSA 328-
+28 I,RSA328-J,RSA329,RSA329-B,RSA330-A,andRSA330-Cshalladoptrulesrelativeto:
+29 (a) Establishing procedures for health care professionals to obtain approval of autism
+30 spectrumdisordercontinuingeducationfromthelicensees'respectivelicensingboards.
+31 (b) Appropriate sources of autism spectrum disorder continuing education, including
+32 accredited educational institutions, nationally recognized professional organizations, and other
+33 providersdeterminedbytheboardtoprovidesatisfactoryeducation.
+34 IV. Autism spectrum disorder continuing education shall be completed via in-person
+35 instruction, live interactive distance learning, or approved independent learning, so long as the
+36 manner by which the education is completed is consistent with the continuing education standards
+37 otherwiseapplicabletothelicensee'sprofession.
+
+HB188 -ASINTRODUCED
+-Page4-
+1 V. A licensee holding more than one covered license may apply the same approved autism
+2 spectrum disorder continuing education toward the requirement applicable to each covered license,
+3 provided that the licensee complies with the remaining continuing education requirements of each
+4 applicablelicensingboard.
+5 VI. An employer-sponsored training session that meets the content standards of this section
+6 maybeusedtosatisfythecontinuingeducationrequirement.
+7 VII. Health care professionals shall retain evidence of completion of autism spectrum
+8 disorder continuing education in the same manner and for the same period of time as all other
+9 continuingeducationrequiredforlicenserenewal.
+10 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

@@ -1,0 +1,137 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB88-ASINTRODUCED
+2027SESSION
+27-0783
+05/09
+88
+SENATEBILL
+ANACT relativetotheauthorityofphysicianassociates.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. Pearl, Dist 17; Sen. Prentiss, Dist 5; Rep. Edwards,
+Rock.31
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill expands the authority of physician associates by adding "physician associate" to
+statutesthatreferencetheauthorityofadvancedpracticeregisterednurses.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB88-ASINTRODUCED
+27-0783
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheauthorityofphysicianassociates.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Physician Associate Reference Added. Amend the introductory paragraph of RSA 141-F:5 -
+2 141-F:5,IItoreadasfollows:
+3 141-F:5 ConsentforTesting;Exceptions.
+4 A physician, [or] advanced practice registered nurse, or physician associate, licensed or
+5 registered to practice in this state, an employee of a health care facility licensed under RSA 151,
+6 whether paid or unpaid, and an employee of a blood bank, blood center, plasma center, or agency
+7 whichreceivesblooddonations,whetherpaidorunpaid,maytestwhenthepatienthasconsentedfor
+8 the presence of an antibody or antigen to a human immunodeficiency virus in accordance with the
+9 most current testing and consent recommendations of the Centers for Disease Control and
+10 Prevention. Testingwithoutconsentmayoccurinthefollowingsituations:
+11 I. Any blood bank, blood center, plasma center, or agency which purchases or receives
+12 donated whole blood, blood plasma, a blood product, or a blood derivative shall, prior to its
+13 distributionoruse,subjectsuchbloodtoatestwhichconformstorulesadoptedbythecommissioner
+14 underRSA141-F:4.
+15 II. Aphysician,[or]advancedpracticeregisterednurse,orphysicianassociate,licensedor
+16 registered to practice in this state who procures, processes, distributes, or uses a human body part,
+17 tissue, or fluid donated under RSA 291-A may, without obtaining consent to the testing, test for the
+18 presence of an antibody or antigen to the human immunodeficiency virus, in accordance with rules
+19 adopted by the commissioner under RSA 141-F:4 in order to assure medical acceptability of the gift
+20 forthepurposeintended.
+21 2 TransferorDischargeofPatients. AmendRSA151:26,II(b)and(c)toreadasfollows:
+22 (b) WrittennoticeasspecifiedinsubparagraphII(a)shallbegivenassoonaspracticable
+23 beforetransferordischargeinthefollowingcircumstances:
+24 (1) If an emergency transfer or discharge is mandated by the patient's health care
+25 needs and is in accord with the written orders and medical justification of the patient's physician,
+26 [or]advancedpracticeregisterednurse(APRN),orphysicianassociate;
+27 (2) If the transfer or discharge is mandated by the health or safety of other
+28 individuals in the facility, as documented in the patient's clinical record upon consultation with the
+29 patient'sphysician,[or]advancedpracticeregisterednurse(APRN),orphysicianassociate;
+30 (3) If the patient's health has improved sufficiently so the patient no longer needs
+31 the services provided by the facility, as documented in the patient's clinical record by the patient's
+
+SB88-ASINTRODUCED
+-Page2-
+1 physician,[or]advancedpracticeregisterednurse(APRN),orphysicianassociate;or
+2 (4) Ifthepatienthasresidedinthefacilityforlessthan30days.
+3 (c) The basis for the transfer or discharge shall be documented in the patient's clinical
+4 record. The facility shall consult with the patient's physician, [or] advanced practice registered
+5 nurse, or physician associate prior to transferring or discharging the patient for medical reasons
+6 or for the patient's welfare or that of other patients. The documentation of the basis for the transfer
+7 ordischargeshallbemadeby:
+8 (1) The patient's physician, [or] advanced practice registered nurse (APRN), or
+9 physician associate if the transfer or discharge is necessary because the patient's needs cannot be
+10 metinthefacility;
+11 (2) The patient's physician, [or] advanced practice registered nurse (APRN), or
+12 physician associate if the transfer or discharge is appropriate because the patient's health has
+13 improvedsufficientlysothepatientnolongerneedstheservicesprovidedbythefacility;
+14 (3) A physician, [or] advanced practice registered nurse (APRN), or physician
+15 associateifthehealthofindividualsinthefacilitywouldbeendangered.
+16 3 ProfessionalLimitedLiabilityCompanies. AmendRSA304-D:1,VItoreadasfollows:
+17 VI. "Professional service" means any service which may lawfully be rendered only by
+18 certified public accountants, public accountants, architects, attorneys, podiatrists, chiropractors,
+19 dentists, pharmacists, professional engineers, land surveyors, registered professional nurses,
+20 physician associates, optometrists, physicians and surgeons, psychologists, veterinarians, and all
+21 other professionals licensed, registered, certified, or otherwise authorized and permitted to practice
+22 independently under the provisions of RSA 309-B, 310-A, 311, 315, 316-A, 317-A, 318, 326-B, 327,
+23 328-D,329,329-B,330-A,or332-B.
+24 4 AttendingPractitioner. AmendRSA318:1,XXVtoreadasfollows:
+25 XXV. "Attending practitioner" means the physician, [or] advanced practice registered nurse,
+26 or physician associate who has the primary responsibility for the treatment and care of the
+27 patient.
+28 5 Regulation of Pharmacies; Dealing in or Possessing Prescription Drugs. Amend RSA 318:42,
+29 Xtoreadasfollows:
+30 X. The possession, for emergency use only, by emergency medical care providers licensed
+31 under RSA 153-A of such noncontrolled prescription drugs as are specified by the state emergency
+32 medical services medical control board, with the concurrence of the pharmacy board, provided that
+33 there has been prior establishment of medical control for possession of such drugs. The emergency
+34 medical care provider may only administer such prescription drugs upon receipt of orders to do so
+35 from a supervising physician or an emergency/trauma advanced practice registered nurse or
+36 physician associate. Suchorders may betransmitted either directlyor bytelephoneor byradio or
+37 by other communication medium, or by standing order of local medical control delineated in a
+
+SB88-ASINTRODUCED
+-Page3-
+1 protocolasdefinedinRSA153-A.
+2 6 Controlled Drug Act; Professional Use of Narcotic Drugs. Amend RSA 318-B:10, V to read as
+3 follows:
+4 V. An advanced emergency medical care provider licensed under RSA 153-A may possess,
+5 for emergency use only, such controlled prescription drugs as are specified by the state emergency
+6 medical services medical control board, with the concurrence of the pharmacy board, provided that
+7 there has been prior establishment of medical control for the possession of such drugs. The
+8 advanced emergency medical care provider may only administer such controlled prescription drugs
+9 upon receipt of orders to do so from a supervising physician or an emergency trauma advanced
+10 practice registered nurse or physician associate, practicing within such [nurse] practitioner's
+11 specialty. Such orders may be transmitted either directly or by telephone or by radio or by other
+12 communication medium, or by standing order of local medical control delineated in a protocol as
+13 definedinRSA153-A.
+14 7 Nurse Practice Act; Definition of Practical Nursing. Amend RSA 326-B:2, IX(b) to read as
+15 follows:
+16 (b) Works under the direction of a registered nurse, advanced practice registered nurse,
+17 physicianassociate,dentist,orphysician.
+18 8 Scope of Practice; Licensed Practical Nurse. Amend the introductory paragraph of RSA 326-
+19 B:13,Itoreadasfollows:
+20 I. An LPN shall, with or without compensation or personal profit, practice under the
+21 supervision of an RN, APRN, physician associate, licensed physician, or dentist. Such practice is
+22 guided by nursing standards established by the National Council of State Boards of Nursing and
+23 approvedbytheboard,andshallbelimitedto:
+24 9 ScopeofPractice;LicensedNursingAssistant. Amend326-B:14,Itoreadasfollows:
+25 I. An LNA shall, with or without compensation or personal profit, practice under the
+26 supervisionofanRN,APRN,physicianassociate,orLPN.
+27 10 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,131 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB73-FN-ASINTRODUCED
+2027SESSION
+27-0586
+12/05
+73-FN
+SENATEBILL
+ANACT establishingaspecialwarveterannumberplate.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Carson,
+Dist 14; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist 17;
+Sen. Prentiss, Dist 5; Sen. Webber, Dist 2; Rep. Brooks, Rock. 9; Rep. Bernardy,
+Rock.36;Rep.Major,Rock.9;Rep.L.Walsh,Rock.15;Rep.M.Pearson,Rock.34
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes the director of the division of motor vehicles to issue a special number plate
+for veterans of war. This bill also requires that excess funding collected from such plates is
+transferredtodepartmentofmilitaryaffairsandveteransservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB73-FN-ASINTRODUCED
+27-0586
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingaspecialwarveterannumberplate.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Special Number Plates for Veterans of War. Amend RSA 261 by inserting after
+2 section87-cthefollowingnewsection:
+3 261:87-dSpecialNumberPlatesforVeteransofWar.
+4 I. The director of the division of motor vehicles is hereby authorized to issue special number
+5 plates for veterans of the United States armed forces, as defined in RSA 21:50, II, where such
+6 veterans served inawar whichwas declared byCongress pursuant toArticle1, Section8, Clause 11
+7 oftheUnitedStatesConstitution. Suchnumberplatesmaybeissuedinlieuofothernumberplates.
+8 The design of these special number plates shall be determined by the commissioner of the
+9 departmentofsafetyinconsultationwiththecommissionerofthedepartmentofmilitaryaffairsand
+10 veteransservicesandshallbedistinctfromthedesignordesignsofallotherplatesissued,including
+11 but not limited to number plates described in RSA 261:86, RSA 261:87-b, and RSA 261:97-g. The
+12 platesshallretainthe"livefreeordie"logo.
+13 II. Thespecialnumberplatesforveteransofwarshallbeissuedonly:
+14 (a) ToveteransoftheUnitedStatesarmedforcesasdefinedinRSA21:50,I(a)who:
+15 (1) Served in a war as declared by Congress pursuant to Article 1, Section 8, Clause
+16 11oftheUnitedStatesConstitution;and
+17 (2) Established their status as a veteran of war through a verification of service
+18 letterfromtheDepartmentofVeteransAffairs.
+19 (b)(1) If the motor vehicle to which the plate is being issued is owned, as defined in RSA
+20 259:72,I,byaveteran;or
+21 (2) If the legal ownership of the motor vehicle is held by a trust established by the
+22 veteran and the veteran has use of the motor vehicle or the motor vehicle is used for the
+23 transportationoftheveteran.
+24 (c) Upon application and upon payment of a $60 fee that shall be in addition to the
+25 regularmotorvehicleregistrationfeeandanyothernumberplatefeeotherwiserequired.
+26 III. The commissioner of the department of safety is authorized to issue vanity special
+27 numberplates forveterans ofwar. The feeforanysuchvanityspecialnumber platesfor veterans of
+28 warshallbethefeeasprovided inparagraphII(c),inadditiontothefeesforvanityplateswhichare
+29 otherwise established by law. The vanity plate portion of the fee shall be distributed as provided in
+30 RSA261:89andRSA263:52.
+31 IV. Special number plates for veterans of war shall be renewed on an annual basis for $30
+
+SB73-FN-ASINTRODUCED
+-Page2-
+1 perset,whichshallbeinadditiontotheregularmotorvehicleregistrationfeeandanyothernumber
+2 platefeesotherwiserequired.
+3 V. The department of safety shall retain an amount as is necessary to recover production
+4 and administrative costs for such plates as approved by the fiscal committee of the general court.
+5 Theremainingfundsshallbetransferredtothedepartmentofmilitaryaffairsandveteransservices.
+6 Such funds shall be in addition to and not used as a replacement for any other funding provided to
+7 thedepartmentofmilitaryaffairsandveteransservices.
+8 VI. The special number plates for veterans of war may be used on passenger motor vehicles
+9 and recreation vehicles. A veteran who qualifies for special number plates pursuant to this section
+10 may be issued an additional plate for a motorcycle. All plates furnished pursuant to this section are
+11 non-transferable.
+12 VII. The commissioner of the department of safety may adopt rules pursuant to RSA 541-A
+13 relativetotheadministrationofspecialnumberplatesforveteransofwar.
+14 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0586
+12/11/2026
+SB 73-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a special war veteran number plate.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures. While the bill does not provide an appropriation, but it does
+establish a mechanism for its costs to be recovered through a revenue source. The potential impacts are
+outlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 IndeterminableIncrease
+RevenueFund(s) RestrictedRevenue-DOSandDMAVS
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $51,430 $0 $0
+Restricted-HighwayFundCostofCollections-Perthestateconstitution,
+costsassociatedwiththecollection/administrationofhighwayfund
+FundingSource(s) revenuebytheDepartmentofSafetyisdeductedpriortofundsbeing
+creditedasunrestrictedhighwayfundrevenueand/ornewrestrictedrevenue
+generatedbythisbill
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill authorizes the Division of Motor Vehicles (DMV) to issue special license plates to veterans who
+servedinawardeclaredbyCongressandsetsfeesof$60forissuanceand$30forannualrenewal,inaddition
+to regular registration and plate fees. The bill requires the Department of Safety (DOS) to retain enough fee
+revenue to cover production and administrative costs, as approved by the Joint Legislative Fiscal Committee,
+andtransferthebalancetotheDepartmentofMilitaryAffairsandVeteransServices(DMAVS).
+To implement this bill, including updating its vehicle registration systems to issue and renew the new plates
+and track fee revenue, the DOS estimates it would incur $51,430 in one-time costs in FY 2028. This would
+likelybeachargeagainstitsnormaloperatingappropriationsuntilanycostrecoveryisapprovedbytheFiscal
+Committee. Gross revenue from the initial and renewal fees is indeterminable, as neither the number of
+eligible veterans nor the number who would choose to obtain the plate can be predicted. Net revenue to
+
+DMAVS is also indeterminable, as it is unknown what amount of DOS production and administrative costs
+theFiscalCommitteemayapprove.
+It should be noted DMV would likely need additional time beyond the bill’s effective date (July 1, 2027) to
+update and test its vehicle registration systems before it can issue the new plates. In addition, while this bill
+seekstodirectfundstoDMAVS,thereisnoauthorityincludedinthisbillforittoexpendsuchfunds.
+SOURCE(S)
+DepartmentofSafetyandDepartmentofMilitaryAffairsandVeteransServices

@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB185-FN-ASINTRODUCED
+2027SESSION
+27-0876
+12/05
+185-FN
+SENATEBILL
+ANACT modifying the requirements for the issuance of gold star number plates to require
+paymentofmunicipalpermitfeesonly.
+SPONSORS: Sen.Birdsell, Dist 19; Sen. Bell, Dist 18; Sen. Carson, Dist 14; Sen. Long, Dist 20;
+Sen.McLaughlin,Dist9;Sen.Webber,Dist2;Rep.Moffett,Merr.4
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill removes the requirement that upon payment of regular registration fees a gold star
+numberplatebeissuedandreplacessuchrequirementwithpaymentofmunicipalpermitfeesonly.
+Thisbillisarequestofthedepartmentofsafety.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB185-FN-ASINTRODUCED
+27-0876
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT modifying the requirements for the issuance of gold star number plates to require
+paymentofmunicipalpermitfeesonly.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Number Plates; Gold Star Number Plates; Registration Fees Modified. Amend RSA 261:87-c,
+2 Vtoreadasfollows:
+3 V. Issuance shall be upon payment of [regular registration] municipal permit fees only,
+4 and no additional plate fees shall be charged, including any registration fees collected
+5 pursuanttoRSA261:141.
+6 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0876
+12/14/2026
+SB 185-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT modifying the requirements for the issuance of gold star number plates to
+require payment of municipal permit fees only.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will decrease state highway fund revenue and expenditures, as well as local revenue. The potential
+impactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 IndeterminableDecrease
+RevenueFund(s) HighwayFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 IndeterminableDecrease
+FundingSource(s)
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 $0 IndeterminableDecrease
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+This bill eliminates state motor vehicle registration fees for vehicles registered with Gold Star number plates.
+Municipalpermitfeeswouldcontinuetoapply.Undercurrentlaw,thestateaverageannualpassengervehicle
+registration fee is $48. It is unknown how many eligible individuals would seek such a plate, therefore, the
+decreaseinstatehighwayfundrevenuebeginninginFY2028isindeterminable.Forillustrativepurposes,and
+assuming$48pervehicleregistration,itwouldtakeapproximately210registrationsunderthisbilltogenerate
+a$10,000annualimpactonstaterevenue.
+In addition, pursuant to RSA 235:23 (“Apportionment A”), 12 percent of highway fund road toll and motor
+vehiclefeerevenuecollectedisdistributedtomunicipalitiesintheyearfollowingcollection.Consequently,this
+
+bill would also decrease state expenditures and local revenue, beginning in FY 2029, by 12 percent of the
+decreaseinhighwayfundrevenueintheprecedingfiscalyear.
+AnycoststomodifytheDivisionofMotorVehicles’registrationandplateissuancesystemstoimplementthis
+billisassumedtobeabsorbedwithintheDepartmentofSafety’sexistingoperatingbudget.
+SOURCE(S)
+DepartmentofSafety

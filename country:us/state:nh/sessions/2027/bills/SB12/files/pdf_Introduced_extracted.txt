@@ -1,0 +1,131 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB12-FN-ASINTRODUCED
+2027SESSION
+27-0247
+02/09
+12-FN
+SENATEBILL
+ANACT reimbursing members of the New Hampshire national guard for TRICARE
+ReserveSelectHealthCarepremiumsandmakinganappropriationtherefor.
+SPONSORS: Sen. Watters, Dist 4; Sen. Abbas, Dist 22; Sen. Creighton, Dist 8; Sen. Fenton,
+Dist 10; Rep. ; Sen. Long, Dist 20; Sen. Perkins Kwoka, Dist 21; Sen. Prentiss,
+Dist5;Sen.Rochefort,Dist1;Rep.Moffett,Merr.4
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes areimbursement program for New Hampshirenational guard for TRICARE
+ReserveSelectHealthCarepremiumsandmakesanappropriationtherefor.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB12-FN-ASINTRODUCED
+27-0247
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT reimbursing members of the New Hampshire national guard for TRICARE
+ReserveSelectHealthCarepremiumsandmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactmaybeknownandcitedasthe"NewHampshireMedicalReadinessAct".
+2 2 IntentandPurpose. Thegeneralcourtfindsthat:
+3 I. The purpose of this program is to reimburse members of the New Hampshire national
+4 guardforthecostofTRICAREReserveSelecthealthcareplanpremiumsinorderto:
+5 (a) EnhancethemedicalreadinessoftheNewHampshirenationalguard;
+6 (b) Assistmemberswiththeirhealthcareneeds;
+7 (c) RetainqualifiedpersonnelintheNewHampshirenationalguard;and
+8 (d) Allow easier transitions for service members moving from a traditional Title 32
+9 statustoafederalTitle10status,andback.
+10 3 New Subdivision; New Hampshire National Guard TRICARE Reserve Select Reimbursement
+11 Program. AmendRSA110-Bbyinsertingaftersection101thefollowingnewsubdivision:
+12 NewHampshireNationalGuardTRICAREReserveSelectReimbursementProgram
+13 110-B:102 Definitions. Inthissubdivision:
+14 I. "Adjutant General" means the individual appointed and commissioned under RSA 110-
+15 B:8.
+16 II. "Department" means the New Hampshire department of military affairs and veterans
+17 services.
+18 III. "New Hampshire national guard" means the army national guard, the air national
+19 guard,andtheinactivenationalguard.
+20 IV. "Program" means the New Hampshire national guard TRICARE Reserve Select
+21 reimbursementprogram.
+22 110-B:103 Establishment.
+23 The New Hampshire national guard TRICARE reimbursement program is hereby established
+24 within the department of military affairs and veterans services to be administered by the adjutant
+25 general and subject to appropriation by the legislature. The New Hampshire national guard
+26 TRICAREreimbursementprogramfundisherebyestablished,tobeadministeredbythedepartment
+27 ofmilitaryaffairsandveteransforpurposesofthisprogram.
+28 110-B:104 Eligibility.
+29 ApersonshallbeeligibleforreimbursementofeligibleTRICAREReserveSelectPremiums,paid
+30 at the current TRICARE Reserve Select premium rate for TRICARE Reserve Select member only
+
+SB12-FN-ASINTRODUCED
+-Page2-
+1 coverage,ifheorshemeetsthefollowingcriteria:
+2 I. HeorsheiseligibleforTRICAREReserveSelectcoverage;
+3 II. Heorsheisnotinsuredbyanotheremployer;and
+4 III. HeorsheisanactivedrillingmemberoftheNewHampshirenationalguard.
+5 110-B:105 Rulemaking.
+6 The adjutant general shall adopt rules and regulations necessary for the implementation of the
+7 programpursuantto110-B:8-a.
+8 4 New Subparagraph; New Hampshire National Guard TRICARE Reserve Select
+9 ReimbursementProgram. Amend RSA6:12,I(b) byinsertingafter subparagraph(419)thefollowing
+10 newsubparagraph:
+11 (420) Moneys deposited in the New Hampshire national guard TRICARE Reserve
+12 SelectreimbursementprogramfundasestablishedinRSA110-B:103.
+13 5 Appropriation; New Hampshire National Guard TRICARE Reserve Select Reimbursement
+14 Program. There is hereby appropriated to the department of military affairs and veterans services
+15 the sum of $300,000 for the fiscal year ending June 30, 2028, for deposit into the New Hampshire
+16 national guard TRICARE Reserve Select reimbursement program fund as established in RSA 110-
+17 B:103 for the purposes of the New Hampshire national guard TRICARE Reserve Select
+18 reimbursement program. The governor is authorized to draw a warrant for said sums out of any
+19 moneyinthetreasurynototherwiseappropriated.
+20 6 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0247
+11/16/2026
+SB 12-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT reimbursing members of the New Hampshire national guard for TRICARE
+Reserve Select Health Care premiums and making an appropriation
+therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures and provides an appropriation in FY 2028, but does not provide
+fundingforsubsequentfiscalyears.Anyadditionalfiscalimpactwouldneedtobeaddressedeitherthroughthe
+reallocationofexistingresources, amendingthis bill toaddfunding, or throughnew future budgetrequests as
+partoftheoperatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $300,000 $0 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $300,000 $300,000 $300,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill establishes a TRICARE Reserve Select reimbursement program and a dedicated fund within the
+Department of Military Affairs and Veterans Services to reimburse eligible members of the NH National
+Guard for health care premiums. This bill appropriates $300,000 from the General Fund for the fiscal year
+endingJune30,2028fordepositintothenewlyestablishedfund.
+The Department of Military Affairs and Veterans Services states there are approximately 2,500 eligible
+National Guard members and estimates a 20% participation rate based on similar programs in other states.
+The Department estimates annual expenditures of $300,000 beginning in FY 2028. However, based on 500
+participating members and estimated monthly premiums of $60, annual expenditures could be as high as
+$360,000. The Department states additional General Fund appropriations would be needed in FY 2029 and
+forward to continue the program, as these expenditures cannot be absorbed within its existing operating
+budget.
+
+SOURCE(S)
+DepartmentofMilitaryAffairsandVeteranServices

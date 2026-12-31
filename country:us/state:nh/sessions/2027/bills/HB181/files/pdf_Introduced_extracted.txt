@@ -1,0 +1,847 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB181 -ASINTRODUCED
+2027SESSION
+27-0537
+05/08
+181
+HOUSEBILL
+ANACT relative to background checks for licensed dietitians and adopting the dietitian
+licensurecompact.
+SPONSORS: Rep. Damon, Sull. 8; Rep. M. Hall, Merr. 9; Rep. Nagel, Belk. 6; Rep. Schissel,
+Sull.7;Sen.Chandley,Dist11
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill adds a requirement for a criminal history check for initial licensure of licensed
+dietitians. Thisbillalsoadoptsthedietitianlicensurecompact.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB181-ASINTRODUCED
+27-0537
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to background checks for licensed dietitians and adopting the dietitian
+licensurecompact.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Sections; Licensed Dietitians. Amend RSA 326-H by inserting after section 12-a the
+2 followingnewsections:
+3 326-H:12-b CriminalHistoryRecordChecks.
+4 I. Everyapplicantforinitiallicensureshallsubmittotheofficeofprofessionallicensureand
+5 certification a criminal history record release form, as provided by the New Hampshire division of
+6 state police, department of safety, which authorizes the release of his or her criminal history record,
+7 ifany,totheoffice.
+8 II. Theapplicantshallsubmitwiththereleaseformacompletesetoffingerprintstakenbya
+9 qualified law enforcement agency or an authorized employee of the department of safety. In the
+10 event that the first set of fingerprints is invalid due to insufficient pattern, a second set of
+11 fingerprints shall be necessary in order to complete the criminal history records check. If, after 2
+12 attempts, a set of fingerprints is invalid due to insufficient pattern, the office may, in lieu of the
+13 criminal history records check, accept police clearances from every city, town, or county where the
+14 personhaslivedduringthepast5years.
+15 III. The office shall submit the criminal history records release form and fingerprint form to
+16 the division of state police which shall conduct a criminal history records check through its records
+17 andthroughtheFederalBureauofInvestigation. Uponcompletionoftherecordscheck,thedivision
+18 of state police shall release copies of the criminal history records to the office. The office shall
+19 maintain the confidentiality of all criminal history records information received pursuant to this
+20 section.
+21 IV. Theapplicantshallbearthecostofacriminalhistoryrecordcheck.
+22 326-H:12-c Dietitian Licensure Compact Adopted. The state of New Hampshire hereby adopts
+23 theprovisionsoftheDietitianLicensureCompactasfollows:
+24 SECTION1: PURPOSE.
+25 The purpose of this compact is to facilitate interstate practice of dietetics with the goal of
+26 improving public access to dietetics services. This compact preserves the regulatory authority of
+27 states to protect public health and safety through the current system of state licensure, while also
+28 providing for licensure portability through a compact privilege granted to qualifying professionals.
+29 Thiscompactisdesignedtoachievethefollowingobjectives:
+30 A. Increasepublicaccesstodieteticsservices;
+
+HB181 -ASINTRODUCED
+-Page2-
+1 B. Provide opportunities for interstate practice by licensed dietitians who meet uniform
+2 requirements;
+3 C. Eliminatethenecessityforlicensesinmultiplestates;
+4 D. Reduceadministrativeburdenonmemberstatesandlicensees;
+5 E. Enhancethestates’abilitytoprotectthepublic’shealthandsafety;
+6 F. Encourage the cooperation of member states in regulating multistate practice of licensed
+7 dietitians;
+8 G. Supportrelocatingactivemilitarymembersandtheirspouses;
+9 H. Enhance the exchange of licensure, investigative, and disciplinary information among
+10 memberstates;and
+11 I. Vest all member states with the authority to hold a licensed dietitian accountable for meeting
+12 allstatepracticelawsinthestateinwhichthepatientislocatedatthetimecareisrendered.
+13 SECTION2. DEFINITIONS.
+14 Asusedinthiscompact,andexceptasotherwiseprovided,thefollowingdefinitionsshallapply:
+15 A. “ACEND” means the accreditation council for education in nutrition and dietetics or its
+16 successororganization.
+17 B. “Active military member” means any individual with full-time duty status in the active
+18 armedforcesoftheUnitedStates,includingmembersoftheNationalGuardandReserve.
+19 C. “Adverseaction”meansanyadministrative,civil,equitable, orcriminalactionpermittedbya
+20 state’slawswhichisimposedbyalicensingauthorityorotherauthorityagainstalicensee,including
+21 actions against an individual’s license or compact privilege such as revocation, suspension,
+22 probation, monitoring of the licensee, limitation on the licensee’s practice, or any other encumbrance
+23 on licensure affecting a licensee’s authorization to practice, including issuance of a cease and desist
+24 action.
+25 D. “Alternative program” means a non-disciplinary monitoring or practice remediation process
+26 approvedbyalicensingauthority.
+27 E. “Charter member state” means any member state which enacted this compact by law before
+28 theeffectivedatespecifiedinsection12.
+29 F. “Continuing education” means a requirement, as a condition of license renewal, to provide
+30 evidence of participation in, and completion of, educational and professional activities relevant to
+31 practiceorareaofwork.
+32 G. “CDR”meansthecommissionondieteticregistrationoritssuccessororganization.
+33 H. “Compact commission” means the government agency whose membership consists of all
+34 states that have enacted this compact, which is known as the dietitian licensure compact
+35 commission, as described in section 8, and which shall operate as an instrumentality of the member
+36 states.
+37 I. “Compact privilege” means a legal authorization, which is equivalent to a license, permitting
+
+HB181 -ASINTRODUCED
+-Page3-
+1 thepracticeofdieteticsinaremotestate.
+2 J. “Currentsignificantinvestigativeinformation”means:
+3 1. Investigative information that a licensing authority, after a preliminary inquiry that
+4 includes notification and an opportunity for the subject licensee to respond, if required by state law,
+5 has reason to believe is not groundless and, if proved true, would indicate more than a minor
+6 infraction;or
+7 2. Investigativeinformationthatindicatesthatthesubjectlicenseerepresentsanimmediate
+8 threat to public health and safety regardless of whether the subject licensee has been notified and
+9 hadanopportunitytorespond.
+10 K. “Data system” means a repository of information about licensees, including, but not limited
+11 to,continuingeducation,examination,licensure,investigative,compactprivilege,andadverseaction
+12 information.
+13 L. “Encumbered license” means a license in which an adverse action restricts a licensee’s ability
+14 topracticedietetics.
+15 M. “Encumbrance” means a revocation or suspension of, or any limitation on, a licensee’s full
+16 andunrestrictedpracticeofdieteticsbyalicensingauthority.
+17 N. “Executive committee” means a group of delegates elected or appointed to act on behalf of,
+18 andwithinthepowersgrantedtothemby,thiscompact,andthecompactcommission.
+19 O. “Homestate”meansthememberstatethatisthelicensee’sprimarystateofresidenceorthat
+20 hasbeendesignatedpursuanttosection6.
+21 P. “Investigativeinformation”meansinformation,records,anddocumentsreceivedorgenerated
+22 byalicensingauthoritypursuanttoaninvestigation.
+23 Q. “Jurisprudence requirement” means an assessment of an individual’s knowledge of the state
+24 lawsandregulationsgoverningthepracticeofdieteticsinsuchstate.
+25 R. “License”meansanauthorizationfromamemberstatetoeither:
+26 1. Engageinthepracticeofdietetics(includingmedicalnutritiontherapy);or
+27 2. Use the title "dietitian,” “licensed dietitian,” “licensed dietitian nutritionist,” “certified
+28 dietitian,” or other title describing a substantially similar practitioner as the compact commission
+29 mayfurtherdefinebyrule.
+30 S. “Licensee” or “licensed dietitian” means an individual who currently holds a license and who
+31 meetsalloftherequirementsoutlinedinsection4.
+32 T. “Licensing authority” means the board or agency of a state, or equivalent, that is responsible
+33 forthelicensingandregulationofthepracticeofdietetics.
+34 U. “Memberstate”meansastatethathasenactedthecompact.
+35 V. “Practice of dietetics” means the synthesis and application of dietetics, primarily for the
+36 provision of nutrition care services, including medical nutrition therapy, in person or via telehealth,
+37 toprevent,manage,ortreatdiseasesormedicalconditionsandpromotewellness.
+
+HB181 -ASINTRODUCED
+-Page4-
+1 W. “Registereddietitian”meansapersonwho:
+2 1. Has completed applicable education, experience, examination, and recertification
+3 requirementsapprovedbyCDR;
+4 2. IscredentialedbyCDRasaregistereddietitianoraregistereddietitiannutritionist;and
+5 3. Islegallyauthorizedtousethetitleregistereddietitianorregistereddietitiannutritionist
+6 andthecorrespondingabbreviations“RD”or“RDN.”
+7 X. “Remote state” means a member state other than the home state, where a licensee is
+8 exercisingorseekingtoexerciseacompactprivilege.
+9 Y. “Rule”meansaregulationpromulgatedbythecompactcommissionthathastheforceoflaw.
+10 Z. “Single state license” means a license issued by a member state within the issuing state and
+11 doesnotincludeacompactprivilegeinanyothermemberstate.
+12 AA. “State” means any state, commonwealth, district, or territory of the United States of
+13 America.
+14 BB. “Unencumberedlicense”meansalicensethatauthorizesalicenseetoengageinthefulland
+15 unrestrictedpracticeofdietetics.
+16 SECTION3. STATEPARTICIPATIONINTHECOMPACT.
+17 A. Toparticipateinthecompact,astatemustcurrently:
+18 1. Licenseandregulatethepracticeofdietetics;and
+19 2. Haveamechanisminplaceforreceivingandinvestigatingcomplaintsaboutlicensees.
+20 B. Amemberstateshall:
+21 1. Participate fully in the compact commission’s data system, including using the unique
+22 identifierasdefinedinrules;
+23 2. Notifythecompact commission, incompliancewiththeterms of thecompact and rules, of
+24 any adverse action or the availability of current significant investigative information regarding a
+25 licensee;
+26 3. Implement or utilize procedures for consideringthecriminal historyrecord information of
+27 applicants for an initial compact privilege. These procedures shall include the submission of
+28 fingerprints or other biometric-based information by applicants for the purpose of obtaining an
+29 applicant’s criminal history record information from the Federal Bureau of Investigation and the
+30 agencyresponsibleforretainingthatstate’scriminalrecords;
+31 a. A member state must fully implement a criminal history record information
+32 requirement, within a time frame established by rule, which includes receiving the results of the
+33 Federal Bureau of Investigation record search and shall use those results in determining compact
+34 privilegeeligibility.
+35 b. Communication between a member state and the compact commission or among
+36 member states regarding the verification of eligibility for a compact privilege shall not include any
+37 information received from the Federal Bureau of Investigation relating to a federal criminal history
+
+HB181 -ASINTRODUCED
+-Page5-
+1 recordinformationcheckperformedbyamemberstate.
+2 4. Complywithandenforcetherulesofthecompactcommission;
+3 5. Require an applicant for a compact privilege to obtain or retain a license in the licensee’s
+4 home state and meet the home state’s qualifications for licensure or renewal of licensure, as well as
+5 allotherapplicablestatelaws;and
+6 6. Recognize a compact privilege granted to a licensee who meets all of the requirements
+7 outlinedinsection4inaccordancewiththetermsofthecompactandrules.
+8 C. Memberstatesmaysetandcollectafeeforgrantingacompactprivilege.
+9 D. Individuals not residing in a member state shall continue to be able to apply for a member
+10 state’s single state license as provided under the laws of each member state. However, the single
+11 state license granted to these individuals shall not be recognized as granting a compact privilege to
+12 engageinthepracticeofdieteticsinanyothermemberstate.
+13 E. Nothing in this compact shall affect the requirements established by a member state for the
+14 issuanceofasinglestatelicense.
+15 F. At no point shall the compact commission have the power to define the requirements for the
+16 issuance of a single state license to practice dietetics. The member states shall retain sole
+17 jurisdictionovertheprovisionoftheserequirements.
+18 SECTION4. COMPACTPRIVILEGE.
+19 A. To exercisethe compact privilege under theterms and provisions of the compact, the licensee
+20 shall:
+21 1 Satisfyoneofthefollowing:
+22 a. Hold a valid current registration that gives the applicant the right to use the term
+23 registereddietitian;or
+24 b. Completeallofthefollowing:
+25 i. Aneducationprogramwhichiseither:
+26 a) Amaster’sdegreeordoctoraldegreethatisprogrammaticallyaccreditedby
+27 (i) ACEND;or
+28 (ii) A dietetics accrediting agency recognized by the United States
+29 Department of Education, which the compact commission may by rule determine, and from a college
+30 or university accredited at the time of graduation by the appropriate regional accrediting agency
+31 recognized by the council on higher education accreditation and the United States Department of
+32 Education.
+33 b) An academic degree from a college or university in a foreign country
+34 equivalenttothedegreedescribedinsubparagraph(a)thatisprogrammaticallyaccreditedby
+35 (i) ACEND;or
+36 (ii) A dietetics accrediting agency recognized by the United States
+37 DepartmentofEducation,whichthecompactcommissionmaybyruledetermine.
+
+HB181 -ASINTRODUCED
+-Page6-
+1 ii. A planned, documented, supervised practice experience in dietetics that is
+2 programmaticallyaccreditedby
+3 (i) ACEND,or
+4 (ii) AdieteticsaccreditingagencyrecognizedbytheUnitedStatesDepartmentof
+5 Education which the compact commission may by rule determine and which involves at least 1,000
+6 hoursofpracticeexperienceunderthesupervisionofaregistereddietitianoralicenseddietitian.
+7 iii. Successfulcompletionofeither:
+8 (i) TheregistrationexaminationfordietitiansadministeredbyCDR,or
+9 (ii) A national credentialing examination for dietitians approved by the compact
+10 commission by rule; such completion being no more than 5 years prior to the date of the licensee’s
+11 applicationforinitiallicensureandaccompaniedbyaperiodofcontinuouslicensurethereafter,allof
+12 whichmaybefurthergovernedbytherulesofthecompactcommission.
+13 2. Holdanunencumberedlicenseinthehomestate;
+14 3. Notify the compact commission that the licensee is seeking a compact privilege within a
+15 remotestate(s);
+16 4. Payanyapplicablefees,includinganystatefee,forthecompactprivilege;
+17 5. Meet any jurisprudence requirements established by the remote state(s) in which the
+18 licenseeisseekingacompactprivilege;and
+19 6. Report to the compact commission any adverse action, Encumbrance, or restriction on a
+20 licensetakenbyanynon-memberstatewithin30daysfromthedatetheactionistaken.
+21 B. The compact privilege is valid until the expiration date of the home state license. To
+22 maintain a compact privilege, renewal of the compact privilege shall be congruent with the renewal
+23 of the home state license as the compact commission may define by rule. The licensee must comply
+24 withtherequirementsofsection4(A)tomaintainthecompactprivilegeintheremotestate(s).
+25 C. A licensee exercising a compact privilege shall adhere to the laws and regulations of the
+26 remote state. Licensees shall be responsible for educating themselves on, and complying with, any
+27 andallstatelawsrelatingtothepracticeofdieteticsinsuchremotestate.
+28 D. Notwithstanding anything to the contrary provided in this compact or state law, a licensee
+29 exercising a compact privilege shall not be required to complete continuing education requirements
+30 required by a remote state. A licensee exercising a compact privilege is only required to meet any
+31 continuingeducationrequirementsasrequiredbythehomestate.
+32 SECTION 5: OBTAINING A NEW HOME STATE LICENSE BASED ON A COMPACT
+33 PRIVILEGE.
+34 A. A licensee may hold a home state license, which allows for a compact privilege in other
+35 memberstates,inonlyonememberstateatatime.
+36 B. Ifalicenseechangeshomestatebymovingbetween2memberstates:
+37 1. The licensee shall file an application for obtaining a new home state license based on a
+
+HB181 -ASINTRODUCED
+-Page7-
+1 compact privilege, pay all applicable fees, and notify the current and new home state in accordance
+2 withtherulesofthecompactcommission.
+3 2. Upon receipt of an application for obtaining a new home state license by virtue of a
+4 compact privilege, the new home state shall verify that the licensee meets the criteria in section 4
+5 viathedatasystem,andrequirethatthelicenseecompletethefollowing:
+6 a. Federal Bureau of Investigation fingerprint based criminal history record information
+7 check;
+8 b. Anyothercriminalhistoryrecordinformationrequiredbythenewhomestate;and
+9 c. Anyjurisprudencerequirementsofthenewhomestate.
+10 3. The former home state shall convert the former home state license into a compact
+11 privilege once the new home state has activated the new home state license in accordance with
+12 applicablerulesadoptedbythecompactcommission.
+13 4. Notwithstanding any other provision of this compact, if the licensee cannot meet the
+14 criteria in section 4, the new home state may apply its requirements for issuing a new single state
+15 license.
+16 5. The licensee shall pay all applicable fees to the new home state in order to be issued a
+17 newhomestatelicense.
+18 C. If a licensee changes their state of residence by moving from a member state to a non-
+19 member state, or from a non-member state to a member state, the state criteria shall apply for
+20 issuanceofasinglestatelicenseinthenewstate.
+21 D. Nothing in this compact shall interfere with a licensee’s ability to hold a single state license
+22 in multiple states; however, for the purposes of this compact, a licensee shall have only one home
+23 statelicense.
+24 E. Nothing in this compact shall affect the requirements established by a member state for the
+25 issuanceofasinglestatelicense.
+26 SECTION6. ACTIVEMILITARYMEMBERSORTHEIRSPOUSES.
+27 An active military member, or their spouse, shall designate a home state where the individual
+28 hasacurrentlicenseingoodstanding. Theindividualmayretainthehomestatedesignationduring
+29 theperiodtheservicememberisonactiveduty.
+30 SECTION7. ADVERSEACTIONS.
+31 A. In addition to the other powers conferred by state law, a remote state shall have the
+32 authority,inaccordancewithexistingstatedueprocesslaw,to:
+33 1. Takeadverseactionagainstalicensee’scompactprivilegewithinthatmemberstate;and
+34 2. Issue subpoenas for both hearings and investigations that require the attendance and
+35 testimony of witnesses as well as the production of evidence. Subpoenas issued by a licensing
+36 authority in a member state for the attendance and testimony of witnesses or the production of
+37 evidence from another member state shall be enforced in the latter state by any court of competent
+
+HB181 -ASINTRODUCED
+-Page8-
+1 jurisdiction, according to the practice and procedure applicable to subpoenas issued in proceedings
+2 pending before that court. The issuing authority shall pay any witness fees, travel expenses,
+3 mileage, and other fees required by the service statutes of the state in which the witnesses or
+4 evidencearelocated.
+5 B. Only the home state shall have the power to take adverse action against a licensee’s home
+6 statelicense.
+7 C. For purposes of taking adverse action, the home state shall give the same priority and effect
+8 to reported conduct received from a member state as it would if the conduct had occurred within the
+9 home state. In so doing, the home state shall apply its own state laws to determine appropriate
+10 action.
+11 D. The home state shall complete any pending investigations of a licensee who changes home
+12 states during the course of the investigations. The home state shall also have authority to take
+13 appropriate action(s) and shall promptly report the conclusions of the investigations to the
+14 administrator of the data system. The administrator of the data system shall promptly notify the
+15 newhomestateofanyadverseactions.
+16 E. A member state, if otherwise permitted by state law, may recover from the affected licensee
+17 the costs of investigations and dispositions of cases resulting from any adverse action taken against
+18 thatlicensee.
+19 F. A member state may take adverse action based on the factual findings of another remote
+20 state,providedthatthememberstatefollowsitsownproceduresfortakingtheadverseaction.
+21 G. Jointinvestigations:
+22 1. In addition to the authority granted to a member state by its respective state law, any
+23 memberstatemayparticipatewithothermemberstatesinjointinvestigationsoflicensees.
+24 2. Member states shall share any investigative, litigation, or compliance materials in
+25 furtheranceofanyjointinvestigationinitiatedunderthecompact.
+26 H. If adverse action is taken by the home state against a licensee’s home state license resulting
+27 in an encumbrance on the home state license, the licensee’s compact privilege(s) in all other member
+28 states shall be revoked until all encumbrances have been removed from the home state license. All
+29 home state disciplinary orders that impose adverse action against a licensee shall include a
+30 statement that the licensee’s compact privileges are revoked in all member states during the
+31 pendencyoftheorder.
+32 I. Once an encumbered license in the home state is restored to an unencumbered license (as
+33 certified by the home state’s licensing authority), the licensee must meet the requirements of section
+34 4(A) and follow the administrative requirements to reapply to obtain a compact privilege in any
+35 remotestate.
+36 J. If a member state takes adverse action, it shall promptly notify the administrator of the data
+37 system. Theadministratorofthedatasystemshallpromptlynotifytheothermemberstatesstateof
+
+HB181 -ASINTRODUCED
+-Page9-
+1 anyadverseactions.
+2 K. Nothing in this compact shall override a member state’s decision that participation in an
+3 alternativeprogrammaybeusedinlieuofadverseaction.
+4 SECTION 8. ESTABLISHMENT OF THE DIETITIAN LICENSURE COMPACT
+5 COMMISSION.
+6 A. The compact member states hereby create and establish a joint government agency whose
+7 membership consists of all member states that have enacted the compact known as the dietitian
+8 licensure compact commission. The compact commission is an instrumentality of the compact states
+9 acting jointly and not an instrumentality of any one state. The compact commission shall come into
+10 existenceonoraftertheeffectivedateofthecompactassetforthinsection12.
+11 B. Membership,voting,andmeetings:
+12 1. Each member state shall have and be limited to one delegate selected by that member
+13 state’slicensingauthority.
+14 2. The delegate shall be the primary administrator of the licensing authority or their
+15 designee.
+16 3. Thecompactcommissionshallbyruleorbylawestablishatermofofficefordelegatesand
+17 maybyruleorbylawestablishtermlimits.
+18 4. The compact commission may recommend removal or suspension of any delegate from
+19 office.
+20 5. Amemberstate’slicensingauthorityshallfillanyvacancyofitsdelegateoccurringonthe
+21 compactcommissionwithin60daysofthevacancy.
+22 6. Each delegate shall be entitled to one vote on all matters before the compact commission
+23 requiringavotebythedelegates.
+24 7. Delegates shall meet and vote by such means as set forth in the bylaws. The bylaws may
+25 provide for delegates to meet and vote in-person or by telecommunication, video conference, or other
+26 meansofcommunication.
+27 8. The compact commission shall meet at least once during each calendar year. Additional
+28 meetings maybeheld as set forthinthebylaws. The compact commissionmaymeet inpersonor by
+29 telecommunication,videoconference,orothermeansofcommunication.
+30 C. Thecompactcommissionshallhavethefollowingpowers:
+31 1. Establishthefiscalyearofthecompactcommission;
+32 2. Establishcodeofconductandconflictofinterestpolicies;
+33 3. Establishandamendrulesandbylaws;
+34 4. Maintainitsfinancialrecordsinaccordancewiththebylaws;
+35 5. Meet and take such actions as are consistent with the provisions of this compact, the
+36 compactcommission’srules,andthebylaws;
+37 6. Initiateand concludelegalproceedingsor actionsinthename ofthecompact commission,
+
+HB181 -ASINTRODUCED
+-Page10-
+1 providedthatthestandingofanylicensingauthoritytosueorbesuedunderapplicablelawshallnot
+2 beaffected;
+3 7. Maintain and certify records and information provided to a member state as the
+4 authenticated business records of the compact commission, and designate an agent to do so on the
+5 compactcommission’sbehalf;
+6 8. Purchaseandmaintaininsuranceandbonds;
+7 9. Borrow, accept, or contract for services of personnel, including, but not limited to,
+8 employeesofamemberstate;
+9 10. Conductanannualfinancialreview;
+10 11. Hire employees, elect or appoint officers, fix compensation, define duties, grant such
+11 individuals appropriate authority to carry out the purposes of the compact, and establish the
+12 compact commission’s personnel policies and programs relating to conflicts of interest, qualifications
+13 ofpersonnel,andotherrelatedpersonnelmatters;
+14 12. Assessandcollectfees;
+15 13. Accept any and all appropriate donations, grants of money, other sources of revenue,
+16 equipment, supplies, materials, services, and gifts, and receive, utilize, and dispose of the same;
+17 provided that at all times the compact commission shall avoid any actual or appearance of
+18 improprietyorconflictofinterest;
+19 14. Lease, purchase, retain, own, hold, improve, or use any property, real, personal, or
+20 mixed,oranyundividedinteresttherein;
+21 15. Sell, convey, mortgage, pledge, lease, exchange, abandon, or otherwise dispose of any
+22 propertyreal,personal,ormixed;
+23 16. Establishabudgetandmakeexpenditures;
+24 17. Borrowmoney;
+25 18. Appoint committees, including standing committees, composed of members, state
+26 regulators, state legislators or their representatives, and consumer representatives, and such other
+27 interestedpersonsasmaybedesignatedinthiscompactorthebylaws;
+28 19. Provideandreceiveinformationfrom,andcooperatewith,lawenforcementagencies;
+29 20. Establishandelectanexecutivecommittee,includingachairandavicechair;
+30 21. Determine whether a state’s adopted language is materially different from the model
+31 compactlanguagesuchthatthestatewouldnotqualifyforparticipationinthecompact;and
+32 22. Performsuchotherfunctionsasmaybenecessaryorappropriatetoachievethepurposes
+33 ofthiscompact.
+34 D. Theexecutivecommittee.
+35 1. The executive committee shall have the power to act on behalf of the compact commission
+36 according to the terms of this compact. The powers, duties, and responsibilities of the executive
+37 committeeshallinclude:
+
+HB181 -ASINTRODUCED
+-Page11-
+1 a. Oversee the day-to-day activities of the administration of the compact including
+2 enforcementandcompliancewiththeprovisionsofthecompact,itsrulesandbylaws,andothersuch
+3 dutiesasdeemednecessary;
+4 b. Recommend to the compact commission changes to the rules or bylaws, changes to
+5 this compact legislation, fees charged tocompact member states, fees charged tolicensees, and other
+6 fees;
+7 c. Ensure compact administration services are appropriately provided, including by
+8 contract;
+9 d. Prepareandrecommendthebudget;
+10 e. Maintainfinancialrecordsonbehalfofthecompactcommission;
+11 f. Monitor compact compliance of member states and provide compliance reports to the
+12 compactcommission;
+13 g. Establishadditionalcommitteesasnecessary;
+14 h. Exercise the powers and duties of the compact commission during the interim
+15 between compact commission meetings, except for adopting or amending rules, adopting or
+16 amending bylaws, and exercising any other powers and duties expressly reserved to the compact
+17 commissionbyruleorbylaw;and
+18 i. Otherdutiesasprovidedintherulesorbylawsofthecompactcommission.
+19 2. Theexecutivecommitteeshallbecomposedof9members:
+20 a. The chair and vice chair of the compact commission shall be voting members of the
+21 executivecommittee;
+22 b. Five voting members from the current membership of the compact commission,
+23 electedbythecompactcommission;
+24 c. One ex-officio, nonvoting member from a recognized professional association
+25 representingdietitians;and
+26 d. One ex-officio, nonvoting member from a recognized national credentialing
+27 organizationfordietitians.
+28 3. Thecompactcommissionmayremoveanymemberoftheexecutivecommitteeasprovided
+29 inthecompactcommission’sbylaws.
+30 4. Theexecutivecommitteeshallmeetatleastannually.
+31 a. Executive committee meetings shall be open to the public, except that the executive
+32 committeemaymeetinaclosed,non-publicmeetingasprovidedinsubsection(F)(2).
+33 b. The executive committee shall give 30 days’ notice of its meetings, posted on the
+34 website of the compact commission and as determined to provide notice to persons with an interest
+35 inthebusinessofthecompactcommission.
+36 c. The executive committee may hold a special meeting in accordance with subsection
+37 (F)(1)(b).
+
+HB181 -ASINTRODUCED
+-Page12-
+1 E. Thecompactcommissionshalladoptandprovidetothememberstatesanannualreport.
+2 F. Meetingsofthecompactcommission.
+3 1. All meetingsshall beopentothepublic,except thatthecompactcommissionmaymeet in
+4 aclosed,non-publicmeetingasprovidedinsubsection(F)(2).
+5 a. Public notice for all meetings of the full compact commission shall be given in the
+6 same manner as required under the rulemaking provisions in section 10, except that the compact
+7 commissionmayholdaspecialmeetingasprovidedinsubsection(F)(1)(b).
+8 b. The compact commission may hold a special meeting when it must meet to conduct
+9 emergency business by giving 24 hours’ notice to all member states, on the compact commission’s
+10 website, and other means as provided inthecompact commission’s rules. The compact commission’s
+11 legalcounselshallcertifythatthecompactcommission’sneedtomeetqualifiesasanemergency.
+12 2. The compact commission or the executive committee or other committees of the compact
+13 commission may convene in a closed, non-public meeting for the compact commission or executive
+14 committeeorothercommitteesofthecompactcommissiontoreceivelegaladviceortodiscuss:
+15 a. Non-complianceofamemberstatewithitsobligationsunderthecompact;
+16 b. The employment, compensation, discipline, or other matters, practices, or procedures
+17 relatedtospecificemployees;
+18 c. Current or threatened discipline of a licensee by the compact commission or by a
+19 memberstate’slicensingauthority;
+20 d. Current,threatened,orreasonablyanticipatedlitigation;
+21 e. Negotiation of contracts for the purchase, lease, or sale of goods, services, or real
+22 estate;
+23 f. Accusinganypersonofacrimeorformallycensuringanyperson;
+24 g. Tradesecretsorcommercialorfinancialinformationthatisprivilegedorconfidential;
+25 h. Information of a personal nature where disclosure would constitute a clearly
+26 unwarrantedinvasionofpersonalprivacy;
+27 i. Investigativerecordscompiledforlawenforcementpurposes;
+28 j. Information related to any investigative reports prepared by or on behalf of or for use
+29 of the compact commission or other committee charged with responsibility of investigation or
+30 determinationofcomplianceissuespursuanttothecompact;
+31 k. Mattersspecificallyexemptedfromdisclosurebyfederalormemberstatelaw;or
+32 l. Othermattersasspecifiedintherulesofthecompactcommission.
+33 3. If a meeting, or portion of a meeting, is closed, the presiding officer shall state that the
+34 meeting will be closed and reference each relevant exempting provision, and such reference shall be
+35 recordedintheminutes.
+36 4. The compact commission shall keep minutes that fully and clearly describe all matters
+37 discussed in a meeting and shall provide a full and accurate summary of actions taken, and the
+
+HB181 -ASINTRODUCED
+-Page13-
+1 reasons therefore, including a description of the views expressed. All documents considered in
+2 connectionwithanactionshallbeidentifiedinsuchminutes. Allminutesanddocumentsofaclosed
+3 meeting shall remain under seal, subject to release only by a majority vote of the compact
+4 commissionororderofacourtofcompetentjurisdiction.
+5 G. Financingofthecompactcommission.
+6 1. Thecompactcommissionshallpay,orprovideforthepaymentof,thereasonableexpenses
+7 ofitsestablishment,organization,andongoingactivities.
+8 2. The compact commission may accept any and all appropriate revenue sources as provided
+9 insubsection(C)(13).
+10 3. The compact commission may levy on and collect an annual assessment from each
+11 member state and impose fees on licensees of member states to whom it grants a compact privilege
+12 tocoverthecostoftheoperationsandactivitiesofthecompactcommissionanditsstaff,whichmust,
+13 inatotalamount,besufficienttocoveritsannualbudgetasapprovedeachyearforwhichrevenueis
+14 notprovidedbyothersources. Theaggregateannualassessment amountformember statesshall be
+15 allocatedbaseduponaformulathatthecompactcommissionshallpromulgatebyrule.
+16 4. The compact commission shall not incur obligations of any kind prior to securing the
+17 funds adequate to meet the same; nor shall the compact commission pledge the credit of any of the
+18 memberstates,exceptbyandwiththeauthorityofthememberstate.
+19 5. The compact commission shall keep accurate accounts of all receipts and disbursements.
+20 The receipts and disbursements of the compact commission shall be subject to the financial review
+21 andaccountingproceduresestablishedunderitsbylaws. However,allreceiptsanddisbursementsof
+22 funds handled by the compact commission shall be subject to an annual financial review by a
+23 certifiedorlicensedpublicaccountant,andthereportofthefinancialreviewshallbeincludedinand
+24 becomepartoftheannualreportofthecompactcommission.
+25 H. Qualifiedimmunity,defense,andindemnification.
+26 1. The members, officers, executive director, employees, and representatives of the compact
+27 commissionshallbeimmunefromsuitandliability,bothpersonallyandintheirofficialcapacity,for
+28 any claim for damage to or loss of property or personal injury or other civil liability caused by or
+29 arising out of any actual or alleged act, error, or omission that occurred, or that the person against
+30 whom the claim is made had a reasonable basis for believing occurred within the scope of compact
+31 commissionemployment, duties, or responsibilities; provided that nothinginthis paragraphshall be
+32 construed to protect any such person from suit or liability for any damage, loss, injury, or liability
+33 caused by the intentional or willful or wanton misconduct of that person. The procurement of
+34 insurance of any type by the compact commission shall not in any way compromise or limit the
+35 immunitygrantedhereunder.
+36 2. The compact commission shall defend any member, officer, executive director, employee,
+37 and representative of the compact commission in any civil action seeking to impose liability arising
+
+HB181 -ASINTRODUCED
+-Page14-
+1 out of any actual or alleged act, error, or omission that occurred within the scope of compact
+2 commission employment, duties, or responsibilities, or as determined by the compact commission
+3 thatthepersonagainstwhomtheclaimismadehadareasonablebasisforbelievingoccurredwithin
+4 the scope of compact commission employment, duties, or responsibilities; provided that nothing
+5 herein shall be construed to prohibit that person from retaining their own counsel at their own
+6 expense; and provided further, that the actual or alleged act, error, or omission did not result from
+7 thatperson’sintentionalorwillfulorwantonmisconduct.
+8 3. The compact commission shall indemnify and hold harmless any member, officer,
+9 executive director, employee, and representative of the compact commission for the amount of any
+10 settlement or judgment obtained against that person arising out of any actual or alleged act, error,
+11 or omission that occurred within the scope of compact commission employment, duties, or
+12 responsibilities,orthatsuchpersonhadareasonable basisforbelievingoccurred withinthescopeof
+13 compact commission employment, duties, or responsibilities, provided that the actual or alleged act,
+14 error,oromissiondidnotresultfromtheintentionalorwillfulorwantonmisconductofthatperson.
+15 4. Nothing herein shall be construed as a limitation on the liability of any licensee for
+16 professional malpractice or misconduct, which shall be governed solely by any other applicable state
+17 laws.
+18 5. Nothing in this compact shall be interpreted to waive or otherwise abrogate a member
+19 state’s state action immunity or state action affirmative defense with respect to antitrust claims
+20 undertheShermanAct,ClaytonAct,oranyotherstateorfederalantitrustoranticompetitivelawor
+21 regulation.
+22 6. Nothing in this compact shall be construed to be a waiver of sovereign immunity by the
+23 memberstatesorbythecompactcommission.
+24 SECTION9. DATASYSTEM.
+25 A. The compact commission shall provide for the development, maintenance, operation, and
+26 utilizationofacoordinateddatasystem.
+27 B. The compact commission shall assign each applicant for a compact privilege a unique
+28 identifier,asdeterminedbytherules.
+29 C. Notwithstanding any other provision of state law to the contrary, a member state shall
+30 submit a uniform data set to the data system on all individuals to whom this compact is applicable
+31 asrequiredbytherulesofthecompactcommission,including:
+32 1. Identifyinginformation;
+33 2. Licensuredata;
+34 3. Adverseactionsagainstalicenseorcompactprivilegeandinformationrelatedthereto;
+35 4. Non-confidential information related to alternative program participation, the beginning
+36 and ending dates of such participation, and other informationrelated to suchparticipation not made
+37 confidentialundermemberstatelaw;
+
+HB181 -ASINTRODUCED
+-Page15-
+1 5. Anydenialofapplicationforlicensure,andthereason(s)forsuchdenial;
+2 6. Thepresenceofcurrentsignificantinvestigativeinformation;and
+3 7. Otherinformationthat mayfacilitatetheadministrationof this compactor theprotection
+4 ofthepublic,asdeterminedbytherulesofthecompactcommission.
+5 D. Therecordsandinformationprovidedtoamemberstatepursuanttothiscompactorthrough
+6 the data system, when certified by the compact commission or an agent thereof, shall constitute the
+7 authenticated business records of the compact commission, and shall be entitled to any associated
+8 hearsayexceptioninanyrelevantjudicial,quasi-judicial,oradministrativeproceedingsinamember
+9 state.
+10 E. Current significant investigative information pertaining to a licensee in any member state
+11 willonlybeavailabletoothermemberstates.
+12 F. It is the responsibility of the member states to report any adverse action against a licensee
+13 and to monitor the data system to determine whether any adverse action has been taken against a
+14 licensee. Adverse action information pertaining to a licensee in any member state will be available
+15 toanyothermemberstate.
+16 G. Member states contributing information to the data system may designate information that
+17 maynotbesharedwiththepublicwithouttheexpresspermissionofthecontributingstate.
+18 H. Any information submitted to the data system that is subsequently expunged pursuant to
+19 federal law or the laws of the member state contributing the information shall be removed from the
+20 datasystem.
+21 SECTION10. RULEMAKING.
+22 A. The compact commission shall promulgate reasonable rules in order to effectively and
+23 efficiently implement and administer the purposes and provisions of the compact. A rule shall be
+24 invalid and have no force or effect only if a court of competent jurisdiction holds that the rule is
+25 invalid because the compact commission exercised its rulemaking authority in a manner that is
+26 beyond the scope and purposes of the compact, or the powers granted hereunder, or based upon
+27 anotherapplicablestandardofreview.
+28 B. The rules of the compact commission shall have the force of law in each member state,
+29 provided however that where the rules conflict with the laws or regulations of a member state that
+30 relateto the procedures, actions, and processes a licensed dietitian is permitted to undertake in that
+31 state and the circumstances under which they may do so, as held by a court of competent
+32 jurisdiction,therulesofthecompactcommissionshallbeineffectiveinthatstatetotheextentofthe
+33 conflict.
+34 C. The compact commission shall exercise its rulemaking powers pursuant to the criteria set
+35 forth in this section and the rules adopted thereunder. Rules shall become binding on the day
+36 followingadoptionorasofthedatespecifiedintheruleoramendment,whicheverislater.
+37 D. If a majority of the legislatures of the member states rejects a rule or portion of a rule, by
+
+HB181 -ASINTRODUCED
+-Page16-
+1 enactmentofastatuteorresolutioninthesamemannerused toadoptthecompact within4years of
+2 the date of adoption of the rule, then such rule shall have no further force and effect in any member
+3 state.
+4 E. Rulesshallbeadoptedataregularorspecialmeetingofthecompactcommission.
+5 F. Prior to adoption of a proposed rule, the compact commission shall hold a public hearing and
+6 allowpersonstoprovideoralandwrittencomments,data,facts,opinions,andarguments.
+7 G. Prior to adoption of a proposed rule by the compact commission, and at least 30 days in
+8 advance of the meeting at which the compact commission will hold a public hearing on the proposed
+9 rule,thecompactcommissionshallprovideanoticeofproposedrulemaking:
+10 1. Onthewebsiteofthecompactcommissionorotherpubliclyaccessibleplatform;
+11 2. To persons who have requested notice of the compact commission’s notices of proposed
+12 rulemaking;and
+13 3. Insuchotherway(s)asthecompactcommissionmaybyrulespecify.
+14 H. Thenoticeofproposedrulemakingshallinclude:
+15 1. The time, date, and location of the public hearing at which the compact commission will
+16 hear public comments on the proposed rule and, if different, the time, date, and location of the
+17 meetingwherethecompactcommissionwillconsiderandvoteontheproposedrule;
+18 2. If the hearing is held via telecommunication, video conference, or other means of
+19 communication, the compact commission shall include the mechanism for access to the hearing in
+20 thenoticeofproposedrulemaking;
+21 3. Thetextoftheproposedruleandthereasontherefore;
+22 4. Arequestforcommentsontheproposedrulefromanyinterestedperson;and
+23 5. Themannerinwhichinterestedpersonsmaysubmitwrittencomments.
+24 I. All hearings shall be recorded. A copy of the recording and all written comments and
+25 documentsreceivedbythecompactcommissioninresponsetotheproposedruleshallbeavailableto
+26 thepublic.
+27 J. Nothinginthissectionshallbeconstruedasrequiringaseparatehearingoneachrule. Rules
+28 maybegroupedfortheconvenienceofthecompactcommissionathearingsrequiredbythissection.
+29 K. The compact commission shall, by majority vote of all members, take final action on the
+30 proposedrulebasedontherulemakingrecordandthefulltextoftherule.
+31 1. Thecompactcommissionmayadoptchangestotheproposedruleprovidedthechangesdo
+32 notenlargetheoriginalpurposeoftheproposedrule.
+33 2. The compact commission shall provide an explanation of the reasons for substantive
+34 changes made to the proposed rule as well as reasons for substantive changes not made that were
+35 recommendedbycommenters.
+36 3. The compact commission shall determine a reasonable effective date for the rule. Except
+37 for an emergency as provided in section 10(L), the effective date of the rule shall be no sooner than
+
+HB181 -ASINTRODUCED
+-Page17-
+1 30daysafterissuingthenoticethatitadoptedoramendedtherule.
+2 L. Upon determination that an emergency exists, the compact commission may consider and
+3 adopt an emergency rule with 24 hours’ notice, with opportunity to comment, provided that the
+4 usual rulemaking procedures provided in the compact and in this section shall be retroactively
+5 applied to the rule as soon as reasonably possible, in no event later than 90 days after the effective
+6 date of the rule. For the purposes of this provision, an emergency rule is one that must be adopted
+7 immediatelyinorderto:
+8 1. Meetanimminentthreattopublichealth,safety,orwelfare;
+9 2. Preventalossofcompactcommissionormemberstatefunds;
+10 3. Meet a deadline for the promulgation of a rule that is established by federal law or rule;
+11 or
+12 4. Protectpublichealthandsafety.
+13 M. The compact commission or an authorized committee of the compact commission may direct
+14 revision to a previously adopted rule for purposes of correcting typographical errors, errors in
+15 format, errors in consistency, or grammatical errors. Public notice of any revision shall be posted on
+16 the website of the compact commission. The revision shall be subject to challenge by any person for
+17 a period of 30 days after posting. The revision may be challenged only on grounds that the revision
+18 results in a material change to a rule. A challenge shall be made in writing and delivered to the
+19 compact commission prior to the end of the notice period. If no challenge is made, the revision will
+20 take effect without further action. If the revision is challenged, the revision may not take effect
+21 withouttheapprovalofthecompactcommission.
+22 N. Nomemberstate’srulemakingrequirementsshallapplyunderthiscompact.
+23 SECTION11. OVERSIGHT,DISPUTERESOLUTION,ANDENFORCEMENT.
+24 A. Oversight.
+25 1. The executive and judicial branches of state government in each member state shall
+26 enforcethiscompactandtakeallactionsnecessaryandappropriatetoimplementthiscompact.
+27 2. Except as otherwise provided in this compact, venue is proper and judicial proceedings by
+28 or against the compact commission shall be brought solely and exclusively in a court of competent
+29 jurisdiction where the principal office of the compact commission is located. The compact
+30 commission may waive venue and jurisdictional defenses to the extent it adopts or consents to
+31 participate in alternative dispute resolution proceedings. Nothing herein shall affect or limit the
+32 selection or propriety of venue in any action against a licensee for professional malpractice,
+33 misconduct,oranysuchsimilarmatter.
+34 3. The compact commission shall be entitled to receive service of process in any proceeding
+35 regarding the enforcement or interpretation of the compact and shall have standing to intervene in
+36 such a proceeding for all purposes. Failure to provide the compact commission service of process
+37 shall render a judgment or order void as to the compact commission, this compact, or promulgated
+
+HB181 -ASINTRODUCED
+-Page18-
+1 rules.
+2 B. Default,technicalassistance,andtermination.
+3 1. If the compact commission determines that a member state has defaulted in the
+4 performance of its obligations or responsibilities under this compact or the promulgated rules, the
+5 compact commission shall provide written notice to the defaulting state. The notice of default shall
+6 describethedefault,theproposedmeansofcuringthedefault,andanyotheractionthatthecompact
+7 commissionmaytakeandshalloffertrainingandspecifictechnicalassistanceregardingthedefault.
+8 2. The compact commission shall provide a copy of the notice of default to the other member
+9 states.
+10 C. If a state in default fails to cure the default, the defaulting state may be terminated from the
+11 compact upon an affirmative vote of a majority of the delegates of the member states, and all rights,
+12 privileges, and benefits conferred on that state by this compact may be terminated on the effective
+13 date of termination. A cure of the default does not relieve the offending state of obligations or
+14 liabilitiesincurredduringtheperiodofdefault.
+15 D. Termination of membership in the compact shall be imposed only after all other means of
+16 securingcompliancehavebeenexhausted. Noticeofintenttosuspendorterminateshallbegivenby
+17 the compact commission to the governor, the majority and minority leaders of the defaulting state’s
+18 legislature, the defaulting state’s licensing authority, and each of the member states’ licensing
+19 authority.
+20 E. A state that has been terminated is responsible for all assessments, obligations, and
+21 liabilities incurred through the effective date of termination, including obligations that extend
+22 beyondtheeffectivedateoftermination.
+23 F. Upon the termination of a state’s membership from this compact, that state shall
+24 immediately provide notice to all licensees within that state of such termination. The terminated
+25 state shall continue to recognize all compact privileges granted pursuant to this compact for a
+26 minimumof6monthsafterthedateofsaidnoticeoftermination.
+27 G. The compact commission shall not bear any costs related to a state that is found to be in
+28 default or that has been terminated from the compact, unless agreed upon in writing between the
+29 compactcommissionandthedefaultingstate.
+30 H. The defaulting state may appeal the action of the compact commission by petitioning the
+31 United States District Court for the District of Columbia or the federal district where the compact
+32 commission has its principal offices. The prevailing party shall be awarded all costs of such
+33 litigation,includingreasonableattorney’sfees.
+34 I. Disputeresolution.
+35 1. Upon request by a member state, the compact commission shall attempt to resolve
+36 disputes related to the compact that arise among member states and between member and non-
+37 memberstates.
+
+HB181 -ASINTRODUCED
+-Page19-
+1 2. The compact commission shall promulgate a rule providing for both mediation and
+2 bindingdisputeresolutionfordisputesasappropriate.
+3 J. Enforcement.
+4 1. By supermajority vote, the compact commission may initiate legal action against a
+5 member state in default in the United States District Court for the District of Columbia or the
+6 federal district where the compact commission has its principal offices to enforce compliance with
+7 the provisions of the compact and its promulgated rules. The relief sought may include both
+8 injunctive relief and damages. In the event judicial enforcement is necessary, the prevailing party
+9 shall be awarded all costs of such litigation, including reasonable attorney’s fees. The remedies
+10 hereinshallnotbetheexclusiveremediesofthecompactcommission. Thecompactcommissionmay
+11 pursueanyotherremediesavailableunderfederalorthedefaultingmemberstate’slaw.
+12 2. A member state may initiate legal action against the compact commission in the United
+13 States District Court for the District of Columbia or the federal district where the compact
+14 commission has its principal offices to enforce compliance with the provisions of the compact and its
+15 promulgated rules. The relief sought may include both injunctive relief and damages. In the event
+16 judicial enforcement is necessary, the prevailing party shall be awarded all costs of such litigation,
+17 includingreasonableattorney’sfees.
+18 3. No party other than a member state shall enforce this compact against the compact
+19 commission.
+20 SECTION12. EFFECTIVEDATE,WITHDRAWAL,ANDAMENDMENT.
+21 A. The compact shall come into effect on the date on which the compact statute is enacted into
+22 lawintheseventhmemberstate.
+23 1. On or after the effective date of the compact, the compact commission shall convene and
+24 review the enactment of each of the first 7 member states (“charter member states”) to determine if
+25 the statute enacted by each such charter member state is materially different than the model
+26 compactstatute.
+27 a. A charter member state whose enactment is found to be materially different from the
+28 modelcompactstatuteshallbeentitledtothedefaultprocesssetforthinsection11.
+29 b. If any member state is later found to be in default, or is terminated, or withdraws
+30 from the compact, the compact commission shall remain in existence and the compact shall remain
+31 ineffectevenifthenumberofmemberstatesshouldbelessthan7.
+32 2. Member states enacting the compact subsequent to the 7 initial charter member states
+33 shall be subject to the process set forth in section 8(C)(21) to determine if their enactments are
+34 materially different from the model compact statute and whether they qualify for participation in
+35 thecompact.
+36 3. All actions taken for the benefit of the compact commission or in furtherance of the
+37 purposes of the administration of the compact prior to the effective date of the compact or the
+
+HB181 -ASINTRODUCED
+-Page20-
+1 compact commission coming into existence shall be considered to be actions of the compact
+2 commissionunlessspecificallyrepudiatedbythecompactcommission.
+3 4. Any state that joins the compact subsequent to the compact commission’s initial adoption
+4 of the rules and bylaws shall be subject to the rules and bylaws as they exist on the date on which
+5 the compact becomes law in that state. Any rule that has been previously adopted by the compact
+6 commission shall have the full force and effect of law on the day the compact becomes law in that
+7 state.
+8 B. Any member state may withdraw from this compact by enacting a statute repealing the
+9 same.
+10 1. A member state’s withdrawal shall not take effect until 180 days after enactment of the
+11 repealingstatute.
+12 2. Withdrawal shall not affect the continuing requirement of the withdrawing state’s
+13 licensing authority to comply with the investigative and adverse action reporting requirements of
+14 thiscompactpriortotheeffectivedateofwithdrawal.
+15 3. Upon the enactment of a statute withdrawing from this compact, a state shall
+16 immediately provide notice of such withdrawal to all licensees within that state. Notwithstanding
+17 any subsequent statutory enactment to the contrary, such withdrawing state shall continue to
+18 recognize all compact privileges granted pursuant to this compact for a minimum of 180 days after
+19 thedateofsuchnoticeofwithdrawal.
+20 C. Nothing contained in this compact shall be construed to invalidate or prevent any licensure
+21 agreement or other cooperative arrangement between a member state and a non-member state that
+22 doesnotconflictwiththeprovisionsofthiscompact.
+23 D. This compact may be amended by the member states. No amendment to this compact shall
+24 become effective and binding upon any member state until it is enacted into the laws of all member
+25 states.
+26 SECTION13. CONSTRUCTIONANDSEVERABILITY.
+27 A. This compact and the compact commission’s rulemaking authority shall be liberally
+28 construed so as to effectuate the purposes and the implementation and administration of the
+29 compact. Provisions of the compact expressly authorizing or requiring the promulgation of rules
+30 shall not be construed to limit the compact commission’s rulemaking authority solely for those
+31 purposes.
+32 B. The provisions of this compact shall be severable and if any phrase, clause, sentence, or
+33 provision of this compact is held by a court of competent jurisdiction to be contrary to the
+34 constitution of any member state, a state seeking participation in the compact, or of the United
+35 States, or the applicability thereof to any government, agency, person, or circumstance is held to be
+36 unconstitutional by a court of competent jurisdiction, the validity of the remainder of this compact
+37 and the applicability thereof to any other government, agency, person, or circumstance shall not be
+
+HB181 -ASINTRODUCED
+-Page21-
+1 affectedthereby.
+2 C. Notwithstanding section 13(B), the compact commission may deny a state’s participation in
+3 the compact or, in accordance with the requirements of section 11(B), terminate a member state’s
+4 participation in the compact, if it determines that a constitutional requirement of a member state is
+5 amaterialdeparturefromthecompact. Otherwise,ifthiscompactshallbeheldtobecontrarytothe
+6 constitution of any member state, the compact shall remain in full force and effect as to the
+7 remaining member states and in full force and effect as to the member state affected as to all
+8 severablematters.
+9 SECTION14. CONSISTENTEFFECTANDCONFLICTWITHOTHERSTATELAWS.
+10 A. Nothing herein shall prevent or inhibit the enforcement of any other law of a member state
+11 thatisnotinconsistentwiththecompact.
+12 B. Any laws, statutes, regulations, or other legal requirements in a member state in conflict
+13 withthecompactaresupersededtotheextentoftheconflict.
+14 C. All permissible agreements between the compact commission and the member states are
+15 bindinginaccordancewiththeirterms.
+16 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

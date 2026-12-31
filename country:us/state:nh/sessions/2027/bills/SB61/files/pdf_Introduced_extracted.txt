@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB61-ASINTRODUCED
+2027SESSION
+27-1149
+09/08
+61
+SENATEBILL
+ANACT relative to the department of safety's cooperation with other law enforcement
+agenciesconcerningbackgroundinvestigations.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Birdsell, Dist 19; Sen. Carson, Dist 14; Sen.
+McConkey, Dist 3; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist 17; Rep. Bernardy,
+Rock. 36; Rep. Major, Rock. 9; Rep. L. Miner, Rock. 7; Rep. Roy, Rock. 31; Rep. L.
+Walsh,Rock.15
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the department of safety to cooperate with other law enforcement agencies
+concerningbackgroundinvestigations.
+Thisbillisattherequestofthedepartmentofsafety.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB61-ASINTRODUCED
+27-1149
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the department of safety's cooperation with other law enforcement
+agenciesconcerningbackgroundinvestigations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 The State Police; Cooperation with Other Police Forces. Amend RSA 106-B:11 to read as
+2 follows:
+3 106-B:11 Cooperation With Other Police Forces. The director and employees shall cooperate
+4 and exchange information with any other law enforcement agency both within and without this
+5 state, including federal authorities, for the purpose of performing a thorough background
+6 investigation for applicants with a law enforcement agency or for the purpose of preventing
+7 and detecting crime and apprehending criminals and detecting and stopping vehicles transporting
+8 hazardous materials contrary to the rules promulgated by the commissioner of safety and pursuant
+9 to RSA 106-B:15. With the approval of the commissioner of safety, the director may, on the request
+10 of any responsible official of any such agency, assist such official by detailing to him such police
+11 employees, for such length of time and under such conditions as the director may deem proper. The
+12 director may designate for liaison with the offices of the respective county attorneys or sheriff such
+13 numberofstatepoliceemployeesashemaydeemadvisableforeachcounty.
+14 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

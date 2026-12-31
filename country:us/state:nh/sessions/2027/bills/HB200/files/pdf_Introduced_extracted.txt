@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB200 -ASINTRODUCED
+2027SESSION
+27-1092
+09/08
+200
+HOUSEBILL
+ANACT repealing certain provisions relative to child rearing consistent with the child's
+biological sex from being considered within definitions of abused child and
+endangering child welfare, and for being a basis for findings relative to certain
+familylawdeterminations.
+SPONSORS: Rep. Raymond, Hills. 5; Rep. Kerwin, Hills. 40; Rep. Selig, Straf. 10; Rep.
+Marshall,Rock.13;Rep.Cook,Rock.37;Sen.Long,Dist20
+COMMITTEE: ChildrenandFamilyLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Amends the definition of "abused child" to remove the prohibition of considering a child to be
+an "abused child" for the reason that they were raised by their parent or guardian consistent with
+theirbiologicalsex.
+II. Repeals the prohibition against making certain family law determinations based on a parent
+orguardianraisingachildconsistentwiththeirbiologicalsex.
+III. Repeals the prohibition against finding a person guilty of endangering the welfare of a child
+basedonraisingachildconsistentwiththechild'sbiologicalsex.
+IV. Repeals the prohibition against the department of health and human services or a child-
+placing agency from considering an adoptive or prospective adoptive parent's refusal to permit a
+child to engage in gender transition or their intent to raise a child consistent with the child's
+biologicalsex.
+V. Repeals the prohibition against a child care or child-placing licensee or prospective licensee's
+refusal to allow a child to engage in gender transition or belief that a child should be raised
+consistentwiththechild'sbiologicalsexfrombeingconsideredendangerment.
+VI. Repeals the prohibition against considering a parent's raising a child consistent with the
+child's biological sex in determining the best interest of the child with respect to parental rights and
+responsibilities.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB200-ASINTRODUCED
+27-1092
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealing certain provisions relative to child rearing consistent with the child's
+biological sex from being considered within definitions of abused child and
+endangering child welfare, and for being a basis for findings relative to certain
+familylawdeterminations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Definitions;AbusedChild. AmendRSA169-C:3,IItoreadasfollows:
+2 II. [(a)]"Abusedchild"meansanychildwhohasbeen:
+3 [(1)](a) Sexuallyabused;or
+4 [(2)](b) Intentionallyphysicallyinjured;or
+5 [(3)] (c) Psychologically injured so that said child exhibits symptoms of emotional
+6 problemsgenerallyrecognizedtoresultfromconsistentmistreatmentorneglect;or
+7 [(4)](d) Physicallyinjuredbyotherthanaccidentalmeans;or
+8 [(5)](e) Subjected,byanyperson,tohumantraffickingasdefinedinRSA633:7;or
+9 [(6)](f) SubjectedtoanactprohibitedbyRSA632-A:10-d.
+10 [(b) Nochildshallbeconsideredan"abusedchild"underthischapterforthereasonthat
+11 they have been raised by their parent or guardian consistent with their biological sex, including but
+12 not limited to referring to a child consistent with their biological sex and making mental health or
+13 medical decisions based on the child's biological sex. Nothing in this subparagraph shall be
+14 construed to authorize any other acts or omissions that meet the definition of "abused child" in
+15 subparagraphII(a).]
+16 2 Repeal. Thefollowingarerepealed:
+17 I. RSA169-C:6-c,relativetobiologicalsexandchildabusefindings.
+18 II. RSA 639:3, VII, relative to biological sex and the offense of endangering the welfare of a
+19 child.
+20 III. RSA170-B:18,I-aandI-b,relativetoadoptionplacementandbiologicalsex.
+21 IV. RSA170-E:27,III,relativetochildcareandchild-placinglicensingandbiologicalsex.
+22 V. RSA461-A:6,I-b,relativetobestinterestsofachildandbiologicalsex.
+23 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

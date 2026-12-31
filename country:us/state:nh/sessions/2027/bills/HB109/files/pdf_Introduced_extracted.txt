@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB109 -ASINTRODUCED
+2027SESSION
+27-0155
+09/08
+109
+HOUSEBILL
+ANACT relativetothelocationofcorrectionalfacilitiesinHillsboroughcounty.
+SPONSORS: Rep.Mazur,Hills.44
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits state or county correctional facilities from being built or established in
+HillsboroughcountyotherthaninManchesterorNashua.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB109-ASINTRODUCED
+27-0155
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothelocationofcorrectionalfacilitiesinHillsboroughcounty.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; County Department of Corrections; Facilities; Locations in Hillsborough County.
+2 AmendRSA30-Bbyinsertingaftersection1thefollowingnewsection:
+3 30-B:1-a Location of Facilities in Hillsborough County. No correctional facility administered by
+4 the county department of corrections shall be built or established in Hillsborough county other than
+5 within the city limits of Manchester or Nashua. For purposes of this section, "correctional facility"
+6 means any building, enclosure, space, or structure used for the confinement of persons committed to
+7 the custody of the county department of corrections, or for any other matter related to such
+8 confinement.
+9 2 NewSection;DepartmentofCorrections;Facilities;LocationsinHillsboroughCounty. Amend
+10 RSA21-Hbyinsertingaftersection17thefollowingnewsection:
+11 21-H:18 Location of Facilities in Hillsborough County. No state prison or other state
+12 correctional facility as defined in this chapter shall be built or established in Hillsborough county
+13 otherthanwithinthecitylimitsofManchesterorNashua.
+14 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

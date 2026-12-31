@@ -1,0 +1,549 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB253-FN-ASINTRODUCED
+2027SESSION
+27-0475
+07/09
+253-FN
+SENATEBILL
+ANACT adoptingtheUniformUnincorporatedNonprofitAssociationAct.
+SPONSORS: Sen.Reardon,Dist15;Rep.Lynn,Rock.17;Rep.Berch,Ches.6;Rep.Hunt,Ches.
+14
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbilladoptstheUniformUnincorporatedNonprofitAssociationAct.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB253-FN-ASINTRODUCED
+27-0475
+07/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT adoptingtheUniformUnincorporatedNonprofitAssociationAct.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Uniform Unincorporated Nonprofit Association Act. Amend RSA by inserting
+2 afterchapter301-Bthefollowingnewchapter:
+3 CHAPTER301-C
+4 UNIFORMUNINCORPORATEDNONPROFITASSOCIATIONACT
+5 301-C:1 Short Title. This chapter may be cited as the "Uniform Unincorporated Nonprofit
+6 AssociationAct".
+7 301-C:2 Definitions. Asusedinthischapter:
+8 I. “Established practices” means the practices used by an unincorporated nonprofit
+9 association without material change during the most recent 5 years of its existence, or if it has
+10 existedforlessthan5years,duringitsentireexistence.
+11 II. “Governing principles” means the agreements, whether oral, in a record, or implied from
+12 its established practices, or in any combination thereof, which govern the purpose or operation of an
+13 unincorporated nonprofit association and the rights and obligations of its members and managers.
+14 The term includes any amendment or restatement of the agreements constituting the governing
+15 principles.
+16 III. “Manager” means a person that is responsible, alone or in concert with others, for the
+17 managementofanunincorporatednonprofitassociation.
+18 IV. “Member” means a person that, under the governing principles, may participate in the
+19 selection of persons authorized to manage the affairs of the unincorporated nonprofit association or
+20 inthedevelopmentofthepoliciesandactivitiesoftheassociation.
+21 V. “Person” means an individual, business corporation, nonprofit corporation, partnership,
+22 limited partnership, limited liability company, general cooperative association, limited cooperative
+23 association, unincorporated nonprofit association, statutory trust, business trust, common-law
+24 business trust, estate, trust, association, joint venture, public corporation, government or
+25 governmentalsubdivision,agency,orinstrumentality,oranyotherlegalorcommercialentity.
+26 VI. “Property”meansallproperty,whetherreal,personal,ormixedortangibleorintangible,
+27 oranyrightorinteresttherein.
+28 VII. “Record,” used as a noun, means information that is inscribed on a tangible medium or
+29 thatisstoredinanelectronicorothermediumandisretrievableinperceivableform.
+30 VIII. “Sign”means,withpresentintenttoauthenticateoradoptarecord:
+31 (a) Toexecuteoradoptatangiblesymbol;or
+
+SB253-FN-ASINTRODUCED
+-Page2-
+1 (b) To attach to or logically associate with the record an electronic symbol, sound, or
+2 process.
+3 IX. “State” means a state of the United States, the District of Columbia, Puerto Rico, the
+4 United States Virgin Islands, or any territory or insular possession subject to the jurisdiction of the
+5 UnitedStates.
+6 X. “Transfer”includes:
+7 (a) Anassignment;
+8 (b) Aconveyance;
+9 (c) Asale;
+10 (d) Alease;
+11 (e) Anencumbrance,includingamortgageorsecurityinterest;
+12 (f) Agift;and
+13 (g) Atransferbyoperationoflaw.
+14 XI. “Unincorporatednonprofitassociation”meansanunincorporatedorganizationconsisting
+15 of 2 or more members joined under an agreement that is oral, in a record, or implied from conduct,
+16 foroneormorecommon,nonprofitpurposes. Thetermshallnotinclude:
+17 (a) Atrust;
+18 (b) A marriage, domestic partnership, common law domestic relationship, civil union, or
+19 otherdomesticlivingarrangement;
+20 (c) An organization formed under any other statute that governs the organization and
+21 operationofunincorporatedassociations;
+22 (d) A joint tenancy, tenancy in common, or tenancy by the entireties even if the co-
+23 ownersshareuseofthepropertyforanonprofitpurpose;or
+24 (e) A relationship under an agreement in a record that expressly provides that the
+25 relationshipbetweenthepartiesdoesnotcreateanunincorporatednonprofitassociation.
+26 301-C:3 RelationtoOtherLaw.
+27 I. A statute governing a specific type of unincorporated nonprofit association, including RSA
+28 301-B,shallprevailoveraninconsistentprovisioninthischapter,totheextentoftheinconsistency.
+29 II. Unless displaced by particular provisions of this chapter, the principles of law and equity
+30 shallsupplementthischapter.
+31 III. This chapter shall not impair or otherwise affect the jurisdiction of the department of
+32 justicecharitabletrustsunit.
+33 301-C:4 GoverningLaw.
+34 I. Except as otherwise provided in paragraph II, the law of this state shall govern the
+35 operationinthisstateofanunincorporatednonprofitassociationformedoroperatinginthisstate.
+36 II. Unless the governingprinciples specify adifferent jurisdiction, the law of the jurisdiction
+37 in which an unincorporated nonprofit association has its main place of activities shall govern the
+
+SB253-FN-ASINTRODUCED
+-Page3-
+1 internalaffairsoftheassociation.
+2 301-C:5 Entity;PerpetualExistence;Powers.
+3 I. An unincorporated nonprofit association is an entity distinct from its members and
+4 managers.
+5 II. An unincorporated nonprofit association shall have perpetual duration unless the
+6 governingprinciplesspecifyotherwise.
+7 III. An unincorporated nonprofit association shall have the same powers as an individual to
+8 doallthingsnecessaryorconvenienttocarryonitspurposes.
+9 IV. An unincorporated nonprofit association may engage in profit-making activities, but
+10 profitsfromanyactivitiesshallbeusedorsetasidefortheassociation’snonprofitpurposes.
+11 301-C:6 OwnershipandTransferofProperty.
+12 I. An unincorporated nonprofit association may acquire, hold, or transfer in its name an
+13 interestinproperty.
+14 II. An unincorporated nonprofit association may be a beneficiary of a trust or contract, a
+15 legatee,oradevisee.
+16 301-C:7 StatementofAuthorityastoRealProperty.
+17 I. In this section, “statement of authority” means a statement authorizing a person to
+18 transferaninterestinrealpropertyheldinthenameofanunincorporatednonprofitassociation.
+19 II. An interest in real property held in the name of an unincorporated nonprofit association
+20 may be transferred by a person authorized to do so in a statement of authority recorded by the
+21 associationintheofficeinthecountyinwhichatransferofthepropertywouldberecorded.
+22 III. Astatementofauthorityshallstate:
+23 (a) Thenameoftheunincorporatednonprofitassociation;
+24 (b) The address in this state, including the street address, if any, of the association or, if
+25 theassociationdoesnothaveanaddressinthisstate,itsout-of-stateaddress;
+26 (c) Thattheassociationisanunincorporatednonprofitassociation;and
+27 (d) The name, title, or position of a person authorized to transfer an interest in real
+28 propertyheldinthenameoftheassociation.
+29 IV. A statement of authority shall be executed in the same manner as deed by a person
+30 otherthanthepersonauthorizedinthestatementtotransfertheinterest.
+31 V. A filing officer may collect a fee for recording a statement of authority in the amount
+32 authorizedforrecordingatransferofrealproperty.
+33 VI. A record amending, revoking, or canceling a statement of authority or stating that the
+34 statement is unauthorized or erroneous shall meet the requirements for executing and recording an
+35 originalstatement.
+36 VII. Unless canceled earlier, a recorded statement of authority and its most recent
+37 amendmentshallexpire5yearsafterthedateofthemostrecentrecording.
+
+SB253-FN-ASINTRODUCED
+-Page4-
+1 VIII. If the record title to real property is in the name of an unincorporated nonprofit
+2 association and the statement of authority is recorded in the office of the county in which a transfer
+3 ofthepropertywouldberecorded,theauthorityofthepersonnamedunderparagraphIII(d)shallbe
+4 conclusiveinfavorofapersonthatgivesvaluewithoutnoticethatthepersonlacksauthority.
+5 301-C:8 Liability.
+6 I. A debt, obligation, or other liability of an unincorporated nonprofit association shall be
+7 solely the debt, obligation, or other liability of the association. A member or manager shall not be
+8 personally liable, directly or indirectly, by way of contribution or otherwise for a debt, obligation, or
+9 other liability of the association solely by reason of being or acting as a member or manager. This
+10 sectionshallapplyregardlessofthedissolutionoftheassociation.
+11 II. A person’s status as a member or manager shall not prevent or restrict law other than
+12 thischapterfromimposingliabilityonthepersonortheassociationbecauseoftheperson’sconduct.
+13 III. The failure of an unincorporated nonprofit association to observe formalities relating to
+14 the exercise of its powers or management of its activities and affairs shall not be a ground for
+15 imposing liability on a member or manager of the association for a debt, obligation, or other liability
+16 oftheassociation.
+17 301-C:9 AssertionandDefenseofClaims.
+18 I. Anunincorporatednonprofitassociationmaysueorbesuedinitsownname.
+19 II. A member or manager may assert a claim the member or manager has against the
+20 unincorporated nonprofit association. An association may assert a claim it has against a member or
+21 manager.
+22 301-C:10 EffectofJudgmentorOrder. Ajudgmentororderagainstanunincorporatednonprofit
+23 associationshallnot,byitself,beajudgmentororderagainstamemberormanager.
+24 301-C:11 Service of Process. In an action or proceeding against an unincorporated nonprofit
+25 association, process may be served on an agent authorized by appointment to receive service of
+26 process,onamanageroftheassociation,orinanyothermannerauthorizedbythelawofthisstate.
+27 301-C:12 Action or Proceeding Not Abated by Change. An action or proceeding against an
+28 unincorporated nonprofit association shall not abate merely because of a change in its members or
+29 managers.
+30 301-C:13 Venue. Unless otherwise provided by law other than this chapter, venue of an action
+31 against an unincorporated nonprofit association brought in this state shall be determined under the
+32 statutesapplicabletoanactionbroughtinthisstateagainstacorporation.
+33 301-C:14 Member Not Agent. A member shall not be an agent of the association solely by
+34 reasonofbeingamember.
+35 301-C:15 ApprovalbyMembers.
+36 I. Except as otherwise provided in the governing principles, an unincorporated nonprofit
+37 associationshallhavetheapprovalofitsmembersto:
+
+SB253-FN-ASINTRODUCED
+-Page5-
+1 (a) Admit,suspend,dismiss,orexpelamember;
+2 (b) Selectordismissamanager;
+3 (c) Adopt,amend,orrepealthegoverningprinciples;
+4 (d) Sell, lease, exchange, or otherwise dispose of all, or substantially all, of the
+5 association’s property, with or without the association’s goodwill, outside the ordinary course of its
+6 activities;
+7 (e) DissolveunderRSA301-C:27ormergeunderRSA301-C:30;
+8 (f) Undertakeanyotheractoutsidetheordinarycourseoftheassociation’sactivities;or
+9 (g) Determinethepolicyandpurposesoftheassociation.
+10 II. An unincorporated nonprofit association shall have the approval of the members to do
+11 anyotheractorexercisearightthatthegoverningprinciplesrequiretobeapprovedbymembers.
+12 301-C:16 MemberMeetings;ProceduralRequirements.
+13 I. Unlessthegoverningprinciplesprovideotherwise:
+14 (a) Approval of a matter by the members shall require the affirmative vote of at least a
+15 majorityofthevotescastatameetingofmembers;and
+16 (b) Each member shall be entitled to one vote on each matter that is submitted for
+17 approvalbythemembers.
+18 II. Thegoverningprinciplesmayprovideforthe:
+19 (a) Calling,location,andtimingofmembermeetings;
+20 (b) Noticeandquorumrequirementsformembermeetings;
+21 (c) Conductofmembermeetings;
+22 (d) Takingofactionbythemembersbyconsentwithoutameetingorcastingballots;and
+23 (e) Participation by members in a member meeting by telephone or other means of
+24 electroniccommunication.
+25 III. If the governing principles do not provide for a matter described in paragraph II,
+26 customaryusagesandprinciplesofparliamentarylawandprocedureshallapply.
+27 301-C:17 DutiesofMember.
+28 I. A member shall not have any fiduciary duty to an unincorporated nonprofit association or
+29 toanothermembersolelybyreasonofbeingamember.
+30 II. A member shall discharge the duties to the unincorporated nonprofit association and the
+31 other members and exercise any rights under this chapter consistent with the governing principles
+32 andthecontractualobligationofgoodfaithandfairdealing.
+33 301-C:18 Admission,Suspension,Dismissal,orExpulsionofMembers.
+34 I. A person shall become a member and may be suspended, dismissed, or expelled in
+35 accordancewiththegoverningprinciplesoftheunincorporatednonprofitassociation. Ifthereareno
+36 applicable governing principles, a person may become a member or be suspended, dismissed, or
+37 expelled from an association only by a vote of its members. A person may not be admitted as a
+
+SB253-FN-ASINTRODUCED
+-Page6-
+1 memberwithouttheperson’sconsent.
+2 II. Unless the governing principles provide otherwise, the suspension, dismissal, or
+3 expulsion of a member shall not relieve the member from any unpaid capital contribution, dues,
+4 assessments, fees, or other obligation incurred or commitment made by the member before the
+5 suspension,dismissal,orexpulsion.
+6 301-C:19 Member’sResignation.
+7 I. A member may resign as a member in accordance with the governing principles. In the
+8 absenceofapplicablegoverningprinciples,amembermayresignatanytime.
+9 II. Unless the governing principles provide otherwise, resignation of a member shall not
+10 relievethememberfromanyunpaidcapitalcontribution,dues,assessments,fees,orotherobligation
+11 incurredorcommitmentmadebythememberbeforeresignation.
+12 301-C:20 MembershipInterestNotTransferable. Exceptasotherwiseprovidedinthegoverning
+13 principles,amember’sinterestoranyrightunderthegoverningprinciplesshallnotbetransferable.
+14 301-C:21 Selection of Managers; Management Rights of Managers. Except as otherwise
+15 providedinthischapterorthegoverningprinciples:
+16 I. Onlythemembersmayselectamanagerormanagers;
+17 II. Amanagermaybeamemberoranonmember;
+18 III. Ifamanagerisnotselected,allmembersshallbemanagers;
+19 IV. Each manager shall have equal rights in the management and conduct of the activities
+20 oftheunincorporatednonprofitassociation;
+21 V. All matters relating to the association’s activities shall be decided by its managers except
+22 formattersreservedforapprovalbymembersinRSA301-C:15;and
+23 VI. Adifferenceamongmanagersshallbedecidedbyamajorityofthemanagers.
+24 301-C:22 DutiesofManagers.
+25 I. A manager shall owe to the unincorporated nonprofit association and to its members the
+26 dutiesofloyaltyandcare.
+27 II. A manager shall manage the unincorporated nonprofit association in good faith, in a
+28 manner themanager reasonably believes tobe inthebest interests of the association, and with such
+29 care, including reasonable inquiry, as a prudent person would reasonably exercise in a similar
+30 position and under similar circumstances. A manager may rely in good faith on any opinion, report,
+31 statement, or other information provided by another person that the manager reasonably believes is
+32 acompetentandreliablesourcefortheinformation.
+33 III. After full disclosure of all material facts, a specific act or transaction that would
+34 otherwise violate the fiduciary duty of loyalty by a manager may be authorized or ratified by a
+35 majorityofthemembersthatarenotinteresteddirectlyorindirectlyintheactortransaction.
+36 IV. A manager that makes a business judgment in good faith shall satisfy the duties
+37 specifiedinparagraphIifthemanager:
+
+SB253-FN-ASINTRODUCED
+-Page7-
+1 (a) Isnotinterested,directlyorindirectly,inthesubjectofthebusinessjudgmentandis
+2 otherwiseabletoexerciseindependentjudgment;
+3 (b) Is informed with respect to the subject of the business judgment to the extent the
+4 managerreasonablybelievestobeappropriateunderthecircumstances;and
+5 (c) Believes that the business judgment is in the best interests of the unincorporated
+6 nonprofitassociationandinaccordancewithitspurposes.
+7 V. The governing principles in a record may limit or eliminate the liability of a manager to
+8 the unincorporated nonprofit association or its members for damages for any action taken, or for
+9 failuretotakeanyaction,asamanager,exceptliabilityfor:
+10 (a) Theamountoffinancialbenefitimproperlyreceivedbyamanager;
+11 (b) Anintentionalinflictionofharmontheassociationoroneormoreofitsmembers;
+12 (c) Anintentionalviolationofcriminallaw;
+13 (d) Breachofthefiduciarydutyofloyalty;or
+14 (e) Improperdistributions.
+15 301-C:23 ProceduralRequirementsforManagerMeetings.
+16 I. Thegoverningprinciplesmayprovideforthe:
+17 (a) Calling,location,andtimingofmanagermeetings;
+18 (b) Noticeandquorumrequirementsformanagermeetings;
+19 (c) Conductofmanagermeetings;
+20 (d) Takingofactionbythemanagersbyconsentwithoutameeting;and
+21 (e) Participation by managers in a manager meeting by telephone or other means of
+22 electroniccommunication.
+23 II. If the governing principles do not provide for a matter described in paragraph I,
+24 customaryusagesandprinciplesofparliamentarylawandprocedureshallapply.
+25 301-C:24 RightofMemberorManagertoInformation.
+26 I. On reasonable notice, a member or manager of an unincorporated nonprofit association
+27 may inspect and copy during the association’s regular operating hours, at a reasonable location
+28 specified by the association, any record maintained by the association regarding its activities,
+29 financial condition, and other circumstances, to the extent the information is material to the
+30 member’sormanager’srightsanddutiesunderthegoverningprinciples.
+31 II. An unincorporated nonprofit association may impose reasonable restrictions on access to
+32 and use of information to be furnished under this section, including designating the information
+33 confidentialandimposingobligationsofnondisclosureandsafeguardingontherecipient.
+34 III. An unincorporated nonprofit association may charge a person that makes a demand
+35 underthissectionreasonablecopyingcosts,limitedtothecostsoflaborandmaterials.
+36 IV. A former member or manager shall be entitled to information to which the member or
+37 manager was entitled while a member or manager if the information pertains to the period during
+
+SB253-FN-ASINTRODUCED
+-Page8-
+1 which the person was a member or manager, the former member or manager seeks the information
+2 ingoodfaith,andtheformermemberormanagersatisfiesparagraphsIthroughIII.
+3 301-C:25 DistributionsProhibited;CompensationandOtherPermittedPayments.
+4 I. Except as otherwise provided in paragraph II, an unincorporated nonprofit association
+5 maynotpaydividendsormakedistributionstoamemberormanager.
+6 II. Anunincorporatednonprofitassociationmay:
+7 (a) Pay reasonable compensation or reimburse reasonable expenses to a member or
+8 managerforservicesrendered;
+9 (b) Conferbenefitsonamemberormanagerinconformitywithitsnonprofitpurposes;
+10 (c) Repurchase amembership andrepayacapital contributionmadebyamember tothe
+11 extentauthorizedbyitsgoverningprinciples;or
+12 (d) Make distributions of property to members upon winding up and termination to the
+13 extentpermittedbyRSA301-C:28.
+14 301-C:26 Reimbursement;Indemnification;Advancement;andInsurance.
+15 I. Except as otherwise provided in the governing principles, an unincorporated nonprofit
+16 association shall reimburse a member or manager for authorized expenses reasonably incurred in
+17 thecourseofthemember’sormanager’sactivitiesonbehalfoftheassociation.
+18 II. An unincorporated nonprofit association may indemnify a member or manager for any
+19 debt, obligation, or other liability incurred in the course of the member’s or manager’s activities on
+20 behalf of the association if the person seeking indemnification has complied with RSA 301-C:17 and
+21 RSA301-C:22. Governingprinciplesinarecordmaybroadenorlimitindemnification.
+22 III. Ifapersonismadeorthreatenedtobemadeapartyinanactionorproceedingbasedon
+23 that person’s activities on behalf of an unincorporated nonprofit association and the person makes a
+24 request in a record to the association, a majority of the disinterested managers may approve in a
+25 record advance payment, or reimbursement, by the association, of all or a part of the reasonable
+26 expenses, including attorney’s fees and costs, incurred by the person before the final disposition of
+27 the proceeding. To be entitled to an advance payment or reimbursement, the person shall state in a
+28 record that the person has a good faith belief that the criteria for indemnification in paragraph II
+29 have been satisfied and that the person will repay the amounts advanced or reimbursed if the
+30 criteria for payment have not been satisfied. The governing principles in a record may broaden or
+31 limittheadvancepaymentsorreimbursements.
+32 IV. An unincorporated nonprofit association may purchase and maintain insurance on
+33 behalf of a member or manager against liability asserted against or incurred by the member or
+34 manager in that capacity or arising from that status, whether or not the association has authority
+35 under this chapter to reimburse, indemnify, or advance expenses to the member or manager against
+36 theliability.
+37 V. The rights of reimbursement, indemnification, and advancement of expenses under this
+
+SB253-FN-ASINTRODUCED
+-Page9-
+1 section shall apply to a former member or manager for an activity undertaken on behalf of the
+2 unincorporatednonprofitassociationwhileamemberormanager.
+3 301-C:27 Dissolution.
+4 I. Anunincorporatednonprofitassociationmaybedissolvedasfollows:
+5 (a) If the governing principles provide a time or method for dissolution, at that time or
+6 bythatmethod;
+7 (b) If the governing principles do not provide a time or method for dissolution, upon
+8 approvalbythemembers;
+9 (c) If no member can be located and the association’s operations have been discontinued
+10 for at least 3 years, by the managers or, if the association has no current manager, by its last
+11 manager;
+12 (d) Bycourtorder;or
+13 (e) Underlawotherthanthischapter.
+14 II. After dissolution, an unincorporated nonprofit association shall continue in existence
+15 untilitsactivitieshavebeenwoundupanditisterminatedpursuanttoRSA301-C:28.
+16 301-C:28 Winding Up and Termination. Winding up and termination of an unincorporated
+17 nonprofitassociationshallproceedinaccordancewiththefollowingrules:
+18 (a) Allknowndebtsandliabilitiesshallbepaidoradequatelyprovidedfor.
+19 (b) Any property subject to a condition requiring return to the person designated by the
+20 donorshallbetransferredtothatperson.
+21 (c) Any property subject to a trust shall be distributed in accordance with the trust
+22 agreement.
+23 (d) Anyremainingpropertyshallbedistributedasfollows:
+24 (1) As required by law other than this chapter that requires assets of an association
+25 tobedistributedtoanotherpersonwithsimilarnonprofitpurposes;
+26 (2) In accordance with the association’s governing principles or in the absence of
+27 applicable governing principles, to the members of the association per capita or as the members
+28 direct;or
+29 (3) If neither subparagraph (1) or (2) applies, under the unclaimed property laws of
+30 thisstate.
+31 301-C:29 AppointmentofRegisteredAgent.
+32 I. An unincorporated nonprofit association may deliver to the secretary of state for filing a
+33 statementappointinganagentauthorizedtoreceiveserviceofprocess.
+34 II. Astatementappointingaregisteredagentshallstate:
+35 (a) Thenameoftheunincorporatednonprofitassociation;and
+36 (b) Thenameandstreetandmailingaddressesinthisstateoftheregisteredagent.
+37 III. A statement appointing a registered agent shall be signed by a person authorized to
+
+SB253-FN-ASINTRODUCED
+-Page10-
+1 manage the affairs of the unincorporated nonprofit association. The signing of the statement is an
+2 affirmation of fact that the person is authorized to manage the affairs of the unincorporated
+3 nonprofitassociationandthattheagenthasconsentedtoserve.
+4 IV. An amendment to or cancellation of a statement appointing a registered agent shall
+5 meet the requirements for signing an original statement. An agent may resign by delivering a
+6 resignation to the office of the secretary of state for filing and giving notice to the unincorporated
+7 nonprofitassociationattheaddressmostrecentlysuppliedtotheagentbytheassociation.
+8 V. The secretary of state may collect a fee for filing a statement appointing a registered
+9 agent, an amendment, a cancellation, or a resignation in the amount charged for filing similar
+10 documents.
+11 VI. A statement appointing a registered agent takes effect on filing by the secretary of state
+12 andiseffectivefor5yearsafterthedateoffilingunlesscanceledorterminatedearlier.
+13 VII. A statement appointing a registered agent may not be rejected for filing because the
+14 nameoftheunincorporatednonprofitassociationsigningthestatementisnotdistinguishableonthe
+15 records of the secretary of state from the name of another entity appearing in those records. The
+16 filing of such a statement shall not make the name of the association signing the statement
+17 unavailableforusebyanotherentity.
+18 VIII. The only duty under this chapter of a registered agent shall be to forward to the
+19 unincorporated nonprofit association at the address most recently supplied to the agent by the
+20 association any process, notice, or demand pertaining to the association which is served on or
+21 receivedbytheagent.
+22 301-C:30 Mergers
+23 I. Inthissection:
+24 (a) “Entity”:
+25 (1) Meansapersonthathas:
+26 (A) Alegalexistenceseparatefromanypersonthathasarighttovoteorconsent
+27 withrespecttoanyoftheentity’sinternalaffairs;
+28 (B) Thepowertoacquireaninterestinrealpropertyinitsownname;and
+29 (2) Shallnotinclude:
+30 (A) Anindividual;
+31 (B) Atrustwithapredominantlydonativepurposeoracharitabletrust;
+32 (C) An association or relationship that is not described in subparagraph (1) and
+33 is not a partnership solely by reason of RSA 304-A:7 or a similar provision of the law of another
+34 jurisdiction;
+35 (D) Adecedent’sestate;or
+36 (E) Agovernmentoragovernmentalsubdivision,agency,orinstrumentality.
+37 (b) “Merging entity” means an entity that is a party to a merger and exists immediately
+
+SB253-FN-ASINTRODUCED
+-Page11-
+1 beforethemergerbecomeseffective.
+2 (c) “Organic rules” means the public organic record and private organic rules of an
+3 entity.
+4 (d) “Private organic rules” means the rules, whether or not in a record, that govern the
+5 internal affairs of an entity, are binding on all its equity owners or persons with the right to vote or
+6 consentwithrespecttoanyofitsinternalaffairs,andarenotpartofitspublicorganicrecord,ifany.
+7 (e) “Public organic record” means the record the filing of which by the secretary of state
+8 formsanentityandanyamendmenttoorrestatementofthatrecord.
+9 (f) “Survivingentity”meanstheentitythatcontinuesinexistenceafteroriscreatedbya
+10 merger.
+11 II. An unincorporated nonprofit association may be a merging entity or surviving entity in a
+12 merger with any entity that is authorized by law to merge with an unincorporated nonprofit
+13 association.
+14 III. A merger involving an unincorporated nonprofit association shall be subject to the
+15 followingrules:
+16 (a) Eachconstituententityshallcomplywithitsgoverninglaw.
+17 (b) Eachpartytothemergershallapproveaplanofmerger. Theplan,whichshallbein
+18 arecord,shallincludethefollowingprovisions:
+19 (1) Thenameandformofeachentitythatisapartytothemerger;
+20 (2) The name and form of the surviving entity and, if the surviving entity is to be
+21 createdbythemerger,astatementtothateffect;
+22 (3) If the surviving entity is to be created by the merger, the surviving entity’s
+23 organicrulesthatareproposedtobeinarecord;
+24 (4) If the surviving entity is not to be created by the merger, any amendments to be
+25 made by the merger to the surviving entity’s organic rules that are, or are proposed to be, in a
+26 record;and
+27 (5) The terms and conditions of the merger, including the manner and basis for
+28 converting the interests in each merging entity into any combination of money, interests in the
+29 surviving entity, and other consideration except that the plan of merger may not permit members of
+30 an unincorporated nonprofit association to receive merger consideration if a distribution of such
+31 consideration would not be permitted in the absence of a merger under RSA 301-C:25 and RSA 301-
+32 C:28.
+33 (c) The plan of merger shall be approved by the members of each unincorporated
+34 nonprofitassociationthatisamergingentity. Ifaplanofmergerwouldimposepersonalliabilityfor
+35 an obligation of an entity on a member of an association that is a merging entity, the plan may not
+36 takeeffectunlessitisapprovedinarecordbythemember.
+37 (d) Subject to the contractual rights of third parties, after a plan of merger is approved
+
+SB253-FN-ASINTRODUCED
+-Page12-
+1 and at any time before the merger is effective, a merging entity may amend the plan or abandon the
+2 merger as provided in the plan, or except as otherwise prohibited in the plan, with the same consent
+3 aswasrequiredtoapprovetheplan.
+4 (e) Followingapprovaloftheplan,amergerunderthissectioniseffective:
+5 (1) If a merging entity is required to give notice to or obtain the approval of a
+6 governmental agency or officer in order to be a party to a merger, when the notice has been given
+7 andtheapprovalhasbeenobtained;and
+8 (2) Ifthesurvivingentity:
+9 (A) Is an unincorporated nonprofit association, as specified in the plan of merger
+10 and upon compliance by any merging entity that is not an association with any requirements,
+11 including any required filings in the office of the secretary of state, of the entity’s governing statute;
+12 or
+13 (B) Is not an unincorporated nonprofit association, as provided by the statute
+14 governingthesurvivingentity.
+15 IV. Whenamergerbecomeseffective:
+16 (a) Thesurvivingentitycontinuesorcomesintoexistence;
+17 (b) Eachmergingentitythatisnotthesurvivingentityceasestoexist;
+18 (c) All property of each merging entity vests in the surviving entity without transfer,
+19 reversion,orimpairment;
+20 (d) All debts, obligations, or other liabilities of each merging entity continue as debts,
+21 obligations,orotherliabilitiesofthesurvivingentity;
+22 (e) The name of the surviving entity may be substituted for the name of any merging
+23 entitythatisapartytoanypendingactionorproceeding;
+24 (f) Exceptasotherwiseprovidedbylawotherthanthischapter,alltherights,privileges,
+25 immunities,powers,andpurposesofeachmergingentityvestinthesurvivingentity;
+26 (g) Except as otherwise provided in the plan of merger, the terms and conditions of the
+27 planofmergertakeeffect;
+28 (h) Themergershallnotaffectthepersonalliability,ifany,ofamemberormanagerofa
+29 mergingentityforadebt,obligation,orotherliabilityincurredbeforethemergeriseffective;and
+30 (i) A surviving entity that is not organized in this state shall be subject to the
+31 jurisdiction of the courts of this state to enforce any debt, obligation, or other liability owed by a
+32 merging entity, if before the merger the merging entity was subject to suit in this state for the debt,
+33 obligation,orotherliability.
+34 V. Property held for a charitable purpose under the law of this state by a merging entity
+35 immediatelybefore a merger under this section becomes effectivemay not, as a result of the merger,
+36 be diverted from the objects for which it was donated, granted, or devised, unless, to the extent
+37 required by or pursuant to the law of this state concerning cy pres or other law dealing with
+
+SB253-FN-ASINTRODUCED
+-Page13-
+1 nondiversion of charitable assets, the entity obtains an appropriate order of the probate division of
+2 the circuit court or authorization or approval of the department of justice, charitable trusts unit
+3 specifyingthedispositionoftheproperty.
+4 VI. A bequest, devise, gift, grant, or promise contained in a will or other instrument of
+5 donation,subscription,orconveyanceshallinuretothesurvivingentityifit:
+6 (a) Ismadetoamergingentitythatisnotthesurvivingentity;and
+7 (b) Takeseffectorremainspayableafterthemerger.
+8 VII. A trust obligation that would govern property if transferred to the nonsurviving entity
+9 shallapplytopropertythatistransferredtothesurvivingentityunderthissection.
+10 301-C:31 Uniformity of Application and Construction. In applying and construing this uniform
+11 act, consideration shall be given to the need to promote uniformity of the law with respect to its
+12 subjectmatteramongstatesthatenactit.
+13 301-C:32 Relation to Electronic Signatures in Global and National Commerce Act. This chapter
+14 shall modify, limit, and supersede the Electronic Signatures in Global and National Commerce Act,
+15 15 U.S.C. 301-C:7001, et seq., but shall not modify, limit, or supersede 15 U.S.C. 301-C:7001(c) or
+16 authorizeelectronicdeliveryofanyofthenoticesdescribedin15U.S.C.301-C:7003(b).
+17 301-C:33 Savings Clause. This chapter shall not affect an action commenced, proceeding
+18 brought,orrightaccruedbeforetheeffectivedateofthischapter.
+19 301-C:34 SeverabilityClause. If any provisionof this chapter or its application toanyperson or
+20 circumstance is held invalid, the invalidity shall not affect other provisions or applications of this
+21 chapter which can be given effect without the invalid provision or application, and to this end the
+22 provisionsofthischapterareseverable.
+23 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0475
+12/08/2026
+SB 253-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT adopting the Uniform Unincorporated Nonprofit Association Act.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill pending information from the Department of State due to
+theupcomingtransitioninleadershipandtheDepartment’sdesiretoallowtheSecretary-Electtoprovideinput
+as appropriate. The Secretary-Elect is scheduled to assume office on January 6, 2027. The Department was
+contacted on November 23, 2026, for a fiscal note worksheet. The fiscal note will be updated and completed
+upon receipt of the Department’s fiscal note worksheet. When completed, the fiscal note will be forwarded to
+theSenateClerk'sOffice.
+SOURCE(S)
+DepartmentofState

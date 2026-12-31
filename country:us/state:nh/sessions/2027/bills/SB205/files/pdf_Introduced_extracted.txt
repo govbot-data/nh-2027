@@ -1,0 +1,159 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB205-FN-ASINTRODUCED
+2027SESSION
+27-1111
+07/08
+205-FN
+SENATEBILL
+ANACT relative to eligibility for and award of tax credits in the economic development
+zonetaxcreditprogram.
+SPONSORS: Sen. Fenton, Dist 10; Sen. Birdsell, Dist 19; Sen. Reardon, Dist 15; Rep. J.
+Sullivan,Graf.2
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Delaysanimpendingrepealtotheeconomicrevitalizationzonetaxcreditchapter.
+II. Makesvariouschangestotheeconomicrevitalizationzonetaxcreditchapter.
+Thisbillisarequestofthedepartmentofbusinessandeconomicaffairs.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB205-FN-ASINTRODUCED
+27-1111
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to eligibility for and award of tax credits in the economic development
+zonetaxcreditprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Economic Revitalization Zone Tax Credits; Reevaluation of Economic Revitalization Zone.
+2 AmendRSA162-N:2-atoreadasfollows:
+3 162-N:2-a Reevaluation of Economic Revitalization Zone. Each economic revitalization zone
+4 shall be evaluated every [5] 8 years to determine if it meets the criteria required in RSA 162-N:2. If
+5 an economic revitalization zone fails to meet the criteria in RSA 162-N:2, its designation as an
+6 economicrevitalizationzoneshallberemoved.
+7 2 Economic Revitalization Zone Tax Credits; Eligibility Requirements for Business Tax Credits.
+8 AmendRSA162-N:3toreadasfollows:
+9 162-N:3 EligibilityRequirementsforBusinessTaxCredits.
+10 I. No economic revitalization zone tax credits shall be allowed to any taxpayer unless the
+11 taxpayer's project receives written certification in accordance with RSA 162-N:4, I from the
+12 commissioner of business and economic affairs that it has expanded the commercial or industrial
+13 baseinadesignatedeconomicrevitalizationzoneandcreatednewjobsinthestate.
+14 II. An employer or taxpayer who is a “foreign principal,” whose business entity’s
+15 origin, place of incorporation, or parent company is located in a country listed in RSA
+16 477:22-b, II, or whose business entity’s origin, place of incorporation, or parent company is
+17 located in a similarly categorized place under state or federal regulations shall be
+18 ineligibletoreceiveaneconomicrevitalizationzonetaxcredit.
+19 3 Economic Revitalization Zone Tax Credits; Economic Revitalization Zone Tax Credit
+20 Agreement. AmendRSA162-N:4,IIItoreadasfollows:
+21 III. The letter of certification shall contain a determination of the final amount of the credit
+22 awarded and shall be provided to the commissioner of revenue administration and the taxpayer
+23 claimingthecreditno laterthan[March31of each]90 calendar days after the conclusion of the
+24 programyear.
+25 4 Economic Revitalization Zone Tax Credits; Determination of Economic Revitalization Zone
+26 TaxCreditsEligibleAmount. RSA162-N:6isrepealedandreenactedtoreadasfollows:
+27 162-N:6 Determination of Economic Revitalization Zone Tax Credits Eligible Amount. For the
+28 purpose of determining the economic revitalization zone tax credit that the taxpayer is eligible to
+29 receive,theamountofthecredittobetakenshallbethesumofthefollowing:
+30 I. 4 percent of the salaryfor each new full-time job created in the calendar year with a wage
+
+SB205-FN-ASINTRODUCED
+-Page2-
+1 greaterthan1.75timesthethencurrentstateminimumwageandlessthanorequalto2.5timesthe
+2 thencurrentstateminimumwage.
+3 II. 6percentofthesalaryforeachnewfull-timejobcreatedinthecalendaryearwithawage
+4 greaterthan2.5timesthethencurrentstateminimumwage.
+5 III. 4 percent of the actual cost incurred in the calendar year of creating a new facility or
+6 renovating an existing facility, and expenditures for machinery, equipment, or other materials,
+7 exceptinventory.
+8 5 Economic Revitalization Zone Tax Credits; Application of Economic Revitalization Zone Tax
+9 Credit. AmendRSA162-N:7toreadasfollows:
+10 162-N:7 ApplicationofEconomicRevitalizationZoneTaxCredit.
+11 I. The economic revitalization zone tax credit shall be applied against the business profits
+12 taxunder RSA77-A, and any unused portion thereof may beapplied against the business enterprise
+13 tax under RSA 77-E. Any unused portion of the credit allowed under this chapter or any eligible
+14 credit in excess of $40,000 allowed under this chapter, may be carried forward and allowed against
+15 taxes due under RSA 77-A or RSA 77-E for 5 taxable periods from the taxable period in which the
+16 tax was paid. Any credits not used within the 5 subsequent taxable periods from the initial
+17 taxable period shall expire. For the purpose of the credit allowed under RSA 77-A:5, X, the
+18 economicrevitalizationzonecreditshallbeconsideredtaxespaidunderRSA77-E.
+19 II. A taxpayer may not apply for or receive an additional Economic Revitalization
+20 Zonetaxcredituntilpreviouslyawardedcreditshavebeenexhaustedorexpired,including
+21 anycreditsthathaverolledoverfromoneyeartothenext.
+22 6 Economic Revitalization Zone Tax Credits; Rules. Amend the introductory paragraph of RSA
+23 162-N:8toreadasfollows:
+24 The commissioner of revenue administration shall adopt rules, under RSA 541-A, relative to
+25 documentation of the credits claimed under this chapter. The commissioner of business and
+26 economic affairs shall[, in consultation with the executive director of the community development
+27 financeauthority,]adoptrules,underRSA541-A,relativetotheadministrationandimplementation
+28 of this chapter. The rules adopted by the commissioner of business and economic affairs shall
+29 includeprovisionsrelativeto:
+30 7 EconomicRevitalizationZoneTaxCredits;Reports. AmendRSA162-N:9toreadasfollows:
+31 162-N:9 Reports. The commissioner of business and economic affairs shall file an annual report
+32 60 calendar days after the close of each fiscal year with the governor, the senate president, the
+33 speaker of the house of representatives, and the fiscal committee of the general court. The report
+34 shall describe the results of the economic revitalization zone tax credit program and shall include
+35 any recommendations for further legislation regarding the economic revitalization zone tax credit
+36 program.
+37 8 Repeal. Thefollowingarerepealed:
+
+SB205-FN-ASINTRODUCED
+-Page3-
+1 I. 2007,263:123,I,relativetotherepealofreevaluationsofeconomicrevitalizationzones.
+2 II. 2015,265:7,relativetotherepealofeconomicrevitalizationzonetaxcredits.
+3 9 Prospective Repeal. RSA 162-N, relative to economic revitalization zone tax credits, is
+4 repealed.
+5 10 EffectiveDate.
+6 I. Section8ofthisactshalltakeeffectJuly1,2027.
+7 II. Section9ofthisactshalltakeeffectJune30,2038.
+8 III. TheremainderofthisactshalltakeeffectJanuary1,2028.
+
+27-1111
+12/21/2026
+SB 205-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to eligibility for and award of tax credits in the economic
+development zone tax credit program.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 IndeterminableDecrease
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+The Office is unable to provide a complete fiscal note for this bill as it is awaiting information from the
+Departmentof Business and Economic Affairs. The Department was contactedon 12/10/2026for a fiscal
+noteworksheet. Whencompleted,arevisedfiscalnotewillbeforwardedtotheSenateClerk'sOffice.
+METHODOLOGY
+This bill extends the Economic Revitalization Zone (ERZs) Tax Credit Program through 2038, extends the
+reevaluation of ERZs from 5 years to 8 years, makes certain foreign principals ineligible for Economic
+RevitalizationZonetaxcredits,changesthedeadlinefortheCommissionerofBusinessandEconomicAffairs
+to certify the credits from March 31st of each year to 90 calendar days after the conclusion of the program
+year. Additionally, any unused credits within the 5 year carry over period would expire and the bill would
+prohibittaxpayerswithunusedorunexpiredERZtaxcreditsfromapplyingorreceivingmore.
+The Department of Revenue Administration states that any costs associated with updating forms and
+electronic management systems, as well as other administrative costs, can be absorbed within its existing
+budget. However, the bill may result in an indeterminable decrease in state revenue beginning in FY 2029,
+specifically Business Profits Tax and Business Enterprise Tax revenue to the General Fund and Education
+Trust Fund because taxpayers with unused credits would be prohibited from receiving additional credits,
+potentiallymakingcreditsavailabletoothertaxpayerswhoareabletousethem.
+
+SOURCE(S)
+DepartmentofRevenueandAdministrationandDepartmentofBusinessandEconomicAffairs

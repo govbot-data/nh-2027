@@ -1,0 +1,235 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB189 -ASINTRODUCED
+2027SESSION
+27-0934
+11/09
+189
+SENATEBILL
+ANACT relativetorealestatelicenseaccreditationandestablishingacommissiontostudy
+removing the real estate commission from the office of professional licensure and
+certification.
+SPONSORS: Sen. Carson, Dist 14; Sen. Perkins Kwoka, Dist 21; Sen. Pearl, Dist 17; Sen.
+Gannon,Dist23;Rep.Chirichiello,Rock.13;Rep.Baroody,Hills.16
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Amends the definitions of "associate broker," "broker," "principal broker," "managing broker,"
+and"salesperson."
+II. Removes the requirement that the principal broker notify the office of professional licensure
+and certification of any change in affiliation and removes the authority of a principal broker to
+designate a licensee as an interim managing broker where the position of managing broker becomes
+vacant.
+III. Removes the authority of the commission to adopt rules pursuant to the accreditation of
+instructors of preparatory and continuing education courses and requires that the office of
+professionallicensureandcertificationaccreditallpreparatoryorcontinuingeducationprograms.
+IV. Establishes a commission to study the feasibility of removing the real estate commission
+from the administrative authority of the office of professional licensure and certification and
+establishingtherealestatecommissionasanindependentstateagency.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB189-ASINTRODUCED
+27-0934
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetorealestatelicenseaccreditationandestablishingacommissiontostudy
+removing the real estate commission from the office of professional licensure and
+certification.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Real Estate Practice Act; Definitions; Associate Broker. Amend RSA 331-A:2, I-c to read as
+2 follows:
+3 I-c. "Associate broker" means [any person who is licensed as a real estate broker, but] an
+4 individual broker who is employed by a principal broker or under contract, expressed or implied,
+5 to a principal broker and in addition operates under the supervision of a principal broker to
+6 participateinanyactivitydescribedinparagraphIIIofthissection.
+7 2 Real EstatePractice Act; Definitions; Broker. Amend theintroductoryparagraph of RSA 331-
+8 A:2,IIItoreadasfollows:
+9 III. "Broker" means any person licensed under RSA 331-A acting for another on
+10 commission or for other compensation, for the promise of such commission or other compensation, or
+11 anyperson[licensedunderthischapter]actingonthelicensee'sownbehalfwho:
+12 3 Real Estate Practice Act; Definitions; Managing Broker. Amend RSA 331-A:2, VI to read as
+13 follows:
+14 VI. "Managingbroker"means[a]anindividualbrokerwhomanagesabranchoffice.
+15 4 RealEstatePracticeAct;Definitions. AmendRSA331-A:2,VI-c-VI-dtoreadasfollows:
+16 VI-c. "Office"meanstheofficeofprofessionallicensureandcertification.
+17 VI-d. "Out-of-state broker" means a person licensed in another state as a real estate broker
+18 whoisnotlicensedasarealestatebrokerunderthischapter.
+19 [VI-d.] VI-e. "Out-of-state salesperson" means a person licensed in another state as a real
+20 estatelicenseewhoisnotlicensedasarealestatelicenseeunderthischapter.
+21 5 Real Estate Practice Act; Definitions; Principal Broker. Amend RSA 331-A:2, VIII to read as
+22 follows:
+23 VIII. "Principal broker" means [the] an individual broker, including the broker designated
+24 by a corporation, partnership, or association, whom the New Hampshire real estate commission
+25 holds responsible for the actions of licensees who are [assigned to] affiliated with such individual
+26 broker.
+27 6 RealEstatePracticeAct;Definitions;Salesperson. AmendRSA331-A:2,Xtoreadasfollows:
+28 X. "Salesperson" means an individual who is licensed [under a broker] to participate in any
+29 activity described in paragraph III of this section, provided that they are affiliated with a
+
+SB189 -ASINTRODUCED
+-Page2-
+1 licensedbroker.
+2 7 Real Estate Practice Act; Inactive Licensure Status. Amend RSA 331-A:12-b, I to read as
+3 follows:
+4 I. Any licensee who does not want to perform as a broker or salesperson as defined in RSA
+5 331-A:2, and who wants to preserve his or her license while not engaged in any brokerage activities,
+6 including not making any referrals for commission or for other compensation, [or] nor for the
+7 promiseofsuchcommissionorothercompensation,maysurrenderthatlicensetothecommissionfor
+8 placement on inactive status; provided, however, that while on inactive status, the licensee may be
+9 compensated by his or her previous responsible broker for brokerage activities or referrals for which
+10 the licensee participated while the licensee's license was active, pursuant to RSA 331-A:26, XXIV.
+11 The commission shall place the licensee on inactive status only upon a written request by the
+12 licensee. While on inactive status, the licensee shall renew the license biennially by satisfying any
+13 renewal requirements and continuing education requirements adopted by the commission, but shall
+14 not be required to maintain a place of business, or in the case of an inactive licensed principal or
+15 managingbroker,shallnotberequiredtomaintainasuretybondpursuanttoRSA331-A:14.
+16 8 Real Estate Practice Act; Escrow Accounts of Broker. Amend RSA 331-A:13, V to read as
+17 follows:
+18 V. On licensure, the [principal] broker shall sign a permit giving the commission permission
+19 toaudittheescrowaccountoraccountsifthebrokerintendstoactasaprincipalbroker.
+20 9 Real Estate Practice Act; Escrow Accounts of Broker; Motion. Amend RSA 331-A:13, VIII to
+21 readasfollows:
+22 VIII. If a principal broker [licensed under this chapter] holds funds entrusted to him or her
+23 pursuant to a written agreement for the sale or lease of real property and the written agreement
+24 expressly authorizes the principal broker, or firm, as escrow agent, to continue to hold the funds in
+25 the event of a dispute between the buyer or tenant and seller or landlord concerning entitlement to
+26 the funds, no claim shall be maintained against the principal broker, or firm, as escrow agent,
+27 whether as trustee, stakeholder, or otherwise, if the escrow agent has complied with the mutual
+28 written instructions of the buyer or tenant and seller or landlord, if any, and any order or judgment
+29 of a court or final decision of an arbitrator with regard to accounting for or disbursing the funds. In
+30 an action commenced with regard to entitlement to such escrowed funds, a party to the action may
+31 file a motion seeking an order to have the funds paid into court by the escrow agent. Written notice
+32 of the motion shall be given by the moving party to all other parties and to the escrow agent. The
+33 escrow agent shall pay the funds into court within 10 days of receipt of the order on the motion or
+34 withinsuchothertimeasprovidedbythecourt.
+35 10 RealEstatePracticeAct;Bonds. AmendRSA331-A:14toreadasfollows:
+36 331-A:14 Bonds. No [principal or managing] broker's license shall be issued or renewed to an
+37 applicant acting as a principal or managing broker until the applicant gives to the
+
+SB189 -ASINTRODUCED
+-Page3-
+1 commissionasuretybondinanyformapprovedbythecommissioninasumofnotlessthan$25,000,
+2 executedbytheapplicantandbyasuretycompanyauthorizedtodobusinessinthisstate. Thebond
+3 shallbepayabletothestateofNew Hampshire, forthebenefitof anypersonaggrieved,and shall be
+4 conditioned upon the faithful accounting by the broker for all funds entrusted to the broker in the
+5 broker's capacity as a principal or managing real estate broker. Any person so aggrieved may bring
+6 suit on the bond in the aggrieved person's own name; provided, however, that the aggregate liability
+7 of the surety to all persons shall, in no event, exceed the sum of such bond. The commission may
+8 revoke the license of any principal or managing broker whenever the bond filed by the broker ceases
+9 tobeinfullforceandeffect.
+10 11 RealEstatePracticeAct;SupervisionofRealEstateOffice;BranchOffices. AmendRSA331-
+11 A:16,Itoreadasfollows:
+12 I. Every real estate office or real estate branch office, whether operated as a corporation,
+13 partnership, or sole proprietorship, shall be directed, supervised, and managed by a licensed real
+14 estate broker. The principal broker shall submit to the office a branch office application form prior
+15 totheopeningof anybranchoffice. Theprincipalbroker shalldesignateamanagingbrokerfor each
+16 branch office the principal broker opens. [The principal broker shall notify the office when any
+17 licensee associated with the principal broker transfers from one branch office to another branch
+18 officewithinthesameassociation.]
+19 12 Real Estate Practice Act; Programs of Study; Preparatory Education; Continuing Education.
+20 RSA331-A:20,Iisrepealedandreenactedtoreadasfollows:
+21 I. The office shall accredit all preparatory or continuing education programs of study or
+22 individual courses in accordance with requirements established by the commission pursuant to RSA
+23 541-A.
+24 13 Real Estate Practice Act; Programs of Study; Preparatory Education; Continuing Education.
+25 AmendRSA331-A:20,I-atoreadasfollows:
+26 I-a. [The commission shall require] Any individual, institution, or organization seeking
+27 accreditation or renewal [of accreditation] of a real estate preparatory or continuing education
+28 program of study or individual course [to] shall submit to the office for approval, all
+29 documents,statements,andformsrelatedtothataccreditation[priortoapproval].
+30 14 Real Estate Practice Act; Programs of Study; Preparatory Education; Continuing Education.
+31 AmendtheintroductoryparagraphofRSA331-A:20,IVtoreadasfollows:
+32 IV. Any [instructors accredited by the office to teach a preparatory or continuing education
+33 program who commits any] of the following acts, conduct, or practices shall, after a hearing under
+34 RSA310,besubjecttodisciplinaryactionasprovidedinRSA310:
+35 15 RealEstatePracticeAct;ProhibitedConduct. AmendRSA331-A:26,XXtoreadasfollows:
+36 XX. Acceptancebyasalespersonorbrokerofacommissionoranyvaluableconsiderationfor
+37 the performance of any acts specified in this chapter, from any person, except the [licensed] real
+
+SB189 -ASINTRODUCED
+-Page4-
+1 estateprincipalbrokerwithwhomthesalespersonorbrokeris[licensed]affiliated.
+2 16 Real Estate Practice Act; Prohibited Conduct. Amend RSA 331-A:26, XXVII to read as
+3 follows:
+4 XXVII. In the case of a principal broker or a managing broker [licensee who is a branch
+5 manager], failing to exercise reasonable supervision over the activities of licensees and any
+6 unlicensedstaff.
+7 17 New Section; Commission Established. Amend RSA 331-A by inserting after section 35 the
+8 followingnewsection:
+9 331-A:36 Commission to Study Establishing the Real Estate Commission as an Independent
+10 StateAgency.
+11 I. There is established a commission to study the feasibility and potential impacts of
+12 removing the New Hampshire real estate commission from the administrative authority of the office
+13 of professional licensure and certification and establishing the real estate commission as an
+14 independentstateagency.
+15 II. Themembersofthecommissionshallbeasfollows:
+16 (a) Onemembersofthesenate,appointedbythepresidentofthesenate.
+17 (b) Two members of the house of representatives, appointed by the speaker of the house
+18 ofrepresentatives.
+19 (c) One representative of the office of professional licensure and certification, appointed
+20 bytheexecutivedirectoroftheoffice.
+21 (d) One member of the New Hampshire real estate commission, appointed by the
+22 chairpersonoftherealestatecommission.
+23 (e) One member of the New Hampshire Association of REALTORS, appointed by the
+24 association.
+25 II. Legislative members of the commission shall receive mileage at the legislative rate when
+26 attendingtothedutiesofthecommission.
+27 III. Thecommissionshall:
+28 (a) Examine the current administrative structure and responsibilities of the office
+29 relatingtotheregulationof real estatelicensees under RSA331-Aand thefeasibilityof maintaining
+30 certain administrative functions within the office during a transitional period, including license
+31 renewals.
+32 (b) Examine the potential benefits and challenges of establishing the real estate
+33 commission as an independent state agency, including examining the transfer of licensing,
+34 regulatory, enforcement, investigative, and administrative responsibilities to an independent real
+35 estatecommission.
+36 (c) Examine the staffing, administrative, technological, and financial resources
+37 necessary for the real estate commission to operate independently and the potential fiscal impact of
+
+SB189 -ASINTRODUCED
+-Page5-
+1 removing the real estate commission from the office, including the effect on licensing fees, state
+2 expenditures,andagencyoperations.
+3 (d) Study the statutory amendments necessary to establish the real estate commission
+4 asanindependentstateagency.
+5 (e) Solicit testimony and information from state agencies, real estate licensees,
+6 professionalassociations,andotherinterestedparties.
+7 (f) Make recommendations on whether to establish the real estate commission as an
+8 independent agency, and the necessary administrative structure, funding, staffing, and statutory
+9 changestomakethetransition.
+10 (g) Propose a timeline and transition process for implementing any recommended
+11 changes.
+12 IV. Themembersofthecommissionshallelectachairpersonfromamongthemembers. The
+13 firstmeetingofthecommissionshallbecalledbythememberofthesenate. Thefirstmeetingofthe
+14 commission shall be held within 30 days of the effective date of this section. Three members of the
+15 commissionshall constituteaquorum. Thecommissionshall meetas oftenasnecessarytocomplete
+16 itsduties.
+17 V. The commission shall report its findings and any recommendations for proposed
+18 legislation to the president of the senate, the speaker of the house of representatives, the senate
+19 clerk,thehouseclerk,thegovernor,andthestatelibraryonorbeforeNovember1,2027.
+20 18 Repeal. Thefollowingarerepealed:
+21 I. RSA331-A:12-b,III,relativetoinactiverealestatelicensestatusupondisaffiliation.
+22 II. RSA331-A:16-a,relativetomanagingbrokervacanciesinrealestatebranchoffices.
+23 III. RSA 331-A:25, XVII, relative to the real estate commission adopting rules regarding
+24 accreditationofinstructorsofpreparatoryandcontinuingeducationcourses.
+25 19 Prospective Repeal; November 1, 2027. RSA 331-A:36, relative to the commission to study
+26 the feasibility of removing the real estate commission from the administrative jurisdiction of the
+27 office of professional licensure and certification and establishing it as an independent state agency,
+28 isrepealed.
+29 20 EffectiveDate.
+30 I. Section17ofthisactshalltakeeffectuponitspassage.
+31 II. Section19ofthisactshalltakeeffectNovember1,2027.
+32 III. Theremainderofthisactshalltakeeffect60daysafteritspassage.

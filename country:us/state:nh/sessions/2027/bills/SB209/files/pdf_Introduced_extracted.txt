@@ -1,0 +1,113 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB209-FN-ASINTRODUCED
+2027SESSION
+27-1374
+07/08
+209-FN
+SENATEBILL
+ANACT creating a statewide education funding database and annual appropriations
+therefor.
+SPONSORS: Sen.McCarthy,Dist16;Sen.Fenton,Dist10;Sen.McLaughlin,Dist9
+COMMITTEE: EducationFinance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the department of education to develop and maintain an education funding
+data system that and appropriates monies to the department for its development and ongoing
+operation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB209-FN-ASINTRODUCED
+27-1374
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT creating a statewide education funding database and annual appropriations
+therefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Department of Education; Education Funding Data System. Amend RSA
+2 21-Nbyinsertingaftersection14thefollowingnewsubdivision:
+3 DepartmentofEducation;EducationFundingDataSystem
+4 21-N:15 EducationFundingDataSystem;Development.
+5 I. The department of education shall develop and maintain a longitudinal data system that
+6 incorporates, at a minimum, data on basic education funding allocations, disbursements, and
+7 expenditures over the past 10 years, which shall be disaggregated at the intermediate unit, district,
+8 andschoollevel.
+9 II. The department shall create data visualization dashboards to simulate changes to
+10 funding formulas, such as changing weights and measures of funding allocations, overall funding
+11 support,anddistributionsoffundsbasedonschoolcharacteristics.
+12 III. The data visualization dashboards shall be accessible to appropriate staff at state
+13 entities,includingthedepartmentofeducation,thegeneralcourt,andtheofficeofthegovernor.
+14 21-N:16 EducationFundingDataSystem;Requirements.
+15 I. Toensurethereliabilityofthedataandaccuracyofreporting,thesystemshall:
+16 (a) Be agnostic regarding data type and capable of accessing and integrating any data
+17 typefromanydatasystemacrossparticipatingfeedersystemsfrompartnerentities;
+18 (b) Have advanced data management capabilities to clean and prepare data, create
+19 masterrecords,andflaganydataerrorsormissingdata;
+20 (c) Have automated data governance capabilities to audit and track the lineage of data
+21 editsandchangesbydifferentauthorizedusers;
+22 (d)(1) Have advanced analytics functionality, including data mining and machine
+23 learning capabilities, to analyze the longitudinal data for program evaluation and apply predictive
+24 analyticsforforecastingandprojectionsintothefuture.
+25 (2) Have natural language processing that allows partner entities to analyze large
+26 volumesoftextfoundinsurveys,grants,accreditationreports,andothertext-heavydocuments;
+27 (e) Have business intelligence capabilities for partner entities to easily generate
+28 reportingandvisualizationsthroughalowcodeornocodedraganddropinterface;
+29 (f) Include public-facing dashboards that only include aggregate-level data that is
+30 appropriateforthegeneralpublictoview;
+
+SB209-FN-ASINTRODUCED
+-Page2-
+1 (g) Include restricted dashboards and environments for partner entities to view data
+2 that is subject to the protections of the Federal Family Educational Rights and Privacy Act (20
+3 U.S.C.§1232g)withrole-basedpermissions;
+4 (h) Support data exchanges and interoperability with the department of education, the
+5 general court, the office of the governor, and other existing data systems in the state identified by
+6 thedepartment;and
+7 (i) Ensure routine and ongoing compliance with the federal Family Educational Rights
+8 andPrivacyAct(20U.S.C.§1232g)andotherrelevantprivacylawsandpolicies,includingby:
+9 (1) Usingde-identifieddataindataresearchandpublicreporting;
+10 (2) Implementingestablishedpolicyforsmallcellsuppression;
+11 (3) Disposingofinformationthatisnolongerneeded;
+12 (4) Providingdatasecurity,includingthecapacityforaudittrails;
+13 (5) Performing regular audits for compliance with data privacy and security
+14 standards;and
+15 (6) Implementing guidelines and policies that prevent the reporting of any
+16 potentiallyidentifyingdata.
+17 21-N:17 Annual Appropriation. There is hereby appropriated annually to the department of
+18 education the sum of $500,000 for the purpose of maintaining the education funding data system
+19 established under RSA 21-N:15. The governor is authorized to draw a warrant for said sum out of
+20 anymoneyinthetreasurynototherwiseappropriated.
+21 2 Appropriation; Department of Education. There is hereby appropriated annually to the
+22 department of education the sum of $500,000 for the fiscal year ending June 30, 2028, for the
+23 purpose of developing the education funding data system established under RSA 21-N:15. The
+24 governor is authorized to draw a warrant for said sum out of any money in the treasury not
+25 otherwiseappropriated.
+26 3 EffectiveDate.
+27 I. RSA21-N:17,asinsertedbysection1ofthisact,shalltakeeffectJuly1,2028.
+28 II. TheremainderofthisactshalltakeeffectJuly1,2027.
+
+27-1374
+12/21/2026
+SB 209-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT creating a statewide education funding database and annual appropriations
+therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+DepartmentofEducation. TheDepartmentwasinitiallycontactedon12/02/2026forafiscalnoteworksheet,
+withfollow-upcontactmadeon12/17/2026. Whencompleted,thefiscalnotewillbeforwardedtotheSenate
+Clerk'sOffice.

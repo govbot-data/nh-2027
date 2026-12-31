@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB113 -ASINTRODUCED
+2027SESSION
+27-0128
+09/08
+113
+HOUSEBILL
+ANACT requiringcertainoffenderstoparticipateinavictimimpactpanelprogram.
+SPONSORS: Rep. N. Murphy, Hills. 12; Rep. Rung, Hills. 12; Rep. Lascelles, Hills. 14; Rep.
+Bordes, Belk. 5; Rep. D. Mannion, Rock. 25; Rep. Newell, Ches. 4; Sen. Gannon,
+Dist23;Sen.Chandley,Dist11
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill adds the requirement to complete a victim impact panel program to additional driving
+whileintoxicatedoffenses.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB113-ASINTRODUCED
+27-0128
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiringcertainoffenderstoparticipateinavictimimpactpanelprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Driving While Intoxicated; Penalties; Victim Impact Panel Program.
+2 AmendRSA265-A:18,I(b)byinsertingaftersubparagraph(3)thefollowingnewsubparagraph:
+3 (3-a) Required to complete a qualified online victim impact panel program, as
+4 definedinRSA265-A:1,VII,unlessthecourtdeterminesthatexceptionalcircumstancesexist;
+5 2 New Subparagraph; Driving While Intoxicated; Penalties; Victim Impact Panel Program.
+6 AmendRSA265-A:18,I(c)byinsertingaftersubparagraph(3)thefollowingnewsubparagraph:
+7 (3-a) Required to complete a qualified online victim impact panel program, as
+8 definedinRSA265-A:1,VII,unlessthecourtdeterminesthatexceptionalcircumstancesexist;
+9 3 New Subparagraph; Driving While Intoxicated; Penalties; Victim Impact Panel Program.
+10 AmendRSA265-A:18,I(d)byinsertingaftersubparagraph(3)thefollowingnewsubparagraph:
+11 (3-a) Required to complete a qualified online victim impact panel program, as
+12 definedinRSA265-A:1,VII,unlessthecourtdeterminesthatexceptionalcircumstancesexist;
+13 4 Driving While Intoxicated; Penalties; Victim Impact Panel Program. Amend RSA 265-A:18,
+14 IV(a)(3-a)toreadasfollows:
+15 (3-a) The person shall be required to complete a qualified online victim impact
+16 panel program, as defined in RSA 265-A:1, VII, unless the court determines that exceptional
+17 circumstancesexist;and
+18 5 Driving While Intoxicated; Penalties; Victim Impact Panel Program. Amend the introductory
+19 paragraphofRSA265-A:18,IV(b)toreadasfollows:
+20 (b) For a third offense, any person convicted under this paragraph shall be subject to all
+21 the penalties of subparagraph (a), including the requirement to complete a qualified online
+22 victim impact panel program, as defined in RSA 265-A:1, VII, unless the court determines
+23 thatexceptionalcircumstancesexist,exceptthat:
+24 6 Driving While Intoxicated; Penalties; Victim Impact Panel Program. Amend RSA 265-A:18,
+25 IV(c)-(d)toreadasfollows:
+26 (c) For a fourth or subsequent offense, any person convicted under this paragraph shall
+27 be subject to all the penalties of subparagraphs (a) and (b), including the requirement to
+28 complete a qualified online victim impact panel program, as defined in RSA 265-A:1, VII,
+29 unless the court determines that exceptional circumstances exist, except that the person shall
+30 be guilty of a felony, and the person's driver's license or privilege to drive shall be revoked
+31 indefinitely and the person shall not petition for eligibility to reapply for a driver's license as
+
+HB113 -ASINTRODUCED
+-Page2-
+1 providedinsubparagraph(b)(1)foratleast7years.
+2 (d) For a third or subsequent offense when any prior offense under this paragraph is
+3 negligent homicide under RSA 630:3, II, or reasonably equivalent offense in an out-of-state
+4 jurisdiction, the person convicted under this paragraph shall be subject to all the penalties of
+5 subparagraphs (a) and (b), including the requirement to complete a qualified online victim
+6 impact panel program, as defined in RSA 265-A:1, VII, unless the court determines that
+7 exceptional circumstances exist, except that the person's driver's license or privilege to drive
+8 shall be revoked indefinitely and the person shall not petition for eligibility to reapply for a driver's
+9 licenseasprovidedinsubparagraph(b)(1)foratleast10years.
+10 7 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

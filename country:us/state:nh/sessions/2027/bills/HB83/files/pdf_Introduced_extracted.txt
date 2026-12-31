@@ -1,0 +1,58 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB83 -ASINTRODUCED
+2027SESSION
+27-0125
+04/08
+83
+HOUSEBILL
+ANACT relative to electric utility restructuring and regional transmission organization
+membership.
+SPONSORS: Rep.Cormen,Graf.17;Rep.McGhee,Hills.35
+COMMITTEE: Science,TechnologyandEnergy
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires electric distribution companies to participate in the regional transmission
+organizationinordertoown,operate,orcontroltransmissionfacilitieswithinthestate.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB83-ASINTRODUCED
+27-0125
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to electric utility restructuring and regional transmission organization
+membership.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Electric Utility Restructuring; Definition; Electric Distribution Company.
+2 AmendRSA374-F:2byinsertingafterparagraphI-bthefollowingnewparagraph:
+3 I-c. "Electric distribution company" means a public utility as defined in RSA 362:2, engaged
+4 inthedistributionofelectricityinthisstatesubjecttothejurisdictionofthecommission.
+5 2 New Paragraph; Electric Utility Restructuring; Definition; Regional Transmission
+6 Organization. AmendRSA374-F:2byinsertingafterparagraphXI-athefollowingnewparagraph:
+7 XI-a. "Regional transmission organization" means the independent system operator
+8 authorized by Federal Energy Regulatory Commission (FERC) to administer the wholesale
+9 electricity markets in which the state participates and to plan and operate the regional bulk-power
+10 system,asdefinedinsection824(o)ofTitle16oftheUnitedStatesCode,servingthestate.
+11 3 New Paragraph; Electric Utility Restructuring; Definitions; Transmission Facilities. Amend
+12 RSA374-F:2byinsertingafterparagraphXIIthefollowingnewparagraph:
+13 XIII. "Transmission facilities" means those facilities and control systems included in the
+14 regional bulk-power system as defined in section 824(o) of Title 16 of the United States Code.
+15 Facilitiesthatoperateat69kilovoltsoraboveshallbepresumedtobetransmissionfacilities.
+16 4 Electric Utility Restructuring. New Section; Regional Transmission Organization
+17 Membership. AmendRSA374-Fbyinsertingaftersection11thefollowingnewsection:
+18 374-F:12 Regional Transmission Organization Membership. No electric distribution company
+19 shall own, operate, or control transmission facilities located in the state unless such company
+20 participatesintheregionaltransmissionorganization.
+21 5 EffectiveDate. Thisactshalltakeeffect90daysafterpassage.

@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB185 -ASINTRODUCED
+2027SESSION
+27-0581
+06/05
+185
+HOUSEBILL
+ANACT establishingFortWilliamandMaryDaysinNewHampshire.
+SPONSORS: Rep. Moffett, Merr. 4; Rep. Belcher, Carr. 4; Rep. Bernardy, Rock. 36; Rep.
+Edwards, Rock. 31; Rep. Freeman, Belk. 8; Rep. P. Jones, Ches. 3; Rep. Lloyd,
+Hills. 8; Rep. J. Wheeler, Hills. 33; Rep. Wall, Straf. 11; Sen. Birdsell, Dist 19;
+Sen.Carson,Dist14;Sen.Pearl,Dist17
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbillestablishesDecember14and15asFortWilliamandMaryDays.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB185-ASINTRODUCED
+27-0581
+06/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingFortWilliamandMaryDaysinNewHampshire.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Proclaimed Observances; Fort William and Mary Days. Amend RSA 4:13 by
+2 insertingaftersection4:13-ffthefollowingnewsection:
+3 4:13-gg FortWilliamandMaryDays.
+4 I. December 14 and 15 of each year shall be designated as Fort William and Mary Days in
+5 NewHampshire.
+6 II. The governor shall annually issue a proclamation calling upon the citizens of New
+7 Hampshire to observe these days with appropriate ceremonies, educational activities, and programs
+8 thatcommemoratetheraidsonFortWilliamandMaryinNewCastleonDecember14and15,1774.
+9 III. The observance shall recognize the actions of the New Hampshire patriots who seized
+10 gunpowder, firearms, cannon, and military stories from the fort, affirming the colony's resistance to
+11 BritishauthorityanditsimportantroleintheeventsleadingtoAmericanindependence.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

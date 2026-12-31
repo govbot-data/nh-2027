@@ -1,0 +1,187 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB224-FN-ASINTRODUCED
+2027SESSION
+27-1308
+05/07
+224-FN
+SENATEBILL
+ANACT relativetoverificationofMedicaideligibility.
+SPONSORS: Sen.Pearl,Dist17;Sen.Birdsell,Dist19;Sen.Gannon,Dist23
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the department of health and human services to verify Medicaid eligibility on
+an ongoing basis and to establish procedures to conduct Internet protocol address screening and
+automated data matching between state and federal agencies to verify eligibility and identify
+fraudulent applications. This bill also requires the department to provide an annual report to the
+legislatureregardingMedicaideligibilityverificationproceduresandoutcomes.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB224-FN-ASINTRODUCED
+27-1308
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoverificationofMedicaideligibility.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Sections; Medicaid Eligibility; Internet Protocol Address Screening Automated Data
+2 Matching. AmendRSA126-Abyinsertingaftersection4-ithefollowingnewsections:
+3 126-A:4-j MedicaidEligibilityVerification;Redeterminations.
+4 I. Except as otherwise required under federal law, for purposes of determining eligibility
+5 under Medicaid, including expanded Medicaid under RSA 126-AA, the department shall not accept
+6 self-attestation of any of the following without verification before enrollment and at each
+7 redetermination:
+8 (a) Income;
+9 (b) Residency;
+10 (c) Identity;
+11 (d) Householdcomposition;and
+12 (e) Citizenshiporimmigrationstatus.
+13 II. Unless prohibited by federal law, the department of health and human services shall
+14 conduct eligibility redeterminations for adults eligible under 42 U.S.C. section
+15 1396a(a)(10)(A)(i)(VIII)atleastonceevery6months.
+16 126-A:4-k MedicaidEligibility;InternetProtocolAddressScreening.
+17 I. In this section, “concealing service” means a virtual private network, proxy service,
+18 anonymizing network, or other service that conceals the location from which an Internet-based
+19 submissionoriginates.
+20 II. The department shall configure any Internet-based portal through which a Medicaid
+21 application, renewal, or report of a change in circumstances may be submitted, whether operated by
+22 the department, by another state agency, or by a contractor, to identify and record the Internet
+23 protocol address from which eachsubmission originates and whether that address is associated with
+24 a concealing service. The agency shall retain each recorded address associated with a submission
+25 describedinparagraphIIIorparagraphIVfornotlessthan5years.
+26 III. Unless prohibited by federal law, the department shall not enroll an applicant, or
+27 continue the eligibility of a recipient, whose Internet protocol address recorded under paragraph II
+28 resolves to a location outside the United States and its territories, until the individual’s physical
+29 presence in this state is verified through documentary evidence or through an electronic data source
+30 otherthantheindividual’sattestation.
+31 IV. Unless prohibited by federal law, if the Internet protocol address recorded under
+
+SB224-FN-ASINTRODUCED
+-Page2-
+1 paragraph II cannot be resolved, or is associated with a concealing service, the department shall not
+2 enrolltheapplicantorcontinuetheeligibilityoftherecipientuntiltheindividual’sphysicalpresence
+3 in this state is verified through documentary evidence or through an electronic data source other
+4 thantheindividual’sattestation.
+5 V. Unless prohibited by federal law, if an individual’s physical presence in this state is not
+6 verifiedasrequiredunderparagraphIIIorIVwithin30daysafterthedepartmentprovidesnoticeof
+7 theverificationrequirement,thedepartmentshalldenytheindividual’sapplicationorterminatethe
+8 individual’seligibility.
+9 VI. The department shall refer each case in which an individual’s physical presence in this
+10 statecannotbeverifiedunderparagraphIIIorparagraphIVtothespecialinvestigationsunit.
+11 VII. The department shall configure its portals as required by paragraph II no later than
+12 180aftertheeffectivedateofthissection.
+13 126-A:4-l MedicaidEligibility;AutomatedDataMatching.
+14 I. Inthissection:
+15 (a) “Change in circumstances” means information indicating that a recipient may not be
+16 eligible for Medicaid, may be eligible for a different benefit amount, or may not be a resident of this
+17 state.
+18 (b) “Recipient” means an individual who is enrolled in and receiving benefits under
+19 Medicaid, and includes any other individual whose income, resources, residency, or household
+20 circumstancesareconsideredindeterminingthatindividual’sMedicaideligibility.
+21 II. The department shall establish and maintain an automated system that conducts the
+22 data matches required by this section, generates a discrepancy record for each match result that
+23 indicates a change in circumstances, and tracks the disposition of each discrepancy record. The
+24 department shall include all recipients of the Medicaid program it administers in each data match
+25 requiredbythissection.
+26 III. On at least a quarterly basis, the department shall receive and review employment and
+27 wage information from the department of employment security and the department of revenue
+28 administration concerning recipients that indicates a change in circumstances, including changes to
+29 employmentorwages.
+30 IV. On at least a quarterly basis, the department shall receive and review information
+31 concerningrecipients that indicates achange incircumstances, includingconcurrent enrollment in a
+32 Medicaid program in another state and veterans benefit and federal employee wage information.
+33 The department shall obtain this information through all files of the Public Assistance Reporting
+34 Information System, including the interstate, federal, and veterans matches; through any interstate
+35 data exchange in which this state participates; and through any national duplicate-enrollment or
+36 concurrent-enrollment database made available to the department by the Centers for Medicare and
+37 MedicaidServicesortheUnitedStatesDepartmentofHealthandHumanServices.
+
+SB224-FN-ASINTRODUCED
+-Page3-
+1 V. On at least an annual basis, the department shall receive and review return information
+2 concerningrecipients from theInternal Revenue Servicetotheextent that informationis authorized
+3 for disclosure to the department, including unearned income information, that indicates a change in
+4 circumstances. The department shall also receive and review tax filing data, adjusted gross income,
+5 and family composition to the extent that information is made available through the federal data
+6 serviceshub.
+7 VI. On at least a monthly basis, the department shall receive and review new hire
+8 information concerning recipients, including income, employment, and quarterly wage information,
+9 from the state directory of new hires maintained by the department of employment security under
+10 RSA282-A:117-a and, to the extent authorized under federal law, from the national directory of new
+11 hires database maintained by the United States Department of Health and Human Services, that
+12 indicatesachangeincircumstances.
+13 VII. On at least a monthly basis, the department shall receive and review information
+14 concerning recipients from the department of state, division of vital records and the death
+15 information maintained by the Social Security Administration to identify deceased recipients. The
+16 department shall also receive and review death information from other states to the extent that
+17 informationismadeavailablethroughaninterstatedataexchange.
+18 VIII. On at least a monthly basis, the department shall receive and review information
+19 concerning recipients from the Social Security Administration that indicates a change in
+20 circumstances, including Title II benefit information, Supplemental Security Income payment
+21 information, and other unearned income information available through the Beneficiary and
+22 Earnings Data Exchange and the state data exchange. Each department shall also verify the
+23 validity of each recipient's name and Social Security number against Social Security Administration
+24 records, and shall review any resulting discrepancy as information indicating a possible change in
+25 circumstances.
+26 IX. On at least a monthly basis, the department shall receive and review information
+27 concerning recipients from the department of corrections, prisoner information maintained by the
+28 Social Security Administration, and, to the extent made available, county correctional facilities and
+29 sheriffsthatindicatesachangeincircumstances.
+30 X. On at least a monthly basis, the department shall receive and review change of address
+31 information concerning recipients from the United States Postal Service or a licensed vendor of
+32 national change of address information, and mail returned to the department as undeliverable,
+33 whichthedepartmentshalltreatasinformationindicatingapossiblechangeinresidency.
+34 XI. On at least a monthly basis, the department shall receive and review information
+35 concerning recipients from the division of child support services and the United States Department
+36 of Health and Human Services, including child support enforcement data, support payments
+37 received,andinformationregardingnoncustodialparents,thatindicatesachangeincircumstances.
+
+SB224-FN-ASINTRODUCED
+-Page4-
+1 XII. On at least a monthly basis, the department shall receive and review information
+2 concerning recipients from the United States Department of Housing and Urban Development,
+3 includingpaymentandearningsinformation,thatindicatesachangeincircumstances.
+4 XIII. The department shall enter into any data-sharing agreement with the agencies,
+5 departments, and bureaus described in this section as necessary to effectuate the requirements of
+6 this section. Each state agency, department, bureau, commission, and political subdivision of this
+7 state described in this section shall provide the information described in this section to the
+8 department upon request, notwithstanding any other provision of state law, and shall not charge a
+9 fee for providing it. The department shall enter into interagency agreements providing for the
+10 exchange of match results, and the department shall use match results received from another
+11 departmenttodeterminewhetherachangeincircumstanceshasoccurred.
+12 XIV. The department may contract with an independent third party for database searches
+13 thatmaycontaininformationthatindicatesachangeincircumstances.
+14 XV. Not later than September 1 of each year, beginning September 1, 2028, the department
+15 shallsubmittothefiscalcommitteeofthegeneralcourt,thepresidentofthesenate,andthespeaker
+16 of the house of representatives a report for the preceding state fiscal year that states, for each
+17 requirement of this section, the number of data matches conducted and discrepancy records
+18 generated, the number of applications denied and cases terminated, and the estimated amount of
+19 improper payments identified and avoided, together with the number of submissions flagged under
+20 RSA 126-A:4-k, the number of individuals whose physical presence was verified, and the number of
+21 applicationsdeniedandcasesterminatedunderthatsection.
+22 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1308
+12/21/2026
+SB 224-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to verification of Medicaid eligibility.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 12/07/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

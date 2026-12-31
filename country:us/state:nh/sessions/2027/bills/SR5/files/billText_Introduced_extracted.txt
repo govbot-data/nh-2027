@@ -1,0 +1,10 @@
+Title: SR5 — Introduced - NH General Court
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+SR5 — Introduced - NH General Court Skip to bill text SR5 — Introduced New Bill Status Search Senate Resolutions 1-5 were housekeeping resolutions adopted during the 2027 Legislative Session, and are recorded in the 2027 Senate Journals.

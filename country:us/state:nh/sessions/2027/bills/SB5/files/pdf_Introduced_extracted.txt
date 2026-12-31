@@ -1,0 +1,272 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB5-FN-ASINTRODUCED
+2027SESSION
+27-1013
+04/08
+5-FN
+SENATEBILL
+ANACT relativetoperformanceincentivemetricsforutilities.
+SPONSORS: Sen. Harned, Dist 7; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Chandley,
+Dist 11; Sen. Fenton, Dist 10; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen.
+McLaughlin, Dist 9; Sen. Perkins Kwoka, Dist 21; Sen. Prentiss, Dist 5; Sen.
+Reardon, Dist 15; Sen. Roy, Dist 12; Sen. Telerski, Dist 13; Sen. Watters, Dist 4;
+Sen. Webber, Dist 2; Rep. Cormen, Graf. 17; Rep. Thomas, Hills. 12; Rep. Caplan,
+Merr.8;Rep.Burns,Merr.3
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Changes the method by which the public utilities commission determines the authorized
+returnonequityforinvestor-ownedelectricandnaturalgasutilities.
+II. Requires the public utilities commission to establish performance incentive mechanisms and
+authorizesmulti-yearplansthattieutilityrevenuestoperformancemeasures.
+III. Authorizes the commission to establish a total expenditures (TOTEX) ratemaking
+framework that allows capital and operating expenditures to be considered together for ratemaking
+purposesandrequirestheadoptionofrulestoimplementthatframework.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB5-FN-ASINTRODUCED
+27-1013
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoperformanceincentivemetricsforutilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act may be known and cited as the “Utility Accountability and Affordability
+2 Act.”
+3 2 StatementofFindings.
+4 I. According to the United States Energy Information Administration, New Hampshire’s
+5 average residential electricity price increased by approximately 14 percent during the first 9 months
+6 of 2026 compared to the same period in 2025. Rising energy costs threaten household affordability,
+7 businesscompetitiveness,andthelong-termeconomicvitalityofthestate.
+8 II. Traditional utility ratemaking practices can create financial incentives that favor capital
+9 expenditures over more cost-effective operational improvements, emerging technologies, and
+10 alternativeinvestmentsthatmaydelivergreatervaluetoratepayers.
+11 III. Investor-owned utilities provide essential services. Their financial incentives should be
+12 directly aligned with measurable improvements in affordability, reliability, safety, operational
+13 efficiency,infrastructuremodernization,andcustomersatisfaction.
+14 IV. Establishing transparent, market-based benchmarks for authorized returns on equity
+15 and linking utility revenues to demonstrated performance will strengthen accountability, encourage
+16 prudent investment, and protect ratepayers while preserving utilities’ ability to attract necessary
+17 capital.
+18 3 Purpose Statement. It is the purpose of this act to protect New Hampshire ratepayers,
+19 improve energy affordability, and strengthen the reliability and efficiency of utility services by tying
+20 financialincentivestomeasurableoutcomesthatdeliverlastingvaluetoGraniteStaters.
+21 4 New Paragraph; Public Utilities Commission; Rulemaking Authority; Authorized Return on
+22 Equity. AmendRSA365:8byinsertingafterparagraphIIthefollowingnewparagraph:
+23 III. The commission shall establish the authorized return on equity for each investor-owned
+24 electric distribution utility and natural gas distribution utility subject to its ratemaking jurisdiction
+25 asfollows:
+26 (a) The default authorized return on common equity shall equal the average market
+27 yield on United States treasury securities at 10-year constant maturity, quoted on an investment
+28 basis and reported by the Federal Reserve System, plus two percentage points. The default
+29 authorizedreturnshallbepresumedjustandreasonable,subjecttoparagraph(d).
+30 (b) The commission shall reset the default authorized return annually on January 1
+31 using the average of the 10-year treasury rate for the 60 business days immediately preceding
+
+SB5-FN-ASINTRODUCED
+-Page2-
+1 January 1; provided, however, that the commission shall not adjust the default authorized return in
+2 an annual reset unless the recalculated return would differ from the default authorized return then
+3 in effect by more than half of a percentage point, and no single annual reset shall increase or
+4 decrease the default authorized return by more than 3/4 of a percentage point. For the initial rate
+5 period, the commission shall use the average rate for the 60 business days immediately preceding
+6 the effective date of this paragraph. If publication of the rate ceases or is interrupted, the
+7 commissionshalladoptthemostcloselycomparablepublishedbenchmark.
+8 (c) The commission shall apply the default authorized return in determining the equity
+9 component of revenue requirements and shall adjust retail rates within 90 days after each annual
+10 reset, through a rate adjustment, surcharge, credit, or other lawful mechanism that does not reopen
+11 unrelated components of a previously approved rate. This subparagraph applies only to the portion
+12 oftheutility'sratebasesubjecttothecommission'sratemakingjurisdiction.
+13 (d) The burden of demonstrating that the default authorized return is insufficient to
+14 attract capital shall rest exclusively with the utility. A utility seeking a higher return may petition
+15 the commission and shall present substantial evidence demonstrating that the default return does
+16 not afford a reasonable opportunity to maintain financial integrity, attract capital for prudent
+17 investments, and earn a return commensurate with investments of comparable risk. Following
+18 notice and hearing, the commission may approve a higher authorized return only upon written
+19 findings that the default return is insufficient and that the approved higher return is no greater
+20 thanreasonablynecessarytosatisfythosestandards. Costsincurredbyautilityinpreparing,filing,
+21 orlitigatingapetitionunderthissubparagraphshallnotberecoverablefromratepayers.
+22 (e) Notwithstanding subparagraphs (a) through (d), a utility operating under an
+23 approved multi-year rate plan under RSA 378:11-b, whether proposed by the utility or developed by
+24 the commission, may earn, in addition to the default authorized return, any performance-based
+25 adjustments earned under that plan for the duration of the plan, provided that the commission
+26 expressly finds that the plan is just and reasonable and incorporates every performance incentive
+27 mechanism required by RSA 374:3-a, II and III. The base authorized return on equity under any
+28 such plan shall not exceed the default authorized return, and any return in excess of the default
+29 authorized return shall be earned only through the performance incentive mechanisms of the plan,
+30 subject to the limits of RSA 374:3-a, IX. An application or proposal alone shall not qualify for this
+31 exception. Upon termination or expiration of a qualifying plan, the default return shall again apply
+32 unlessthecommissionhasapprovedasuccessorplan.
+33 (f) The commission shall implement the initial default authorized return no later than
+34 120 days after the effective date of this paragraph. A pending petition for a higher return shall not
+35 delay application of the default return. Except as provided in subparagraph (g), nothing in this
+36 paragraph shall alter a utility's authorized debt cost or capital structure except to the extent of a
+37 mathematicalchangeresultingfromtheapplicationofthisparagraph.
+
+SB5-FN-ASINTRODUCED
+-Page3-
+1 (g) The common equity ratio used in determining the revenue requirement of a utility
+2 subjecttothisparagraphshallbepresumednottoexceed52percentoftotalcapitalization. Autility
+3 seeking a higher common equity ratio shall bear the burden of proof and satisfy the standards set
+4 forth in subparagraph (d), and the commission may approve a higher ratio only upon the written
+5 findingsrequiredbythatsubparagraph.
+6 5 Supervisory Power of Department of Energy and Public Utilities Commission; Performance
+7 IncentiveMechanisms. RSA374:3-aisrepealedandreenactedtoreadasfollows:
+8 374:3-a PerformanceIncentiveMechanisms.
+9 I. No later than one year following the effective date of this section, the commission shall
+10 open an investigative proceeding to establish performance incentive mechanisms that directly tie
+11 electric and gas utility revenues to achievement on performance metrics for the purposes of
+12 advancing the objectives set forth in paragraph II, including affordability, reliability, and grid
+13 modernization.
+14 II. The public utilities commission shall require each electric utility to be subject to
+15 performance incentive mechanisms addressing every one of the metrics in subparagraphs (a)
+16 through(j), andeachgasutilitytobesubjecttoperformanceincentive mechanismsaddressingevery
+17 oneofthemetricsinsubparagraphs(a),(b),(c),(h),(i),and(k). Neitherthecommissionnorautility
+18 may exclude any listed metric, and a utility may not elect which listed metrics apply. The
+19 commission may consider and establish additional performance incentive mechanisms beyond those
+20 requiredbythisparagraph:
+21 (a) Rate affordability, including energy burden, arrearages, disconnections, and rate
+22 volatilityrisk;
+23 (b) Optimizationofutilityassetutilizationfactors;
+24 (c) Maintenanceandimprovementofservicereliabilityandsafety;
+25 (d) Peakloadreductionattributabletodemandresponseprograms;
+26 (e) Rapidintegrationofdistributedenergyresources;
+27 (f) Timelyexecutionofcompetitiveprocurementandthird-partyinterconnection;
+28 (g) Adoptionoftime-of-useratesandotherdemandflexibilitystrategies;
+29 (h) Customerengagementandsatisfaction;
+30 (i) Public access to utility system information, including but not limited to public access
+31 to electric system planning data, aggregated customer energy usage data, and individual access to
+32 granularinformationaboutone'sownenergyusagedata;
+33 (j) Gridmodernization,asdefinedinRSA374-F:2,XI;and
+34 (k) Theuseofnon-pipealternatives.
+35 III. Each metric applicable to a utility under paragraph II shall be tracked and publicly
+36 reported beginning no later than one year after the commission's final decision under paragraph VI.
+37 In that decision, the commission shall attach financial rewards and penalties to no few than 5
+
+SB5-FN-ASINTRODUCED
+-Page4-
+1 metrics for each electric utility and no few than 3 metrics for each gas utility and shall attach
+2 financial rewards and penalties to every applicable metric once the commission determines that
+3 reliablebaselinedataexistsforthatmetric.
+4 IV. As part of the investigative proceeding, the commission shall establish implementation
+5 timelines and deadlines for the adoption of all required performance incentive mechanisms for each
+6 electricandgasutility.
+7 V. In determining the implementation of the required mechanisms and any additional
+8 mechanisms, the commission shall consider for each electric and gas utility the following factors.
+9 Consideration of these factors shall not excuse the adoption of any metric required under paragraph
+10 II. Thefactorsareasfollows:
+11 (a) Baselineperformanceoneachmetric;
+12 (b) Existinginfrastructure;
+13 (c) Existingdatasystemsandcapabilities;
+14 (d) Timingoftheutilities'lastratecase;and
+15 (e) Strategies to equalize financial incentives to deploy capital expenditures, operating
+16 expenditures, total expenditures or TOTEX, as defined in RSA 378:3-b, I(a), and any other
+17 informationdeemedrelevantorhelpfulbythecommissioninitsreview.
+18 VI. As part of the investigative proceeding, the commission shall evaluate whether it is in
+19 the public interest to transition to TOTEX ratemaking, as described in RSA 378:3-b, instead of
+20 allowing return on equity for only capital investments. The commission shall look to case studies of
+21 bestpracticesforsuchatransitionandreportonoutcomesintherelevantutilityserviceterritories.
+22 VII. The commission shall issue a final decision in the investigative proceeding required by
+23 this section within 18 months of the commencement of the proceeding. Thereafter, the commission
+24 shall conduct an investigative proceeding to update, revise, and modify its previously approved
+25 performanceincentivemechanismsatleastevery4years,orasthepublicinterestrequires.
+26 VIII. Thecommissionmayretainoutsidethirdpartyexpertstoassistwiththisinvestigative
+27 proceeding,andshalldosopursuanttotheauthoritygrantedinRSA363-A.
+28 IX. Performanceincentivemechanismsestablishedunderthissectionshall:
+29 (a) Besymmetric,providingforfinancialpenaltiesaswellasfinancialrewards;
+30 (b) Not provide a reward for performance at or below a utility's baseline performance or
+31 forcompliancewithanexistinglegalorregulatoryobligation;
+32 (c) Bebasedonmeasurableoutcomesratherthanlevelsofexpenditure,wherepractical;
+33 (d) Be subject to verification by the department of energy or an independent evaluator
+34 retainedbythecommission;
+35 (e) In the aggregate, not increase or decrease a utility's annual revenue requirement by
+36 morethantheequivalentofonepercentagepointoftheutility'sauthorizedreturnonequity;and
+37 (f) Not provide a reward for performance achieved through reductions in utility or
+
+SB5-FN-ASINTRODUCED
+-Page5-
+1 contractor staffing below levels necessary for safe and reliable operation. In establishing
+2 performance incentive mechanisms, the commission shall consider the fair compensation of utility
+3 employeesandcontractors.
+4 X. Thedepartmentofenergyshallcollectandverifyutilityperformancedataforeachmetric
+5 established under this section and shall publish an annual public scorecard of each utility's
+6 performance. The office of the consumer advocate may participate as a party in any proceeding
+7 underthissection.
+8 6 New Section; Rates and Charges; Application of Performance Incentive Mechanism to Retail
+9 Rates. AmendRSA378byinsertingaftersection11-athefollowingnewsection:
+10 378:11-b ApplicationofPerformanceIncentiveMechanismtoRetailRates.
+11 I. Notwithstanding any provision of this chapter to the contrary, on and after the date the
+12 commission adopts its initial set of performance incentive metrics pursuant to RSA 374:3-a, the
+13 commission shall implement all performance incentive mechanisms required pursuant to that
+14 section whenever the commission investigates new and higher rates, fares, charges, or prices
+15 proposed by an electric or gas utility pursuant to RSA 378:5 or whenever the commission fixes the
+16 ratesofanysuchutilitypursuanttoRSA378:7.
+17 II. In connection with seeking new and higher rates, fares, charges, or prices, an electric or
+18 gas utility may propose a multi-year rate plan that includes the performance incentives adopted by
+19 the commission pursuant to RSA 374:3-a as a mechanism for varying initial revenue requirement
+20 determinedbythecommissiontobejustandreasonableinsuchrateproceeding. Ifautilitydeclines
+21 toproposesuchmulti-yearrateplanthecommissionshalldeveloponeonitsownmotion.
+22 III. In a proceeding subject to this section, the commission shall adapt its approved
+23 performance incentive metrics to the circumstances of the subject utility so as to advance the
+24 objectives of such mechanisms set forth in RSA 374:3-a, without excluding any metric required by
+25 RSA374:3-a,IIandIII.
+26 IV. The commission may approve multi-year rate plans of up to 4 years and may establish,
+27 by order, the methods for annual revenue adjustment, treatment of exogenous costs, earnings-
+28 sharing, service quality remedies, reopeners, reporting, and measures to moderate annual bill
+29 impacts.
+30 V. No multiyear rate plan approved pursuant to this section shall be applicable for longer
+31 than 4 years after the date on which the plan becomes effective as approved by the commission. An
+32 electric or gas utility operating pursuant to a multi-year rate plan shall submit a proposed new plan
+33 at least one year prior to the expiration date of a current plan, which the commission shall then
+34 considerpursuanttotheprovisionsofthischapter.
+35 7 New Section; Total Expenditures Ratemaking. Amend RSA 378 by inserting after section 3-a
+36 thefollowingnewsection:
+37 378:3-b TotalExpendituresRatemaking.
+
+SB5-FN-ASINTRODUCED
+-Page6-
+1 I. Forthepurposesofthissection:
+2 (a) "Total expenditures" or "TOTEX" means the sum of a public utility's capital
+3 expenditures and operating expenditures, measured on the accounting or regulatory basis
+4 determinedbythecommission;
+5 (b) "TOTEX capitalization rate" means the percentage of a utility's total expenditures
+6 thatthecommissiondesignatesascapitalforratemakingpurposes;and
+7 (c) "Public utility" means a public utility, as defined in RSA 362:2, that provides electric
+8 ornaturalgasdistributionservice.
+9 II. The public utilities commission shall have the authority to establish a TOTEX
+10 ratemaking framework for public utilities. The commission may adopt TOTEX allowances,
+11 capitalizationrates,andrelatedaccountingtreatmentsbyruleororderpursuanttoRSA541-Aorby
+12 orderfollowingnoticeandhearing.
+13 III. The public utilities commission shall adopt rules necessary to implement this section
+14 pursuanttoRSA541-A.
+15 8 Severability. If any provision of this act or the application thereof to any person or
+16 circumstance is held invalid, the invalidity does not affect other provisions or applications of the act
+17 which can be given effect without the invalid provisions or applications, and to this end the
+18 provisionsofthisactareseverable.
+19 9 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1013
+12/17/2026
+SB 5-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to performance incentive metrics for utilities.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislation service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/17/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

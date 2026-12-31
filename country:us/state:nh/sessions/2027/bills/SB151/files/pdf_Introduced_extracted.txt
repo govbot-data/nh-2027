@@ -1,0 +1,293 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB151-FN-ASINTRODUCED
+2027SESSION
+27-0661
+05/09
+151-FN
+SENATEBILL
+ANACT relative to Medicaid reimbursement for services provided by licensed dental
+hygienists.
+SPONSORS: Sen.Reardon,Dist15;Sen.Pearl,Dist17
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires the New Hampshire Medicaid program and/or dental benefits administrator
+administering Medicaid dental benefits or other payors to enroll qualified dental hygienists as
+providers.
+II. Authorizes enrolled dental hygienists to submit claims directly for Medicaid-covered dental
+hygieneservicestheyarelegallyauthorizedandqualifiedtoperform.
+III. Directs the department of health and human services to amend applicable rules, contracts,
+and claims systems, and to submit any amendment to the state Medicaid plan required for
+implementation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB151-FN-ASINTRODUCED
+27-0661
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to Medicaid reimbursement for services provided by licensed dental
+hygienists.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Department of Health and Human Services; Medicaid Dental Program;
+2 Dental Hygienist Enrollment and Reimbursement. Amend RSA 126-A:5, XIX-a by inserting after
+3 subparagraph(e)thefollowingnewsubparagraph:
+4 (f) Dentalhygienistenrollmentanddirectbilling.
+5 (1) Forpurposesofthissubparagraph:
+6 (A) “Dental hygienist” means an individual holding an active license to practice
+7 dentalhygieneunderRSA317-A.
+8 (B) “Certified public health dental hygienist” means a dental hygienist holding
+9 thecertificationestablishedunderRSA317-A:21-e.
+10 (C) “Dentalhygieneservice”meansaservicethat:
+11 (i) Is within the dental hygienist’s lawful scope of practice under RSA 317-
+12 A:21-c,RSA317-A:21-e,oradministrativerulesadoptedbytheboardofdentalexaminers;
+13 (ii) IscoveredundertheNewHampshireMedicaidprogram;
+14 (iii) Is represented by an applicable Current Dental Terminology code or
+15 otherbillingcoderecognizedbythedepartment;
+16 (iv) Is personally performed by the dental hygienist submitting the claim or
+17 identifiedastherenderingprovider;and
+18 (v) Is provided in accordance with all applicable supervision, dentist
+19 authorization, certification, permit, education, training, medical necessity, prior authorization,
+20 documentation,referral,andfrequencyrequirements.
+21 (D) “Medicaid dental administrator” means a managed care organization, dental
+22 managed care organization, dental benefits administrator, administrative services organization, or
+23 other entity under contract with the department to administer any portion of the Medicaid dental
+24 benefit.
+25 (2) The department and each Medicaid dental administrator shall recognize a dental
+26 hygienistasaneligibleMedicaidproviderfordentalhygieneservices.
+27 (3) A dental hygienist who meets federal and state provider enrollment
+28 requirementsshallbepermittedtoenrollas:
+29 (A) Anindividualrenderingandbillingprovider;
+30 (B) A rendering provider affiliated with an enrolled dentist, group practice,
+
+SB151-FN-ASINTRODUCED
+-Page2-
+1 clinic, hospital, federally qualified health center, rural health clinic, school-based program, public
+2 health program, mobile or portable dental program, long-term care facility, community-based
+3 organization,orotherqualifiedMedicaidprovider;or
+4 (C) Bothanindividualbillingproviderandanaffiliatedrenderingprovider.
+5 (4) A dental hygienist shall not be required to own, operate, or be employed by a
+6 dentalpracticeasaconditionofMedicaidenrollmentorreimbursementunlesssucharelationshipis
+7 specificallyrequired byRSA 317-Aor administrative rules adopted bythe board of dental examiners
+8 fortheserviceorsupervisionmodelinvolved.
+9 (5) An enrolled dental hygienist may submit a claim directly to the department or
+10 Medicaiddentaladministratorforadentalhygieneservicepersonallyperformedbythehygienist.
+11 (6) The department or Medicaid dental administrator shall not require a claim for a
+12 dental hygiene service personally performed by an enrolled dental hygienist to be submitted under
+13 thename,Medicaidprovidernumber,orNationalProviderIdentifierofadentistordentalhygienist.
+14 (7) Nothing in subparagraph (6) shall prohibit the department or Medicaid dental
+15 administratorfromrequiringtheclaimtoidentify:
+16 (A) Thedentalhygienistastherenderingandbillingprovider;
+17 (B) A supervising or authorizing dentist when such supervision or authorization
+18 isrequiredbylaw;
+19 (C) The practice, facility, clinic, school-based program, or other entity where the
+20 servicewasprovided;or
+21 (D) Any referring, prescribing, ordering, or treating provider required by federal
+22 orstatelaw.
+23 (8) A supervising or authorizing dentist shall not be required to submit a claim or
+24 receive payment for a dental hygiene service personally performed and directly billed by an enrolled
+25 dentalhygienist.
+26 (9) A dental hygienist may assign the right to Medicaid payment to an enrolled
+27 employer, group practice, clinic, facility, school-based program, public health program, or other
+28 qualified Medicaid provider in accordance with federal and state law. Nothing in this subparagraph
+29 shallrequireadentalhygienisttobillindependently.
+30 (10) A certified public health dental hygienist shall be eligible to enroll and bill for
+31 dentalhygieneservicesprovidedinanysettingauthorizedunderRSA317-A:21-e,includingaschool,
+32 hospital, institution, public health setting, community-based setting, or the residence of a
+33 homeboundindividual.
+34 (11) A claim shall not be denied solely because the rendering or billing provider is a
+35 dentalhygienistwhen:
+36 (A) TheserviceisacoveredMedicaidbenefitorotherpayorbenefit;
+37 (B) Thehygienistislegallyauthorizedandqualifiedtoperformtheservice;
+
+SB151-FN-ASINTRODUCED
+-Page3-
+1 (C) Theserviceisproperlydocumented;and
+2 (D) Allapplicablecoverageandbillingrequirementshavebeensatisfied.
+3 (12) Reimbursementshallbebasedonthecoveredserviceprovided. Thedepartment
+4 or Medicaid dental administrator shall not reduce the established Medicaid fee schedule amount for
+5 aservicesolelybecausetherenderingorbillingproviderisadentalhygienistratherthanadentist.
+6 (13) Nothinginthissubparagraphshall:
+7 (A) Expandtheclinicalscopeofpracticeofadentalhygienist;
+8 (B) Authorize a dental hygienist to diagnose a condition or perform a service
+9 reservedbylawtoadentist;
+10 (C) Eliminate or modify any dentist authorization, consultation, referral,
+11 certification, education, training, permit, or documentation requirement established under RSA 317-
+12 Aoradministrativerulesadoptedunderthatchapter;
+13 (D) Require Medicaid coverage of a service that is not otherwise a covered
+14 benefit;
+15 (E) Eliminate medical necessity, prior authorization, utilization review,
+16 frequency,ordocumentationrequirements;
+17 (F) Permit more than one provider to receive reimbursement for the same
+18 serviceprovidedtothesameMedicaidmemberonthesamedate;or
+19 (G) Prevent a hygienist from practicing or billing through an enrolled dentist,
+20 group,facility,orotherqualifiedprovider.
+21 (14) EachMedicaiddentaladministratorshall:
+22 (A) Establish and maintain a credentialing and enrollment process for dental
+23 hygienists;
+24 (B) Accept dental hygienists’ individual National Provider Identifiers and
+25 applicablehealthcareprovidertaxonomycodes;
+26 (C) Configure its claims systems to recognize a dental hygienist as a rendering
+27 andbillingprovider;
+28 (D) Acceptclaimssubmitteddirectlybyenrolleddentalhygienists;
+29 (E) PublishalistoftheCurrentDentalTerminologycodesthatdentalhygienists
+30 may bill, including any applicable supervision, authorization, documentation, or prior authorization
+31 requirements;
+32 (F) Includeparticipatingdentalhygienistsinapplicableproviderdirectories;
+33 (G) Apply the same clean claim, timely payment, utilization review, audit,
+34 reconsideration,andproviderappealstandardsthatapplytootherMedicaiddentalproviders;
+35 (H) Permit dental hygienists to practice and bill through school-based, mobile,
+36 portable,publichealth,andcommunity-baseddeliverymodelsauthorizedbylaw;
+37 (I) Establishsafeguardsagainstduplicatebillingandpayment;
+
+SB151-FN-ASINTRODUCED
+-Page4-
+1 (J) Provide dental hygienists with training and technical assistance regarding
+2 enrollment,claimssubmission,documentation,priorauthorization,andappeals;and
+3 (K) Report annually to the department regarding dental hygienist enrollment,
+4 geographic distribution, services provided, claims submitted, claims denied, and the effect on
+5 Medicaidmemberaccess.
+6 2 New Subparagraph; Medicaid Managed Care or Other Payor; Dental Provider Credentialing.
+7 AmendRSA126-A:5,XIX(j)(1)byinsertingaftersubparagraph(B)thefollowingnewsubparagraph:
+8 (C) For dental providers, including dental hygienists licensed under RSA 317-A,
+9 within45calendardaysafterreceiptofacleanandcompletecredentialingapplication.
+10 3 MedicaidManagedCare;CleanClaims. AmendRSA126-A:5,XIX(k)(1)toreadasfollows:
+11 (k)(1) For the purposes of this subparagraph regarding claims quality assurance
+12 standards, the commissioner shall adopt the claims definitions established by the Centers for
+13 MedicareandMedicaidServicesundertheMedicaidprogram[whichareasfollows:]asprovidedin
+14 subparagraphs (A) and (B). The clean claim processing and payment requirements of this
+15 subparagraph shall apply to claims submitted by a dental hygienist enrolled pursuant to
+16 RSA126-A:5,XIX-a(f).
+17 (A) "Clean claim" means aclaim that does not have any defect, impropriety, lack
+18 of any required substantiating documentation, or particular circumstance requiring special
+19 treatmentthatpreventstimelypayment.
+20 (B) "Incomplete claim" means a claim that is denied for the purpose of obtaining
+21 additional information from the provider. The managed care organization shall pay or deny 95
+22 percent of clean claims within 30 days of receipt, or receipt of additional information. The managed
+23 careorganizationshallpay99percentofcleanclaimswithin90daysofreceipt.
+24 4 PromptPaymentRequired. AmendRSA126-A:12-atoreadasfollows:
+25 126-A:12-a Prompt Payment Required. The department shall pay health care providers,
+26 including dentists, licensed dental hygienists, certified public health dental hygienists, and
+27 other dental providers, within 45 days of receipt of a clean claim for services rendered to medicaid
+28 recipients. For the purposes of this section "clean claim" means a claim for payment of covered
+29 health care expenses that is submitted to the department on the department's standard claim form
+30 using the most current published procedural codes, with all the required fields completed with
+31 correctandcompleteinformationinaccordancewiththedepartment'spublishedfilingrequirements.
+32 5 Managed Care Law; Credentialing Verification Procedure. Amend RSA 420-J:4 by inserting
+33 afterparagraphVIIthefollowingnewparagraph:
+34 VIII.(a) A health carrier or dental managed care organization administering Medicaid
+35 dental benefits shall accept and process a credentialing application from a dental hygienist licensed
+36 underRSA317-A.
+37 (b) An otherwise qualified dental hygienist shall not be denied credentialing or network
+
+SB151-FN-ASINTRODUCED
+-Page5-
+1 participationsolelybecausethehygienist:
+2 (1) Isnotadentist;
+3 (2) Isnotanowneroremployeeofadentalpractice;
+4 (3) Intendstosubmitclaimsasanindividualbillingprovider;or
+5 (4) Provides services through a school-based, mobile, portable, public health, long-
+6 termcare,home-based,orcommunity-baseddeliverymodelauthorizedbylaw.
+7 (c) This paragraph shall not prohibit the application of reasonable credentialing,
+8 network, quality, program integrity, or professional liability requirements that are applied
+9 consistentlyanddonotconflictwithRSA126-A:5,XIX-a(f).
+10 6 Rulemaking;AmendmentofExistingRulesRequired.
+11 I. Within 6 months of the effective date of this section, the commissioner of the department
+12 of health and human services shall initiate rulemaking under RSA 541-A to amend existing rules to
+13 beconsistentwiththerequirementsofthisact. Rulesadoptedoramendedunderthissectionshall:
+14 (a) Beconsistentwiththedentalhygienescopeofpracticeandsupervisionrequirements
+15 establishedunderRSA317-Aandadministrativerulesadoptedbytheboardofdentalexaminers;
+16 (b) Identifytheprocedurecodesthatmaybebilledbyadentalhygienist;
+17 (c) Distinguish services that a hygienist may perform and bill without additional dentist
+18 authorization from services requiring dentist diagnosis, prescription, treatment planning,
+19 supervision,orauthorization;
+20 (d) Establishdocumentationandrecordsharingrequirements;
+21 (e) Require referral and follow-up protocols when a hygienist identifies a condition
+22 requiringevaluationortreatmentbyadentistoranotherhealthcareprovider;
+23 (f) Protectagainstduplicatebillingandpayment;and
+24 (g) Establishproviderappealrights.
+25 II. The department shall consult with New Hampshire Dental Hygiene Association, dental
+26 hygienists, certified public health dental hygienists, dentists, Medicaid members, organizations
+27 serving individuals with disabilities, rural health providers, school-based programs, federally
+28 qualified health centers, the Medicaid dental administrator, and other affected parties during rule
+29 development.
+30 7 MedicaidStatePlanandFederalApproval;Applicability.
+31 I. The department shall submit any Medicaid state plan amendment, waiver request,
+32 managed care contract amendment, or other documentation required for federal approval and
+33 federalfinancialparticipation.
+34 II. The department shall submit any required state plan amendment to the Centers for
+35 MedicareandMedicaidServiceswithin90daysaftertheeffectivedateofthissection.
+36 III. The department shall implement any portion of this act that does not require federal
+37 approvalwithoutawaitingapprovalofotherprovisions.
+
+SB151-FN-ASINTRODUCED
+-Page6-
+1 8 MedicaidContractsandAdministrativeSystems.
+2 I. The department shall amend all applicable Medicaid contracts, provider agreements,
+3 provider manuals, fee schedules, claims processing systems, electronic provider portals, provider
+4 directories,andreportingrequirementstoimplementthisact.
+5 II. ThedepartmentshallrequireeachMedicaiddentaladministratorto:
+6 (a) Establishdentalhygienistprovidertypes,specialtycodes,andtaxonomycodes;
+7 (b) Accept an enrolled hygienist’s individual Medicaid provider number and National
+8 ProviderIdentifier;
+9 (c) Recognizedentalhygienistsasrenderingandbillingproviders;
+10 (e) Permit payment assignment to qualified employers, groups, facilities, clinics, and
+11 programs;
+12 (f) Publishadentalhygienistbillingguideandprocedurecodematrix;
+13 (g) Provideenrollmentandbillingtrainingbeforeimplementation;
+14 (h) Establishaprocess fordental hygieniststoappealcredentialing, claim,and payment
+15 decisions;and
+16 (i) Ensurethatimplementationdoesnotreduceaccesstocomprehensivedentalcare.
+17 9 ImplementationandReporting.
+18 I. Directbillingbydental hygienistsshall beginno laterthan180days followingapproval of
+19 anyrequiredMedicaidstateplanamendmentorfederalauthorization.
+20 II. Beginning one year after implementation and annually for 3 years, the department shall
+21 report to the oversight committee on health and human services and the fiscal committee of the
+22 generalcourtregarding:
+23 (a) The number of enrolled dental hygienists and certified public health dental
+24 hygienists;
+25 (b) Theirgeographicandpracticesettingdistribution;
+26 (c) ThenumberofMedicaidmembersserved;
+27 (d) Thenumberandtypesofservicesprovided;
+28 (e) Claimsapprovalanddenialrates;
+29 (f) Changesinaccesstopreventiveandperiodontalcare;
+30 (g) Referralstodentistsandcompletedfollow-uptreatment;
+31 (h) Participation in rural, school-based, mobile, long-term care, disability service, and
+32 community-basedprograms;
+33 (i) Programexpendituresandanydocumentedcostavoidance;
+34 (j) Providerandmembercomplaints;and
+35 (k) Recommendedstatutory,regulatory,contractual,oroperationalchanges.
+36 10 Severability.
+37 If any provision of this act or its application to any person or circumstance is held invalid, the
+
+SB151-FN-ASINTRODUCED
+-Page7-
+1 invalidity shall not affect any other provision or application that can be given effect without the
+2 invalidprovisionorapplication.
+3 11 EffectiveDate. Thisactshalltakeeffect60daysafterpassage.
+
+27-0661
+12/21/2026
+SB 151-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to Medicaid reimbursement for services provided by licensed
+dental hygienists.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was contacted on 12/02/2026 for a fiscal note
+worksheet.Whencompleted,thefiscalnotewillbeforwardedtotheSenateClerk'sOffice.

@@ -1,0 +1,79 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB53 -ASINTRODUCED
+2027SESSION
+27-0194
+02/09
+53
+HOUSEBILL
+ANACT amendingthecommissiontostudyuniformstatelaws.
+SPONSORS: Rep. Lynn, Rock. 17; Rep. Berch, Ches. 6; Rep. Hunt, Ches. 14; Rep. Spilsbury,
+Sull.3;Sen.Reardon,Dist15
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill amends the commission to study uniform state laws by increasing the number of
+commissioners,revisingduties,andclarifiescompensation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB53-ASINTRODUCED
+27-0194
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT amendingthecommissiontostudyuniformstatelaws.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 CommissiononUniformStateLaws. AmendRSA18toreadasfollows:
+2 CHAPTER18
+3 COMMISSION[TOSTUDY]ONUNIFORMSTATELAWS
+4 18:1 CommissionCreated.
+5 I. There shall be a commission to study uniform state laws and to perform the duties
+6 specifiedinRSA18:2.
+7 II. The commission on uniform state laws shall consist of 3 [consisting of 2] members
+8 of the New Hampshire bar appointed by the governor with the consent of the council for terms of 4
+9 years, and the attorney general, or a designee of the attorney general, ex officio. [; provided,
+10 however,that]
+11 III. The present attorney members of the commission on uniform state laws shall be
+12 members of the commission created hereunder until the expiration of the terms for which they were
+13 appointedtothecommissiononuniformstatelawsandthereafterasprovidedbylaw.
+14 18:2 Duties.
+15 I. Thecommissionersonuniformstatelawsshall:
+16 (a) Promote [It shall be the duty of said commissioners to promote] uniformity in state
+17 laws on all subjects where uniformity is desirable and practicable, and [to] meet and act with other
+18 similarcommissionsappointedfromotherstatesfortheabovepurpose[,toberepresentedateach].
+19 (b) Attend the annual conference of the Uniform Law Commission, also known as
+20 the National Conference of Commissioners on Uniform State Laws. [national commissioners,
+21 andtofile]
+22 (c) File with the secretary of state not later than [the last] December 1 of each year
+23 [precedingeachlegislativesession],fortheuseofthegovernorandthegeneralcourt,anannual [a]
+24 report of the progress of uniform legislation both within and without the state to the end that
+25 uniformlegislation,wheredesirableandpractical,beadoptedinthisstate.
+26 II. The attorney general or a designee of the attorney general shall act as secretary of
+27 the commission and shall maintain in the department of justice a record of its proceedings [in his
+28 office].
+29 18:3 Compensation. [Saidappointive]Theappointedcommissionersshall:
+30 I. Servewithoutcompensation;and
+31 II. Be [but shall be] reimbursed for expenses incurred while engaged in their official duties,
+
+HB53 -ASINTRODUCED
+-Page2-
+1 in attending the annual [national] conference of the Uniform Law Commission and in making
+2 theannual[biennial]report.
+3 18:4 Appropriations.
+4 The legislature shall annually appropriate sums sufficient for reimbursing the appointed
+5 commissioners as provided in RSA 18:3, II and paying the annual dues of this state
+6 assessed by the Uniform Law Commission for the year 2027 and thereafter. [promoting and
+7 continuing the national conferences of commissioners on uniform state laws and for the purpose of
+8 payingexpensesforattendanceatsaidnationalconferences.]
+9 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

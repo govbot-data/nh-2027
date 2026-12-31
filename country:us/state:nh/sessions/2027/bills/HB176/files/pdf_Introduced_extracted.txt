@@ -1,0 +1,280 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB176-FN-ASINTRODUCED
+2027SESSION
+27-0484
+09/05
+176-FN
+HOUSEBILL
+ANACT modifyingorrepealingcertaindedicatedfunds.
+SPONSORS: Rep.Janigian,Rock.25
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals certain dedicated funds and related statutory programs and references, and
+allocatesanyremainingmoneysinthefunds.
+Thisbillisarequestofthejointcommitteeondedicatedfunds.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB176-FN-ASINTRODUCED
+27-0484
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT modifyingorrepealingcertaindedicatedfunds.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ApplicationofReceipts;FundNameChange. AmendRSA6:12,I(b)(53)toreadasfollows:
+2 (53) Moneys that are credited to the [investor education] securities
+3 administrationfundpursuanttoRSA421-B:6-601(h).
+4 2 ApplicationofReceipts;FundNameChange. AmendRSA6:12,I(b)(79)toreadasfollows:
+5 (79) Moneys deposited in the municipal and regional resources [publications]
+6 revolvingfundunderRSA12-O:60,I.
+7 3 TravelandTourismRevolvingFund. AmendRSA12-O:13,Itoreadasfollows:
+8 I. The travel and tourism revolving fund in the former department of resources and
+9 economic development is hereby transferred to the department of business and economic affairs.
+10 The fund is herebyestablished as a nonlapsingrevolving fund. The revolving fund shall beused for,
+11 but not be limited to, cooperative efforts with the private sector, for the purpose of bulk brochure
+12 distribution, familiarization tours, promotional programs, trade shows, modifications,
+13 improvements, and enhancements to travel and tourism-related safety rest areas and
+14 facilities, and other projects generally recognized as beneficial to promoting the state of New
+15 Hampshire.
+16 4 NewHampshireEconomicDevelopmentFund. RSA12-O:21isrepealedandreenactedtoread
+17 asfollows:
+18 12-O:21 NewHampshireEconomicDevelopmentFund.
+19 I. There is hereby established the New Hampshire economic development fund, which shall
+20 be administered by the commissioner of t he department of business and economic affairs. The fund
+21 shall be used to support, promote, and advance economic development, business activity, workforce
+22 development, innovation, investment, and economic opportunity in New Hampshire, including
+23 grants, loans, financing assistance, technical assistance, contracts, partnerships, and other economic
+24 developmentinitiativesdeterminedbythecommissionertobebeneficialtothestate’seconomy.
+25 II. Subjecttotheavailabilityoffundsandanyapplicableappropriationorauthorization,the
+26 commissioner may distribute or expend funds for economic development purposes consistent with
+27 thissection,including,butnotlimitedto:
+28 (a) Business startup, recruitment, retention, expansion, modernization, and relocation
+29 initiatives.
+30 (b) Workforcedevelopment,recruitment,retention,training,andtalentinitiatives.
+31 (c) Internationaltrade,exportdevelopment,andforeigndirectinvestment.
+
+HB176-FN-ASINTRODUCED
+-Page2-
+1 (d) Research, development, innovation, commercialization, and entrepreneurship
+2 activities.
+3 (e) Economic development infrastructure and other investments that support business
+4 activityandeconomicgrowth.
+5 (f) Assistance to municipalities, regional organizations, nonprofit organizations,
+6 educational institutions, businesses, and other public or private entities undertaking activities that
+7 advanceeconomicdevelopmentinNewHampshire.
+8 (g) Other projects, programs, activities, or initiatives determined bythecommissioner to
+9 be beneficial to the state’s economy or to advance the economic development objectives of the
+10 department.
+11 III. The commissioner may enter into contracts, grant agreements, cooperative agreements,
+12 memoranda of understanding, or other arrangements with public or private entities to carry out the
+13 purposes of this section. To maximize the economic impact of expenditures from the fund and
+14 leverage additional funding from other sources, the commissioner may contract with or provide
+15 assistancetoorganizationsincluding,butnotlimitedto:
+16 (a) Chambersofcommerce.
+17 (b) Regionaleconomicdevelopmentorplanningorganizations.
+18 (c) TheSmallBusinessDevelopmentCenter.
+19 (d) Municipalitiesandothergovernmentalentities.
+20 (e) Nonprofitorganizations.
+21 (f) Educationalinstitutions.
+22 (g) Businessesandbusinessassociations.
+23 (h) Other public or private organizations determined by the commissioner to be capable
+24 ofadvancingthepurposesofthissection.
+25 IV. The commissioner may establish procedures, criteria, and terms for the distribution and
+26 expenditure of funds under this section and may establish reasonable requirements for applications,
+27 eligibility,performance,reporting,accountability,andtheuseoffunds.
+28 V. All moneys appropriated to the fund, as well as moneys returned to the department as a
+29 result of contracts, grants, loans, or other agreements authorized under this section, shall be
+30 redeposited into the New Hampshire economic development fund. The department may also accept
+31 gifts, grants, donations, contributions, repayments, recoveries, and other moneys for the purposes of
+32 thissection. SuchmoneysshallbedepositedintotheNewHampshireeconomicdevelopmentfund.
+33 VI. Expendituresfromthefundshallbesubjecttotheapplicableprovisionsoflawgoverning
+34 appropriations,contracts,grants,andexpendituresofstatefunds.
+35 5 Planning and Community Development; Revolving Funds. RSA 12-O:60 is repealed and
+36 reenactedtoreadasfollows:
+37 12-O:60 Revolving Fund. In order to enhance its ability to provide education, training,
+
+HB176-FN-ASINTRODUCED
+-Page3-
+1 publications, technical assistance, and related informational services to municipalities and regional
+2 agencies, there is hereby established in the office of planning and development a nonlapsing
+3 revolvingfundknownasthemunicipalandregionalresourcesrevolvingfund.
+4 I. The moneys in the fund shall be used to support the development, production,
+5 reproduction, publication, distribution, and provision of printed or electronic materials, including
+6 reports, guides, publications, digital resources, electronic media materials, and other informational
+7 resources;theprovisionofin-person,virtual,andelectronictrainingandtechnicalassistancetolocal
+8 and regional officials; and other related educational, informational, and capacity-building activities
+9 formunicipalitiesandregionalagencies.
+10 II. The fund may be used to pay costs associated with the activities authorized under
+11 paragraph I, including payments to experts and service providers, the development and production
+12 of materials, printing and reproduction, distribution, technology and virtual meeting platforms,
+13 facilityrentals,advertising,andotherreasonableandnecessaryassociatedcosts.
+14 III. The office of planning and development shall establish reasonable charges for materials,
+15 training, technical assistance, and other services provided through the fund. Such charges shall
+16 reflectthecostsofproducing,distributing,orprovidingtheapplicablematerialsorservices.
+17 IV. Training and technical assistance may be provided in a manner that promotes
+18 geographic accessibility and accommodates the schedules of part-time municipal and regional
+19 officials.
+20 V. The fund shall be nonlapsing and shall not exceed $40,000 on June 30 of each year. Any
+21 amount in excess of $40,000 on June 30 of each year shall be deposited in the general fund as
+22 unrestrictedrevenue.
+23 6 Police Standards and Training Council; Reimbursement of Expenses. Amend RSA 106-L:9 to
+24 readasfollows:
+25 106-L:9 ReimbursementofExpenses.
+26 I. The council may reimburse political subdivisions or the state for, or may pay for a portion
+27 of, the expenses incurred by the officers in attendance at police training programs conducted or
+28 approvedbythecouncil.[,and]
+29 II.(a) The council may reimburse political subdivisions for the expenses incurred for
+30 psychological stability screening for candidates for certification as law enforcement officers
+31 accordingtothefollowing:
+32 (1) Onehundredpercentofthefirst$400ofexpenses;and
+33 (2) Seventy-fivepercentofthenext$600ofexpenses.
+34 (b) The commissioner of the department of safety may authorize the council to
+35 reimburseadditionalamountsincasesofextremehardship.
+36 7 PoliceStandardsandTrainingCouncil;PolicePsychologicalStabilityScreeningFund. Amend
+37 RSA106-L:16toreadasfollows:
+
+HB176-FN-ASINTRODUCED
+-Page4-
+1 106-L:16 Police Psychological Stability Screening Fund. There is established a police
+2 psychological stability screening fund for the purpose of reimbursing costs related to psychological
+3 stability screening for candidates for certification as law enforcement officers, which shall be
+4 administered by the council. At the end of each state fiscal year, any funds in excess of
+5 $100,000shalllapsetothegeneralfund. Anyremainingfundsinthefundshallbenonlapsing
+6 andshallbecontinuallyappropriatedtothecouncil.
+7 8 Suspension for Forfeitures of Recognizances; Default Bench Warrant Fund. Amend RSA
+8 263:56-dtoreadasfollows:
+9 263:56-d Suspension for Forfeitures of Recognizances. Notwithstanding the provisions of RSA
+10 263:56-a, the procedure for suspension of licenses and collection of payments for forfeited
+11 recognizances for driving offenses shall be in accordance with RSA 597:38-b. Payments collected by
+12 the court under RSA 597:38-b shall be deposited into a special fund, known as the default bench
+13 warrant fund. The commissioner may draw on such fund to pay the cost of state, county, and local
+14 law enforcement officials who make arrests pursuant to bench warrants issued for persons
+15 improperlyatlargefordriving-relatedoffensesuptoamaximumamountof$100perbenchwarrant.
+16 The commissioner shall adopt rules, pursuant to RSA 541-A, relative to the disbursement of moneys
+17 from the default bench warrant fund to pay the costs related to law enforcement officials and bench
+18 warrants. The commissioner may also draw upon such fund to pay for costs associated with breath
+19 or blood alcohol testing, upon the recommendation of the advisory committee on breath analyzer
+20 machines pursuant to RSA 106-G:1. At the end of each state fiscal year, any funds in excess of
+21 $100,000shalllapsetothegeneralfund.
+22 9 MotorVehicleIndustryBoard. AmendRSA357-C:12,VIII(a)-(b)toreadasfollows:
+23 VIII.(a) The New Hampshire motor vehicle industry board fund is established as a special
+24 fund in the state treasury. The fund shall be revolving, continually appropriated and nonlapsing,
+25 except that at the end of each state fiscal year, any funds in excess of $10,000 shall lapse to
+26 thegeneralfund. Exceptasotherwiseprovidedinthischapter,allfeesandcivilpenaltiescollected
+27 as provided in this chapter shall be paid into the state treasury immediately upon collection and
+28 creditedtothemotorvehicleindustryboardfund.
+29 (b) To fund the New Hampshire motor vehicle industry board fund and to pay the start-
+30 up expenses of administration and enforcement of this chapter, the board shall impose an initial
+31 start-up fee upon each new motor vehicle dealer of $100 for each vehicle make represented by that
+32 dealer, and an initial start-up fee of $1,000 for each manufacturer which sells or distributes new
+33 motor vehicles within the state. However, in no case shall the initial start-up fee imposed upon any
+34 new motor vehicle dealer exceed $500 per year. Upon the filing of a protest under this chapter, the
+35 protestingpartyshallpayintothefundafeeof[$1,500]$1,000.
+36 10 UniformSecuritiesAct. AmendRSA421-B:6-601(h)toreadasfollows:
+37 (h) [Investor education] Securities administration fund. All moneys collected as an
+
+HB176-FN-ASINTRODUCED
+-Page5-
+1 administrative penalty under this chapter and all moneys collected pursuant to RSA 421-B:6-
+2 614(a)(4), and (5), shall be credited to [an investor education] the securities administration fund
+3 to be maintained by the state treasurer. Funds in excess of $725,000 at the end of each fiscal year
+4 shall be credited to the general fund. The secretary of state, after deducting administrative costs,
+5 shall use moneys credited to that fund to provide information to residents of this state about
+6 investments in securities, to help investors and potential investors evaluate their investment
+7 decisions, protect themselves from unfair, inequitable, or fraudulent offerings, choose their broker-
+8 dealers, agents, or investment advisers more carefully, bealert for false or misleading advertising or
+9 other harmful practices, and know their rights as investors. The state treasurer shall pay the
+10 expenses of investor education out of the [investor education] securities administration fund
+11 consisting of the funds. The [investor education] securities administration fund shall be
+12 nonlapsing and continually appropriated for the purpose of [paying the expenses of investor
+13 education] any expenses incurred implementing this chapter, except that the fund shall at no
+14 timeexceed$725,000.
+15 11 FundsLapsedorTransferred. Asoftheeffectivedateofthisact:
+16 I. The remaining funds of the disaster relief fund under RSA 21-P:46-a shall be deposited
+17 intothehighwayfund.
+18 II. The remaining funds of the municipal and regional training fund under RSA 12-O:60, II
+19 shallbedepositedinmunicipalandregionalresourcesrevolvingfundunderRSA12-O:60,I.
+20 III. The remaining funds of the special account established under RSA 4:9-b for the design,
+21 construction, and maintenance of a law enforcement memorial shall be transferred to the New
+22 HampshireLawEnforcementOfficers'MemorialAssociation.
+23 IV. The remaining funds of the barn preservation fund under RSA 227-C:28 shall be
+24 transferredtotheNewHampshirePreservationAlliance.
+25 V. Theremainingfundsofthefollowingshallbelapsedtothegeneralfund:
+26 (a) TheruralairportcapitalrevolvingloanfundunderRSA423:11.
+27 (b) ThestateaeronauticalfundpursuanttoRSA422:35.
+28 (c) The CART provider and sign language interpreter net tuition repayment fund under
+29 RSA200-M:4-a
+30 (d) The coastal resilience and cultural and historic reserve district fund established in
+31 RSA12-A:69
+32 12 Repeal. Thefollowingarerepealed:
+33 I. RSA 1992, 258:11, relative to the appropriation of the increase in license reinstatement
+34 fees.
+35 II. RSA 4:9-a, II(b), relative to administration of the special account established to receive
+36 moneysforthedesign,construction,andmaintenanceofalawenforcementmemorial.
+37 III. RSA 4:9-b, II, relative to the special account established to receive moneys for the
+
+HB176-FN-ASINTRODUCED
+-Page6-
+1 design,construction,andmaintenanceofalawenforcementmemorial.
+2 IV. RSA4:9-n,III,relativetothefallenstatetroopers'memorialfund.
+3 V. RSA4:9-o,relativetothefallenstatetroopersmemorialcommitteeandspecialaccount.
+4 VI. RSA 6:12, I(b)(54), relative to the special account established to receive moneys for the
+5 design,construction,andmaintenanceofalawenforcementmemorial.
+6 VII. RSA6:12,I(b)(68),relativetothebarnpreservationfund.
+7 VIII. RSA6:12,I(b)(143),relativetotheemergencyresponseandrecoveryfund.
+8 IX. RSA6:12,I(b)(150),relativetotheruralairportcapitalrevolvingloanfund.
+9 X. RSA6:12,I(b)(169),relativetothemunicipalandregionaltrainingfund.
+10 XI. RSA6:12,I(b)(308),relativetothestateaeronauticalfund.
+11 XII.RSA6:12,I(b)(316),relativetothedisasterrelieffund.
+12 XIII. RSA6:12,I(b)(342),relativetothefallenstatetroopers'memorialaccount.
+13 XIV. RSA 6:12, I(b)(348), relative to the CART provider and sign language interpreter net
+14 tuitionrepaymentfund.
+15 XV RSA 6:12, I(b)(358), relative to the coastal resilience and cultural and historic reserve
+16 districtfund.
+17 XVI. RSA 12-A:68 through RSA 12-A:70, and the subdivision heading preceding RSA 12-
+18 A:68,relativetothecoastalresilienceandculturalandhistoricreservedistricts.
+19 XVII. RSA21-P:46,relativetotheemergencyresponseandrecoveryfund.
+20 XVIII. RSA21-P:46-a,relativetothedisasterrelieffund.
+21 XIX. RSA 200-M, relative to the cart provider and sign language interpreter net tuition
+22 repaymentprogram.
+23 XX. RSA 227-C:27 through RSA 227-C:32, and the subdivision heading preceding RSA 227-
+24 C:27,relativetothehistoricalagriculturestructurematchinggrantsprogram.
+25 XXI. RSA423:11,relativetotheruralairportcapitalrevolvingfund.
+26 XXII. RSA422:35,II-III,relativetotheaeronauticalfund.
+27 13 EffectiveDate. ThisactshalltakeeffectJune30,2027.
+
+27-0484
+12/11/2026
+HB 176-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT modifying or repealing certain dedicated funds.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+METHODOLOGY
+The Office of Legislative Budget Assistant states this bill has no fiscal impact on state, county and local
+expenditures or revenue. Although this bill does not have a fiscal impact, some of the repealed dedicated
+funds listed in the bill have balances that, if not expended prior to the effective date of this bill, will be
+transferredorwilllapseintotheGeneralFund,HighwayFundorspecifieddedicatedfundthusincreasingthe
+funds.Thebillnamedvariousfundsandaccountswithnobalance,whicharenotincludedinthelistbelow.
+· DisasterReliefFund:$45,292toHighwayFund
+· Municipal and Regional Training Fund: $4,806 to Municipal and Regional Resources Revolving
+Fund
+· Special account established under RSA 4:9-b for the design, construction, and maintenance of a law
+enforcementmemorial:$6,604toNHLawEnforcementOfficers'MemorialAssociation
+· BarnPreservationFund:$431toNHPreservationAlliance
+· StateAeronauticalFund:$1,057toGeneralFund
+SOURCE(S)
+None

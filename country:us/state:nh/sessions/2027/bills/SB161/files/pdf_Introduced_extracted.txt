@@ -1,0 +1,146 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB161 -ASINTRODUCED
+2027SESSION
+27-0652
+11/05
+161
+SENATEBILL
+ANACT relativetoquorum and compensationfor certain professional boards, the duration
+of guardian ad litem licenses, the collection of workforce data, and program
+approvalfornursinglicenses.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Reardon, Dist 15; Sen. Birdsell, Dist 19; Sen. Carson,
+Dist14;Sen.Rochefort,Dist1;Rep.Thibault,Merr.25
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Changesthedurationofaguardianadlitemlicensefrom3to2years.
+II. Removes specific references to what constitutes a quorum of the installation standards board
+and the mechanical licensing board, and removes specific payment rates for the installation
+standardsboard.
+III. Requiresthestateofficeofruralhealthtocollectnursingworkforcesurveydata.
+IV. Distinguishes between nursing education programs and nursing assistant education
+programsforthepurposeoflicensing,programapproval,andprogramestablishment.
+Thisbillisarequestoftheofficeofprofessionallicensureandcertification.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB161-ASINTRODUCED
+27-0652
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoquorum and compensationfor certain professional boards, the duration
+of guardian ad litem licenses, the collection of workforce data, and program
+approvalfornursinglicenses.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 GuardianAdLitemBoard;Certification. AmendRSA490-C:5-a,IItoreadasfollows:
+2 II. Certification issued by the [board] office shall be valid for [3] 2 years from the date of
+3 issuance,andshallexpire[3]2 yearsfromthedateofissuance,unlessrenewedorreissuedpursuant
+4 torulesadoptedby,anduponpaymentoffeesestablishedin,therulesoftheboard.
+5 2 Manufactured Housing Installation Standards; Board Established. Amend RSA 205-D:2, III
+6 toreadasfollows:
+7 III. The board shall biennially elect a chairperson and vice-chairperson. [Five members of
+8 theboardshallconstituteaquorum.]
+9 3 Mechanical Licensing Board; Rulemaking; Implementation. Amend the introductory
+10 paragraphofRSA153:28,Itoreadasfollows:
+11 I. Notwithstanding RSA 21-G:9, the board[, with an affirmative vote of at least 4 of the
+12 appointed board members, in consultation with the office of professional licensure and certification
+13 and with the approval of the executive director of the office of professional licensure and
+14 certification,] shall adopt rules, pursuant to under RSA 541-A, necessary for the proper
+15 implementation of the licensure requirements established in this subdivision, which shall include
+16 thefollowing:
+17 4 Mechanical Licensing Board; Rulemaking; Technical Standards. Amend RSA 153:28, III to
+18 readasfollows:
+19 III. Notwithstanding RSA 21-G:9, the board[, with an affirmative vote of at least 4 of the
+20 appointed board members, in consultation with the office of professional licensure and certification
+21 and with the approval of the executive director of the office of professional licensure and
+22 certification,] shall adopt technical standards for fuel gas fitting and plumbing by rule under RSA
+23 541-A. TheboardshalluseapplicablecodesasadoptedbythestateofNewHampshire.
+24 5 NursePracticeAct;RulemakingAuthority. AmendRSA326-B:9,IVtoreadasfollows:
+25 IV. The standards to be met by education programs designed to prepare applicants to
+26 qualify for licensure or certification in any of the disciplines regulated by the board under RSA 326-
+27 B:32[, includingthetimeperiod withinwhichnoncompliance must becorrected beforesuch approval
+28 iswithdrawn].
+29 6 NewParagraph;NursePracticeAct;RulemakingAuthority. AmendRSA326-B:9byinserting
+
+SB161 -ASINTRODUCED
+-Page2-
+1 afterparagraphXVIthefollowingnewparagraph:
+2 XVII. Criteria for the establishment or renewal, and inspection of nursing education and
+3 nursingassistantprogramsunderRSA326-B:32.
+4 7 Nurse Practice Act; Completion of Survey; Rulemaking. Amend RSA 326-B:9-a, II to read as
+5 follows:
+6 II. Pursuant to RSA 541-A, the board shall adopt rules[, pursuant to RSA 541-A, for]
+7 requiring RNs and LPNs [only requiring], as part of the license renewal process, to complete
+8 either[completionbylicenseesof]asurveyoranopt-outformprovidedbythestateofficeof rural
+9 health regarding minimum data sets obtained from the National Council of State Boards of
+10 Nursing [regarding minimum data sets]. Any rules adopted under this section shall provide the
+11 licenseewithwrittennoticeofhisorheropportunitytoopt-outfromparticipationinthesurvey.
+12 8 NursePracticeAct;EducationPrograms. AmendRSA326-B:32toreadasfollows:
+13 326-B:32 EducationPrograms.
+14 I. [(a) The board shall establish standards for the establishment and outcomes for] Nursing
+15 and nursing assistant education programs intended to prepare students for licensure or for
+16 certification,includingclinicallearningexperiences,shall[.
+17 (b) The board shall approve, disapprove, or withdraw approval for nursing education
+18 programs that meet or fail to meet the requirements of this chapter and the rules adopted by the
+19 board. Nursing education programs under this subparagraph shall not include education for nursing
+20 assistants.Theboardshallrequirethatnursingeducationprograms]:
+21 [(1)] (a) Seek and receive approval from the department of education, division of
+22 educatorsupportandhighereducationpriortoapplyingforapprovalfromtheboard.
+23 [(2)](b) Receiveinstitutionalregionalornationalaccreditationinadditiontospecialized
+24 nursing accreditation by accrediting bodies recognized by the United States Department of
+25 Education.
+26 [(3)] (c) Be affiliated with an existing degree-granting institution with institutional
+27 regionalornationalaccreditationrecognizedbytheUnitedStatesDepartmentofEducation.
+28 [(c) The board shall approve, disapprove, or withdraw approval for nursing assistant
+29 education programs that meet or fail to meet the requirements of this chapter and the rules adopted
+30 by the board. The board shall require that nursing assistant education programs seek and receive
+31 approval from the department of education, division of educator support and higher education prior
+32 toapplyingforapprovalfromtheboard.]
+33 (d) [An educational institution or other entity conducting such an education program
+34 shall comply with paragraphs II and III and rules adopted] Meet all other criteria established by
+35 theboardpursuanttoRSA541-A.
+36 II. [The board shall establish the process for determining nursing and] Nursing assistant
+37 education [program compliance.] programs intended to prepare individuals for licensure or
+
+SB161 -ASINTRODUCED
+-Page3-
+1 forcertification,includingclinicallearningexperiences,shall:
+2 (a) Seek and receive approval from the department of education, division of
+3 educatorsupportandhighereducationpriortoapplyingforapprovalfromtheboard.
+4 (b) MeetothercriteriaestablishedbytheboardpursuanttoRSA541-A.
+5 III. [Theboardshallsetrequirementsforestablishmentofnewnursingeducationprograms,
+6 including requirements relative to affiliation, accreditation, and site visits required for initial
+7 nursing education program approval and subsequent evaluations and new nursing assistant
+8 educationprograms.
+9 IV. Pursuanttocriteriaestablishedbytheboard,theoffice:
+10 (a) Shall periodically review nursing and nursing assistant education programs and
+11 requiresuchprogramstosubmitevidenceofcompliancewithstandards.
+12 (b) Shall grant continuing approval if, upon review of evidence, the board determines
+13 thattheprogrammeetstheestablishedstandards.
+14 (c) Shall deny or withdraw approval or take such action as deemed necessary when
+15 nursingornursingassistanteducationprogramsfailtomeetthestandardsestablishedbytheboard.
+16 (d) Shall reinstate approval of a nursing or nursing assistant education program upon
+17 submissionofsatisfactoryevidencethatitsprogrammeetsthestandardsestablishedbytheboard.
+18 (e) Shall establish the process for nursing and nursing assistant programs that cease
+19 operation.
+20 V.] Any education program conducted in another state [shall be deemed to be an education
+21 program approved by the office using criteria established by the board if that program meets the
+22 requirements for approval established by this section and the program] that has been approved by
+23 the regulatory authority of its state shall not be required to seek approval from the office for
+24 graduatestoapplyforanylicenseunderthischapter.
+25 9 Repeal. RSA 205-D:2, IV, relative to compensation for installation standards board members,
+26 isrepealed.
+27 10 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

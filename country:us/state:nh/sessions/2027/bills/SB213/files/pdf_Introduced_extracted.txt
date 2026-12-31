@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB213 -ASINTRODUCED
+2027SESSION
+27-1156
+05/08
+213
+SENATEBILL
+ANACT relative to licensing requirements for health care facilities established within a
+15-mileradiusofacriticalaccesshospital.
+SPONSORS: Sen. Prentiss, Dist 5; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Fenton,
+Dist 10; Sen. McCarthy, Dist 16; Sen. Reardon, Dist 15; Sen. Rochefort, Dist 1;
+Sen.Telerski,Dist13;Rep.MacKenzie,Hills.40;Rep.Goley,Hills.21
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires a health care facility to provide certified, written notice to a critical access
+hospitalifthefacilitywillbelocatedwithina15-mileradiusofthecriticalaccesshospital.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB213-ASINTRODUCED
+27-1156
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to licensing requirements for health care facilities established within a
+15-mileradiusofacriticalaccesshospital.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Title. Thisactshallbeknownasthe"RuralHealthCareSystemStabilizationAct".
+2 2 Residential CareandHealthFacilityLicensing;License orRegistrationRequired. RSA151:4-
+3 a,II(a)isrepealedandreenactedtoreadasfollows:
+4 II.(a) Any person or entity proposing to establish an ambulatory surgical center, emergency
+5 medical care center, hospital, birthing center, drop-in or walk-in care center, dialysis center, or
+6 special health care service within a radius of 15 miles of the primary physical location of a New
+7 Hampshire hospital certified as a critical access hospital pursuant to 42 C.F.R 485.610(b) and (c),
+8 shall give written notice of the intent to establish the health care facility within a 15-mile radius of
+9 the critical access hospital. The notice shall include a description of the facility and any health care
+10 services to be established and shall be sent by certified mail to the chief executive of the critical
+11 accesshospital.
+12 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

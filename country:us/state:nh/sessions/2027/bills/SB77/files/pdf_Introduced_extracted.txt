@@ -1,0 +1,96 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB77-FN-ASINTRODUCED
+2027SESSION
+27-0627
+09/08
+77-FN
+SENATEBILL
+ANACT imposing criminal penalties for mechanical licensing violations and enabling
+electronicappearancesandsignaturesforadministrativewarrants.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Gannon, Dist 23; Sen. Reardon, Dist 15; Sen. Harned,
+Dist7;Rep.Goley,Hills.21;Rep.Moffett,Merr.4
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Reestablishescriminalpenaltiesforcertainmechanicallicensingviolations.
+II. Permitselectronicappearancesandsignaturesforadministrativewarrants.
+Thisbillisarequestofthedepartmentofsafety.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB77-FN-ASINTRODUCED
+27-0627
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT imposing criminal penalties for mechanical licensing violations and enabling
+electronicappearancesandsignaturesforadministrativewarrants.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 MechanicalLicensing;Penalties. RSA153:37isrepealedandreenactedtoreadasfollows:
+2 153:37 Penalties.
+3 I. Any person or business entity who performs fuel gas fitting or plumbing without first
+4 havingobtainedalicenseshallbeguiltyofamisdemeanor.
+5 II. Any person or business entity who violates any rule adopted under RSA 153:28 or
+6 whoever violates any ordinance or bylaw enacted pursuant to the provisions of RSA 153:35 shall be
+7 guiltyofamisdemeanor.
+8 III. Any person or business entity which procures any license based upon inaccurate
+9 information contained on an application, or procures any license by fraud, shall be guilty of a
+10 misdemeanor.
+11 IV. Any person who performs fuel gas fitting or plumbing without first having obtained a
+12 license, or who violates any rule adopted pursuant to this subdivision, and such performance of fuel
+13 gasfittingorplumbingresultsinseriousbodilyinjuryordeath,shallbeguiltyofafelony.
+14 V. Any person or business entity employing a person to perform fuel gas fitting or plumbing
+15 when the employed person is not in training and does not have a current valid fuel gas fitting or
+16 plumbing license issued pursuant to this subdivision or rules adopted pursuant to this subdivision,
+17 shallbeguiltyofamisdemeanor.
+18 2 New Section; Administrative Inspection Warrants; Electronic Communication and Signature.
+19 AmendRSA595-Bbyinsertingaftersection9thefollowingnewsection:
+20 595-B:10 ElectronicCommunicationandSignature. Thepersonalappearanceandauthorization
+21 for an inspection warrant under this chapter may be by means of telecommunication or electronic
+22 communication,andelectronicsignaturepursuanttoRSA294-E.
+23 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0627
+12/02/2026
+SB 77-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT imposing criminal penalties for mechanical licensing violations and
+enabling electronic appearances and signatures for administrative warrants.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts $0 Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

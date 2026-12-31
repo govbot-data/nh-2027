@@ -1,0 +1,79 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB137 -ASINTRODUCED
+2027SESSION
+27-1091
+12/07
+137
+SENATEBILL
+ANACT defining alternative contracting methods for use in certain transportation
+projects.
+SPONSORS: Sen.McConkey,Dist3
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines alternative contracting methods relative to state transportation projects. This
+bill also authorizes the use of such methods and replaces use of design build concepts for certain
+statewide transportation improvement program projects which are excluded from competitive
+biddingrequirements.
+Thisbillisarequestofthedepartmentoftransportation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB137-ASINTRODUCED
+27-1091
+12/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT defining alternative contracting methods for use in certain transportation
+projects.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Administration of Transportation Laws; Definitions Modified. Amend RSA 228:1, I - I-a to
+2 readasfollows:
+3 I. ["Commissioner" means the commissioner of transportation] "Alternative contracting
+4 method" means a project delivery method, other than design-bid-build, that allows
+5 consideration for contractor involvement during design, best value solutions, the
+6 deployment of innovation, improved schedule certainty, and cost predictability, modifying
+7 theconventionalseparationofdesignandconstructionresponsibilities.
+8 I-a. "Commissioner"meansthecommissioneroftransportation.
+9 I-b. "Constructionmanagement"meansamethodofcontractingwherethestateengagesthe
+10 services of a contractor to work with an architect or engineer. The contractor assumes risk for
+11 construction and is required to provide design phase consultation, including the evaluation of costs,
+12 schedules,implicationofalternativedesigns,systems,andmaterials.
+13 2 Administrationof TransportationLaws; StateTransportationProjects; Improvement Program
+14 ProjectsContractingMethodsModified. AmendRSA228:4,I(c)-(d)toreadasfollows:
+15 (c) Statewide transportation improvement program projects with a cost not to exceed
+16 $25,000,000maybedeveloped andconstructed utilizing[thedesignbuildconcept based onarequest
+17 for proposal] alternative contracting methods. Such projects may be developed and constructed
+18 provided that selection is based on an objective standard and measurable criteria for evaluation of
+19 theproposals.
+20 (d) Statewide transportation improvement program projects with a cost in excess of
+21 $25,000,000maybedeveloped andconstructed utilizing[thedesignbuildconcept based onarequest
+22 for proposal] alternative contracting methods, provided that the department first demonstrates
+23 that using [the design build concept] these methods for the project in question benefits the state
+24 more than using conventional contracting methods. The department shall hold a publicly noticed
+25 hearing to take comment on its proposal to use the [design build concept] alternative contracting
+26 method for a particular project. Such notice shall be provided at least 14 days prior to the hearing
+27 date. The department shall allow for a 30-day public comment period following the publicly-noticed
+28 hearing before submitting its proposed use of the [design build concept] alternative contracting
+29 method to the governor and executive council for formal approval. After the governor and council
+30 approve use of the [design build concept] alternative contracting method for the project, the
+
+SB137 -ASINTRODUCED
+-Page2-
+1 department may solicit bids from contractors. Any contract with the selected [bidder] designer or
+2 contractor shall be submitted to the governor and council for final approval. The commissioner
+3 shall report the results of any statewide transportation improvement program project using the
+4 [design build concept] alternative contracting method to the capital project overview committee
+5 within90daysafterthecompletionoftheproject.
+6 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

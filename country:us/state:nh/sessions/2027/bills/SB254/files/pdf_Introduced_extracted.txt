@@ -1,0 +1,122 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB254-FN-ASINTRODUCED
+2027SESSION
+27-0542
+07/05
+254-FN
+SENATEBILL
+ANACT relativetounincorporatedautonomousorganizations.
+SPONSORS: Sen.Reardon,Dist15;Rep.Hunt,Ches.14
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillgiveslegalentitystatustodecentralizedautonomousorganizationsandprovidesforthe
+formationandmanagementofsuchorganizations.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB254-FN-ASINTRODUCED
+27-0542
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetounincorporatedautonomousorganizations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Decentralized Unincorporated Nonprofit Association Act. Amend RSA by
+2 insertingafterchapter301-Bthefollowingnewchapter:
+3 CHAPTER301-C
+4 DECENTRALIZEDUNINCORPORATEDNONPROFITASSOCIATIONACT
+5 301-C:1 Short Title. This chapter may be cited as the Decentralized Unincorporated Nonprofit
+6 AssociationAct.
+7 301-C:2 Definitions. Asusedinthischapter:
+8 I. “Administrator”hasthemeaningspecifiedinRSA301-B:5,I.
+9 II. “Asset”hasthemeaningspecifiedinRSA301-B:5,II.
+10 III. “Blockchain”hasthemeaningspecifiedinRSA301-B:5,III.
+11 IV. “Decentralized Unincorporated Nonprofit Association” means an unincorporated
+12 nonprofitassociation:
+13 (a) ThatisaNewHampshireDAO;
+14 (b) Consistingofatleast10membersjoinedbymutualconsentunderanagreementthat
+15 maybeinwritingorimpliedfromconduct,foracommonnonprofitpurpose;
+16 (c) Thathaselectedtobesubjecttothischapter;and
+17 (d) Is not formed under any statute, other than this chapter and RSA chapter 301-B,
+18 whichgovernitsorganizationandoperation.
+19 V. "Digitalasset"hasthemeaningspecifiedinRSA301-B:5,XII.
+20 VI. “Distribution” means the payment of a dividend or any part of the income or profit of a
+21 decentralizedunincorporatednonprofitassociationtoitsmembersoradministrators.
+22 VII. “Governing principles” of a decentralized unincorporated nonprofit association means
+23 “bylaws”asdefinedinRSA301-B:5,VI.
+24 VIII. “Member”meansa“participant”asdefinedinRSA301-B:5,XXIX.
+25 IX. “NewHampshireDAO”hasthemeaningspecifiedinRSA301-B:5,XXIII.
+26 X. “NewHampshireDAOregistry”hasthemeaningspecifiedinRSA301-B:5,XXIV.
+27 XI. “Person”hasthemeaningspecifiedinRSA301-B:5,XXXI.
+28 301-C:3 RelationtoOtherLaw.
+29 I. Unless displaced by particular provisions of this chapter, principles of law and equity
+30 shallsupplementthischapter.
+31 II. This chapter shall not repeal or modify a statute or rule applicable to an organization
+
+SB254-FN-ASINTRODUCED
+-Page2-
+1 thatdoesnotelecttobecomedecentralizedunincorporatednonprofitassociation.
+2 III. This chapter shall supplement RSA301-Band prevail over anyinconsistent provisionin
+3 RSA301-B,totheextentofthatinconsistency.
+4 IV. This chapter shall not impair or otherwise affect the jurisdiction of the department of
+5 justicecharitabletrustsunit.
+6 301-C:4 Powers. A decentralized unincorporated nonprofit association may engage in profit-
+7 making activities, but any profits shall be used in furtherance of, or set aside for, the association’s
+8 commonnonprofitpurpose.
+9 301-C:5 DistributionsProhibited;CompensationandOtherPermittedPayments.
+10 I. Except as otherwise provided in paragraph II, a decentralized unincorporated nonprofit
+11 associationshallnotmakeanydistributiontoitsmembersoradministrators.
+12 II. Adecentralizedunincorporatednonprofitassociationmay:
+13 (a) Pay reasonable compensation or reimburse reasonable expenses to its members,
+14 administrators, and persons outside the organization for services rendered, including the
+15 administration and operation of the decentralized unincorporated nonprofit association, which may
+16 include, without limitation, the provision of collateral for the self-insurance of the decentralized
+17 unincorporatednonprofitassociation,votingandparticipation;and
+18 (b) Confer benefits on its members or administrators in conformity with its common
+19 nonprofitpurposeorpurposes.
+20 301-C:6 Reimbursement;Indemnification;AdvancementofExpenses;Insurance.
+21 I. Except as otherwise provided in a decentralized unincorporated nonprofit association’s
+22 governing principles, members or administrators may be reimbursed for authorized expenses
+23 reasonablyincurredonbehalfoftheassociation.
+24 II. This section shall apply to former members or administrators for activities undertaken
+25 on behalf of the decentralized unincorporated nonprofit association while they were members or
+26 administrators.
+27 301-C:7 Property Held For A Charitable Purpose. Property held for a charitable purpose under
+28 the laws of this state by a decentralized unincorporated nonprofit association, or any other domestic
+29 or foreign organization, immediately before a merger or conversion involving a decentralized
+30 unincorporated nonprofit association becomes effective may not, as a result of the merger, be
+31 divertedfromtheobjectsforwhichitwasdonated,granted,ordevised,unless,totheextentrequired
+32 by or pursuant to the law of this state concerning cy pres or other law dealing with nondiversion of
+33 charitable assets, the organization obtains an appropriate order of the probate division of the circuit
+34 court or authorization or approval of the department of justice charitable trusts unit specifying the
+35 dispositionoftheproperty.
+36 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0542
+12/08/2026
+SB 254-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to unincorporated autonomous organizations.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill pending information from the Department of State due to
+theupcomingtransitioninleadershipandtheDepartment’sdesiretoallowtheSecretary-Electtoprovideinput
+as appropriate. The Secretary-Elect is scheduled to assume office on January 6, 2027. The Department was
+contacted on November 30, 2026, for a fiscal note worksheet. The fiscal note will be updated and completed
+upon receipt of the Department’s fiscal note worksheet. When completed, the fiscal note will be forwarded to
+theSenateClerk'sOffice.
+SOURCE(S)
+DepartmentofState

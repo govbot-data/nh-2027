@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB246-FN-ASINTRODUCED
+2027SESSION
+27-1469
+05/09
+246-FN
+SENATEBILL
+ANACT relativetoassistantdeputymedicalexaminersaccounts.
+SPONSORS: Sen.Prentiss,Dist5;Sen. Bell,Dist18;Sen.Chandley, Dist11;Sen.Fenton, Dist
+10;Sen.Gannon,Dist23;Sen.Long,Dist20;Sen.McLaughlin,Dist9;Sen.Pearl,
+Dist17;Sen.Reardon,Dist15;Sen.Watters,Dist4;Sen.Webber,Dist2
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillincreasesfeesforcertainservicesprovidedbyassistantdeputymedicalexaminers.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB246-FN-ASINTRODUCED
+27-1469
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoassistantdeputymedicalexaminersaccounts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 AssistantDeputyMedicalExaminerAccounts. AmendRSA611-B:27toreadasfollows:
+2 611-B:27 AssistantDeputyMedicalExaminerAccounts.
+3 I. [Assistant deputy medical examiners] Services provided by assistant deputy medical
+4 examiners shall be paid at the following rates: telephone consultations-[$25] $50; death
+5 investigations [involving an external examination of the body-$140] $200, plus mileage at the state
+6 rate;pre-cremation[examinations]certificationsconductedpursuanttoRSA325-A:18-[$50]$100.
+7 II. [Assistant deputy medical examiners] The office of the chief medical examiner shall
+8 submit all claims for telephone consultation fees, death investigation fees and expenses, and pre-
+9 cremation [examination] certification fees [to the office of the chief medical examiner, which shall
+10 authorize such claims and submit them] for payment to the state treasurer, chargeable to the
+11 medico-legal investigation fund established pursuant to RSA 611-B:28. On a monthly basis, the
+12 office of the chief medical examiner shall bill each of the counties for the services provided to that
+13 county by the assistant deputy medical examiners during the previous month, and any body
+14 transportationcostsassociatedwiththebilledservices,asprovidedunder RSA611-B:15,I. Services
+15 shall be billed at the following rates: telephone consultation-[$25] $50; death investigation-[$140]
+16 $200; travel expenses-the state mileage rate. The county treasurer shall submit payment to the
+17 statetreasurer,fordepositinthemedico-legalinvestigationfund.
+18 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1469
+12/21/2026
+SB 246-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to assistant deputy medical examiners accounts.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill as it is awaiting information from the Department of
+Justice. The Department was contacted on 12/08/2026 for a fiscal note worksheet. When completed, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

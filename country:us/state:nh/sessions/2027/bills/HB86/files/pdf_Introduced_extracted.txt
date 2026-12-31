@@ -1,0 +1,94 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB86 -ASINTRODUCED
+2027SESSION
+27-0108
+09/08
+86
+HOUSEBILL
+ANACT establishingacommissiontoreviewlegalpractices,procedures,andprotocols.
+SPONSORS: Rep. Moffett, Merr. 4; Rep. DeSimone, Rock. 18; Rep. Schultz, Merr. 29; Rep.
+Popovici-Muller,Rock.17;Rep.TomMannion,Hills.1
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a commission to review legal practices, procedures, protocols, costs, and
+related statutes and to recommend statutory measures to address shortcomings or deficiencies as
+identified.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB86-ASINTRODUCED
+27-0108
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingacommissiontoreviewlegalpractices,procedures,andprotocols.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Commission to Review Legal Practices, Procedures, and Protocols. Amend RSA
+2 14byinsertingaftersection14-cthefollowingnewsection:
+3 14:14-d CommissiontoReviewLegalPractices,Procedures,andProtocols.
+4 I. Thereisestablishedacommissiontoreviewlegalpractices,procedures,andprotocols.
+5 II. NotwithstandingRSA14:49,themembersofthecommissionshallbeasfollows:
+6 (a) Three members of the house of representatives, appointed by the speaker of the
+7 house of representatives, at least one of whom shall be an attorney, to serve as the tri-chairs of the
+8 commission.
+9 (b) Five additional members of the house of representatives, appointed by thespeaker of
+10 the house, one of whom shall be from the house judiciary committee and one of whom shall be from
+11 the house committee on children and family law. The other 3 members shall be selected based on
+12 relevant background and subject matter expertise, while also maintaining diverse perspectives on
+13 thecommission.
+14 (c) Two members of the senate, appointed by the senate president, one of whom shall be
+15 from the senate judiciary committee, and one of whom shall be selected based on relevant
+16 background and subject matter expertise, while also maintaining diverse perspectives on the
+17 commission.
+18 (d) Onememberappointedbythegovernor.
+19 (e) Onememberappointedbytheattorneygeneral.
+20 (f) Onememberappointedbythechiefjusticeofthesupremecourt.
+21 (g) Five members of the public, appointed by the tri-chairs of the commission. The tri-
+22 chairs shall publicly solicit applications for the 5 membership positions, and shall appoint members
+23 torepresenttheperspectivesofdiverseelementsofNewHampshirecitizenry.
+24 III. Legislativemembersofthecommissionshallreceivemileageatthelegislativeratewhen
+25 attendingtothedutiesofthecommission.
+26 IV. The tri-chairs shall consult the members of the commission to identify specific legal
+27 areas and issues rating attention in accordance with the broader mission to review legal practices,
+28 procedures, protocols, costs, and related statutes and to recommend statutory measures to address
+29 shortcomings or deficiencies as identified. Once identified, the tri-chairs shall create subcommittees
+30 oneachspecifictopic,eachofwhichshallbeledbyatri-chair.
+31 V. Thecommissionshall:
+
+HB86 -ASINTRODUCED
+-Page2-
+1 (a) Review legal practices, procedures, protocols, costs, and related statutes and
+2 recommendstatutorymeasurestoaddressshortcomingsordeficienciesasidentified.
+3 (b) Focus on historical practices and precedents as well as the results of reforms
+4 attemptedinotherstatesandjurisdictions.
+5 VI. The tri-chairs of the commission shall select one of the tri-chairs to serve as commission
+6 president,whoshallberesponsiblefororganizingsubcommittees,schedulinghearingsandmeetings,
+7 coordinating research, setting internal commission deadlines, and submitting reports. The first
+8 meeting of the commission shall be held within 45 days of the effective date of this section. The
+9 commission shall conduct at least 2 public hearings to solicit comments and input from citizens and
+10 stakeholders. Commission and subcommittee hearings and meetings may allow for remote
+11 participation. Ninemembersofthecommissionshallconstituteaquorum.
+12 VII. The commission shall coordinate with the speaker of the house to ensure research
+13 supportfromlegislativestaffresearchers.
+14 VIII. The commission shall submit a preliminary report of its findings and any
+15 recommendations for proposed legislation to the speaker of the house of representatives, the
+16 president of the senate, the house clerk, the senate clerk, the governor, and the state library on or
+17 before September 1, 2027. A final report of findings and recommendations shall be submitted on or
+18 beforeDecember1,2027.
+19 2 Prospective Repeal. RSA 14:14-d, relative to the commission to review legal practices,
+20 procedures,andprotocols,isrepealed.
+21 3 EffectiveDate.
+22 I. Section2ofthisactshalltakeeffectDecember1,2027.
+23 II. Theremainderofthisactshalltakeeffect30daysafteritspassage.

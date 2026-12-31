@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB33-ASINTRODUCED
+2027SESSION
+27-0488
+02/09
+33
+SENATEBILL
+ANACT relative to the eligibility for the standard and optional and the all veterans' tax
+credit.
+SPONSORS: Sen. Creighton, Dist 8; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist 17; Sen.
+Prentiss,Dist5;Rep.Roy,Rock.31
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillamendseligibilityforthestandardandoptionalaswellastheallveterans'taxcredits.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB33-ASINTRODUCED
+27-0488
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the eligibility for the standard and optional and the all veterans' tax
+credit.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 StandardandOptionalVeterans'TaxCredit. AmendRSA72:28,IV-Vtoreadasfollows:
+2 IV. The following persons shall qualify for the standard veterans' tax credit or the optional
+3 veterans'taxcredit:
+4 (a) Every resident of this state who is a veteran, as defined in RSA 21:50, and served
+5 [not less than 90 days on active service] in the armed forces of the United States [in] during any
+6 qualifying war or armed conflict listed in this section, and continues to serve or was discharged of a
+7 character outlined in RSA 21:50 [or an officer who continues to serve or was honorably separated
+8 from service]; or the spouse or surviving spouse of such resident, provided that training for active
+9 duty by a member of the national guard or reserve shall be included as service under this
+10 subparagraph;
+11 (b) Every resident of this state who was terminated from the armed forces because of
+12 service-connecteddisability;orthesurvivingspouseofsuchresident;and
+13 (c) Thesurvivingspouseofanyresidentwhosufferedaservice-connecteddeath.
+14 V. [Service in] Stateside or overseas service during a qualifying war or armed conflict
+15 shallbeasfollows:
+16 [(a) "World War I" between April 6, 1917 and November 11, 1918, extended to April 1,
+17 1920forserviceinRussia;providedthatmilitaryornavalserviceonorafterNovember12,1918and
+18 before July 2, 1921, where there was prior service between April 6, 1917 and November 11, 1918
+19 shallbeconsideredasWorldWarIservice;]
+20 [(b)](a) "WorldWarII"betweenDecember7,1941andDecember31,1946;
+21 [(c)](b) "KoreanConflict"betweenJune25,1950andJanuary31,1955;
+22 [(d)](c) "VietnamConflict"betweenDecember22,1961andMay7,1975;
+23 [(e)] (d) "Vietnam Conflict" between July 1, 1958 and December 22, 1961, if the resident
+24 earnedtheVietnamservicemedalorthearmedforcesexpeditionarymedal;
+25 [(f)] (e) "Persian Gulf War" between August 2, 1990 and the date thereafter prescribed
+26 byPresidentialproclamationorbylaw;[and]or
+27 [(g)] (f) Any other war or armed conflict that has occurred since May 8, 1975, and in
+28 which the resident earned an armed forces expeditionary medal or theater of operations service
+29 medal.
+30 2 AllVeterans'TaxCredit. AmendRSA72:28-b,IVtoreadasfollows:
+
+SB3333-ASINTRODUCED
+-Page2-
+1 72:28-b AllVeterans'TaxCredit.
+2 IV. A person shall qualify for the all veterans' tax credit if the person is a resident of this
+3 state who is a veteran, as defined in RSA 21:50, and served [not less than 90 days on active service]
+4 in the armed forces of the United States and continues to serve or was discharged of a character
+5 outlinedinRSA21:50[oranofficerwhocontinuestoserveorwashonorablyseparatedfromservice;]
+6 or the spouse or surviving spouse of such resident, provided that training for active duty or state
+7 active duty by a member of the national guard or reserve shall be included as service under this
+8 paragraph; provided however that the person is not eligible for and is not receiving a credit under
+9 RSA72:28orRSA72:35.
+10 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

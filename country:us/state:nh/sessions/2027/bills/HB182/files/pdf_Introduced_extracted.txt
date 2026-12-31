@@ -1,0 +1,75 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB182 -ASINTRODUCED
+2027SESSION
+27-0556
+06/08
+182
+HOUSEBILL
+ANACT relative to the approval of inland fishery administrative rules by the fish and
+gamecommission.
+SPONSORS: Rep.Goley,Hills.21;Rep. Baroody,Hills.16;Rep. Spillane,Rock.2;Rep. Ouellet,
+Coos 3; Rep. Egan, Graf. 1; Rep. Leishman, Hills. 33; Rep. Soucy, Merr. 21; Sen.
+Pearl,Dist17
+COMMITTEE: FishandGameandMarineResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the fish and game commission to approve inland fisheries administrative rules
+priortofinaladoptionandkeepstheexecutivedirectorastherulemakingadministrativeofficer.
+Thisbillisattherequestofthefishandgamecommission.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB182-ASINTRODUCED
+27-0556
+06/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the approval of inland fishery administrative rules by the fish and
+gamecommission.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 FishandGameCommission;PowersandDuties. AmendRSA206:10,Itoreadasfollows:
+2 I. It shall be the duty of the executive director to function as the chief administrator of the
+3 commissionandtoprotect,propagateand preservethefish, game,andwildliferesourcesofthestate
+4 and to protect and conserve nongame birds of the state. The executive director shall, subject to the
+5 limitations hereinafter set forth, have the power and authority to adopt and enforce rules, pursuant
+6 to RSA 541-A, for the adequate and effective control, management, restoration, conservation, and
+7 regulation of the fish, game, bird, and wildlife resources of the state, including rules designed to
+8 prohibit or otherwise regulate nonagricultural activities which may cause the introduction or spread
+9 ofinfectious diseaseinthestate'swildliferesources. Suchpowerand authorityshall include: (a) the
+10 right,afterconsultationwiththecommission,tosetandchargefeesadoptedpursuanttoRSA541-A,
+11 (b) the right to open and close the season for taking fish, game, birds, and wildlife, and (c) the right
+12 to fix the size, number and weight limits, and other conditions governing the method and manner of
+13 takingthe same. Such power and authority may be exercised with reference to the state as a whole,
+14 or for any specified county or part thereof, or for any lake, pond, stream, or part thereof.
+15 Notwithstanding any other provision of this title, the adoption, readoption, or repeal of a
+16 rule relating to inland fisheries shall be subject to the prior approval of the fish and game
+17 commissionasprovidedinRSA211:1-b.
+18 2 New Section; Inland Fisheries; Commission Approval of Rules. Amend RSA 211 by inserting
+19 aftersection1-athefollowingnewsection:
+20 211:1-b InlandFisheries;CommissionApprovalofRules.
+21 I. The executive director may adopt, amend, readopt, or repeal rules pursuant to RSA 541-A
+22 relating to inland fisheries only with the approval of the fish and game commission. This
+23 requirement applies to rules adopted under RSA 206:10 or any other provision of this title
+24 concerningfreshwaterfishorfishingintheinlandwatersofthestate.
+25 II. Rulessubjecttoapprovalunderthissectionincluderulesconcerning:
+26 (a) Openandclosedseasons;
+27 (b) Dailycatchandpossessionlimits;
+28 (c) Length,size,andweightlimits;
+29 (d) Lawfulmethodsandmanneroftakingfish;
+30 (e) Specialregulationsfordesignatedlakes,ponds,riversandstreams;and
+
+HB182 -ASINTRODUCED
+-Page2-
+1 (f) Baitandbaitfish.
+2 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

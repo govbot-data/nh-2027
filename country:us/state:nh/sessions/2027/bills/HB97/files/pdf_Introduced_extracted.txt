@@ -1,0 +1,100 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB97-FN-ASINTRODUCED
+2027SESSION
+27-0010
+07/08
+97-FN
+HOUSEBILL
+ANACT relative to the percentage of revenue from the business enterprise tax deposited
+intotheeducationtrustfund.
+SPONSORS: Rep.Schamberg,Merr.6
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the percentage of revenue from the business enterprise tax deposited in the
+educationtrustfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB97-FN-ASINTRODUCED
+27-0010
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the percentage of revenue from the business enterprise tax deposited
+intotheeducationtrustfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 BusinessEnterpriseTax;DistributionofFunds. AmendRSA77-E:14,Itoreadasfollows:
+2 I. The commissioner shall determine [39] 59 percent of the revenue produced by the tax
+3 imposed by RSA 77-E:2 for each fiscal year and shall certify such amounts to the state treasurer by
+4 October1ofthatyearfordepositintheeducationtrustfundestablishedbyRSA198:39.
+5 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0010
+11/30/2026
+HB 97-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the percentage of revenue from the business enterprise tax
+deposited into the education trust fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+GeneralFundrevenuewilldecreaseandEducationTrust
+Fundrevenuewillincreasebyanindeterminableamount;
+Revenue $0
+howevertotalBusinessEnterpriseTaxrevenuecollected
+doesnotchange.
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill increases the portion of the Business Enterprise Tax (BET) distributed to the Education Trust Fund
+(ETF) from 39% to 59%. It is not known how much BET revenue will be collected each year to provide the
+fiscalimpactofthis billontheindividualfunds. However,usingtheFY2027revenue planfor business taxes
+of$1,185.8 million,the DepartmentofRevenueAdministrationis abletoprovideanestimateofthe potential
+fiscal impact based on historical splits between the BET and Business Profits Tax (BPT). It is estimated the
+BETportionoftherevenueplanforbusinesstaxeswillbe$294.0millioninFY2027.Asaresultitisestimated
+theincreaseinEducationTrustFundrevenuewillbe$58.0millionandthedecreaseinGeneralFundrevenue
+willbe$58.0million. Seetable1below:
+Table1:BusinessEnterpriseTaxGeneralFundandEducationTrustFundSplits
+FY2027 CurrentLaw ProposedLaw Variance
+
+BET
+Revenue
+Plan General Education General Education General Education
+Fund TrustFund Fund TrustFund Fund TrustFund
+$294.0 $179.3 $ 114.7 $120.5 $ 173.5 $(58.8) $ 58.8
+Split 61.0% 39.0% 41.0% 59.0% -20.0% 20.0%
+It should be noted the BET having a different split between the General Fund and the Education Trust Fund
+from the BPT may impact revenue reporting and result in incongruities between the reported fund splits in a
+given fiscal year and the actual splits being made at the time of the deposits. With the fund splits for both
+business taxes the same, reallocation between the two taxes does not require reallocation between the two
+funds. However, when the two taxes have different fund splits, a reallocation between taxes also requires a
+reallocation between funds. Adjustments are often made in a different fiscal year than the fiscal year the
+revenue is receivedbecause mostbusiness taxpayers initially make quarterly estimatedpayments or payments
+onextension. Inthesecases,theDepartmenthasprocessesinplacetosplittherevenuereceivedbetweenBPT
+and BET based on historical data. The final split between the two taxes is not known until the taxpayer files
+theirreturn,whichmaybe9to18monthsafterreceiptofthefirstestimate.Consequently,manyreallocations
+occurinadifferentfiscalyearthanthefiscalyearthattherevenueisreceived. BecausetheBPTETFsplitwill
+remain unchanged at 39% but the BET ETF split will increase to 59%, any revenue initially overallocated to
+BET prior to receipt of the return will appear as a reduction to ETF revenue and increase to General Fund
+revenueinafuturefiscalyear.
+ThebillwillnotresultinanyadditionaladministrativecoststhatcannotbeabsorbedbytheDepartment.
+SOURCE(S)
+DepartmentofRevenueAdministration

@@ -1,0 +1,60 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB266 -ASINTRODUCED
+2027SESSION
+27-1530
+06/09
+266
+SENATEBILL
+ANACT relativetotherenominationofteachers.
+SPONSORS: Sen. Bell, Dist 18; Sen. McLaughlin, Dist 9; Sen. Watters, Dist 4; Rep. Bricchi,
+Merr.15
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill reduces from 5to 3 consecutive years of teaching required for ateacher to be entitled to
+notificationandahearingwheretheteacherisnotreappointed.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB266-ASINTRODUCED
+27-1530
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotherenominationofteachers.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 School Boards; Failure to Renominated or Reelected. Amend RSA 189:14-a, I(c) to read as
+2 follows:
+3 (c) Any such teacher who has taught for [5] 3 consecutive years or more in the teacher's
+4 current school district[, or who taught for 3 consecutive years or more in the teacher's current school
+5 district before July 1, 2011,] and who has been so notified may request in writing within 10 days of
+6 receipt of said notice a hearing before the school board and may in said request ask for reasons for
+7 failure to be renominated or reelected. For purposes of this section only, a leave of absence shall not
+8 interrupt the consecutive nature of a teacher's service, but neither shall such a leave be included in
+9 the computation of a teacher's service. Computation of a teacher's service for any other purposes
+10 shall not be affected by this section. The notice shall advise the teacher of all of the teacher's rights
+11 under this section. The school board, upon receipt of said request, shall provide for a hearing on the
+12 requesttobeheldwithin15days. Theschoolboardshallissueitsdecisioninwritingwithin15days
+13 ofthecloseofthehearing.
+14 2 School Boards; Failure to be Renominated or Reelected. Amend RSA 189:14-a, II to read as
+15 follows:
+16 II. Any teacher who has a professional standards certificate from the state board of
+17 educationshallbeentitledtoalloftherightsfornotificationandhearinginparagraphsI(b),III,and
+18 IVofthissectionif[:
+19 (a)]theteacherhastaughtfor[5]3consecutiveyearsormoreinanyschooldistrictinthe
+20 stateandhastaughtfor[3]2consecutiveyearsormoreintheteacher'scurrentschooldistrict[;or
+21 (b) Before July 1, 2011, the teacher taught for 3 consecutive years or more in any school
+22 district in the state and taught for 2 consecutive years or more in the teacher's current school
+23 district].
+24 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

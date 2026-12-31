@@ -1,0 +1,68 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB22 -ASINTRODUCED
+2027SESSION
+27-0295
+02/09
+22
+SENATEBILL
+ANACT relativetoracetracknuisanceimmunity.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Abbas, Dist 22; Sen. McConkey, Dist 3; Sen. Pearl,
+Dist 17; Sen. Rochefort, Dist 1; Sen. Creighton, Dist 8; Rep. Bernardy, Rock. 36;
+Rep.Weyler,Rock.14;Rep.L.Walsh,Rock.15
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill exempts racing facilities and racetracks from nuisance actions when brought by a real
+property owner located in the area of the racing facility, when the real property was purchased or
+built after the racing facility or racetrack was built. This bill further prohibits political subdivisions
+from adopting or enforcing any ordinance, resolution, or regulation that would restrict, limit, or
+prohibittheoperationofaracingfacilityorracetrackinamannerinconsistentwiththisimmunity.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB22-ASINTRODUCED
+27-0295
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoracetracknuisanceimmunity.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Motorsports Facilities. Amend RSA 674 by inserting after section 674:84
+2 thefollowingnewsubdivision:
+3 MotorsportsFacilities
+4 674:85 Definitions.
+5 Inthissubdivision:
+6 I. "Racing facility area" means the area within a 5-mile radius from the perimeter of the
+7 propertyorcontiguousgroupofpropertieswherearacingfacilityislocated.
+8 II. "Racing facility and racetrack" means a designated area or facility where competitive
+9 vehicle and motorsport races are conducted. This includes tracks, spectator areas, and garages, as
+10 wellasanyassociatedgrounds,buildings,orappurtenancesusedtooperatetheraces.
+11 674:86 NuisanceExemption.
+12 I. Racing facilities and racetracks shall be immune to any action brought by a surrounding
+13 property owner under any nuisance, taking, or other theory if the racing facility or racetrack was
+14 built before the surrounding real property owner purchased or built real property in the area of the
+15 racingfacilityorracetrack.
+16 II. This immunity shall apply to any lawful change of the size, scope, configuration,
+17 technology,ortypeofracingconductedattheracingfacilityandracetrack.
+18 674:87 Ordinances;Construction.
+19 I. No political subdivision of this state may adopt or enforce any ordinance, resolution, or
+20 regulation that would restrict, limit, or prohibit the operation of a racing facility or racetrack in a
+21 mannerinconsistentwiththissubdivision.
+22 II. This subdivision shall not exempt racing facilities from compliance with state or federal
+23 environmentallawsorhealthandsafetyregulations.
+24 2 Applicability. This act shall apply to claims against racing facilities and racetracks that were
+25 located in the state prior to the date the surrounding real property owner bringing the claim
+26 acquired or improved the real property and shall apply to all claims filed on or after the effective
+27 dateofthisact,regardlessofthedateonwhichthecauseofactionisallegedtohavearisen.
+28 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

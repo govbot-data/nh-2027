@@ -1,0 +1,121 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB262 -ASINTRODUCED
+2027SESSION
+27-0689
+11/09
+262
+SENATEBILL
+ANACT relativetheconfidentialityofdivorcerecords.
+SPONSORS: Sen.Reardon,Dist15;Sen.Altschiller,Dist24
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes rules governing the confidentiality of records of divorce proceedings and
+allowsforpetitionstosealdivorcerecords.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB262-ASINTRODUCED
+27-0689
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetheconfidentialityofdivorcerecords.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Sections; Annulment, Divorce, and Separation; Miscellaneous Provisions. Amend RSA
+2 458byinsertingaftersection51-athefollowingnewsections:
+3 458:51-b ConfidentialityofCertainDivorceRecords.
+4 I. Forpurposesofthissection:
+5 (a) "Uncontested divorce" means a divorce proceeding in which both parties agree to the
+6 dissolution of the marriage and all material terms of settlement and no evidentiary hearing on
+7 contestedissuesisrequired.
+8 (b) "Sensitive financial information" means financial affidavits, tax returns, financial
+9 statements, ban records, retirement account information, investment accounts, credit reports,
+10 property valuations, debt schedules, or any document revealing personal financial account numbers
+11 oridentifyingfinancialdata.
+12 (c) "Financial settlement terms" means the terms of any agreement or court order
+13 allocatingproperty,assets,debts,orfinancialobligationsbetweenthepartiestoadivorce.
+14 II. In any uncontested divorce proceeding in which no minor children are involved, the
+15 following records shall be confidential and not available for public inspection unless otherwise
+16 orderedbythecourtpursuanttoparagraphVI:
+17 (a) Financialaffidavitsandsupportingdocumentation.
+18 (b) Taxreturnsandfinancialstatementsfiledwiththecourt.
+19 (c) Property settlement agreements or stipulations containing financial settlement
+20 terms.
+21 (d) Exhibits or documentation describing the assets, liabilities, or financial positions of
+22 theparties.
+23 (e) Any filing containing personal financial account numbers or identifying financial
+24 data.
+25 III.(a) In an uncontested divorce that involves no minor children, any portion of a court
+26 decree, stipulation, or order that describes or incorporates the specific financial settlement terms
+27 betweenthepartiesshallbe:
+28 (1) Filedunderseal;or
+29 (2) Redactedfromthepubliclyaccessibleversionofthedecree.
+30 (b) Apublicversionofthedecreeshallremainavailablestatingonly:
+31 (1) Thatthemarriageisdissolved;
+
+SB262 -ASINTRODUCED
+-Page2-
+1 (2) Thedateofthedecree;
+2 (3) Thecourtissuingthedecree;and
+3 (4) Anynonfinancialtermsoftheorder.
+4 IV. Notwithstandingtheprovisionsofthissection,thefollowingshallremainpublicrecords:
+5 (a) Thecasedocketandcasecaption.
+6 (b) Thefilingdateofthedivorcepetition.
+7 (c) The final decree of divorce, with confidential financial terms redacted where
+8 applicable.
+9 (d) Courtordersunrelatedtofinancialsettlementterms.
+10 (e) Records necessary to demonstrate that the court exercised jurisdiction and issued a
+11 lawfuldecree.
+12 V. Thissectionshallnotapplyto:
+13 (a) Divorceproceedingsinvolvingminorchildren.
+14 (b) Divorceproceedingsinvolvingcontestedissuesrequiringjudicialfact-finding.
+15 (c) Casesinvolvingallegationsofabuse,fraud,ormisconductaffectingthirdparties.
+16 (d) Proceedings in which the court determines that disclosure of financial settlement
+17 termsisnecessarytoprotectthepublicinterest.
+18 VI. A court may authorize disclosure of confidential records or financial settlement terms
+19 uponwrittenmotionandafindingthat:
+20 (a) Acompellingpublicinterestrequiresdisclosure;
+21 (b) Therequestisnarrowlytailoredtoservethatinterest;and
+22 (c) No reasonable alternative exists to protect the confidentiality of sensitive financial
+23 information.
+24 VII. Thejudicialbranchmayadoptrulesrequiring:
+25 (a) Redaction of financial account numbers and identifying financial information in all
+26 divorcefilings.
+27 (b) Proceduresforfilingconfidentialfinancialsettlementdocumentsunderseal.
+28 (c)Maintenanceofbothpublicandconfidentialversionsofdecreeswhereappropriate.
+29 VIII. Nothinginthissectionshallbeconstruedto:
+30 (a) Limittheopennessofcourtproceedings;
+31 (b) Restrictaccesstojudicialrulingsnecessaryforpublicoversightofthecourts;or
+32 (c) Altertheconstitutionalprinciplesofopencourtsasrecognizedbythesupremecourt.
+33 IX. Records subject to confidentiality under this section shall be sealed or redacted only
+34 upon the written request and consent of both parties to the divorce. Where both parties jointly
+35 request the sealing or redaction of records under this section, the court shall grant such request
+36 unlessitfindsthat:
+37 (a) Compellingpublicinterestrequiresthattherecordsremainpublic;or
+
+SB262 -ASINTRODUCED
+-Page3-
+1 (b) Sealing the records would impair the rights of a third party or the administration of
+2 justice
+3 458:51-c PetitiontoSealCertainPriorDivorceProceedingRecords.
+4 I. Any person who was granted a divorce within 15 years prior to the effective date of this
+5 sectionmay petitionthe court toseal or redact records consistent with the provisions of RSA 458:51-
+6 b. Uponjointrequestofbothformerspouses,thecourtshallordersuchrecordssealedorredactedin
+7 accordancewithRSA458:51-bunlessthecourtfindsthat:
+8 (a) Acompellingpublicinterestrequiresthattherecordsremainpublic;or
+9 (b) Sealingtherecordswouldmateriallyaffecttherightsofthirdparties.
+10 II. Petitions filed pursuant to this section may be determined without a hearing unless the
+11 courtdeterminesthatahearingisnecessary.
+12 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

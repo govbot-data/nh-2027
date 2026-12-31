@@ -1,0 +1,235 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB173-FN-ASINTRODUCED
+2027SESSION
+27-0619
+11/09
+173-FN
+SENATEBILL
+ANACT relative to the rights of individuals with disabilities to receive public services in
+integratedsettings.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Bell, Dist 18; Sen. Carson, Dist 14; Sen. Chandley,
+Dist 11; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist 17; Sen. Telerski, Dist 13; Sen.
+Webber, Dist 2; Rep. Brooks, Rock. 9; Rep. Major, Rock. 9; Rep. L. Walsh, Rock.
+15;Rep.Wallner,Merr.19
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines integrated setting and public entity, extends the definition of reasonable
+accommodation to potentially include modifying policies to avoid discrimination unless it would
+cause undue financial burden or fundamentally alter the service, makes equal access to integrated
+services a civil right, and makes it an unlawful discriminatory practice to refuse to provide
+community-based services in integrated settings to persons with disabilities where certain elements
+aremet.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB173-FN-ASINTRODUCED
+27-0619
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the rights of individuals with disabilities to receive public services in
+integratedsettings.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 State Commission for Human Rights; Definitions. Amend RSA 354-A:2, IX-XIV-e to read as
+2 follows:
+3 IX. "Familial status" means one or more individuals, who have not attained the age of 18
+4 yearsofage,andaredomiciledwith:
+5 (a) A parent, grandparent or another person having legal custody of such individual or
+6 individuals;or
+7 (b) The designee of such parent or other person having such custody, with the written
+8 permissionofsuchparentorotherperson.
+9 "Familial status" also means any person who is pregnant or is in the process of securing legal
+10 custodyofanyindividualwhohasnotattainedtheageof18years.
+11 IX-a. "Integrated setting" means a community-based setting that provides persons
+12 withdisabilitiesopportunitiestolive,work,orreceiveserviceinthegreatercommunity.
+13 X. "Labor organization" includes any organization which exists and is constituted for the
+14 purpose, in whole or in part, of collective bargaining or of dealing with employers concerning
+15 grievances, terms or conditions of employment, or of other mutual aid or protection in connection
+16 withemployment.
+17 XI. "Multiple dwelling" means 2 or more dwellings, as defined in paragraph V, occupied by
+18 familieslivingindependentlyofeachother.
+19 XII. "Nationalorigin"includesancestry.
+20 XIII. "Person" includes one or more individuals, partnerships, associations, corporations,
+21 legal representatives, mutual companies, joint-stock companies, trusts, trustees in bankruptcy,
+22 receivers,andthestateandallpoliticalsubdivisions,boards,andcommissionsthereof.
+23 XIV. "Place of public accommodation" includes any inn, tavern or hotel, whether conducted
+24 for entertainment, the housing or lodging of transient guests, or for the benefit, use or
+25 accommodations of those seeking health, recreation or rest, any restaurant, eating house, public
+26 conveyance on land or water, bathhouse, barbershop, theater, golf course, sports arena, health care
+27 provider, and music or other public hall, store or other establishment which caters or offers its
+28 services or facilities or goods to the general public. "Public accommodation" shall not include any
+29 institutionorclubwhichisinitsnaturedistinctlyprivate.
+30 XIV-a. "Public entity" means a state agency as defined in RSA 21-G:5, IV and any
+
+SB173-FN-ASINTRODUCED
+-Page2-
+1 agency, authority, department, or office of the state or of any county, town, municipal
+2 corporation, school district, school administrative unit, chartered public school, or other
+3 politicalsubdivision.
+4 [XIV-a] XIV-b. "Qualified individual with a disability" means an individual with a disability
+5 who,withorwithoutreasonableaccommodation[,]:
+6 (a) Meets the eligibility requirements to receive services or participate in
+7 programsofferedbyapublicentity;or
+8 (b) Can perform the essential functions of the employment position that such individual
+9 holds or desires. For the purposes of this chapter, consideration shall be given to the employer's
+10 judgment as to what functions of a job are essential, and if an employer has prepared a written
+11 description before advertising or interviewing applicants for the job, this description shall be
+12 consideredevidenceoftheessentialfunctionsofthejob.
+13 [XIV-b]XIV-c. "Reasonableaccommodation"mayinclude:
+14 (a) Making existing facilities used by employees readily accessible to and usable by
+15 individualswithdisabilities.
+16 (b) Job restructuring, part-time or modified work schedules, reassignment to a vacant
+17 position, acquisition or modification of equipment or devices, appropriate adjustment or
+18 modifications of examinations, training materials or policies, the provision of qualified readers or
+19 interpreters,andothersimilaraccommodationsforindividualswithdisabilities.
+20 (c) Making reasonable modifications in policies, practices, or procedures when
+21 necessary to avoid discrimination on the basis of disability unless the modification would
+22 fundamentally alter the nature of the service, program, or activity at issue, or result in an
+23 unduefinancialburden.
+24 [XIV-c] XIV-d. "Sexual orientation" means having or being perceived as having an
+25 orientationforheterosexuality, bisexuality,or homosexuality. This definitionis intendedtodescribe
+26 the status of persons and does not render lawful any conduct prohibited by the criminal laws of this
+27 state or impose any duty on a religious organization. This definition does not confer legislative
+28 approvalofsuchstatus,butisintendedtoassurebasicrightsaffordedunderthischapter.
+29 [XIV-d]XIV-e. "Unduehardship"meansanactionrequiringsignificantdifficultyorexpense,
+30 when considered in light of the factors set forth in this paragraph. In determining whether an
+31 accommodationwouldimposeanunduehardshiponanemployer,factorstobeconsideredinclude:
+32 (a) Thenatureandcostoftheaccommodationneededunderthischapter.
+33 (b) The overall financial resources of the facility involved in the provision of the
+34 reasonable accommodation; the number of persons employed at such facility; the effect on expenses
+35 andresources,ortheimpactotherwiseofsuchaccommodationupontheoperationofthefacility.
+36 (c) The overall financial resources of the employer; the overall size of the business of an
+37 employer with respect to the number of its employees; and the number, type, and location of its
+
+SB173-FN-ASINTRODUCED
+-Page3-
+1 facilities.
+2 (d) The type of operation or operations of the employer, including the composition,
+3 structure, and functions of the workforce of such employer; the geographic separateness,
+4 administrative,orfiscalrelationshipofthefacilityinquestiontotheemployer.
+5 [XIV-e] XIV-f. "Gender identity" means a person's gender-related identity, appearance, or
+6 behavior, whether or not that gender-related identity, appearance, or behavior is different from that
+7 traditionally associated with the person's physiology or assigned sex at birth. Gender-related
+8 identity may be shown by providing evidence including, but not limited to, medical history, care or
+9 treatment of the gender-related identity, consistent and uniform assertion of the gender-related
+10 identity, or any other evidence that the gender-related identity is sincerely held as part of a person's
+11 core identity provided, however, that gender-related identity shall not be asserted for any improper
+12 purpose.
+13 2 State Commissionfor HumanRights; Procedure onComplaints. Amend RSA 354-A:21, I(a) to
+14 readasfollows:
+15 I.(a) Any person claimingto be aggrieved by anunlawful discriminatory practice may make,
+16 sign and file with the commission a verified complaint in writing which shall state the name and
+17 address of the person, employer, labor organization, employment agency, public entity, or public
+18 accommodation alleged to have committed the unlawful discriminatory practice complained of and
+19 which shall set forth the particulars thereof and contain such other information as may be required
+20 by the commission. The attorney general or one of the commissioners may, in like manner, make,
+21 sign,andfilesuchcomplaint.
+22 3 State Commission for Human Rights; Procedure on Complaints. Amend RSA 354-A:21, II(b)
+23 toreadasfollows:
+24 (b) In case of failure to eliminate an unlawful discriminatory practice complained of, or
+25 in advance thereof, if, in the judgment of the commissioner making the investigation, circumstances
+26 so warrant, the commissioner shall cause to be issued and served in the name of the commission, a
+27 written notice, together with a copy of such complaint, as the same may have been amended,
+28 requiring the person, employer, labor organization, public entity, or employment agency named in
+29 such complaint, hereinafter referred to as respondent, to answer charges of such complaint at a
+30 hearing before 3 members of the commission, designated by the chair and sitting as the commission,
+31 at a time and place to be fixed by the chair and specified in such notice. The place of any such
+32 hearingshallbetheofficeofthecommissionorsuchotherplaceasmaybedesignatedbyit.
+33 4 New Subdivision; Integrated Settings for Programs and Services Administered by Public
+34 Entities. AmendRSA354-Abyinsertingaftersection38thefollowingnewsubdivision:
+35 IntegratedSettingsforProgramsandServicesAdministeredbyPublicEntities
+36 354-A:39 Equal Access to Integrated Services a Civil Right. The opportunity for individuals
+37 with disabilities to receive, use, and enjoy public services and programs and activities in integrated
+
+SB173-FN-ASINTRODUCED
+-Page4-
+1 settings is hereby recognized and declared to be a civil right. A public entity shall administer
+2 services, programs, and activities in the most integrated setting appropriate to the needs of persons
+3 with disabilities, provided such individuals meet all applicable eligibility requirements for receipt of
+4 suchservices,programs,oractivities.
+5 354-A:40 Unlawful Discriminatory Practices in Public Services and Programs. It shall be an
+6 unlawful discriminatory practice for any public entity to refuse to administer community-based
+7 services,programs,oractivitiesinintegratedsettingstopersonswithdisabilitieswhen:
+8 I. Suchservicesareappropriate;
+9 II. Theaffectedpersonsdonotopposecommunity-basedservices;and
+10 III. Community-based services can be reasonably accommodated taking into account the
+11 resources available to the entity and the needs of others who are receiving disability services from
+12 theentity.
+13 5 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0619
+12/21/2026
+SB 173-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the rights of individuals with disabilities to receive public
+services in integrated settings.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $133,000 $125,000 $132,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+The Office is unable to provide a complete fiscal note for this bill as it is awaiting information from the
+Department of Health and Human Services. The Department was contacted on 12/08/2026 for a fiscal
+noteworksheet. Whencompleted,arevisedfiscalnotewillbeforwardedtotheSenateClerk'sOffice.
+METHODOLOGY
+Thisbillestablishestherightsofindividualswithdisabilitiestoreceivepublicservicesandparticipateinpublic
+programs and activities in integrated settings. The bill makes it an unlawful discriminatory practice for public
+
+entities to refuse to provide community-based services in integrated settings when such services are
+appropriate, the individuals do not oppose such services, and the services can be reasonably accommodated
+with the resources available to the public entity. The bill also expands the jurisdiction of the Commission for
+HumanRightstoinvestigatecomplaintsrelatingtotheseprovisions.Thebilltakeseffectuponpassage.
+The Commission for Human Rights states this bill would increase both the number and complexity of
+discriminationcomplaints filed withthe Commission. These complaints would require specialized knowledge
+of disability services, institutional settings, and community-based services. The Commission anticipates the
+needtoprioritizethesecomplaints,whichcouldresultindelaysinprocessingotherdiscriminationcomplaints.
+To address the anticipated increase in workload, the Commission estimates it would need at least one
+additionalfull-time Compliance Officer (SOC 11-05, Step3) with specializedexperience in disability services,
+startingJuly1,2027.Inadditiontotheposition,theCommissionanticipatesadditionalannualexpendituresof
+less than $10,000. The Commission states these expenditures cannot be absorbed within its existing budget.
+The actual fiscal impact will depend on the number and complexity of complaints filed. The estimated costs
+associatedwiththepositionareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+ComplianceOfficer(SOC11-05,Step3)
+Salary $73,000 $76,000 $80,000
+Benefits $45,000 $47,000 $50,000
+MiscellaneousCosts $4,000 $2,000 $2,000
+TotalEstimatedCostsforPosition $122,000 $125,000 $132,000
+Note:Thisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+To the extent counties, municipalities, and school districts are required to modify the delivery of existing
+services or provide additional community-based services to comply with the provisions of this bill,
+expendituresmayincrease.Thefiscalimpactcannotbequantifiedastheextenttowhichpublicentitieswould
+needtomodifytheirexistingprogramsandservicesisunknown.
+ItisanticipatedthefiscalimpactofthisbillwillbegininFY2028.
+SOURCE(S)
+HumanRightsCommission

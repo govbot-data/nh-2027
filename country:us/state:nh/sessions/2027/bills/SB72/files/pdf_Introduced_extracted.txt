@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB72-ASINTRODUCED
+2027SESSION
+27-0551
+07/05
+72
+SENATEBILL
+ANACT makingtechnicalcorrectionstotheapplicabilityofvarioustaxstatutes.
+SPONSORS: Sen.Rochefort,Dist1
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Changestheeffectivedateofanincreaseintheaggregatecapofabusinessprofitstaxcredit.
+II. Clarifiestheapplicabilityofvariouschangestobusinesstaxstatutes.
+III. Removesanobsoletereferencetotherepealedinterestanddividendstax.
+Thisbillisarequestofthedepartmentofrevenueadministration.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB72-ASINTRODUCED
+27-0551
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT makingtechnicalcorrectionstotheapplicabilityofvarioustaxstatutes.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 BusinessProfitsTaxCredits;EffectiveDates. Amend2026,338:4,IIItoreadasfollows:
+2 III. Theremainderofthisactshalltakeeffect[January1,2028]July1,2027.
+3 2 Applicability;BusinessTaxes.
+4 I. RSA77-A:5, XIII(a)(1),asamended by2026,338:1,shall beapplicablebeginningwithtax
+5 creditsissuedinfiscalyear2028.
+6 II. RSA 77-A:6, XIII(a)(2)(C), as amended by 2026, 338:2, shall be applicable beginning with
+7 taxableperiodsendingonorafterJune30,2026.
+8 III. RSA 77-E:5, I, as amended by 2026, 280:1, shall be applicable to taxable periods ending
+9 onorafterDecember31,2027.
+10 3 Repeal. RSA 77-G:1, VIII-a, relative to the application of the education tax credit to the
+11 interestanddividendtax,isrepealed.
+12 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

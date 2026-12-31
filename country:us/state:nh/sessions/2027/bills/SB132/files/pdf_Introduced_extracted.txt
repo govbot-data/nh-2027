@@ -1,0 +1,146 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB132-FN-ASINTRODUCED
+2027SESSION
+27-0522
+09/08
+132-FN
+SENATEBILL
+ANACT relative to remote employment opportunities for inmates and establishing a
+remoteemploymentandeducationalopportunitiesfund.
+SPONSORS: Sen.Watters, Dist4; Sen. Abbas,Dist 22; Sen.Fenton, Dist 10;Sen. Harned, Dist
+7; Sen. Long, Dist 20; Sen. McLaughlin, Dist 9; Sen. Telerski, Dist 13; Sen.
+Webber,Dist2
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Allows the commissioner of the department of corrections to permit inmates in state
+correctional facilities to participate in remote work opportunities and sets guidelines for the
+allocationoftheincomeoftheinmates.
+II. Establishes a remote employment and educational opportunities fund, for the purpose of
+developing, implementing, administering, maintaining, and expanding remote employment and
+educationalopportunitiesforinmatesincarceratedinstatecorrectionalfacilities.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB132-FN-ASINTRODUCED
+27-0522
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to remote employment opportunities for inmates and establishing a
+remoteemploymentandeducationalopportunitiesfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 PurposeandFindings. Thegeneralcourtfindsthat:
+2 I. Providing inmates incarcerated in state correctional facilities with opportunities to
+3 participate in remote employment through department-approved employers promotes financial
+4 responsibility,self-sufficiency,andsuccessfulreintegrationintothecommunity.
+5 II. Gainful employment provides inmates with an opportunity to earn fair compensation,
+6 enabling them to satisfy financial obligations, including victim restitution, fines, and fees; provide
+7 financial support to their dependents and families; and meet applicable state and federal tax
+8 obligations.
+9 III. Allowing inmates to accumulate personal savings prior to release provides a financial
+10 foundation for successful reentry and reduces the likelihood of reliance on public assistance and
+11 othersocialwelfareprogramsfollowingincarceration.
+12 IV. Remote employment opportunities benefit both inmates and participating employers by
+13 expanding access to employment while allowing inmates to develop valuable professional skills,
+14 maintainemploymenthistories,andestablishfinancialstabilitybeforereturningtothecommunity.
+15 V. Supporting meaningful employment opportunities for incarcerated individuals advances
+16 the department of corrections' rehabilitative mission, promotes accountability, benefits victims and
+17 families,andcontributestosaferandstrongercommunities.
+18 2 New Sections; Sentences. Amend RSA 651 by inserting after section 25 the following new
+19 sections:
+20 651:25-a RemoteWorkforStateInmates.
+21 I. The commissioner of the department of corrections mayauthorize inmates incarcerated in
+22 state correctional facilities to engage in remote employment for department-approved public or
+23 private employers, provided that such employment is determined to be in the best interest of the
+24 inmate and the state. Remote employment shall be subject to eligibility requirements, security
+25 protocols,monitoring,andotherconditionsestablishedbythedepartmentpursuanttoparagraphIV.
+26 II. AninmateauthorizedtoparticipateinremoteemploymentpursuanttoparagraphIshall
+27 receive fair compensation for the work performed, subject to applicable state and federal wage and
+28 employmentlawsandanyrequirementsestablishedbythedepartment.
+29 III. An inmate employed pursuant to this section shall surrender to the commissioner the
+30 inmate's total earnings less payroll deductions authorized by law, including income taxes. The
+
+SB132-FN-ASINTRODUCED
+-Page2-
+1 commissionershall:
+2 (a) Collectsuchcostsandfeesassociatedwiththeprisoner'sconfinementandtechnology
+3 costs associated with the program as the commissioner deems appropriate and reasonable. The
+4 commissioner shall deposit any amount collected into the inmate remote employment and
+5 educationalopportunitiesfundestablishedinRSA651:25-b.
+6 (b) Make restitution payments to individuals or organizations legally entitled to receive
+7 them,asprovidedunderRSA651:62throughRSA651:66.
+8 (c) Allowfortheinmatetoprovidefinancialsupportfortheinmate'sdependents.
+9 (d) Allow the inmate to draw from any remaining balance, a sufficient amount to cover
+10 incidentalexpenses.
+11 (e) Set aside a reasonable amount to pay the inmate upon release, and pay any such
+12 remainingbalancetotheinmateuponrelease.
+13 IV. The department of corrections shall adopt rules under RSA 541-A governing inmate
+14 participationinremoteemployment,including:
+15 (a) Criteriaforinmateeligibilityandapprovalforparticipation;
+16 (b) Standardsandproceduresforapprovingpublicandprivateemployers;
+17 (c) Requirements for compensation, payroll processing, and the distribution of earnings
+18 pursuanttoparagraphIII;
+19 (d) Security measures, supervision, monitoring, and restrictions necessary to maintain
+20 the safety and security of correctional facilities, department personnel, inmates, employers, and the
+21 public;and
+22 (e) Procedures for suspending or terminating remote employment privileges when
+23 necessary for institutional security, disciplinary reasons, operational requirements, or other
+24 legitimatecorrectionalpurposes.
+25 651:25-b InmateRemoteEmploymentandEducationalOpportunitiesFund.
+26 I. There is established a fund to be known as the inmate remote employment and
+27 educationalopportunitiesfund. Thisfundshallbenonlapsingandappropriatedtothecommissioner
+28 for the purpose of developing, implementing, administering, maintaining, and expanding remote
+29 employmentandeducationalopportunitiesforinmatesincarceratedinstatecorrectionalfacilities.
+30 II. The fund may be used for the purchase, maintenance, and upgrading of technology,
+31 computer equipment, software, Internet connectivity, cybersecurity measures, secure learning
+32 platforms,monitoringsystems,andotherinfrastructurenecessarytofacilitateandsafelyadminister
+33 remoteemploymentandeducationalprograms.
+34 III. The fund may also be used to support educational opportunities, including online
+35 courses, vocational and technical training, professional development, workforce readiness programs,
+36 industry-recognized certifications, continuing education, and other instructional programs designed
+37 to enhance inmates' knowledge, skills, employability, and opportunities for successful reintegration
+
+SB132-FN-ASINTRODUCED
+-Page3-
+1 intothecommunity.
+2 IV. Additionally, the fund may be used for program administration, staff training,
+3 educational materials, instructional resources, employer and educational institution coordination,
+4 curriculum development, and other operational expenses directly related to the successful
+5 implementationandcontinuedoperationofremoteemploymentandeducationalprograms.
+6 V. The commissioner shall deposit into the fund such portion of funds collected pursuant to
+7 RSA 651:25-a, attributable to inmates participating in remote employment or educational
+8 opportunities, as authorized bylaw and as determined by thecommissioner. The commissioner may
+9 alsoacceptgifts,grants,donations,andother contributionsfromanystate,federal,orprivatesource
+10 for deposit into the fund. The commissioner may expend such funds for the purposes specified in
+11 thissection.
+12 3 New Subparagraph; Application of Receipts. Amend RSA 6:12, I(b) by inserting after
+13 subparagraph(419)thefollowingnewsubparagraph:
+14 (420) Moneys deposited in the inmate remote employment and educational
+15 opportunitiesfundestablishedinRSA651:25-b.
+16 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0522
+12/18/2026
+SB 132-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to remote employment opportunities for inmates and establishing a
+remote employment and educational opportunities fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill as it is awaiting information from the Department of
+Corrections. The Department was contacted on 12/07/2026 for a fiscal note worksheet. When completed,
+thefiscalnotewillbeforwardedtotheSenateClerk'sOffice.

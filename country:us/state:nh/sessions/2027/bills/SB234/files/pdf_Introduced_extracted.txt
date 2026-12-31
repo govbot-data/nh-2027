@@ -1,0 +1,108 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB234-FN-ASINTRODUCED
+2027SESSION
+27-1409
+12/08
+234-FN
+SENATEBILL
+ANACT modifyingsnowmobileregistrationfees.
+SPONSORS: Sen. McConkey, Dist 3; Sen. Rochefort, Dist 1; Rep. Darby, Hills. 11; Rep. Knab,
+Rock.12;Rep.Ouellet,Coos3
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillincreasessnowmobileregistrationfeesforindividualresidentsandnonresidentswhodo
+notprovideproofofmembershipinanorganizedNewHampshirenonprofitsnowmobileclub.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB234-FN-ASINTRODUCED
+27-1409
+12/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT modifyingsnowmobileregistrationfees.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Snowmobiles;RegistrationFees;IndividualResidentRegistrationFeeIncreased. AmendRSA
+2 215-C:39,Itoreadasfollows:
+3 I. Individual resident registration-[$143] $173 for each snowmobile registration upon
+4 presentation of a valid driver's license issued to a New Hampshire resident 18 years of age or older.
+5 An individual resident registering a snowmobile who provides proof, at the time of registration, that
+6 the individual is a member of an organized New Hampshire nonprofit snowmobile club which is a
+7 memberoftheNewHampshireSnowmobileAssociationshallpay$113foreachsnowmobile.
+8 (a) The first [$103.30] $133.30 for each snowmobile registration registered by an
+9 individual who does not, at the time of registration, provide proof of membership in an organized
+10 New Hampshire nonprofit snowmobile club, or $73.30 of each snowmobile registration registered by
+11 anindividual who provides proof of membership in a snowmobile club as provided for in paragraph I
+12 of this section, shall be appropriated to the department of natural and cultural resources for the
+13 bureau'sgrant-in-aidprogrampursuanttoparagraphVII.
+14 (b) From the balance, $21.70from eachsnowmobile registration shall beappropriated to
+15 the department of natural and cultural resources for administration of the bureau for the purposes
+16 listed in paragraph VIII, and $18 from each snowmobile registration shall be appropriated to the
+17 departmentoffishandgameforthepurposeslistedinparagraphIX.
+18 2 Snowmobiles; Registration Fees; Individual Nonresident Registration Fee Increased. Amend
+19 RSA215-C:39,IIItoreadasfollows:
+20 III. Individual nonresident registration-[$153] $183 for each snowmobile registration. An
+21 individual nonresident registering a snowmobile who provides proof, at the time of registration, that
+22 the individual is a member of an organized New Hampshire nonprofit snowmobile club which is a
+23 memberoftheNewHampshireSnowmobileAssociation,shallpay$123foreachsnowmobile.
+24 (a) The first [$107.20] $137.20 of each snowmobile registration registered by an
+25 individual who does not, at the time of registration, provide proof of membership in an organized
+26 New Hampshire nonprofit snowmobile club, or $77.20 of each snowmobile registration registered by
+27 an individual who provides proof, at the time of registration, of membership as provided for in
+28 paragraph III of this section shall be appropriated to the department of natural and cultural
+29 resourcesforthebureau'sgrant-in-aidprogrampursuanttoparagraphVII.
+30 (b) From the balance, $23.50from eachsnowmobile registration shall beappropriated to
+31 the department of natural and cultural resources for administration of the bureau for the purposes
+
+SB234-FN-ASINTRODUCED
+-Page2-
+1 listed in paragraph VIII, and $22.30 from each snowmobile registration shall be appropriated to the
+2 departmentoffishandgameforthepurposeslistedinparagraphIX.
+3 3 EffectiveDate. ThisactshalltakeeffectMay1,2028.
+
+27-1409
+12/15/2026
+SB 234-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT modifying snowmobile registration fees.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillwillincreasestaterestrictedrevenue.Theestimatedimpactisoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $450,000IncreasePerYear
+RevenueFund(s) DNCROHRV&SnowmobileFund(GrantInAidAccount)
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill increases both resident and non-resident snowmobile registration fees by $30, for individuals who do
+not provide proof of membership in a qualifying New Hampshire snowmobile club. The additional revenue
+wouldbe credited as restricted revenue to the Departmentof Naturaland CulturalResources for the grant-in-
+aidprogram.Belowisasummaryofrecentsnowmobilenon-memberregistrations:
+SnowmobileRegistrations(Non-MemberRate)
+Season
+Average
+2024-2025 2025-2026
+Resident 8,294 9,547 8,921
+Non-Resident 5,845 6,547 6,196
+Total 14,139 16,094 15,117
+Basedonrecentregistrationactivitypresentedabove,itisassumedthisbill’simpactonstaterestrictedrevenue
+wouldincreaseby$450,000annually(~15,000registrationsX$30).
+SOURCE(S)
+FishandGameDepartment

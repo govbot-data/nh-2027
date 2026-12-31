@@ -1,0 +1,58 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB93-FN-ASINTRODUCED
+2027SESSION
+27-0314
+05/08
+93-FN
+SENATEBILL
+ANACT relative to eligibility for unemployment compensation benefits and the exemption
+fromworksearchrequirementsduetotheseasonalnatureofthework.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Fenton, Dist 10; Sen. Long, Dist 20; Sen. Reardon, Dist
+15;Sen.Watters,Dist4
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the number of weeks an individual who plans to return to work within a
+definiteperiodmayfileforunemploymentwithoutcompletingworksearchrequirements.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB93-FN-ASINTRODUCED
+27-0314
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to eligibility for unemployment compensation benefits and the exemption
+fromworksearchrequirementsduetotheseasonalnatureofthework.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Unemployment Compensation; Benefits Eligibility; Exemption from Work Search
+2 Requirements. AmendRSA282-A:31,I(d)(5)toreadasfollows:
+3 (5) If the individual furnishes evidence satisfactory to the commissioner that such
+4 individual has a definite date for returning to work which is within [11] 15 weeks of the last day of
+5 work,suchpersonshallbeexemptfromtheworksearchrequirementsinsubparagraph(d).
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0314
+12/18/2026
+SB 93-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to eligibility for unemployment compensation benefits and the
+exemption from work search requirements due to the seasonal nature of
+the work.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill as it is awaiting information from the Department of
+Employment Security. The Department was contacted on 11/17/2026 for a fiscal note worksheet. When
+completed,thefiscalnotewillbeforwardedtotheSenateClerk'sOffice.

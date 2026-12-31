@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB229 -ASINTRODUCED
+2027SESSION
+27-1356
+06/09
+229
+SENATEBILL
+ANACT directing the commissioner of the department of business and economic affairs to
+assemble a report on the effects of tariffs on Canada and New Hampshire
+residents.
+SPONSORS: Sen. McCarthy, Dist 16; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Fenton,
+Dist10;Sen.McLaughlin,Dist9;Sen.Watters,Dist4;Sen.Webber,Dist2
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the commissioner of the department of business and economic affairs to
+assemblearepotontheeffectsoftariffsonCanadaandNewHampshireresidents.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB229-ASINTRODUCED
+27-1356
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT directing the commissioner of the department of business and economic affairs to
+assemble a report on the effects of tariffs on Canada and New Hampshire
+residents.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactshallbeknownasthe"TariffsareaTaxAct".
+2 2 DepartmentofBusinessandEconomicAffairs;Report;TariffsareaTaxAct.
+3 I. The commissioner of the department of business and economic affairs shall prepare a
+4 report to be presented no later than October 1, 2027, to the governor, executive council, the fiscal
+5 committee of the general court, the president of the senate, the speaker of the house of
+6 representatives, and the state library. The report shall be posted online on the website of the
+7 department. Thereportshalldetail:
+8 (a) The specific cost increase, bothdirect and indirect, brokendown bythespecific goods
+9 orservicesoldinNewHampshire,asaresultofthetariffsonCanada.
+10 (b) ThenumberofNewHampshirejobsimpactedbythetariffsonCanada,includingthe
+11 numberofjobslost,ifapplicable.
+12 (c) The lost revenue to the New Hampshire businesses as a result of the tariffs on
+13 Canada.
+14 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

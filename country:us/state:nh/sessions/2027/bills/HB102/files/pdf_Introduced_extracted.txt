@@ -1,0 +1,175 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB102-FN-ASINTRODUCED
+2027SESSION
+27-0212
+07/05
+102-FN
+HOUSEBILL
+ANACT establishing a health reimbursement tax credit and appropriating funds to the
+department of revenue administration for improvements to its internal
+informationmanagementsystem.
+SPONSORS: Rep. M. Murphy, Hills. 27; Rep. DeRoy, Straf. 3; Rep. Ford, Rock. 3; Rep.
+Janigian,Rock.25
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a health reimbursement tax credit and appropriates funds to the
+department of revenue administration for improvements to its internal information management
+system.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB102-FN-ASINTRODUCED
+27-0212
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a health reimbursement tax credit and appropriating funds to the
+department of revenue administration for improvements to its internal
+informationmanagementsystem.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act may be known and cited as "The Health Reimbursement Tax Credit
+2 ProgramAct."
+3 2 New Chapter; Health Reimbursement Arrangement Tax Credit. Amend RSA by inserting
+4 afterchapter77-Gthefollowingnewchapter:
+5 CHAPTER77-H
+6 HEALTHREIMBURSEMENTARRANGEMENTTAXCREDIT
+7 77-H:1 Definitions. Asusedinthischapter:
+8 I. “Covered employee” means an employee for whom a qualified taxpayer makes a qualified
+9 contribution.
+10 II. “Department”meansthedepartmentofrevenueofadministration.
+11 III. “Qualified account” means an individual coverage health reimbursement arrangement
+12 established pursuant to 45 C.F.R. 146.123 or a qualified small employer health reimbursement
+13 arrangementdescribedinSection9831(d)oftheInternalRevenueCode.
+14 IV. "Qualified contribution” means a reimbursement by a qualified taxpayer to a qualified
+15 accountforuseinaccordancewithapplicablefederallawsandregulations.
+16 V. “Qualified taxpayer” means an employer that is not considered an applicable large
+17 employer under 26 C.F.R. 4980H and is a corporation, a limited liability company, a partnership, or
+18 anotherentitythathasanystatetaxliabilityunderRSA77-AorRSA77-E.
+19 77-H:2 Eligibility. A qualified taxpayer may claim a credit against their tax due under RSA 77-
+20 A and RSA 77-E, in the manner described in RSA 77-H:3, for qualified contributions of $300 per
+21 coveredemployeeperyearfornomorethan2years,whichshallbeconsecutive,if:
+22 I. The qualified taxpayer did not contribute to an employer sponsored group health
+23 insuranceplanforthecoveredemployeeinanyoftheprevious3years;and
+24 II. The contribution to a qualified account in the benefit year for which the credit is claimed
+25 is not less than $300 more than the amount provided in the last benefit year of an employer
+26 sponsoredgroup healthinsuranceprogram or qualified accountfor thecoveredemployeeprior tothe
+27 firstyearinwhichthecreditwasclaimed.
+28 77-H:3 HealthReimbursementArrangementTaxCredit.
+29 I. There shall be allowed a health reimbursement arrangement tax credit applied to a
+
+HB102-FN-ASINTRODUCED
+-Page2-
+1 qualified taxpayer, as set forth in RSA 77-H:2, for qualified contributions made during the taxable
+2 yearasfollows:
+3 (a) To receive the credit provided under this chapter, a qualified taxpayer shall submit
+4 an application on a form to be prescribed by the commissioner and shall be accompanied by
+5 informationorrecordsrequiredbythecommissioner.
+6 (b) Applications shall be processed on a first-come, first-serve basis, up to the aggregate
+7 tax credit amount allowed under this section. If multiple applications are received on the same day,
+8 theyshallbeprocessedatrandom
+9 (c) Once awarded, the credit may be claimed by the qualified taxpayer against tax due
+10 under RSA 77-E at any time in the manner prescribed by the department. Any unused credit may
+11 be applied against RSA 77-A. For the purposes of the credit allowed under 77-A:5, X, the credit
+12 underthissectionshallbeconsideredtaxespaid.
+13 (d) The aggregate amount of tax credits awarded under this chapter shall not exceed
+14 $2,500,000inanyfiscalyear.
+15 (e) The department may not award a tax credit after the total credits awarded under
+16 thissectionequalsthemaximumamountallowableinaparticularfiscalyear.
+17 (f) The amount of the credit provided by this chapter that a qualified taxpayer uses
+18 duringaparticulartaxableyearmaynotexceedthetaxliabilityofthequalifiedtaxpayer.
+19 (g) Any unused credit awarded under this chapter may be carried forward for not more
+20 than3succeedingtaxableperiods.
+21 (h) A qualified taxpayer shall not be entitled to a carry-back or refund of any unused
+22 credit.
+23 II. The commissioner of the department of revenue administration shall adopt rules,
+24 pursuant to RSA 541-A, relative to implementing the administration of the health reimbursement
+25 arrangementtaxcreditprogramestablishedunderthischapter.
+26 3 New Paragraph; Taxation; Business Profits Tax; Health Reimbursement Arrangement Tax
+27 Credit. AmendRSA77-A:5byinsertingafterparagraphXVIIIthefollowingnewparagraph:
+28 XIX. There shall be allowed a health reimbursement arrangement tax credit, as established
+29 inRSA77-H,againsttaxesdueunderthischapterforanyunusedportionofcreditthathasnotbeen
+30 appliedtothetaxesdueunderRSA77-E.
+31 4 New Section; Taxation; Business Enterprise Tax; Health Reimbursement Arrangement Tax
+32 Credit. AmendRSA77-Ebyinsertingaftersection 3-gthefollowingnewsection:
+33 77-E:3-h Health Reimbursement Arrangement Tax Credit. The health reimbursement
+34 arrangement tax credit established under RSA 77-H shall be allowed against taxes due under this
+35 chapter.
+36 5 Appropriation; Department of Revenue Administration. There is hereby appropriated to the
+37 department of revenue administration the sum of $40,000 for the fiscal year ending June 30, 2028,
+
+HB102-FN-ASINTRODUCED
+-Page3-
+1 for the purpose of making internal improvements and system upgrades to the department's revenue
+2 informationmanagementsystem. Thegovernorisauthorizedtodrawawarrantforsaidsumsoutof
+3 anymoneyinthetreasurynototherwiseappropriated.
+4 6 Applicability. Sections 1-4 of this act shall apply to taxable periods ending on or after
+5 December31,2028.
+6 7 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0212
+12/04/2026
+HB 102-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a health reimbursement tax credit and appropriating funds to the
+department of revenue administration for improvements to its internal
+informationmanagementsystem.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Theestimatedimpactmay be overstatedor understatedforfuture years dependingonthe actualutilizationof
+theHealthReimbursementArrangementTaxCredit.Thepotentialfiscalimpactisoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Maximumof Maximumof
+Possibleminimal $2,500,000 $2,500,000
+decreaseif decreaseunless decreaseunless
+Revenue $0
+taxpayersadjust therearecarry therearecarry
+estimatepayments forwardamounts forwardamounts
+applied applied
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $40,000 $0 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $40,000 $0 $0
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill establishes the Health Reimbursement Arrangement Tax Credit against the Business Enterprise Tax
+(BET) and the Business Profits Tax (BPT) for employers that meet the definition of qualified taxpayer as
+definedinthisbillandmakecontributionstowardsanindividualcoveragehealthreimbursementarrangement
+established pursuant to 45 C.F.R. 146.123 or a qualified small employer health reimbursement arrangement
+describedinSection9831(d)oftheInternalRevenueCode.Aqualifiedtaxpayermayclaimacreditof$300for
+qualified contributions per covered employee per year for no more than 2 consecutive years. The credit is
+limitedto$2,500,000inaggregateandisintendedtobeawardedona"first-comefirst-served"basis.Thecredit
+is to be used, first, against the Business Enterprise Tax (BET) and then, any unused credit may be claimed
+againsttheBusinessProfitsTax(BPT). Thecreditis“cascading”meaningthatanycreditusedtoreduceBET
+liabilitywouldbeconsidered“taxespaid”forpurposesoftheBETcreditagainsttheBPT.Unusedcreditsmay
+
+becarriedforwardforuptothreeyearsfollowingtheyearoftheexpenditures. Thisbillisapplicabletotaxable
+periodsendingonorafterDecember31,2028.
+This bill will decrease General Fund and Education Trust Fund revenue to the extent employers claim the
+credit. ItisexpectedthedecreaseinrevenuewillbegininFY2029,howevertheremaybeaslightdecreaseto
+revenue in FY 2028 if taxpayers make adjustments to their June estimate payment. The maximum fiscal
+impact to the business taxes would be a decrease of $2,500,000 each year, however, if the carryforward
+provisionisutilized,thecreditcouldbehigherinsubsequentyears.
+The Department would need to develop an application and award process for purposes of administrating this
+tax credit. The Department will utilize elements from several of the other credits it currently administers. In
+addition, the Department would need to modify its applicable business tax forms and instructions and its
+RevenueInformationManagementSystemtopermitclaimingofthecreditandmanagingthecreditandcarry
+forwards. This would result in additional administrative costs in the form of development and testing, not all
+of which could be absorbed in the Department's operating budget. This bill contains a General Fund
+appropriationof$40,000inFY2028toallowtheDepartmenttodevelopandimplementthiscreditprogram.
+SOURCE(S)
+DepartmentofRevenueAdministration

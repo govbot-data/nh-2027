@@ -1,0 +1,60 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB87 -ASINTRODUCED
+2027SESSION
+27-0103
+11/09
+87
+HOUSEBILL
+ANACT expandingemploymentprotectionformembersofthegeneralcourt.
+SPONSORS: Rep. Lloyd, Hills. 8; Rep. Wade, Straf. 21; Rep. Booras, Hills. 8; Rep. Schultz,
+Merr.29;Rep.Foss,Hills.41;Rep.Selig,Straf.10;Rep.Marshall,Rock.13
+COMMITTEE: LegislativeAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides employment protections for members of the general court whose employers
+have25ormoreemployeesandenablesemployersofmembersofthegeneralcourttodecidewhether
+memberswillusetheiraccruedandpaidtimeofforunpaidtimeofftoattendvotingsessions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB87-ASINTRODUCED
+27-0103
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT expandingemploymentprotectionformembersofthegeneralcourt.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Employment Protections for Members of the General Court. Amend RSA
+2 275byinsertingaftersection84thefollowingnewsubdivision:
+3 EmploymentProtectionsforMembersoftheGeneralCourt
+4 275:85 RighttoLeaveWork.
+5 I. An employer shall permit an employee who is also a current member of the general court
+6 to leave work to attend general court voting each calendar year, regardless of whether the employee
+7 hasaccruedpaidtimeoff.
+8 II. Before an employee may leave work under this section, the employee shall provide the
+9 employer with a copy of the notice for each general court session day they will attend within a
+10 reasonableperiodoftime.
+11 III. An employer shall not discharge an employee who is a member of the general court for
+12 attendinganoticedanddisclosedsessionofthegeneralcourt.
+13 IV. At the discretion of the employer, an employee who is a member of the general court
+14 shallbedirectedtouseeitherunpaidtimeoffortheemployee'saccruedandpaidtimeofftoattenda
+15 noticedanddisclosedvotingsessionofthegeneralcourt.
+16 V. Anyemployerwhoviolatesthissectionshallbesubjecttoacivilpenalty,tobeimposedby
+17 the labor commissioner in accordance with the procedures established in RSA 273:11-a. An
+18 employer aggrieved by the commissioner's assessment of such penalty may appeal in accordance
+19 withRSA273:11-c.
+20 VI. Thissectionshallapplyonlytoemployerswith25ormoreemployees.
+21 275:86 Enforcement. The labor commissioner shall have the power and it shall be his or her
+22 dutytoenforcetheprovisionsofRSA275:85throughappropriateactionsinresponsetocomplaints.
+23 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

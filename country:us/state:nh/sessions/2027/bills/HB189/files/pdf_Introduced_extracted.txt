@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB189 -ASINTRODUCED
+2027SESSION
+27-0738
+05/07
+189
+HOUSEBILL
+ANACT relative to health carrier recordkeeping requirements in utilization review,
+includingspecificationsregardingtheuseofartificialintelligence.
+SPONSORS: Rep. Cook, Rock. 37; Rep. Sorensen, Rock. 28; Rep. A. Thompson, Hills. 6; Rep.
+LaMontagne, Straf. 17; Rep. M. Pearson, Rock. 34; Rep. N. Murphy, Hills. 12;
+Rep. Tellez, Hills. 40; Rep. Nagel, Belk. 6; Rep. Salvi, Hills. 9; Sen. Fenton, Dist
+10;Sen.Prentiss,Dist5
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires health carriers under the managed care law to maintain written records relative to
+theiruseofartificialintelligenceandprotocolsforensuringhumanreviewofcertaindeterminations.
+II. Requires health carriers tomake anyadversedeterminations relative toacovered individual
+and maintain records related to an adverse determination including whether artificial intelligence
+wasused.
+III. Establishes health carriers as responsible for the activities of entities which they have
+contractedwith,relativetosuchrequirements.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB189-ASINTRODUCED
+27-0738
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to health carrier recordkeeping requirements in utilization review,
+includingspecificationsregardingtheuseofartificialintelligence.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Managed Care Law; Utilization Review; Standards and Procedures for
+2 Use of Artificial Intelligence. Amend RSA 420-J:6, I by inserting after subparagraph (d) the
+3 followingnewsubparagraph:
+4 (e) Each health carrier shall maintain written records related to the health carrier’s use
+5 ofalgorithms,artificialintelligence,orothermachinebasedsystems,including,butnotlimitedto:
+6 (1) Whichfunctionsartificialintelligenceisusedfor;and
+7 (2) Protocols ensuring qualified human review of determinations affecting provider
+8 codingdecisions.
+9 2 New Paragraphs; Managed Care Law; Utilization Review; Adverse Determinations;
+10 Contracting Liability. Amend RSA 420-J:6 by inserting after paragraph XI the following new
+11 paragraphs:
+12 XII.(a) All adverse determinations, including payment reductions and down coding, shall be
+13 madebyaqualifiedhealthcareprovider.
+14 (b) The health carrier shall provide written notice of the adverse determination to the
+15 coveredpersonandthecoveredperson'shealthcareproviderdetailingthereasonforthedecision.
+16 (c) Thehealthcarriershallmaintainrecordsincluding,butnotlimitedto,thefollowing:
+17 (1) Theinformationsubmittedtothehealthcarrier;
+18 (2) Theinformationreviewedbythequalifiedhealthcareprovider;
+19 (3) Applicableclinicalguidelines;
+20 (4) Whetherartificialintelligencewasusedtoassistthereviewer;and
+21 (5) Theclinicalrationaleforthedecision.
+22 XIII. Whenever a health carrier contracts to have another entity perform any functions,
+23 including use of artificial intelligence systems developed by another entity, related to utilization
+24 review,thecommissionershallholdthehealthcarrierresponsibleformonitoringtheactivitiesofthe
+25 entity with which it contracts and for ensuring that the requirements of this section and applicable
+26 rulesaremet.
+27 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

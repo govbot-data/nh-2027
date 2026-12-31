@@ -1,0 +1,142 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB64-FN-ASINTRODUCED
+2027SESSION
+27-0325
+07/05
+64-FN
+SENATEBILL
+ANACT creating a tax credit for persons who donate eligible tangible personal property to
+the fish and game department and directing certain revenue to the fish and game
+fund.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Harned, Dist 7; Sen. Long, Dist 20; Sen. Pearl, Dist 17; Sen. Prentiss, Dist 5; Sen.
+Rochefort, Dist 1; Sen. Webber, Dist 2; Rep. Malloy, Rock. 24; Rep. Goley, Hills.
+21;Rep.C.Harvey,Ches.6
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Creates a tax credit against business profits taxes for persons who donate eligible tangible
+personalpropertytothefishandgamedepartment.
+II. Reallocates a portion of revenues generated from game, amusement, and athletic exhibition
+activitiesfromtheeducationtrustfundtofishandgamefund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB64-FN-ASINTRODUCED
+27-0325
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT creating a tax credit for persons who donate eligible tangible personal property to
+the fish and game department and directing certain revenue to the fish and game
+fund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Donation Tax Credit. Amend RSA 207 by inserting after section 63 the
+2 followingnewsubdivision:
+3 DonationTaxCredit
+4 207:64 DonationTaxCredit.
+5 I. "Fiscal year," as used in this section, shall mean the year beginning July 1 and ending
+6 June30.
+7 II. The fish and game department may accept a charitable donation of tangible personal
+8 propertyfor a use related to the department's duties, functions, operations, projects, or other related
+9 undertakings.
+10 III. The fish and game department shall report within 30 days the donor name and the
+11 valueofeachcharitabledonationunderparagraphIItothedepartmentofrevenueadministration.
+12 IV. AdonorwhomakesaqualifyingcharitabledonationunderparagraphIIshallbeallowed
+13 a credit against business profits taxes due under RSA 77-A equal to the value of the donation, as
+14 reportedtothedepartmentof revenue administration. The aggregateamount of creditsthat maybe
+15 issued under this section shall not exceed $250,000 for any fiscal year. The difference between
+16 credits claimed and the aggregate cap shall be rolled over into the next fiscal year, such that the cap
+17 shall increase each fiscal year in an amount equal to any unused portion in the prior fiscal year.
+18 Credits claimed that would otherwise exceed the total credit cap shall be reduced such that each
+19 donorshallreceivetheirproportionalshareoftheaggregatecreditamount.
+20 V. Taxpayersshallapplyforthetaxcreditonformsprovidedbythecommissionerofthefish
+21 and game department and shall be accompanied by information or records required by the
+22 commissioner.
+23 VI. On or before August 1 of each year, the fish and game department shall calculate the
+24 totalvalueoftaxcreditsavailabletobeclaimedunderthissectionduringthepriorfiscalyear.
+25 VII. On or before September 1 of each year, the fish and game department shall notify the
+26 donor, in writing, of the value of the donation reported to the department of revenue administration
+27 andoftheirrighttoclaimataxcreditofsuchamountagainsttaxesdueunderRSA77-A.
+28 VIII. On or before October 1 of each year, the fish and game department shall report to the
+29 speaker of the house of representatives, the president of the senate, and the chairpersons of the
+
+SB64-FN-ASINTRODUCED
+-Page2-
+1 house and senate ways and means committees on the total value of charitable donations received by
+2 thedepartment under this section, thetotal value of tax credits eligibleto beclaimed bydonors, and
+3 the department's determination of the effect the tax credit has on department services and
+4 operations.
+5 IX. The commissioner of the fish and game department shall adopt rules as expeditiously as
+6 possible,butnolaterthanJanuary1,2028,pursuanttoRSA541-A,relativetotheadministrationof
+7 qualifyingdonationsandtaxcreditsawardedunderthissection.
+8 2 New Paragraph; Business Profits Tax; Credit. Amend RSA 77-A:5 by inserting after
+9 paragraphXVIIIthefollowingnewparagraph:
+10 XIX. ThefishandgamedonationtaxcreditascomputedinRSA207:64.
+11 3 Directive; Revenues Directed to Fish and Game. Notwithstanding any provision of law to the
+12 contrary, at the beginning of each fiscal year, $2,500,000 worth of revenues collected pursuant to
+13 RSA 284, 287-D, and 287-J shall be transferred to the fish and game fund established under RSA
+14 6:13-a.
+15 4 EffectiveDate.
+16 I. Section3ofthisactshalltakeeffectJuly1,2028.
+17 II. Theremainderofthisactshalltakeeffectuponitspassage.
+
+27-0325
+12/17/2026
+SB 64-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT creating a tax credit for persons who donate eligible tangible personal
+property to the fish and game department and directing certain revenue to
+the fish and game fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+F&GDonationTaxCreditProgram
+IndeterminableDecreasetoGeneralFundandEducation
+TrustFundRevenueinFY2028andEachYearThereafter
+Revenue $0
+LotteryRevenueTransfer
+IncreaseF&GFundRevenueandDecreaseEducationTrust
+FundRevenueby$2,500,000inFY2029
+andEachYearThereafter
+RevenueFund(s) GeneralFund,EducationTrustFund,andFishandGameFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+ThisbillestablishesaBusinessProfitsTaxcreditequaltothevalueofqualifyingdonationsoftangiblepersonal
+propertytotheFishandGameDepartment.Aggregatetaxcreditsarelimitedto$250,000perfiscalyear,with
+any unused portion of the cap carried forward to the following fiscal year. If claims exceed the available
+amount, credits would be prorated among eligible donors. The Fish and Game Department anticipates the
+additional workload associated with valuing donated property, determining eligible credit amounts, and
+complyingwithreportingrequirementswouldbeabsorbedthroughthereallocationofexistingstaffresources.
+The Department of Revenue Administration (DRA) assumes donations made in FY 2028 would first qualify
+forthe taxcredit,witheligible donors notifiedoftheir available credits by September 1,2028,andrequiredto
+claim the credit in the next available taxable period. Accordingly, DRA estimates an indeterminable decrease
+inGeneralFundandEducationTrustFundrevenuesbeginninginFY2029.However,revenuesmaydecrease
+in FY 2028 to the extent taxpayers reduce their estimated tax payments in anticipation of receiving a credit.
+
+Whilethetimingofcreditclaimsandthecarryforwardofunusedcreditauthoritymayresultinannualrevenue
+decreases exceeding $250,000, the average annual revenue decrease over the life of the program would not
+exceed$250,000. DRA states it would absorb any implementation and administrative costs within its existing
+operatingbudget.
+Also, beginning in FY 2029, this bill directs $2,500,000 annually in lottery and gaming revenues to the Fish
+andGameFundthatwouldotherwisebedepositedintotheEducationTrustFund.
+SOURCE(S)
+FishandGameDepartment,DepartmentofRevenueAdministration,andLotteryandGamingCommission

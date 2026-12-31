@@ -1,0 +1,146 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB94-FN-ASINTRODUCED
+2027SESSION
+27-0042
+05/07
+94-FN
+HOUSEBILL
+ANACT establishing a special motor vehicle license plate for individuals with autism
+spectrum disorder and requiring certain additional training for law enforcement
+regardingencounterswithindividualswithautismspectrumdisorder.
+SPONSORS: Rep.Lundgren,Rock.16
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a special motor vehicle license plate for individuals with autism spectrum
+disorder. The bill also requires the police standards and training council to provide additional
+trainingforlawenforcementregardingencounterswithindividualswithautismspectrumdisorder.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB94-FN-ASINTRODUCED
+27-0042
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a special motor vehicle license plate for individuals with autism
+spectrum disorder and requiring certain additional training for law enforcement
+regardingencounterswithindividualswithautismspectrumdisorder.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Certificates of Title and Registration of Vehicles; Number Plates; Autism
+2 SpectrumDisorder. AmendRSA261byinsertingaftersection89-fthefollowingnewsection:
+3 261:89-g AutismSpectrumDisorderLicensePlate.
+4 I. The director of motor vehicles shall issue a specially designated autism spectrum disorder
+5 number plate to qualifying individuals pursuant to this section. The plate shall bear the official
+6 “Just Bee” symbol, or a reasonable facsimile thereof, as an indication to law enforcement that the
+7 driveroroccupantisanindividualwithanautismspectrumdisorder.
+8 II. The application for a specialized plate under this section shall include a signed affidavit
+9 from a physician licensed under RSA 329 or a psychologist licensed under RSA 329-B stating that
+10 the individual is a person with an autism spectrum disorder. The fee for the specialized plate shall
+11 betheregularmotorvehicleregistrationfeeandanyothernumberplatefeeotherwiserequired.
+12 III.(a) Any resident who is the joint owner of a motor vehicle with a person with autism
+13 spectrumdisordershallbeauthorizedtoobtainthespecializedplateforthejointlyownedvehicle.
+14 (b) Any resident motor vehicle owner who is the spouse, parent, or legal guardian of a
+15 personwithautismspectrumdisordershallbeauthorizedtoobtainsuchplateforthevehicle.
+16 IV. Uponthe death of the person withautism spectrum disorder, or if thejoint ownership of
+17 the vehicle ceases for any reason, the specialized plate shall be canceled and the owner of the motor
+18 vehicleshallbeissuedaregularnumberplateforthevehicle.
+19 V. Any person who knowingly and falsely represents himself or herself as having the
+20 qualificationstoobtainthespecializedplateunderthissectionshallbeguiltyofamisdemeanor.
+21 VI. A "Just Bee" plate issued under this section may be used in conjunction with, or in lieu
+22 of,theblueenvelopeprogramestablishedunderRSA265:3-c.
+23 2 New Section; Training Regarding Interactions with Persons with Autism Spectrum Disorder.
+24 AmendRSA106-Lbyinsertingaftersection8thefollowingnewsection:
+25 106-L:8-a TrainingRegardingInteractionswithPersonswithAutismSpectrumDisorder.
+26 I. The director of the police standards and training council shall provide education and
+27 training to law enforcement regarding interactions with persons with autism spectrum disorder.
+28 Suchtrainingcourseshallinclude:
+29 (a) Best practices for encounters withaperson who has a specialized license plate under
+
+HB94-FN-ASINTRODUCED
+-Page2-
+1 RSA261:89-gorablueenvelopeunderRSA265:3-c;
+2 (b) Best practices for conducting investigations that involve a person with autism
+3 spectrumdisorder;
+4 (c) Instructiononhowtointeractwithpersonswithautismspectrumdisorder;
+5 (d) Techniques for recognizing the behavioral symptoms and characteristics of autism
+6 spectrumdisorder;
+7 (e) Techniquesforeffectivecommunicationwithpersonswithautismspectrumdisorder;
+8 (f) Techniques for employing alternatives to physical restraints when encountering
+9 personswithautismspectrumdisorder;and
+10 (g) Protocols for contacting the caregiver of a person with autism spectrum disorder
+11 duringanemergencysituation.
+12 II. Thecouncilmaydevelopandimplementorapproveatrainingprogramunderthissection
+13 incollaboration with the department of health and human services and nonprofit organizations with
+14 provenexpertiseinautismspectrumdisorders.
+15 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0042
+Revised12/21/2026
+HB 94-FN- Fiscal Note
+Bill As Introduced
+AN ACT establishing a special motor vehicle license plate for individuals with
+autism spectrum disorder and requiring certain additional training for law
+enforcement regarding encounters with individuals with autism spectrum
+disorder.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation. Any
+fiscal impact would need to be addressed either through the reallocation of existing resources, amending this
+bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Under$10,000PerYear
+RevenueFund(s) ReflectorizedPlateFund(RSA228:25)
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+DepartmentofSafety
+$51,430inFY2028Only
+PotentialCosts $0
+PoliceStandardsandTrainingCouncil
+$10,000to$100,000PerYear
+GeneralFundandRestricted-HighwayFundCostofCollections-Perthestate
+constitution,costsassociatedwiththecollection/administrationofhighwayfund
+FundingSource(s)
+revenuebytheDepartmentofSafetyisdeductedpriortofundsbeingcreditedas
+unrestrictedhighwayfundrevenue
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+
+Thisbillrequires theDivisionofMotor Vehicles(DMV) toestablishaspecial“JustBee”license plate toalert
+law enforcement that a driver or passenger may have autism spectrum disorder. It also requires the Police
+Standards and Training Council to train officers for interactions with individuals with autism spectrum
+disorder.
+The current plate fee is $8, and the estimated production cost is $2.15 per plate. Based on the estimated
+number of individuals who might apply for the special plate, it is anticipated this bill’s revenue impact would
+be less than $10,000 annually. The Department of Safety estimates a one-time cost of $51,430 in FY 2028 to
+modify the DMV’s MAAP and VISION systems to issue the new plate. Additional costs, if any, for plate
+design, staff training, form revisions and ongoing administrative support are indeterminable and assumed
+wouldbeabsorbedintheDepartmentsexistingoperatingbudget.
+The Police Standards and Training Council currently trains recruits in its full-time and part-time police
+academies on interactions with individuals with autism spectrum disorder. It is unclear if this bill seeks to
+extendtherequirementtocertifiedofficersalreadyinservice.Ifso,theCouncilestimatesitwouldcost$10,000
+to $100,000, per year, to contract a vendor to provide online training, and state, county, and local law
+enforcementagenciesmayincurcostsforofficerstoattend.Costs,ifany,tocountyandlocallawenforcement
+agenciesareindeterminableandwouldvarybyagency.
+SOURCE(S)
+DepartmentofSafetyandPoliceStandardsandTrainingCouncil

@@ -1,0 +1,67 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB47-ASINTRODUCED
+2027SESSION
+27-0331
+11/05
+47
+SENATEBILL
+ANACT relativetovoluntarilywaivingemployeelunchoreatingperiods.
+SPONSORS: Sen. Long, Dist 20; Sen. Creighton, Dist 8; Sen. Harned, Dist 7; Sen. McLaughlin,
+Dist 9; Sen. Pearl, Dist 17; Sen. Prentiss, Dist 5; Sen. Reardon, Dist 15; Sen.
+Watters,Dist4
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Allows employees to voluntarily waive their lunch or eating period and requires employers to
+compensatethemforthetimeworked.
+II. Requires all waivers to be made in writing via a form created by the commissioner of the
+department of labor and requires the employer to retain such waivers for inspection by the
+commissioner.
+III. Prohibits discrimination or adverse employment action against employees who waive their
+lunchoreatingperiod.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB47-ASINTRODUCED
+27-0331
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetovoluntarilywaivingemployeelunchoreatingperiods.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Labor; Protective Legislation; Lunch or Eating Period. Amend RSA 275:30-a to read as
+2 follows:
+3 275:30-a LunchorEatingPeriod.
+4 I. Anemployer maynotrequire anemployeetoworkmorethan5consecutivehours without
+5 granting [him] the employee a 1/2 hour lunch or eating period, except if it is feasible for the
+6 employee to eat during the performance of [his] the employee's work, and the employer permits
+7 [him]theemployeetodoso.
+8 II. An employee may voluntarily waive the lunch or eating period provided under
+9 paragraph I. A waiver shall be made at the employee's option subject to the employer's
+10 consent. The waiver shall not be required by the employer as a condition of employment or
+11 continued employment. An employee who voluntarily waives the lunch or eating period
+12 mayworkcontinuouslythroughtheperiodandshallbecompensatedforalltimeworked.
+13 III. Anemployershallnotretaliateagainst,discriminateagainst,orotherwisetake
+14 adverse employment action against an employee for declining to waive the lunch or eating
+15 periodorforrequestingortakingthelunchoreatingperiodprovidedunderparagraphI.
+16 IV. A waiver under this section shall be made in writing on a form created by the
+17 commissioner and made available to employers. Such waiver may apply to an individual
+18 workday, a specified work shift, or a recurring work schedule. An employee may revoke a
+19 recurringwaiver at any time in writing. Any waiver shall be retainedfor inspection by the
+20 commissionerforaperiodof3yearsinaccordancewithRSA275:49,VI.
+21 2 Labor;ProtectiveLegislation;WaiverProhibited. AmendRSA275:50,Itoreadasfollows:
+22 I. Except as provided in RSA 275:30-a, II and RSA 275:53, no provision of this subdivision
+23 mayinanywaybecontravenedorsetasidebyprivateagreement.
+24 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

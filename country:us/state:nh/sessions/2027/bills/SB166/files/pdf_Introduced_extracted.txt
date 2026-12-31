@@ -1,0 +1,77 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB166-FN-ASINTRODUCED
+2027SESSION
+27-1358
+09/08
+166-FN
+SENATEBILL
+ANACT relativetohemp-derivedproductscontainingTHC.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Birdsell, Dist 19; Sen. Webber, Dist 2; Rep. Bernardy,
+Rock.36;Rep.Major,Rock.9;Rep.L.Miner,Rock.7;Rep.M.Pearson,Rock.34
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits edible THC products that contain more than 5 mg of THC per serving or 50
+mgofTHCperpackage.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB166-FN-ASINTRODUCED
+27-1358
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetohemp-derivedproductscontainingTHC.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Hemp-DerivedProductsContainingTHCProhibited. AmendRSA439-A:4toreadasfollows:
+2 439-A:4 Hemp-Derived Products Containing THC Prohibited. Nothing in this chapter shall be
+3 construed to authorize the sale of products that are derived from hemp which contain natural or
+4 synthetic tetrahydrocannabinol (THC) greater than 0.3 percent on a dry weight basis, or for edible
+5 THC products, more than 5 milligrams of THC per serving or 50 milligrams of THC per
+6 package, which appear in any formulation, including delta-8 THC, delta-9 THC,
+7 tetrahydrocannabinolic acid (THCA), or any other THC isomer variant. Such products are
+8 prohibited.
+9 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1358
+12/04/2026
+SB 166-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relativetohemp-derivedproductscontainingTHC.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

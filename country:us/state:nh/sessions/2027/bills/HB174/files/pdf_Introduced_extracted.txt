@@ -1,0 +1,122 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB174-FN-ASINTRODUCED
+2027SESSION
+27-0452
+09/08
+174-FN
+HOUSEBILL
+ANACT classifying 7-hydroxymitragynine, mitragynine pseudoindoxyl, MGM-15, and
+MGM-16asscheduleIcontrolleddrugs.
+SPONSORS: Rep. Janvrin, Rock. 30; Rep. Khan, Rock. 30; Rep. D. Mannion, Rock. 25; Rep.
+Packard,Rock.40
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill classifies 7-hydroxymitragynine and mitragynine pseudoindoxyl above specified
+concentrationandratiothresholds,MGM-15,andMGM-16asscheduleIcontrolleddrugs.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB174-FN-ASINTRODUCED
+27-0452
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT classifying 7-hydroxymitragynine, mitragynine pseudoindoxyl, MGM-15, and
+MGM-16asscheduleIcontrolleddrugs.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Controlled Drug Act; Kratom-Derived Opioid Receptor Agonists. Amend RSA
+2 318-Bbyinsertingaftersection1-cthefollowingnewsection:
+3 318-B:1-d Kratom-DerivedOpioidReceptorAgonists.
+4 I. Inthissection:
+5 (a) “7-hydroxymitragynine”means:
+6 (1) Any botanical material of the plant Mitragyna speciosa, also known as kratom,
+7 that contains 7-hydroxymitragynine or mitragynine pseudoindoxyl, alone or combined if both are
+8 present,inanamountthatmeetseitherthresholdinsubparagraph(3);or
+9 (2) Anyalternativearticletothatdescribedinsubparagraph(1)thatis:
+10 (A) Resulting from synthetic or semi-synthetic methods and containing 7-
+11 hydroxymitragynine or mitragynine pseudoindoxyl, alone or combined if both are present, in an
+12 amountthatmeetseitherthresholdinsubparagraph(3);or
+13 (B) Material derived from Mitragyna speciosa and further processed to
+14 manufacture alternative dosage forms such as extracts, concentrates, processed edibles, or pressed
+15 pills, and which may have materials that have been exposed to chemical, thermal, or other methods
+16 leading to chemical transformations that result in 7-hydroxymitragynine or mitragynine
+17 pseudoindoxyl, alone or combined if both are present, in an amount that meets either threshold in
+18 subparagraph(3).
+19 (3) For purposes of this subparagraph, an amount meets the threshold if 7-
+20 hydroxymitragynine or mitragynine pseudoindoxyl alone, or their combined amount if both are
+21 present,is:
+22 (A) Greater than 1milligram per gram for solid powders, encapsulated material,
+23 orothersolidforms,orgreaterthan1milligrampermilliliterforliquidpreparations;or
+24 (B) Present in an amount such that the mass of mitragynine present divided by
+25 the mass of 7-hydroxymitragynine, or mitragynine pseudoindoxyl, or the combined mass of 7-
+26 hydroxymitragynineandmitragyninepseudoindoxylifbotharepresent,islessthan100.
+27 (b) “Mitragynine pseudoindoxyl” means methyl (E)-2-((1′S,6′S,7′S)-6′-ethyl-4-methoxy-3-
+28 oxo-3′,5′,6′,7′,8′,8a′-hexahydro-2′H-spiro[indoline-2,1′-indolizine]-7′-yl)-3-methoxyacrylate, including
+29 its isomers, esters, ethers, salts, and salts of isomers, esters, and ethers, whenever the existence of
+30 such isomers, esters, ethers, and salts is possible, regardless of the numerical designation of atomic
+
+HB174-FN-ASINTRODUCED
+-Page2-
+1 positions used to name the compound, when present in an amount that meets either threshold in
+2 subparagraph(a)(3).
+3 (c) “MGM-15,” also known as dihydro-7-hydroxymitragynine, means methyl (E)-2-
+4 ((2S,3S,7aS,12aR,12bS)-3-ethyl-7a-hydroxy-8-methoxy-1,2,3,4,6,7,7a,12,12a,12b-
+5 decahydroindolo[2,3-a]quinolizin-2-yl)-3-methoxyacrylate, including its isomers, esters, ethers, salts,
+6 and salts of isomers, esters, and ethers, whenever the existence of such isomers, esters, ethers, and
+7 salts is possible, regardless of the numerical designation of atomic positions used to name the
+8 compound.
+9 (d) “MGM-16,” also known as 9-fluoro-dihydro-7-hydroxymitragynine or 10-fluoro-
+10 dihydro-7-hydroxymitragynine depending on numbering convention, means methyl(E)-2-
+11 ((2S,3S,7aS,12aR,12bS)-3-ethyl-9-fluoro-7a-hydroxy-8-methoxy-1,2,3,4,6,7,7a,12,12a,12b-
+12 decahydroindolo[2,3-a]quinolizin-2-yl)-3-methoxyacrylate, including its isomers, esters, ethers, salts,
+13 and salts of isomers, esters, and ethers, whenever the existence of such isomers, esters, ethers, and
+14 salts is possible, regardless of the numerical designation of atomic positions used to name the
+15 compound.
+16 II. Notwithstanding RSA 318-B:1-a, 7-hydroxymitragynine, mitragynine pseudoindoxyl,
+17 MGM-15,andMGM-16shallbescheduledasscheduleIcontrolleddrugs.
+18 2 EffectiveDate. Thisactshalltakeeffect30daysafteritspassage.
+
+27-0452
+12/14/2026
+HB 174-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT classifying 7-hydroxymitragynine, mitragynine pseudoindoxyl, MGM-15,
+and MGM-16 as schedule I controlled drugs.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

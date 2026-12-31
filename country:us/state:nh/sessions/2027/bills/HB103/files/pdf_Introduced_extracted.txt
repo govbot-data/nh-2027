@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB103 -ASINTRODUCED
+2027SESSION
+27-0119
+04/08
+103
+HOUSEBILL
+ANACT relativetoenergyfacilitiesandthesiteevaluationcommittee.
+SPONSORS: Rep. Cormen, Graf. 17; Rep. Caplan, Merr. 8; Rep. L. Parshall, Ches. 16; Rep.
+Swanson,Hills.5;Rep.W.Thomas,Hills.12;Sen.Altschiller,Dist24
+COMMITTEE: Science,TechnologyandEnergy
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill lowers the voltage threshold for transmission projects that need state review, limits
+that review to major rebuilds of existing lines, and ensures that the office of the consumer advocate
+mayparticipateinthoseproceedings.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB103-ASINTRODUCED
+27-0119
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoenergyfacilitiesandthesiteevaluationcommittee.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Definitions;EnergyFacility. AmendRSA162-H:2,VII(c)and(d)toreadasfollows:
+2 (c) Anelectric transmissionline of designrating of [100]69 kilovolts or more[, associated
+3 with a generating facility under subparagraph (b),] over a route not already occupied by a
+4 transmissionlineorlines.
+5 (d) [An electric transmission line of a design rating in excess of 100 kilovolts that is in
+6 excess of 10 miles in length, over a route not already occupied by a transmission line] The
+7 reconductoring or rebuilding of electric transmission lines of a design rating of 69
+8 kilovoltsormore,wheresuchreconductoringorrebuilding:
+9 (1) Includes10ormoremilesofconductor;
+10 (2) Involvesthereplacementof50percentormoreofthestructures;or
+11 (3) Isanticipatedtocost$20,000,000ormore.
+12 2 RoleofStateAgenciesinAllProceedings. AmendRSA162-H:7-b,IIItoreadasfollows:
+13 III. Within 30 days of receipt of a notification of proceeding, a state agency not having
+14 permittingorotherregulatoryauthoritybutwishingtoparticipateintheproceedingshalladvisethe
+15 presiding officer of the committee in writing of such desire and be allowed to do so provided that the
+16 presiding officer determines that a material interest in the proceeding is demonstrated and such
+17 participation conforms with the normal procedural rules of the committee. For the purposes of
+18 this paragraph, the rights and duties in the office of the consumer advocate pursuant to
+19 RSA363:28shallbedeemedamaterialinterestinaproceeding.
+20 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

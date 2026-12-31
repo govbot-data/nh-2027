@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB124 -ASINTRODUCED
+2027SESSION
+27-0409
+08/05
+124
+HOUSEBILL
+ANACT prohibitingtheremovalofclawsfromcats.
+SPONSORS: Rep. Bordes, Belk. 5; Rep. Seibert, Hills. 21; Rep. Foote, Rock. 13; Rep. D.
+Germana,Ches.1;Rep.Schultz,Merr.29;Rep.Trow,Rock.13;Rep.N.Germana,
+Ches.15
+COMMITTEE: EnvironmentandAgriculture
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillcreatesacriminalpenaltyfordeclawingacat.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB124-ASINTRODUCED
+27-0409
+08/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibitingtheremovalofclawsfromcats.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Removal of Claws from Cats. Amend RSA 644 by inserting after section 8-h the
+2 followingnewsection:
+3 644:8-i RemovalofClawsfromCatsProhibited.
+4 I. No person shall remove the claws of a cat by performing an onychectomy, partial or
+5 complete phalangectomy, or a tendonectomy, by any means, on a cat except when necessary in order
+6 to address the physical medical condition of the cat, such as an existing or recurring illness,
+7 infection, disease, injury, or abnormal condition in the claw that compromises the cat's health. No
+8 personshall remove the claws of a cat for cosmetic or aesthetic reasons or for reasons of convenience
+9 inkeepingorhandlingthecat.
+10 II. Any person who violates this section shall be guilty of a violation and subject to a civil
+11 penalty of $500 for the first violation, $1,000 for the second violation, and $2,500 for any subsequent
+12 violation.
+13 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

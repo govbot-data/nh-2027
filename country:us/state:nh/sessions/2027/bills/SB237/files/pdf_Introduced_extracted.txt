@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB237 -ASINTRODUCED
+2027SESSION
+27-1431
+05/09
+237
+SENATEBILL
+ANACT requiringNewHampshiretojointheNortheastPublicHealthCollaborative.
+SPONSORS: Sen. McCarthy, Dist 16; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Fenton,
+Dist10;Sen.Harned,Dist7;Sen.McLaughlin,Dist9;Sen.Telerski,Dist13;Sen.
+Webber,Dist2
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the department of health and human services to join the Northeast Public
+HealthCollaborative.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB237-ASINTRODUCED
+27-1431
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiringNewHampshiretojointheNortheastPublicHealthCollaborative.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Department of Health and Human Services; Northeast Public Health
+2 Collaborative. Amend RSA 126-A:5 by inserting after paragraph XXXVII the following new
+3 paragraph:
+4 XXXVIII. The department of health and human services shall join the Northeast Public
+5 Health Collaborative, a regional coalition of public health agencies and leaders, in order to share
+6 expertise, improve coordination, enhance capacity, strengthen regional readiness, and promote and
+7 protectevidence-basedpublichealth. OnorbeforeNovember1,2027,thecommissionershallsubmit
+8 areportofthedepartment'smembershipstatusandengagementwiththecollaborativetothesenate
+9 president, the speaker of the house of representatives, the senate clerk, the house clerk, the
+10 oversightcommitteeonhealthandhumanservices,andthegovernor.
+11 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

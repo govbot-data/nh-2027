@@ -1,0 +1,145 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB18-FN-ASINTRODUCED
+2027SESSION
+27-0283
+09/05
+18-FN
+SENATEBILL
+ANACT relative to threats or bribes to coaches, officials, and student-athletes related to
+theoutcomeoforperformanceinasportingevent.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen. Long,
+Dist20;Sen.Pearl,Dist17;Rep.A.Murray,Hills.20
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Makes certain offenses against sports officials, athletes, or student-athletes subject to
+additionalpenaltiesrestrictingparticipationorattendanceincertainsportsevents.
+II. Adds a definition of "event contract" and includes event contracts within the definition of
+"sportswagering."
+III. Includescertainactionsrelatedtoeventcontractswithintheoffenseofsportsbribery.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB18-FN-ASINTRODUCED
+27-0283
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to threats or bribes to coaches, officials, and student-athletes related to
+theoutcomeoforperformanceinasportingevent.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 HarmorThreatstoSportsOfficials;SectionHeadingAmended. Amendthesectionheadingof
+2 RSA631:4-btoreadasfollows:
+3 631:4-b HarmorThreatstoSportsOfficials,Athletes,orStudent-Athletes.
+4 2 Harm or Threat to Sports Officials, Athletes, or Student-Athletes. Amend RSA 631:4-b, II to
+5 readasfollows:
+6 II. Any person who commits first degree assault under RSA 631:1, second degree assault
+7 under RSA 631:2, simple assault under RSA 631:2-a, reckless conduct under RSA 631:3, criminal
+8 threatening under RSA 631:4, stalking under RSA 633:3-a, criminal mischief under RSA 634:2, or
+9 harassment under RSA 644:4, against a sports official engaged in the discharge of the sports
+10 official's duties on the field of play or immediate vicinity shall be guilty of the offense of harming or
+11 threatening a sports official, athlete, or student-athlete and subject to the punishment prescribed
+12 fortheunderlyingoffense.
+13 II-a. Any person who commits first degree assault under RSA 631:1, second degree
+14 assault under RSA 631:2, simple assault under RSA 631:2-a, reckless conduct under RSA
+15 631:3, criminal threatening under RSA 631:4, stalking under RSA 633:3-a, criminal
+16 mischief under RSA 634:2, or harassment under RSA 644:4, against a sports official,
+17 athlete,orstudent-athleterelatedtooutcomeoforperformanceinasportingeventshallbe
+18 guilty of the offense of harming or threatening a sports official, athlete, or student-athlete
+19 andsubjecttothepunishmentprescribedfortheunderlyingoffense.
+20 3 New Paragraph; Sports Betting; Definition Added. Amend RSA 287-I:1 by inserting after
+21 paragraphVthefollowingnewparagraph:
+22 V-a. "Event contract" means a binary or derivative contract whose payoff is tied to the
+23 occurrence or nonoccurrence of a specific, verifiable future event, including but not limited to
+24 political outcomes, macroeconomic indicators, weather occurrences, or cultural milestones, which is
+25 cleared through a clearinghouse registered with the federal Commodity Futures Trading
+26 Commission.
+27 4 SportsBetting;Definitions. AmendRSA287-I:1,XVtoreadasfollows:
+28 XV. "Sports wagering" means wagering on sporting events or any portion thereof, or on the
+29 individual performance statistics of athletes participating in a sports event, or combination of sports
+30 events, by any system or method of wagering, including but not limited to in person communication
+
+SB18-FN-ASINTRODUCED
+-Page2-
+1 and electronic communication through Internet websites accessed via a mobile device or computer
+2 and mobile device applications. The term sports wagering shall include, but not be limited to, single
+3 gamebets, teaser bets, parlays, over-under bets, money line bets, pools, exchange wagering, in game
+4 wagering, in-play bets, proposition bets, and straight bets. The term sports wagering shall also
+5 includeeventcontracts.
+6 5 SportsBribery. AmendRSA638:8,Itoreadasfollows:
+7 I. Apersonisguiltyofsportsbriberyif:
+8 (a) With a purpose to influence any participant or prospective participant not to give his
+9 or her best efforts in a publicly exhibited contest or to act in a specific manner related to any
+10 event contract related to the publicly exhibited contest, he or she confers or offers or agrees to
+11 conferanybenefituponorthreatensanyinjurytosuchparticipantorprospectiveparticipant;or
+12 (b) With a purpose to influence an official in a publicly exhibited contest to perform his
+13 or her duties improperly or to act in a specific manner related to any event contract related
+14 to the publicly exhibited contest, he or she confers or offers or agrees to confer any benefit upon
+15 orthreatensanyinjurytosuchofficial;or
+16 (c) With a purpose to influence the outcome of a publicly exhibited contest or any event
+17 contractrelatedto suchpublicly exhibitedcontest, he or she tamperswithanyperson, animal,
+18 orthingcontrarytotherulesandusagespurportingtogovernsuchacontest;or
+19 (d) He or she knowingly solicits, accepts, or agrees to accept any benefit, the giving of
+20 whichwouldbecriminalundersubparagraphI(a)or(b).
+21 I-a. In this section, "event contract" shall have the same meaning as in RSA 287-I:1,
+22 V-a.
+23 6 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0283
+Revised12/28/2026
+SB 18-FN- Fiscal Note
+Bill As Introduced
+AN ACT relative to threats or bribes to coaches, officials, and student-athletes related
+to the outcome of or performance in a sporting event.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable
+LotteryFund/EducationTrustFund-Lotteryrevenueiscreditedtothe
+RevenueFund LotteryFund,withnetrevenuesafterexpendituresbeingcreditedtothestate
+EducationTrustFund.
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts $0 Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+This bill expands the definition of sports wagering under RSA 287-I:1 to include event contracts, which are
+contracts whose payouts depend on the outcome of a future event. The Lottery and Gaming Commission
+states this change would limit the offering of event contracts in New Hampshire to its authorized sports
+wageringagent,currentlyDraftKings.Underitscurrentcontract,theCommissionreceives51%ofmobileand
+50% of retail sports wagering gross gaming revenue, after allowances for promotional expenses. Net proceeds
+are deposited into the education trust fund. The Commission does not have data on current event contract
+activity in New Hampshire and cannot determine whether its current or future sports wagering agents would
+offer such contracts. Additionally, it is unclear whether federal law would preempt the State’s authority to
+regulate event contracts. Accordingly, the impact, if any, on state revenue beginning in FY 2028 is
+indeterminable.
+
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:
+https://gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf.
+SOURCE(S)
+Lottery and Gaming Commission, Judicial Branch, Judicial Council, Department of Justice, Department of
+Corrections,NewHampshireAssociationofCounties,andNewHampshireMunicipalAssociation

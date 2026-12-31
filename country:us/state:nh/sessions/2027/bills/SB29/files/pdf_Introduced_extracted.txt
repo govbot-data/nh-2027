@@ -1,0 +1,126 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB29-FN-ASINTRODUCED
+2027SESSION
+27-0316
+07/05
+29-FN
+SENATEBILL
+ANACT establishing a tax credit for qualified contributions to a college tuition savings
+plan.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Creighton,
+Dist8;Sen.Gannon,Dist23;Sen.McConkey,Dist3;Sen.Pearl,Dist17
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillcreatesacollegetuitionsavingsplantaxcreditforqualifyingsavingsplancontributions
+thatmaybeappliedagainstthebusinessenterprisetax.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB29-FN-ASINTRODUCED
+27-0316
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a tax credit for qualified contributions to a college tuition savings
+plan.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Business Enterprise Tax; College Tuition Savings Plan Tax Credit. Amend RSA
+2 77-Ebyinsertingaftersection3-gthefollowingnewsection:
+3 77-E:3-h CollegeTuitionSavingsPlanTaxCredit.
+4 I. There shall be allowed a college tuition savings plan tax credit for qualified contributions
+5 made during the fiscal year to the savings plan defined and administered under RSA 195-H as
+6 follows:
+7 (a) Theaggregateoftaxcreditsissuedbythecommissionertoalltaxpayersclaimingthe
+8 creditshallnotexceed$5,000,000foranyfiscalyear.
+9 (b) Eachcreditshallbefirstusedtooffsetthetaxpayer’sbusinessenterprisetaxliability
+10 inthesubsequenttaxyear. Theamountofthecreditshallbethelesserof:
+11 (1) Twenty-fivepercentofthetaxpayer’scontributionstotheNewHampshirecollege
+12 tuition savings plan, as defined and administered under RSA 195-H, on behalf of employees of the
+13 taxpayer,uptoamaximum$500creditperemployeeperyear;
+14 (2) The proportional share of the maximum aggregate credit allowed in
+15 subparagraph(a);or
+16 (3) $50,000.
+17 (c) In the event that the taxpayer’s business enterprise tax liability in the subsequent
+18 tax year is less than the amount of the credit awarded, the excess portion may be used against the
+19 taxpayer’s business profits tax liability pursuant to RSA 77-A:5, XIX. In no event shall the credit
+20 awardedbecarriedforward.
+21 II. Taxpayers shall apply for the credit on forms provided by the commissioner and shall be
+22 accompaniedbyinformationorrecordsrequiredbythecommissioner. Suchapplicationshallbefiled
+23 nolaterthanJune30followingthetaxyearduringwhichcontributionsaremade.
+24 III. A determination on the final amount of the credit awarded by the commissioner to each
+25 taxpayerclaimingthecreditshallbemadenolaterthanSeptember30ofeachyear.
+26 IV. In this section, "taxpayer’s contribution" means an amount contributed by the taxpayer
+27 asemployerandnotacontributionmadebytheemployeeattheirelection.
+28 2 New Paragraph; Business Profits Tax; Credits. Amend RSA 77-A:5 by inserting after
+29 paragraphXVIIIthefollowingnewparagraph:
+30 XIX. The unused portion of any college tuition savings plan tax credit awarded by the
+
+SB29-FN-ASINTRODUCED
+-Page2-
+1 commissionerunderRSA77-E:3-hshallbeavailabletoapplytowardthebusinessprofitstax.
+2 3 Applicability. Sections 1 and 2 of this act shall apply to taxable periods beginning on or after
+3 December31,2027.
+4 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0316
+12/01/2026
+SB 29-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a tax credit for qualified contributions to a college tuition
+savings plan.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The estimated impact may be overstated for future years depending on the actual utilization of the College
+TuitionSavingsPlanTaxCredit.Thepotentialfiscalimpactisoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+GeneralFund
+Decreaseof
+$3,050,000and
+Revenue $0 $0 $0
+EducationTrust
+FundDecreaseof
+$1,950,000
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill creates a College Tuition Savings Plan Tax Credit (CTTC) to be claimed by employers contributing
+to the savings plan defined and administered under RSA 195-H on behalf of employees. The credit would be
+used,first,toreduce the employers’Business Enterprise Tax(BET) liability,withany excess thenavailable to
+use against the employers’ Business Profits Tax (BPT) liability. The credit is available to be used only in the
+taxyearimmediatelysubsequenttothecontributionyearandcannotbecarriedforward.Anemployer'sCTTC
+wouldbethelesserof:
+ 25%ofallcontributionsonbehalfofemployees,uptoamaximumof$500peremployeeper
+year,
+ Aproportionalshareofthemaximumaggregateannualcreditasnextdescribed,or
+ $50,000.
+
+TheaggregateamountofCTTCstobeissuedinafiscalyearislimitedto$5,000,000.
+It should be noted that 61% of business tax revenue is distributed to the General Fund and 39% is distributed
+to the Education Trust Fund. Therefore, this bill would result in a decrease to General Fund and Education
+Trust Fund revenue starting in FY 2030 as taxpayers utilize the increased credit awards against their business
+taxliabilities.Theexactimpactcannotbeestimatedasitisnotknownhowmanyemployerswouldutilizethe
+credit. Assuming the full $5,000,000 is issued, General Fund revenue would decrease by $3,050,000 and
+EducationTrustFundrevenuewoulddecreaseby$1,950,000.
+The Department would need to update all necessary tax return forms and electronic management systems
+related to this bill, however the Department could absorb this additional administrative cost within its
+operatingbudget.
+SOURCE(S)
+DepartmentofRevenueAdministration

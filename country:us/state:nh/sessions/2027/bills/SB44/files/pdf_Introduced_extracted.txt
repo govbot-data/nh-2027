@@ -1,0 +1,84 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB44-FN-ASINTRODUCED
+2027SESSION
+27-0298
+09/08
+44-FN
+SENATEBILL
+ANACT classifyingkratomasascheduleIcontrolleddrug.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Pearl, Dist 17; Rep. M. Pearson, Rock. 34; Rep. Roy,
+Rock.31;Rep.L.Walsh,Rock.15
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbillclassifieskratomasascheduleIcontrolleddrug.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB44-FN-ASINTRODUCED
+27-0298
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT classifyingkratomasascheduleIcontrolleddrug.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Controlled Drug Act; Kratom. Amend RSA 318-B by inserting after section 1-c
+2 thefollowingnewsection:
+3 318-B:1-d Kratom.
+4 I. In this section, "kratom" means the plant Mitragyna speciosa, including all parts of the
+5 plant, whether growing or not, its seeds, leaves, and extracts, and any compound, manufacture, salt,
+6 derivative,isomer,saltofanisomer,mixture,orpreparationoftheplantorofanyalkaloidcontained
+7 in the plant, whether naturally occurring or synthetically produced. The term includes, but is not
+8 limited to, mitragynine, 7-hydroxymitragynine, mitragynine pseudoindoxyl, speciogynine,
+9 speciociliatine,andpaynantheine.
+10 II. Notwithstanding the provisions of RSA 318-B:1-a, the commissioner of the department of
+11 health and human services shall include, within 30 days of the effective date of this section, kratom
+12 inscheduleIthroughrulesadoptedpursuanttoRSA318-B:1-a.
+13 III. Notwithstanding paragraph II, if the United States Food and Drug Administration
+14 approves a product containing mitragynine, the commissioner of the department of health and
+15 humanservicesshallreevaluatethescheduleIstatusofmitragyninewithin30daysoftheapproval,
+16 inaccordancewiththeprovisionsofRSA318-B:1-a.
+17 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0298
+11/24/2026
+SB 44-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT classifying kratom as a schedule I controlled drug.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

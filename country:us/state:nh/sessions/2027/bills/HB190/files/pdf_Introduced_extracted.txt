@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB190-FN-A-ASINTRODUCED
+2027SESSION
+27-0739
+06/09
+190-FN-A
+HOUSEBILL
+ANACT making an appropriation to the department of environmental services for eligible
+wastewaterprojects.
+SPONSORS: Rep. Ebel, Merr. 7; Rep. Bordes, Belk. 5; Rep. Coker, Belk. 2; Rep. Leishman,
+Hills. 33; Rep. N. Murphy, Hills. 12; Rep. Rung, Hills. 12; Rep. D. Paige, Carr. 1;
+Rep.Darby,Hills.11;Sen.Birdsell,Dist19;Sen.Harned,Dist7
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill appropriates funds to the department of environmental services for eligible wastewater
+treatmentprojects.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB190-FN-A-ASINTRODUCED
+27-0739
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT making an appropriation to the department of environmental services for eligible
+wastewaterprojects.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation;DepartmentofEnvironmentalServices;EligibleWastewaterProjects.
+2 There is hereby appropriated to the department of environmental services the sum of
+3 $15,800,000forthefiscalyearendingJune30, 2028,and$17,800,000forthefiscalyearendingJune
+4 30, 2029, which shall be non-lapsing, for the purpose of funding wastewater projects approved
+5 pursuant to RSA 486 on or before June 30, 2029. The governor is authorized to draw a warrant for
+6 saidsumsofanymoneyinthetreasurynototherwiseappropriated.
+7 2 EffectiveDate. Thisactshalltakeeffectuponpassage.
+
+27-0739
+12/14/2026
+HB 190-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT making an appropriation to the department of environmental services for
+eligible wastewater projects.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill includes a general fund appropriation and will increase state expenditures and may increase county
+andlocalrevenueandexpenditures.Theestimatedimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $15,800,000 $17,800,000 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 Upto$15,800,000 Upto$33,600,000 Upto$33,600,000
+FundingSource(s) Wastewater
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 IndeterminableIncrease
+CountyPotentialCosts $0 IndeterminableIncrease
+LocalRevenue $0 IndeterminableIncrease
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+This bill appropriates $15,800,000 in FY 2028 and $17,800,000 in FY 2029 from the General Fund to the
+Department of Environmental Services for the purpose of funding wastewater projects approved pursuant to
+RSA 486 on or before June 30, 2029. As the appropriations are nonlapsing, expenditures may occur in
+subsequent fiscal years. Total state expenditures associated with the appropriations will not exceed
+$33,600,000.
+Thisbillmayincreaselocalandcountyrevenuesthroughthereceiptofstateaidgrantsandmayincreaselocal
+andcountyexpenditurestotheextenttheavailabilityofstatefundingresultsinadditionalwastewaterprojects
+
+being undertaken. The fiscal impact will depend on the number of projects funded, eligible project costs,
+interestrates,andrepaymentperiods.
+SOURCE(S)
+DepartmentofEnvironmentalServices

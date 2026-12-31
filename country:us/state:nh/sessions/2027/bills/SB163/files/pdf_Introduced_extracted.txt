@@ -1,0 +1,205 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB163-FN-ASINTRODUCED
+2027SESSION
+27-0906
+12/05
+163-FN
+SENATEBILL
+ANACT establishing a special New Hampshire lakes number plate and directing moneys
+generatedfromsuchplatestothecyanobacteriamitigationloanandgrantfund.
+SPONSORS: Sen.McConkey,Dist3
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. EstablishesaspecialNewHampshirelakesnumberplateandfeesrequiredfortheissuanceof
+suchplates.
+II. Directs moneys generated from the fees required for such plates to the cyanobacteria
+mitigationloanandgrantfund.
+III. DefinesboattrailersandauthorizestheissuanceofNewHampshirelakesnumberplatesfor
+useonboattrailers.
+IV. Modifies the permissible uses of funds within the cyanobacteria mitigation loan and grant
+fund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB163-FN-ASINTRODUCED
+27-0906
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a special New Hampshire lakes number plate and directing moneys
+generatedfromsuchplatestothecyanobacteriamitigationloanandgrantfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; New Hampshire Lakes Number Plates. Amend RSA 261 by inserting after
+2 section97-lthefollowingnewsubdivision:
+3 NewHampshireLakesNumberPlates
+4 261:97-m NewHampshireLakesNumberPlates.
+5 I. The director is authorized to issue special New Hampshire lakes number plates, in lieu of
+6 other number plates. Such number plates may also be referred to as clean water New Hampshire
+7 number plates. The design of these special plates shall be determined by the division of motor
+8 vehicles, in consultation with the department of environmental services, with the exception that the
+9 designshallincludealoononalake,prominentlydisplayedonallplates. Theplatesshallretainthe
+10 "livefreeordie"logo. Suchplatesshallbeissuedonlyuponapplicationanduponpaymentoffees as
+11 provided in RSA 261:97-n that shall be in addition to the regular motor vehicle registration fee and
+12 anyothernumberplatefeesotherwiserequired.
+13 II. Thedirector isalsoauthorizedtoissuevanityNewHampshirelakesnumber plates. The
+14 fee for any such vanity New Hampshire lake number plate shall be the fee as provided in RSA
+15 261:97-n,inadditiontothefeesforvanityplateswhichareotherwiseestablishedbylaw. Thevanity
+16 plateportionofthefeeshallbedistributedasprovidedinRSA261:89andRSA263:52.
+17 III. The director shall establish a numbering system and method of distribution for New
+18 HampshirelakesnumberplatesasprovidedinRSA261:97-n.
+19 IV.(a) Plates shall be renewed on an annual basis pursuant to RSA 261:97-n. Renewal fees
+20 described in RSA 261:97-n shall be in addition to the regular motor vehicle registration fee and any
+21 other number plate fees otherwise required. Of this sum, the department shall retain an amount as
+22 is necessary to recover production and administrative costs as approved by the fiscal committee of
+23 the general court. The remaining funds shall be paid to the state treasurer and distributed to
+24 cyanobacteria mitigation loan and grant fund established in RSA 485-A:61. The cost of replacement
+25 number plates shall be identical to the cost of initial number plates and the revenue from
+26 replacement number plates shall be distributed in the same manner as revenue derived from initial
+27 numberplates.
+28 (b) Plates which are not renewed shall be returned to inventory and be made available
+29 bythedivisioninaccordancewithRSA261:97-n.
+30 261:97-n NewHampshireLakesNumberPlateFees.
+
+SB163-FN-ASINTRODUCED
+-Page2-
+1 I. The director shall limit the maximum number of New Hampshire lakes number plates to
+2 be issued to no more than 99,999 plates. Notwithstanding RSA 261:76, such plates shall be
+3 numbered 1 through 99,999, with each individual number plate and vanity number plate issued
+4 bearing only its assigned numerical number, not including the design of the plate and the "live free
+5 or die" logo. The director shall determine and assign the numerical number to each plate upon the
+6 receiptofbothacompleteapplicationandpaymentofrequiredfees.
+7 II. ThefeesforNewHampshirelakesnumberplatesshallbeasfollows:
+8 (a) For plates numbered 1-99: A fee of $1,000 upon initial application, and a fee of $200
+9 foreveryannualrenewalthereafter.
+10 (b) For plates numbered 100-999: A fee of $800 upon initial application, and a fee of
+11 $200foreveryannualrenewalthereafter.
+12 (c) For plates numbered 1000-9999: A fee of $600 upon initial application, and a fee of
+13 $100foreveryannualrenewalthereafter.
+14 (d) Forplatesnumbered10000-99999: Afeeof$400uponinitialapplication,andafeeof
+15 $100foreveryannualrenewalthereafter.
+16 III. Thefeesforplateswhicharenotrenewedandreturnedtoinventoryshallbeidenticalto
+17 the fees required by paragraph II, and the director shall determine and assign the numerical
+18 numbersforsuchplatesinaccordancewiththissection.
+19 IV. All fees collected pursuant to this section shall be paid to the state treasurer and
+20 distributed to cyanobacteria mitigation loan and grant fund established in RSA 485-A:61. The
+21 departmentshallretainanamountasis necessarytorecoverproductionandadministrativecosts as
+22 approvedbythefiscalcommitteeofthegeneralcourt.
+23 261:97-o Plate Use. New Hampshire lakes number plates may be used on passenger motor
+24 vehicles and recreation motor vehicles. New Hampshire lakes number plates may also be used on
+25 boattrailerspursuanttoRSA261:89-g.
+26 261:97-p Commercial Use of Plate Design. The commissioner of the department of safety shall
+27 ensure that the plate design is registered with the secretary of state. The commissioner, with the
+28 approval of the governor and council, shall have the authority to enter into contractual agreements
+29 for the commercial use of the New Hampshire lakes number plate design. Any royalties or proceeds
+30 derivedfrom suchcontractsshall bedeposited intothecyanobacteriamitigationloanand grant fund
+31 establishedinRSA485-A:61.
+32 2 New Section; Boat Trailer Number Plates. Amend RSA 261 by inserting after section 89-f the
+33 followingnewsection:
+34 261:89-g BoatTrailerNumberPlates.
+35 I. For the purposes of this section, a "boat trailer" means any vehicle without motive power
+36 designed for carrying boats or similar vessels wholly on its own structure and for being drawn by a
+37 self-propelled vehicle, except those running exclusively on snow or on stationary tracks and vehicles
+
+SB163-FN-ASINTRODUCED
+-Page3-
+1 usedexclusivelyforagriculturalpurposes.
+2 II. A boat trailer may be issued a New Hampshire lakes number plate, described in RSA
+3 261:97-m, upon application and upon payment of fees required by RSA 261:97-n. Such boat trailer
+4 shall not be required to be registered by the division of motor vehicles unless otherwise required by
+5 statute. Such boat trailer shall be subject to municipal permit fees described in RSA 261:141 and
+6 anyotherfeesrequiredbylaw,unlessotherwiseexempted.
+7 III.(a) Utility plates for boat trailers, described in RSA 261:121, shall not be eligible for a
+8 NewHampshirelakesnumberplate.
+9 (b) Nothing in this section shall be construed to require a certificate of title for boat
+10 trailersotherwiseexemptedbyRSA261:3,I(j).
+11 (c) Nothinginthissectionshallbeconstruedtoremoveanyrequirementforregistration,
+12 licensure,ordisplayofnumberplatesformotorvehiclestowhichboattrailersmaybeattached.
+13 IV. Ifanyprovisionofthissectionortheapplicationthereoftoanypersonorcircumstanceis
+14 heldinvalid,theinvaliditydoesnotaffectotherprovisionsorapplicationsofthesectionwhichcanbe
+15 given effect without the invalid provisions or applications, and to this end the provisions of this
+16 sectionareseverable.
+17 3 Cyanobacteria Mitigation Loan and Grant Fund Established; Use of Funds Modified and
+18 Cross-ReferenceAdded. AmendRSA485-A:61toreadasfollows:
+19 485-A:61 Cyanobacteria Mitigation Loan and Grant Fund Established. There is hereby
+20 establishedinthedepartmentofenvironmentalservicesthecyanobacteriamitigationloanandgrant
+21 fundwhichshallbemaintainedbythestatetreasurerindistinctandseparatecustodyfromallother
+22 funds. The state treasurer may invest the fund in accordance with RSA 6:8. Any earnings on fund
+23 moneys shall be added to the fund. All moneys in the fund shall be nonlapsing and continually
+24 appropriated to the department of environmental services. The cyanobacteria mitigation loan and
+25 grant fund shall be used to fund loans, grants, water quality assessments or testing, the
+26 establishment or updating of watershed-based plans, and reimbursements in accordance with
+27 this subdivision. Funds from any bond proceeds, grants, loan repayments, legislative
+28 appropriations, donations, New Hampshire lakes number plate fees under RSA 261:97-n and
+29 261:97-p,andotherfundsshallbecreditedtothisfund.
+30 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0906
+12/14/2026
+SB 163-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a special New Hampshire lakes number plate and directing
+moneys generated from such plates to the cyanobacteria mitigation loan
+and grant fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures, and while it does not include an appropriation to cover estimated
+costs,itdoesallowforcostrecoverythroughrevenuegeneration.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 IndeterminableIncrease
+-Restricted-HighwayFundCostofCollections-Perthestateconstitution,
+costsassociatedwiththecollection/administrationofhighwayfund
+RevenueFund(s) revenuebytheDepartmentofSafetyisdeductedpriortofundsbeing
+creditedasunrestrictedhighwayfundrevenue
+-CyanobacteriaMitigationLoanandGrantFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+DepartmentofSafetyImplementationCosts
+$140,000inFY2028Only
+PotentialCosts $0
+DedicatedFundExpenditures
+Indeterminable
+-Restricted-HighwayFundCostofCollections-Perthestateconstitution,
+costsassociatedwiththecollection/administrationofhighwayfund
+FundingSource(s) revenuebytheDepartmentofSafetyisdeductedpriortofundsbeing
+creditedasunrestrictedhighwayfundrevenue
+-CyanobacteriaMitigationLoanandGrantFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill authorizes the Division of Motor Vehicles (DMV) to issue special New Hampshire lakes number
+plates for use on passenger motor vehicles, recreation motor vehicles, and certain boat trailers, limiting
+issuance to 99,999 plates, with initial fees ranging from $400 to $1,000 and annual renewal fees of $100 or
+$200, depending on the plate number, in addition to regular registration and plate fees. The bill requires the
+Department of Safety to retain enough fee revenue to cover production and administrative costs, as approved
+
+by the Joint Legislative Fiscal Committee, and deposit the balance into the Cyanobacteria Mitigation Loan
+andGrantFund(“Fund”).
+Toimplementthisbill,includingupdatingitsvehicleregistrationandaccountingsystemstoaccommodatethe
+new plates and variable fee structure, DMV estimates one-time costs of approximately $140,000 in FY 2028.
+Gross revenue from initial and renewal fees is indeterminable, as it is unknown how many individuals would
+obtain these plates and at what fee levels. Net revenue to the Fund is also indeterminable, as it is unknown
+what amount of production and administrative costs the Fiscal Committee may approve. It should be noted
+DMVwouldneedadditionaltimebeyondthebill’seffectivedate(July1,2027)toupdateandtestitscomputer
+systemsbeforeitcanissuethenewplates.
+This bill also authorizes the Department of Safety, with approval of the Governor and Council, to enter into
+agreementsforthecommercialuseoftheplatedesign.Anyresultingroyaltiesorproceedswouldbedeposited
+intotheFund.
+Lastly, this bill expands the allowable uses of the Fund to include water quality assessments and testing, as
+wellasthedevelopmentorupdatingofwatershed-basedplans.Anyresultingincreaseinexpendituresfromthe
+Fundisindeterminable.
+SOURCE(S)
+DepartmentofSafety

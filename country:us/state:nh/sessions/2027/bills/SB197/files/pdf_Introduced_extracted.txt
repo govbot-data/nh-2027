@@ -1,0 +1,195 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB197-FN-ASINTRODUCED
+2027SESSION
+27-0997
+07/05
+197-FN
+SENATEBILL
+ANACT prohibitinginterchangefeesassociatedwithtaxesandgratuities.
+SPONSORS: Sen.Reardon,Dist15
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits the use of interchange fees associated with taxes and gratuities and
+establishescivilpenaltiesforviolators.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB197-FN-ASINTRODUCED
+27-0997
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibitinginterchangefeesassociatedwithtaxesandgratuities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Interchange Fees. Amend RSA by inserting after chapter 359-V the following
+2 newchapter:
+3 CHAPTER359-W
+4 INTERCHANGEFEES
+5 359-W:1 Short Title. This chapter may be known and cited as the Interchange Fees Fairness
+6 Act.
+7 359-W:2 Definitions.
+8 I. “Acquirer bank” means a financial institution that contracts with a merchant, either
+9 directlyorindirectlythroughaprocessor,forthesettlementofelectronicpaymenttransactions.
+10 II. “Authorization” means the process through which a merchant requests approval for an
+11 electronicpaymenttransactionfromtheissuer.
+12 III. “Clearance”meanstheprocessoftransmittingfinaltransactiondatafromamerchantto
+13 an issuer for posting to the cardholder's account and the calculation of fees and charges, including
+14 interchangefees,thatapplytotheissuerandthemerchant.
+15 IV. “Credit card” means a card, plate, coupon book, or other credit device existing for the
+16 purposeofobtainingmoney,property,labor,orservicesoncredit.
+17 V. “Covered issuer” means an issuer that, together with any affiliates, has consolidated
+18 worldwide banking and nonbanking assets, including affiliate assets, other than trust assets under
+19 management,of$100billionormore.
+20 VI. “Debit card” means a card or other payment code or device issued or approved for use
+21 through a payment card network to debit an asset account, regardless of the purpose for which the
+22 account is established, whether authorization is based on a signature, a personal identification
+23 number, or other means. “Debit card” includes a general use prepaid card, as defined in 15 U.S.C.
+24 16931-1,butshallnotincludepaperchecks.
+25 VII. “Electronic payment transaction” means a transaction in which a person uses a debit
+26 card, a credit card, or other payment code or device issued or approved through a payment card
+27 network to debit a deposit account or use a line of credit, whether authorization is based on a
+28 signature,apersonalidentificationnumber,orothermeans.
+29 VIII. “Fee schedule” means any schedule, list, table, chart, agreement, communication, or
+30 other document, whether publicly available or not, that sets forth an amount or formula for
+31 determiningoneormorefees.
+
+SB197-FN-ASINTRODUCED
+-Page2-
+1 IX. “Gratuity” means a voluntary monetary contribution to an employee, or other individual
+2 providingservices,fromaguest,patron,orcustomerinconnectionwithservicesrendered.
+3 X. “Interchange fee” means a fee established, charged, or received by a payment card
+4 network for the purpose of compensating the issuer for its involvement in an electronic payment
+5 transaction.
+6 XI. “Issuer”meansapersonissuingadebitcardorcreditcardortheissuer'sagent.
+7 XII. “Merchant” means a person that accepts electronic payment transactions for goods,
+8 servicesordonations.
+9 XIII. “Paymentcardnetwork”meansanentitythat:
+10 (a) Directlyorthroughlicensedmembers,processors,oragents,providestheproprietary
+11 services, infrastructure, and software to route information and data for the purpose of conducting
+12 electronicpaymenttransactionauthorization,clearance,andsettlement;and
+13 (b) A merchant uses to accept as a form of payment a brand of debit card, credit card, or
+14 otherdevicethatmaybeusedtocarryoutelectronicpaymenttransactions.
+15 XIV. “Person” means any individual, firm, public or private corporation, government,
+16 partnership,association,oranyotherorganizationorentity.
+17 XV. “Processor”meansanentitythatfacilitates,services,processes,ormanagesthedebitor
+18 credit authorization, billing, transfer, payment procedures, or settlement with respect to any
+19 electronicpaymenttransaction.
+20 XVI. “Settlement” means the process of transmitting sales information to the issuer for
+21 collection and reimbursement of funds to the merchant and calculating and reporting the net
+22 transactionamounttotheissuerandmerchantforanelectronicpaymenttransactionthatiscleared.
+23 XVII. “Tax”meansanyuseandoccupationtaxorexcisetaximposedbythestateoraunitof
+24 localgovernmentinthestate.
+25 359-W:3 Interchange Fees on Taxes and Gratuities. A payment card network, whether directly
+26 or through an agent, acquirer bank, processor, contract, requirement, condition, penalty,
+27 technologicalspecification,orinducement,shallnot:
+28 I. Establish, charge, or put forward on a fee schedule an interchange fee for an electronic
+29 paymenttransactioninvolvingacreditcardordebitcardissuedbyacoveredissuerif:
+30 (a) The fee is or includes a percentage multiplied by the gross dollar amount of the
+31 electronicpaymenttransaction;and
+32 (b) The feedoes not exclude from thegross dollar amount of the transactionany amount
+33 attributabletoataxorgratuity;or
+34 II. Increase the rate or amount of an interchange fee or other fee that applies to the portion
+35 of an electronic payment transaction, other than the portion attributable to a tax or gratuity on the
+36 transaction, in an attempt to, or in a manner that would, circumvent the prohibition set forth in
+37 paragraphI(a).
+
+SB197-FN-ASINTRODUCED
+-Page3-
+1 359-W:4 Compliance.
+2 I. If a tax or gratuity amount cannot be identified at the time of authorization, clearance, or
+3 settlement of an electronic payment transaction, a payment card network shall not be in violation of
+4 the requirements of RSA 359-W:3 with respect to the electronic payment transaction, so long as the
+5 payment card network provides the merchant with a credit or reimbursement equal to the portion of
+6 theassessedinterchangefeeattributabletothetaxor gratuitynolaterthan60daysaftertheend of
+7 the calendar month in which the transaction was settled, provided the merchant has supplied
+8 information reasonably necessary to identify the tax or gratuity amount to the payment card
+9 networkwithin30daysaftertheendofthecalendarmonthinwhichthetransactionwassettled.
+10 II. A payment card network shall not be in violation of the requirements of RSA 359-W:3, I
+11 for an electronic payment transaction that is settled in a year in which the payment card network
+12 has paid the department of revenue administration an amount equal to 2.5 percent of the total tax
+13 remitted by merchants to the department in the previous year. For each such payment received
+14 from a payment card network, the department of revenue administration shall provide a
+15 reimbursement or credit to each merchant that remitted tax to the department in the previous year
+16 inanamountequaling2.5percentofthetaxamountremittedbythatmerchant.
+17 359-W:5 Penalties.
+18 I. The attorney general may file suit to seek injunctive relief and, if appropriate, collect a
+19 civil penalty and order restitution from any payment card network whom the attorney general
+20 believeshasviolatedanyprovisionofthischapter.
+21 II. A payment card network that violates this chapter shall be subject to a civil penalty of
+22 not more than $1,000 per electronic payment transaction conducted in violation of this chapter. The
+23 payment card network shall refund the merchant the interchange fee calculated on the tax or
+24 gratuityamountrelativetotheelectronicpaymenttransaction.
+25 359-W:5 Severability. Ifanyprovisionofthischapterortheapplicationthereoftoanypersonor
+26 circumstances is held invalid, such invalidity shall not affect other provisions or applications of the
+27 chapter which can be given effect without the invalid provision or application, and to this end the
+28 provisionsofthischapteraredeclaredtobeseverable.
+29 2 EffectiveDate. Thisactshalltakeeffect180daysafteritspassage.
+
+27-0997
+12/16/2026
+SB 197-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT prohibiting interchange fees associated with taxes and gratuities.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0to$10,000 $0to$10,000 $0to$10,000
+RevenueFund(s) GeneralFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s)
+PotentialCosts $0 $500,000 $0 $0
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill prohibits payment card networks from charging interchange fees on the portion of an electronic
+payment transaction attributable to taxes or gratuities for credit and debit cards issued by entities with
+consolidated assets of $100 billion or more, including affiliate assets and excluding trust assets under
+management.. The bill provides an alternative whereby payment card networks may remit to the Department
+of Revenue Administration an amount equal to 2.5% of the total taxes remitted by merchants to the
+Departmentinthepreviousyear.Foreachpaymentreceived,theDepartmentwouldberequiredtoreimburse
+orcrediteachmerchantanamountequalto2.5% ofthe taxesremittedby thatmerchantinthe previous year.
+Thebillauthorizesthe AttorneyGeneraltoenforcetheseprovisionsestablishes acivilpenalty ofupto$1,000
+per transaction conducted in violation of the provisions of this bill. The bill takes effect 180 days after its
+passage.
+DepartmentofRevenueAdministrationImpact
+The Department of Revenue Administration states it assumes the provisions of this bill would apply to the
+
+Meals and Rooms Tax. The Department would be required to modify its Revenue Information Management
+System(RIMS)andGraniteTaxConnect(GTC)portaltoreceivepaymentsfrompaymentcardnetworksand
+process reimbursements or credits to merchants.The Department would need to establish a separate general
+ledger account to receive these payments, which would then be credited to merchants' accounts, applied
+against outstanding debt, or refunded, as applicable. The Department would also need to update forms and
+administrativerulesandestablishprocedurestoreconcilepaymentsreceivedfrompaymentcardnetworks.
+The Department states its vendor estimates the system modifications would cost approximately $500,000 and
+take approximately six months to complete. While the Department anticipates it can absorb some additional
+personnel and administrative costs within its existing budget, the $500,000 in system development
+expenditurescannotbeabsorbedandwouldrequireanadditionalappropriation.
+The Department states the bill would not impact Meals and Rooms Tax revenues, as the collection and
+remittance of the tax would not change. Payments received from payment card networks would be used to
+reimburseorcreditmerchants.
+DepartmentofJusticeImpact
+The Department of Justice states the bill is anticipated to have a minimal fiscal impact. While the bill may
+increase the number of complaints reviewed by the Department, the alternative payment provisions would
+likely minimize the need for litigation and injunctive relief. Although the number of additional complaints,
+investigations, and litigation matters is unknown, the Department anticipates the additional workload can
+likelybeabsorbedwithinitsexistingbudget.
+SOURCE(S)
+DepartmentofRevenueAdministrationandDepartmentofJustice

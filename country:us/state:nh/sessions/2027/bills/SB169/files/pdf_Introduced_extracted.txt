@@ -1,0 +1,151 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB169-FN-ASINTRODUCED
+2027SESSION
+27-0577
+04/07
+169-FN
+SENATEBILL
+ANACT relativetotheinstallationandoperationofmetersocketadapters.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Watters, Dist 4; Sen. McConkey, Dist 3; Sen. Reardon,
+Dist15;Sen.Webber,Dist2
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires electric utilities to approve qualifying meter socket adapter models and establishes
+standardsandproceduresfortheirapprovalanduse.
+II. Authorizes the use of meter socket adapters with customer-owned or customer-leased
+technologies, including solar generation, energy storage, backup power, and electric vehicle supply
+equipment.
+III. Establishes requirements for the installation and servicing of meter socket adapters and
+limitsthegroundsonwhichanelectricutilitymayrefuseapproval.
+IV. Limits electric utility liability related to approved meter socket adapters and authorizes the
+departmentofenergytoadministerthesubdivisionandadoptrules.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB169-FN-ASINTRODUCED
+27-0577
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheinstallationandoperationofmetersocketadapters.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Customer Interconnection Through Meter Socket Adapters. Amend RSA
+2 374byinsertingaftersection64thefollowingnewsubdivision:
+3 CustomerInterconnectionThroughMeterSocketAdapters
+4 374:65 Definitions. Inthissubdivision:
+5 I. "Electric utility" means any entity engaged in the distribution of electricity to retail
+6 customers in this state, including an electric distribution utility, the New Hampshire Electric
+7 Cooperative,andanymunicipalorcountyelectricsystem.
+8 II. "Meter socket adapter" means a device that is installed between a residential electric
+9 meter socket and the utility billing meter to facilitate the deployment or operation of customer-
+10 owned,customer-leased,orthird-partyownedtechnology.
+11 III. "Qualifiedperson" means apersonholdingavalid licenseunder RSA319-Cfor thework
+12 performed, or an employee or authorized agent of the electric utility qualified to work on metering
+13 equipment. TheexceptioninRSA319-C:15shallnotapplytoworkgovernedbythissection.
+14 374:66 Authorization.
+15 I. This section shall apply without regard to whether the connected equipment generates,
+16 stores, or consumes electricity, and shall include equipment used for solar generation, energy
+17 storage, grid isolation, backup power, and electric vehicle supply. An electric utility shall not deny
+18 authorizations under this section on the grounds that the connected technology consumes, rather
+19 thangeneratesorstores,electricity.
+20 II. An electric utility shall authorize the installation and operation of a meter socket
+21 adapter, whether owned or leased by a residential customer or a third party, if the meter socket
+22 adapter:
+23 (a) Is qualified to be connected to the supply side of the service disconnect under the
+24 applicableprovisionsoftheNationalElectricalCodeasadoptedinthestatebuildingcode;
+25 (b) Is approved or listed by a nationally recognized testing laboratory and is rated
+26 appropriatelyforthemetersocketintowhichitisintendedtobeinstalled;
+27 (c) Is certified to meet all applicable standards, as determined by a nationally recognized
+28 testinglaboratory;
+29 (d) Doesnotpreventaccesstothesealedmetersocketcompartmentorthepullsectionof
+30 theservicesectionoftheelectricmeterorswitchboard,asapplicable;
+31 (e) Maintains a secure connection with both the meter socket and the utility meter, does
+
+SB169-FN-ASINTRODUCED
+-Page2-
+1 not exceed the weight-bearing limits of the meter socket as described by applicable national
+2 standards,andisnotstackedwithanyothermetersocketadapter;and
+3 (f) Does not prevent the utility from maintaining accuracy and functional requirements
+4 in accordance with applicable national standards, provide any means of meter bypass or tampering,
+5 or prevent the utility meter from providing over-temperature detection, or shall itself include
+6 overtemperaturedetectionandpreventionthatcomplieswithapplicablenationalstandards.
+7 374:67 Installation and Service. A manufacturer of a meter socket adapter, a third party, a
+8 residentialcustomer,oranelectricutilitymayinstall,maintain,orserviceametersocketadapteror
+9 associated equipment, provided that all such work is performed by a qualified person. Nothing in
+10 this subdivision shall authorize any person other than a qualified person to physically access the
+11 metersocket.
+12 374:68 ApprovalProcessandGroundsforRefusal.
+13 I. Anelectricutilityshallapproveorrefusearequestforapprovalofamodelofmetersocket
+14 adapterforinstallationinitsserviceareanotlaterthan60daysafteramanufacturer,athirdparty,
+15 or a residential customer submits a complete request for approval of the specific model of meter
+16 socketadapter.
+17 II. Anelectricutilityshallpublishtheinformationrequiredtoconstituteacompleterequest.
+18 Within 10 business days of receipt, the utility shall notify the requesting party of any deficiency. If
+19 the utility does not provide such notice, the request shall be deemed complete. A utility's failure to
+20 approveorrefuseacompleterequestwithin60daysshallconstituteapprovalofthemodel.
+21 III. An electric utility that has approved a meter socket adapter model for installation in its
+22 service territory in another state shall approve the model in New Hampshire, unless within 30 days
+23 of notice the utility identifies in writing a material difference in meter form, socket configuration, or
+24 available fault current in its New Hampshire territory that warrants further review. Any such
+25 identificationshallbesubjecttoreviewunderparagraphV.
+26 IV. An electric utility shall provide public notice of all decisions approving or refusing a
+27 metersocketadapter,includingpostingtheinformationontheutility'swebsite.
+28 V. Anelectricutilitymayrefuseaproposedmetersocketadapteronlyifitdoesnotmeetthe
+29 requirements of RSA 374:66, II. If an electric utility refuses a specific model of meter socket
+30 adapter, the electric utility shall provide a written explanation to the requesting party stating why
+31 the application was denied and, where the utility has approved another model, explaining the
+32 differences between the proposed model and the approved model. Any dispute regarding the
+33 approval process under this section may be brought before the commission, which shall have
+34 jurisdictiontoresolvesuchdispute.
+35 VI. Approval of a meter socket adapter model under this section shall not constitute
+36 approval of, or substitutefor, anyinterconnection review otherwise required for adistributed energy
+37 resource connected through the adapter, nor shall the pendency or absence of such interconnection
+
+SB169-FN-ASINTRODUCED
+-Page3-
+1 reviewbegroundsforrefusalofanadaptermodel.
+2 VII. Nothing in this section shall require an electric utility to permit installation of a meter
+3 socket adapter on a transformer-rated or instrument-rated metering installation, or to modify,
+4 relocate,replace,orupgrademeteringinfrastructuretoaccommodateametersocketadapter.
+5 VIII. If installation of an approved meter socket adapter requires relocation of the meter
+6 enclosure or replacement of the meter housing, the electric utility shall, upon request of the
+7 customer, provide an estimate of the costs of the necessary utility labor and equipment. Such costs
+8 shallbetheresponsibilityofthecustomer.
+9 374:69 Liability. Approval of a meter socket adapter model under this subdivision shall not be
+10 deemed an endorsement or warranty of the device by the electric utility. An electric utility shall not
+11 be liable for any damage, loss, or interruption of service arising from the defect, malfunction, or
+12 improper installation of a meter socket adapter that the utility neither owns nor installed. Nothing
+13 in this section shall relieve an electric utility of liability arising from its own negligence or willful
+14 misconduct.
+15 374:70 Conforming Service Requirements. An electric utility shall modify its electric service
+16 requirements to implement the provisions of this section within 90 days after the effective date of
+17 thissubdivision.
+18 374:71 Rulemaking. The department of energy may adopt rules, pursuant to RSA 541-A, as
+19 necessary to implement the provisions of this section. The department shall administer this
+20 subdivision.
+21 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0577
+Revised12/28/2026
+SB 169-FN- Fiscal Note
+Bill As Introduced
+AN ACT relative to the installation and operation of meter socket adapters.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillhasnofiscalimpactonstate,countyandlocalexpendituresorrevenue.
+SOURCE(S)
+DepartmentofEnergyandPublicUtilitiesCommission

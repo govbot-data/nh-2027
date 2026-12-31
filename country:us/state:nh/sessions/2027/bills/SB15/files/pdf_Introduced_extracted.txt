@@ -1,0 +1,76 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB15-FN-ASINTRODUCED
+2027SESSION
+27-0264
+07/05
+15-FN
+SENATEBILL
+ANACT appropriatingmoneystothecyanobacteriamitigationloanandgrantfund.
+SPONSORS: Sen. McConkey, Dist 3; Sen. Carson, Dist 14; Sen. Creighton, Dist 8; Sen.
+Gannon, Dist 23; Sen. Rochefort, Dist 1; Sen. Watters, Dist 4; Rep. J. MacDonald,
+Carr.6
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillmakesanonlapsingappropriationtothecyanobacteriamitigationloanandgrantfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB15-FN-ASINTRODUCED
+27-0264
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT appropriatingmoneystothecyanobacteriamitigationloanandgrantfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation; Cyanobacteria Mitigation Loan and Grant Fund. The sum of $5,000,000, for
+2 the fiscal year ending June 30, 2027, is hereby appropriated to the department of environmental
+3 services for deposit in the cyanobacteria mitigation loan and grant fund established by RSA 485-
+4 A:61. Such appropriation shall be nonlapsing. The governor is authorized to draw a warrant for
+5 saidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+6 2 EffectiveDate. ThisactshalltakeeffectJune30,2027.
+
+27-0264
+11/16/2026
+SB 15-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT appropriating moneys to the cyanobacteria mitigation loan and grant fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $5,000,000 $0 $0 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $5,000,000
+FundingSource(s) CyanobacteriaMitigationLoanandGrantFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 $0 $0 $0
+LocalRevenue $0 IndeterminableIncreaseupto$5,000,000
+LocalPotentialCosts $0 IndeterminableIncreaseupto$5,000,000
+METHODOLOGY
+Thisbillappropriates$5,000,000fromtheGeneralFundtoDepartmentofEnvironmentalServicesfordeposit
+intothe CyanobacteriaMitigation Loanand GrantFund under RSA485-A:61 for the fiscalyear ending June
+30,2027.Theappropriationisnonlapsing.
+Thefundprovidesloans,grants,andreimbursementstoeligiblemunicipalities,communitywatersystems,and
+nonprofit lake and river watershed associations for projects to mitigate cyanobacteria blooms. State
+expenditures and local revenues and expenditures are indeterminable, as the amount and timing of
+distributionswilldependontheprojectsfundedandrecipientsselected.
+SOURCE(S)
+None

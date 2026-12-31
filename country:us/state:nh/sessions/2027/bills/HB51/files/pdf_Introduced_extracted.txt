@@ -1,0 +1,76 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB51 -ASINTRODUCED
+2027SESSION
+27-0165
+07/05
+51
+HOUSEBILL
+ANACT prohibiting the sale of household appliances equipped with a microphone or
+listeningdevicewithoutconsumernotification.
+SPONSORS: Rep.P.Jones,Ches.3;Rep.Marshall,Rock.13
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill labels most appliances or equipment that contains a listening device as a deceptive act
+intheconductoftradeorcommerceunderRSA358-A.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB51-ASINTRODUCED
+27-0165
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibiting the sale of household appliances equipped with a microphone or
+listeningdevicewithoutconsumernotification.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Listening Devices in Household Equipment. Amend RSA by inserting after
+2 chapter358-Uthefollowingnewchapter:
+3 CHAPTER358-V
+4 LISTENINGDEVICESINHOUSEHOLDEQUIPMENT
+5 358-V:1 Definitions. Asusedinthischapter:
+6 I. "Household appliance or equipment" means any device, machine, or apparatus designed
+7 for residential or domestic use, including refrigerators, washing machines, televisions, thermostats,
+8 smarthomehubs,children'stoys,andlightingfixtures.
+9 II. "Listeningdevice"meansanymicrophone,sensor,hardware,software,orother electronic
+10 componentcapableofcapturing,collecting,recording,ortransmittingaudiodataorsound.
+11 III. "Prior totransaction" means thetimebeforetheconsumer finalizesapurchase, lease, or
+12 rental agreement, whether in a physical retail location, via a catalog, or through an online or
+13 electroniccommerceplatform.
+14 358-V:2 ProhibitionandNotificationofListeningDevices.
+15 I. No manufacturer, distributor, or retailer shall sell, offer for sale, lease, or distribute any
+16 household appliance or equipment that contains a listening device, unless the presence of such a
+17 deviceisclearlyandconspicuouslydisclosedtotheconsumerpriortothetransaction.
+18 II. DisclosuresrequiredunderparagraphIshallbe:
+19 (a) Printedclearlyandconspicuouslyontheproduct'sexteriorinafontsizeandcontrast
+20 thatiseasilyreadablebyanordinaryconsumer.
+21 (b) Displayed prominently in the product description for any online or digital
+22 transaction.
+23 (c) Communicated clearly in any marketing, advertising, or promotional materials for
+24 theproduct.
+25 358-V:3 Exemptions. This chapter shall not apply to household appliances or equipment where
+26 the primary, universally recognized function of the appliance or equipment is audio recording or
+27 communication, suchas telephones, audio recorders, and two-way radios, provided that a reasonable
+28 consumerwouldexpectthedevicetocontainamicrophone.
+29 358-V:4 Penalties.
+30 I. Anyviolationoftheprovisionsofthischaptershallconstituteanunfairordeceptiveactor
+
+HB51 -ASINTRODUCED
+-Page2-
+1 practice within the meaning of RSA 358-A:2. Any right, remedy, or power set forth in RSA 358-A
+2 may be used to enforce the provisions of this chapter. The department of justice shall maintain and
+3 makeavailableforinspectionarecordoftheviolationsofthischapter.
+4 II. Each individual sale or offer for sale of an appliance or equipment in violation of this
+5 chaptershallconstituteaseparateoffense.
+6 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

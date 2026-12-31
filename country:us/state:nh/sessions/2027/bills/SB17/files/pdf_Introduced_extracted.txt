@@ -1,0 +1,121 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB17-ASINTRODUCED
+2027SESSION
+27-0282
+04/05
+17
+SENATEBILL
+ANACT relativetofaith-basedorganizationsandaffordablehousing.
+SPONSORS: Sen.Watters,Dist4;Sen.Long,Dist20;Sen.Pearl,Dist17
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows affordable and multifamily housing to be developed as of right on land owned or
+leased by religious organizations, limits municipal regulatory authority over such projects, and
+clarifies that while the housing itself is taxable, the underlying religiously owned land remains tax-
+exempt.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB17-ASINTRODUCED
+27-0282
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetofaith-basedorganizationsandaffordablehousing.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ReligiousUseofLandStructures. AmendRSA674:76toreadasfollows:
+2 674:76 Religious Use of Land and Structures. – No zoning ordinance or site plan review
+3 regulation shall prohibit, regulate, or restrict the use of land or structures primarily used for
+4 religious purposes; provided, however, that such land or structures may be subject to objective and
+5 definite regulations concerning the height of structures, yard sizes, lot area, setbacks, open space,
+6 and building coverage requirements and compliance with the department of environmental
+7 services’ subdivision and individual sewage disposal system design rules in RSA 485-A, as
+8 longassaidrequirementsareapplicableregardlessofthereligiousornon-religiousnatureoftheuse
+9 of the property and do not substantially burden religious exercise. This provision shall include
+10 land leased or otherwise retained in ownership, by the religious organization, if used for
+11 thepurposeof providingaffordable housing,asdefinedinRSA72:23,III-a,if operatedby a
+12 publichousingauthorityorothertax-exemptentity.
+13 2 New Section; Affordable Housing on Religious Land; Tax Treatment; Multifamily Housing
+14 Allowed as of Right on Religious Land. Amend RSA 72 by inserting after section 23-n the following
+15 newsection:
+16 72:23-o AffordableHousingonReligiousLand.
+17 I. Forpurposesofthissection:
+18 (a) "Units"shallhavethesamemeaningasrentalunitsinRSA540:1-a,III.
+19 (b) "Housing used for non-religious purposes" includes residential housing units or
+20 congregatehousingunitstobeusedforresidentialpurposes,orboth,locatedonland:
+21 (1) Owned on or before January 1, 2025, or owned for at least 5 years by a regularly
+22 recognized and constituted denomination, creed, or sect, organized, incorporated, or legally doing
+23 businessinthisstate,andwhollyownedbythereligiousorganization;
+24 (2) Owned by a public housing authority, which shall have the same meaning as
+25 housingauthorityunderRSA203:3;
+26 (3) Ownedbyanothernon-profitentity;or
+27 (4) Privately owned on land that is leased with ownership retained by any regularly
+28 recognized and constituted denomination, creed or sect, organized, incorporated or legally doing
+29 businessinthisstate.
+30 II. No zoning ordinance or site plan review regulation shall prohibit the use of land or
+31 structures permitted under paragraph IV provided that such land or structures may be subject to
+
+SB17-ASINTRODUCED
+-Page2-
+1 objectiveanddefiniteregulationsconcerning:
+2 (a) Theheightofstructures;
+3 (b) Yardsizes;
+4 (c) Lotarea;
+5 (d) Setbacks;
+6 (e) Openspace;
+7 (f) Buildingcoveragerequirements;and
+8 (g) Compliance with the department of environmental services’ subdivision and
+9 individualsewagedisposalsystemdesignrulesinRSA485-A.
+10 III. Regulations under paragraph II shall apply regardless of the religious or non-religious
+11 nature of the use of the property and shall not substantially burden religious exercise on the land
+12 andstructuresretainingreligioususe.
+13 IV. Multifamily housing shall be allowed as of right on land owned by a religious sect or
+14 denomination if it meets the following dimensional requirements, provided that if greater density,
+15 height, or lower setbacks are permitted under the underlying zoning ordinance or by-law, the
+16 requirements under such zoning ordinance or by-law shall govern. The dimensional requirements
+17 are:
+18 (a) Grossdensityshallbepermitteduptowhicheverofthefollowingisgreater:
+19 (1) 30 units per acre if the housing includes at least 20 percent of the units
+20 affordable to families and individuals with incomes of not more than 80 percent of the median
+21 incomeofthearea;or
+22 (2) Morethan30butnomorethan50unitsperacreifthehousingincludeseither:
+23 (A) At least 25 percent of the units affordable to families and individuals with
+24 incomesofnotmorethan80percentofthemedianincomeofthearea;or
+25 (B) At least 20 percent of the units affordable to families and individuals with
+26 incomesofnotmorethan60percentofthemedianincomeofthearea.
+27 (b) Structuresonthelandmayhaveaheightuptowhicheverofthefollowingisgreater:
+28 (1) The height of existing structures prior to development under this section, 4 full
+29 stories,45feet;or
+30 (2) Any greater number of stories or building height allowed under the zoning
+31 ordinanceorby-lawforthezoningdistrictinwhichthelandislocated.
+32 V. Upto2housingunits or5percentof thetotalmultifamilyhousingunits developed under
+33 this section, whichever is less, may be set aside for occupancy by employees of the religious sect or
+34 denomination owning the land, which, when used for such purposes, and confirmed annually, shall
+35 retaintax-exemptstatus.
+36 VI. Multifamily housing constructed pursuant to this section shall not be subject to any
+37 municipal ordinances, bylaws or regulations, or other municipal development standards or
+
+SB17-ASINTRODUCED
+-Page3-
+1 conditionsofapproval,thatexceedapplicablerequirementsofstatelaworregulation.
+2 VII. Housing developed under this section shall be taxable; however, the underlying land
+3 under a lease agreement shall remain exempt from taxation. A municipality may adopt an
+4 exemptionfromtheassessedvalueofsuchhousingunderRSA72:62-a.
+5 3 AmendRSA72:64toreadasfollows:
+6 72:64 Application for Exemption. – Applications for exemptions under RSA 72:62 shall be
+7 governed by the provisions of RSA 72:33, 72:34, and 72:34-a. A municipality, by vote of the
+8 governing body, may waive municipal permit fees and impact fees for housing permitted
+9 underRSA72:23-o.
+10 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

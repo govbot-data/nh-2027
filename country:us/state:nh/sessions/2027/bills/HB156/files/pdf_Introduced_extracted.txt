@@ -1,0 +1,89 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB156-FN-A-ASINTRODUCED
+2027SESSION
+27-0676
+05/07
+156-FN-A
+HOUSEBILL
+ANACT appropriating funds to the employee assistance program for small town and
+volunteerfirstresponders.
+SPONSORS: Rep. Selig, Straf. 10; Rep. Wallner, Merr. 19; Rep. B. Sullivan, Sull. 1; Rep.
+Stringham,Graf.3;Sen.Prentiss,Dist5
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill makes an appropriation to the employee assistance program for small town and
+volunteer first responders and repeals a provision making program implementation contingent upon
+funding.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB156-FN-A-ASINTRODUCED
+27-0676
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT appropriating funds to the employee assistance program for small town and
+volunteerfirstresponders.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation;EmployeeAssistanceProgramforSmallTownandVolunteerFirstResponders;
+2 First Responders Support Fund. The sum of $120,000 for the fiscal year ending June 30, 2028, and
+3 the sum of $120,000 for the fiscal year ending June 30, 2029, is hereby appropriated to the
+4 department of health and human services for deposit in the first responders support fund,
+5 established in RSA 281-A:17-g, for the purpose of enabling first responders from small communities
+6 to participate in the state employee assistance program pursuant to RSA 281-A:17-h. The governor
+7 is authorized to draw a warrant for said sum out of any money in the treasury not otherwise
+8 appropriated.
+9 2 Repeal. RSA 281-A:17-h, V, making implementation of the employee assistance program for
+10 smallcommunitiescontingentuponavailablefunding,isrepealed.
+11 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0676
+12/16/2026
+HB 156-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT appropriating funds to the employee assistance program for small town and
+volunteer first responders.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $120,000 $120,000 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $114,000+ $119,000+ $121,000+
+FundingSource(s) FirstresponderssupportfundestablishedinRSA281-A:17-g
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill appropriates $120,000 in each year of the FY28/29 biennium for the purpose of enabling first
+responders from small communities to participate in the state employee assistance program (EAP). The
+eligibility of such first responders to participate in the program was established by HB 1705 from the 2026
+session.EffectiveJuly1,2027,thatbillcreatedRSA281-A:17-g,establishingthefirstresponderssupportfund,
+and RSA 281-A:17-h, establishing eligibility for first responders and imposing certain requirements upon the
+Department of Health and Human Services, which administers the EAP. The bill stipulated that
+implementation of the EAP for first responders would be contingent upon funding, but did not define the
+funding level that would be sufficient. In response to that bill, the Department concluded that a new position
+would be needed to handle the increase in EAP services, at a cost of $114,000 in the first year of
+implementation,$119,000inthesecond,and$121,000inthethird.TheDepartmentconcludedthatany costs
+inadditiontothepositionwereindeterminable.
+As noted above, the current bill appropriates $120,000 in each year of the biennium to the first responders
+support fund. It also repeals RSA 281-A:17-h, V, which would have made implementation contingent upon
+funding.
+
+SOURCE(S)
+DepartmentofHealthandHumanServices
+[ThisfiscalnoteusesinformationprovidedbytheDepartmentinresponsetoHB1705,2026session]

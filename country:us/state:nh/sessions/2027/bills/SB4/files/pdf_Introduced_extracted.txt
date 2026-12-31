@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB4-FN-ASINTRODUCED
+2027SESSION
+27-0749
+05/09
+4-FN
+SENATEBILL
+ANACT relative to expanding eligibility for the child care scholarship program and
+makinganappropriationtherefor.
+SPONSORS: Sen.Reardon,Dist15;Sen.PerkinsKwoka,Dist21;Sen.Altschiller,Dist24;Sen.
+Bell, Dist 18; Sen. Chandley, Dist 11; Sen. Fenton, Dist 10; Sen. Harned, Dist 7;
+Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen.
+Prentiss, Dist 5; Sen. Roy, Dist 12; Sen. Telerski, Dist 13; Sen. Watters, Dist 4;
+Sen.Webber,Dist2;Rep.Wallner,Merr.19
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill expands eligibility for the child care scholarship program and makes an appropriation
+tothedepartmentofhealthandhumanservicesforthispurpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB4-FN-ASINTRODUCED
+27-0749
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to expanding eligibility for the child care scholarship program and
+makinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Child Care Scholarship Program. Amend RSA 167:83, II(r) by inserting
+2 aftersubparagraph(3)thefollowingnewsubparagraph:
+3 (4) Provide eligibility for the child care scholarship program for families whose gross
+4 monthly income is less than or equal to 110 percent of state median income for their respective
+5 familysize,subjecttotheavailabilityoffunds.
+6 2 Appropriation; Department of Health and Human Services; Child Care Scholarship Program.
+7 There is hereby appropriated to the department of health and human services the sum of
+8 $26,145,000, for the biennium ending June 30, 2029, for the purpose of expanding eligibility for the
+9 child care scholarship program pursuant to section 1 of this act. The governor is authorized to draw
+10 awarrantforsaidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+11 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0749
+12/21/2026
+SB 4-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to expanding eligibility for the child care scholarship program and
+making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 12/08/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

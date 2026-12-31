@@ -1,0 +1,302 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB136-FN-ASINTRODUCED
+2027SESSION
+27-1086
+05/09
+136-FN
+SENATEBILL
+ANACT relativetoconsumerprotection,transparency,andoversightofcertainhealthcare
+transactions and establishing a study committee to analyze health insurance
+providers, their practices, policies, premiums, management, and the impact to
+consumers.
+SPONSORS: Sen. Telerski, Dist 13; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Fenton,
+Dist 10; Sen. McCarthy, Dist 16; Sen. Perkins Kwoka, Dist 21; Sen. Watters, Dist
+4; Sen. Webber, Dist 2; Rep. LaMontagne, Straf. 17; Rep. Rombeau, Hills. 2; Rep.
+Cook,Rock.37
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Defines and regulates material health care transactions, and requires notice to the
+department of justice of health care transactions that change of control of a health care entity and
+that may reasonably be expected to affect competition, cost of health care services, or access to care.
+The bill authorizes the department to review such transactions and enforce violations under the
+consumerprotectionact.
+II. Establishes a legislative committee to study health insurance providers, their practices,
+policies,premiums,management,andtheimpacttoconsumers.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB136-FN-ASINTRODUCED
+27-1086
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoconsumerprotection,transparency,andoversightofcertainhealthcare
+transactions and establishing a study committee to analyze health insurance
+providers, their practices, policies, premiums, management, and the impact to
+consumers.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactshallbeknownasthe"KeepWallStreetOutofHealthCareAct".
+2 2 Purpose. Thepurposeofthisactisto:
+3 I. Protect consumers of health care services in New Hampshire from anticompetitive
+4 consolidation,excessivecostincreases,andreductionsinaccessorqualityofcare;
+5 II. Provide enhanced oversight of material health care transactions, including those
+6 involvingprivateequityandfor-profitownership;
+7 III. Ensuretransparencyinownership,financing,andcontrolofhealthcareproviders;
+8 IV. Preservetheindependentclinicaljudgmentoflicensedhealthcareprofessionals;and
+9 V. Establish a study committee to analyze health insurance providers, their practices,
+10 policies,premiums,management,andtheimpacttoconsumers.
+11 3 New Section; Residential Care and Health Facility Licensing; Disclosure Required. Amend
+12 RSA151byinsertingaftersection3-dthefollowingnewsection:
+13 151:3-e HealthCareFacilityLicensing;Disclosures.
+14 I. Every application for licensure, or application for annual renewal, under this chapter shall
+15 includethefollowinginformationregardingownershipandfacilityexpenditures:
+16 (a) Identify the name, address, type and amount of ownership interest (of both direct
+17 andindirectowners),ofeachpersonorentitywithgreaterthana5percentinterestintheapplicant,
+18 and if an entity, each person or entity with an ownership interest of greater than 5 percent in the
+19 entity,includingofparents,members,andaffiliates.
+20 (b) Anorganizationalchartoftheorganization,includingallaffiliates;
+21 (c) The names of trustees of the facility applicant and its affiliates, and any parents and
+22 affiliates;
+23 (d) A list of capital expenditures over $5,000,000 made by any licensed facility in the
+24 previous 12 months prior to the application or renewal, with detail regarding the purpose of the
+25 expenditure,theprojectsummary,andadetailofhowthefundshavebeenspent;and
+26 (e) Informationofanymaterialcorporateindebtednessbyalicensedfacilitywithannual
+27 netpatientservicesrevenueover$200,000,000.
+28 II. A record of all licensure and renewal applications for facilities pursuant to RSA 151:2,
+29 including the date of the original application and all subsequent renewals, ownership changes, and
+
+SB136-FN-ASINTRODUCED
+-Page2-
+1 material expenditures identified pursuant to RSA 151:3-e, I(d), shall be maintained by the
+2 departmentofhealthandhumanservicesandmadeavailabletothepublicinareadableformat.
+3 III. A facility licensed under this chapter shall provide notice to the department when there
+4 isamaterialacquisitionorchangeofownershipduringtheperiodoflicensure.
+5 4 New Chapter; Regulation of Material Health Care Transactions. Amend RSA by inserting
+6 afterchapter358-Uthefollowingnewchapter:
+7 CHAPTER358-V
+8 REGULATIONOFMATERIALHEALTHCARETRANSACTIONS
+9 358-V:1 Definitions. Inthischapter:
+10 I. "Affected health care entity" means any hospital, health system, clinic, ambulatory
+11 surgical center, urgent care center, diagnostic facility, physician practice, or other entity licensed or
+12 certifiedtoprovidehealthcareservicesinthisstate.
+13 II. "Acquisition transaction" or "acquisition" means transfer of control, direct or indirect, of a
+14 health care entity, or of 25 percent or more of the assets thereof, including, but not limited to,
+15 purchases, mergers, leases, gifts, consolidations, exchanges, joint ventures, or other transactions
+16 involving transfer of control or of 25 percent or more of assets. However, changes in membership of
+17 thegoverningbodyofahealthcareentityoccurringthroughregularelectionorfillingofvacanciesin
+18 accordance with the bylaws thereof do not of themselves constitute acquisition transactions within
+19 themeaningofthissection.
+20 III. ''Department" means the department of justice, consumer protection and antitrust
+21 bureau.
+22 IV. "For-profit health care transaction" means a material health care transaction resulting
+23 infullorpartialownershiporcontrolbyafor-profitentity.
+24 V. "Material"meansachangeofcontroloraffiliationinvolvinganaffectedhealthcareentity
+25 thatmayreasonablybeexpectedtomateriallyaffect:
+26 (a) Competition;
+27 (b) Costofhealthcareservices;
+28 (c) Accesstocare;or
+29 (d) Qualityorcontinuityofcareinthisstate.
+30 VI.(a) “Material health care transaction” means any of the following, occurring during a
+31 singletransactionorinaseriesofrelatedtransactionswithinaconsecutive5-yearperiodinvolvinga
+32 health care entity within the state that has total assets, annual revenues, or anticipated annual
+33 revenues for new entities, of at least $10,000,000, including both in-state and out-of-state assets and
+34 revenues:
+35 (1) Acorporatemergerincludingoneormorehealthcareentities;
+36 (2) Anacquisitionofoneormorehealthcareentities,includinginsolventhealthcare
+37 entities. For the purposes of this subparagraph, “acquisition” means the direct or indirect purchase
+
+SB136-FN-ASINTRODUCED
+-Page3-
+1 in any manner, including, but not limited to, lease, transfer, exchange, option, receipt of a
+2 conveyance, creation of a joint venture, or any other manner of purchase, such as by a health care
+3 system, private equity group, hedge fund, publicly traded company, real estate investment trust,
+4 management services organization, insurance carrier, or any subsidiaries thereof, of a material
+5 amountoftheassetsoroperationsofahealthcareentity;
+6 (3) Any affiliation, arrangement, or contract that results in a change of control for a
+7 health care entity. For the purposes of this subparagraph, “change of control” means an
+8 arrangementinwhichanyotherperson,corporation, partnership,oranyotherentityacquires direct
+9 or indirect control over the operations of a health care entity in whole or in substantial part. For
+10 purposes of this subparagraph, an “arrangement” shall include any agreement, association,
+11 partnership, joint venture, management services agreement, professional services agreement, health
+12 care staffing company agreement, or other arrangement that results in a change of governance or
+13 controlofahealthcareentityoradepartment,subdivision,orsubsidiaryofahealthcareentity;
+14 (4) The formation of a partnership, joint venture, accountable care organization,
+15 parentorganization,ormanagementservicesorganizationforthepurposeofadministeringcontracts
+16 withcarriers,third-partyadministrators,pharmacybenefitmanagersorproviders;
+17 (5) A sale, purchase, lease, affiliation, or transfer of control of a board of directors or
+18 governingbodyofahealthcareentity;
+19 (6) A real estate sale or lease agreement involving a material amount of assets of a
+20 healthcareentity;or
+21 (7) The closure of a health care facility, or the closure, discontinuance, or significant
+22 reduction of any essential health service provided by a health care entity that is either a provider
+23 organization or health care facility or any new contracts or clinical or contractual affiliations that
+24 willeliminateorsignificantlyreduceessentialservices.
+25 (b) “Materialchangetransaction”shallnotincludeanyofthefollowing:
+26 (1) A clinical affiliation of health care entities formed solely for the purpose of
+27 collaboratingonclinicaltrials;
+28 (2) Graduatemedicaleducationprograms;
+29 (3) Themereofferofemploymentto,orhiringof,asinglephysician;or
+30 (4) Situations in which the health care entity directly, or indirectly through one or
+31 more intermediaries, already controls, is controlled by, or is under common control with, all other
+32 partiestothetransaction,suchasacorporaterestructuring.
+33 VII. "Private equity entity" means any investment fund, partnership, or similar vehicle that
+34 acquires or holds an ownership or controlling interest in an affected health care entity and is not
+35 itselfalicensedhealthcareprovider.
+36 358-V:2 AdvanceNoticeofMaterialHealthCareTransactionRequired.
+37 I. Parties engaging in a material health care transaction shall file written notice with the
+
+SB136-FN-ASINTRODUCED
+-Page4-
+1 departmentatleast90dayspriortotheproposedclosingdate.
+2 II. Noticeshallberequiredfor:
+3 (a) Anychangeofcontrolinvolvinganaffectedhealthcareentity;
+4 (b) Anymaterialtransactioninvolvingaprivateequityentity;and
+5 (c) Anymaterialtransactioninvolvingafor-profithealthcareentity.
+6 358-V:3 DisclosureandReportingRequirements.
+7 I.EachnoticefiledwiththedepartmentpursuanttoRSA358-V:2shallinclude:
+8 (a) Adescriptionoftheproposedtransactionandtransactionstructure.
+9 (b) Identificationofallpartiesandaffiliatedentities.
+10 (c) A complete description of ownership and control structures, including all private
+11 equityinvestorsandfunds.
+12 (d) Alldebtfinancingarrangementsassociatedwiththetransaction,including:
+13 (1) Lenders.
+14 (2) Amounts.
+15 (3) Materialterms.
+16 (e) Disclosure of any planned or anticipated dividends, management fees, or other
+17 upstreamdistributions.
+18 (f)Amarketimpactstatementassessing:
+19 (1) Competitiveeffects.
+20 (2) Expectedchangesincoststoconsumers.
+21 (3) Effectsonaccessandserviceavailability.
+22 (4) Anticipatedchangestostaffingorclinicalservices.
+23 II. The parties shall also provide written notice of the transaction to the department of
+24 health and human services, bureau of licensing and certification. The notice shall include a
+25 summary of the proposed transaction, including the identity of the parties to the transaction, and
+26 suchadditionalinformationasthebureaumayrequire.
+27 358-V:4 DepartmentofJusticeReviewandAuthority.
+28 I. The department shall review a material health care transaction within 90 days of receipt
+29 ofnoticeunderRSA358-V:2todetermineitslikelyimpacton:
+30 (a) Competitionandmarketconcentration;
+31 (b) Costofcaretoconsumersandpayors;
+32 (c) Accesstoservices,includinginruralorunderservedareas;
+33 (d) Qualityandcontinuityofcare;
+34 (e) Financialstabilityoftheaffectedhealthcareentity;and
+35 (f) The best interests of the health care entity and the community or communities which
+36 it serves, including the community's or communities' need for access to quality and affordable
+37 physicalandmentalhealthcareservices.
+
+SB136-FN-ASINTRODUCED
+-Page5-
+1 II. Following the preliminary review under paragraph I, the department shall do one of the
+2 following:
+3 (a) Approve the transaction and notify the health care entity in writing that further
+4 reviewisnotrequiredforthetransaction;
+5 (b) Approve the transaction subject to conditions set by the department and notify the
+6 healthcareentityinwritingoftheconditionsunderwhichthetransactionmaybecompleted;or
+7 (c) Notify the health care entity in writing that the transaction is subject to further
+8 review. Thedepartmentmayrequestadditionalinformationasnecessarytocompletethereview.
+9 III. The department may prohibit or modify the terms of the transaction if it is likely to
+10 substantially lessen competition or otherwise harm consumers' quality of care, accessibility, or cost
+11 ofcare.
+12 IV. Conditionsimposedunderthissectionmayinclude,butarenotlimitedto:
+13 (a) Limitsonservicereductionsorfacilityclosures;
+14 (b) Requirementsrelatedtostaffinglevelsorserviceavailability;
+15 (c) Restrictionsondebtlevelsorupstreamdistributionsanddividends;and
+16 (d) Ongoingreportingorcompliancemonitoring.
+17 358-V:5 ProtectionofIndependentClinicalJudgment.
+18 I. No private equity entity, for-profit owner, or management services organization shall
+19 interfere with, direct, or control the professional clinical judgment of a licensed health care
+20 professionalinthediagnosis,treatment,orcareofapatient.
+21 II. Prohibitedinterferenceincludes,butisnotlimitedto:
+22 (a) Requiring adherence to non-clinical productivity quotas that compromise patient
+23 care.
+24 (b) Conditioningcompensationonreducingmedicallynecessaryservices.
+25 (c) Restrictingreferrals,admissions,ortreatmentsfornon-clinicalfinancialreasons.
+26 (d) Mandatingcareprotocolsinconsistentwithgenerallyacceptedstandardsofpractice.
+27 III. Nothinginthissectionshallprohibit:
+28 (a) Administrativeorbillingoversight;
+29 (b) Compliance with evidence-based clinical guidelines developed by licensed
+30 professionals;or
+31 (c) Utilization review required by state or federal law, provided such review does not
+32 overrideclinicaljudgment.
+33 358-V:6 EnforcementandRemedies.
+34 I. Thedepartmentmayenforcethischapterthroughcivilactionsseeking:
+35 (a) Injunctiverelief;
+36 (b) Civilpenalties;
+37 (c) Divestitureorrescissionoftransactions;and
+
+SB136-FN-ASINTRODUCED
+-Page6-
+1 (d) Anyotherreliefauthorizedbylaw,includingRSA358-A.
+2 II. AhealthcareprofessionalorconsumerharmedbyaviolationofRSA358-V:5maybringa
+3 civilactionforinjunctiverelief.
+4 III. A violation of this chapter shall constitute an unfair or deceptive act under RSA 358-A
+5 andanyrightorremedyavailableunderRSA358-Amaybeusedtoenforcethischapter.
+6 358-V:7 Annual Report. Beginning November 1, 2028, and annually thereafter, the attorney
+7 generalshallsubmitanannualreporttothegovernor,thecommissionerofthedepartmentofhealth
+8 and human services, the senate president, and the speaker of the house of representatives
+9 summarizing:
+10 I. Transactionsreviewedunderthischapter;
+11 II. Actionstaken;
+12 III. Observedtrendsinprivateequityandfor-profithealthcareownership;and
+13 IV. Anyrecommendationsforlegislativeaction.
+14 5 CommitteetoStudytheEmployerSponsoredInsuranceMarketsinNewHampshire.
+15 I. There is hereby established a committee to study the employer sponsored insurance
+16 marketsinNewHampshire.
+17 II. Themembersofthecommitteeshallbeasfollows:
+18 (a) Threemembersofthesenate,appointedbythepresidentofthesenate.
+19 (b) Two members of the house of representatives, appointed by the speaker of the house
+20 ofrepresentatives.
+21 III. Members of the committee shall receive mileage at the legislative rate when attending
+22 tothedutiesofthecommittee.
+23 IV. Thecommitteeshall:
+24 (a) Study how private health insurers' practices, policies, premiums, and management
+25 functionswithregardtotheimpacttoconsumers'/patients'coverage,careoutcomes,andcosts.
+26 (b) Make recommendations regarding policies, regulations, or legislation to mitigate
+27 negativeimpactsandmaximizepublicbenefit.
+28 V. The members of the study committee shall elect a chairperson from among the members.
+29 The first meeting of the committee shall be called by the first-named senate member. The first
+30 meeting of the committee shall be held within 45 days of the effective date of this section. Three
+31 membersofthecommitteeshallconstituteaquorum.
+32 VI. On or before November 30, 2027, the committee shall report its findings and any
+33 recommendations for proposed legislation to the president of the senate, the speaker of the house of
+34 representatives,thesenateclerk,thehouseclerk,thegovernor,andthestatelibrary.
+35 6 Severability. If any provision of this act or the application thereof to any person or
+36 circumstance is held invalid, the invalidity does not affect other provisions or applications of the act
+37 which can be given effect without the invalid provisions or applications, and to this end the
+
+SB136-FN-ASINTRODUCED
+-Page7-
+1 provisionsofthisactareseverable.
+2 7 EffectiveDate.
+3 I. Section5ofthisactshalltakeeffectuponitspassage.
+4 II. TheremainderofthisactshalltakeeffectJuly1,2028.
+
+27-1086
+12/21/2026
+SB 136-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to consumer protection, transparency, and oversight of certain
+health care transactions and establishing a study committee to analyze
+health insurance providers, their practices, policies, premiums,
+management, and the impact to consumers.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/16/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

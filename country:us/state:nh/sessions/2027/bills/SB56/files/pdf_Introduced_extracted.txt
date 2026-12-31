@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB56-ASINTRODUCED
+2027SESSION
+27-0327
+05/07
+56
+SENATEBILL
+ANACT relativetotheadministrationoftheradiologicalhealthprogram.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requiresthatallradiationuserfeescollectedbythedepartmentofhealthandhumanservices
+throughtheradiologicalhealthprogrambedepositedintheradiationuserandlaboratoryfeesfund.
+II. Repealstherequirementthataportionofthefeesbedepositedinthegeneralfund.
+III. Removesarequirementthatnoticesofcivilpenaltiesbesentonlybycertifiedmail.
+Thebillisarequestofthedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB56-ASINTRODUCED
+27-0327
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheadministrationoftheradiologicalhealthprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Public Health; Radiological Health Program; Radiation User and Laboratory Fees. Amend
+2 RSA125-F:8,IVtoreadasfollows:
+3 IV. Any [increase in fees after the effective date of this paragraph and] fees collected under
+4 thissectionshallbedepositedintheradiationuserandlaboratoryfeesfundestablishedinRSA125-
+5 F:8-b and shall be used solely for the administration of the department's responsibilities under this
+6 chapter.
+7 2 PublicHealth;RadiologicalHealthProgram;CivilPenalties;Notice. AmendRSA125-F:22,III
+8 toreadasfollows:
+9 III. The written or electronic notice shall be sent [by registered or certified mail] by the
+10 program to the last known mailing or email address of such person. The person so notified shall
+11 be granted an opportunity to show in writing within such reasonable period as the program by rule
+12 may prescribe, why such penalty should not be imposed. The notice shall also advise such person
+13 that upon failure to pay the civil penalty subsequently determined by the department, if any, the
+14 penaltymaybecollectedbycivilaction.
+15 3 Repeal. RSA 125-F:8, III, relative to fees collected under this section to be deposited in the
+16 generalfund,isrepealed.
+17 4 EffectiveDate. ThisactshalltakeJuly1,2027.

@@ -1,0 +1,38 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB173 -ASINTRODUCED
+2027SESSION
+27-0426
+06/05
+173
+HOUSEBILL
+ANACT allowingschoolstorequirefacialcoveringsduringepidemicsandpandemics.
+SPONSORS: Rep. Horrigan, Straf. 10; Rep. Selig, Straf. 10; Rep. Burton, Straf. 10; Rep.
+Damon,Sull.8
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows schools to require facial coverings when needed to slow the spread of respiratory
+diseases.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB173-ASINTRODUCED
+27-0426
+06/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT allowingschoolstorequirefacialcoveringsduringepidemicsandpandemics.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeal. RSA189:10-a,relativetofacialcoveringpoliciesforschools,isrepealed.
+2 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

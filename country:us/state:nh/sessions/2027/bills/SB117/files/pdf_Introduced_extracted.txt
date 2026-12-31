@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB117-ASINTRODUCED
+2027SESSION
+27-0374
+04/08
+117
+SENATEBILL
+ANACT relative to the availability of funds in the New Hampshire oil discharge and
+disposalcleanupfund.
+SPONSORS: Sen.Pearl,Dist17
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillclarifiesthatcertainformerpropertyownersareeligibleforreimbursementfromtheoil
+dischargeanddisposalcleanupfund,subjecttoexistingreimbursementlimits.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB117-ASINTRODUCED
+27-0374
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the availability of funds in the New Hampshire oil discharge and
+disposalcleanupfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Oil Discharge and Disposal Cleanup Fund; Eligible Expenses and
+2 Availability of Funds; Former Owners. Amend RSA 146-D:6 by inserting after paragraph II the
+3 followingnewparagraph:
+4 II-a. The fund shall be available to former owners of oil storage facilities, former owners of
+5 land where compliant oil storage facilities were located, and former owners of potential
+6 contamination source properties contaminated by gasoline ethers for reimbursement of costs
+7 incurredtocleanup oildischarges inthegroundwater,surface waters,and soilsof thestatethrough
+8 remedialworkconductedafterthesaleofsuchfacility,land,orproperty;provided,however,thatthe
+9 total reimbursement for any such facility, land, or property shall not exceed in the aggregate the
+10 limitssetforthinparagraphIV.
+11 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

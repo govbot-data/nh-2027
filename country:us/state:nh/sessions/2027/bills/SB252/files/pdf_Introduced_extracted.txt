@@ -1,0 +1,386 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB252-FN-A-ASINTRODUCED
+2027SESSION
+27-0258
+12/05
+SENATEBILL 252-FN-A
+ANACT establishing the school-to-home literacy program and the school-to-home literacy
+fund,andmakinganappropriationtherefor.
+SPONSORS: Sen.Reardon,Dist15;Rep.Sweeney,Rock.25
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishes a school-to-home literacy program within the department of education to provide
+at the state's expense, qualifying reading practice materials to eligible students in kindergarten
+throughgrade3,onarecurringbasisthroughouttheschoolyear.
+II. Specifies that participation in such program is at the option of each school district and
+chartered public school, and that participation in such program may be declined by the student's
+parentorlegalguardian.
+III. Providescriteriaforwhatmaterialsmayqualifyasqualifyingreadingpracticematerials.
+IV. Requires the commissioner of the department of education to procure qualifying reading
+practicematerialsthroughacompetitiverequestforproposalsprocess.
+V. Requires the department of education to develop and make available to every school district
+andcharteredpublicschoolatnocost,acustomizableat-homereadingpracticeplantemplate.
+VI. Establishes anonlapsingschool-to-home literacyfund for thepurposeof fundingthe school-
+to-homeliteracyprogram.
+VII. Permits the commissioner of the department of education to adopt rules for the
+administrationoftheschool-to-homeliteracyprogramandassociatedfund.
+VIII. Requires the commissioner of the department of education to submit an annual report
+detailingfindingsandrecommendationsfromtheprogramfortheprecedingschoolyear.
+IX. Makes an appropriation to the department of education as a charge against the education
+trustfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregular
+type.
+
+SB252-FN-A-ASINTRODUCED
+27-0258
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing the school-to-home literacy program and the school-to-home literacy
+fund,andmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. ThisactshallbeknownastheNewHampshireSchool-to-HomeLiteracyAct.
+2 2 StatementofFindings. Thegeneralcourtfindsthat:
+3 I. Thirty-sixpercentofNewHampshirefourthgradersscoredatorabovetheproficientlevel
+4 in reading on the 2024 National Assessment of Educational Progress and 33 percent scored below
+5 thebasic level,and thestate’s grade4readingproficiencyratehas declinedfrom 46percent in2015,
+6 withmorethanhalfofthatdeclineoccurringbeforethe2020disruptionofin-personinstruction.
+7 II. Eighteen percent of New Hampshire’s economically disadvantaged fourth graders read
+8 proficiently in 2024, compared with 41 percent of their peers, a gap that has persisted for more than
+9 adecade,andstudentswithdisabilitiesandEnglishlearnersfacelargergapsstill.
+10 III. Beginning July 1, 2027, RSA 189:53 requires every school district and chartered public
+11 school providing elementary education to deliver explicit, systematic literacy instruction through
+12 grade 5, and RSA 200:59 already requires universal reading screening at least twice yearly through
+13 grade3andwritteninterventionandsupportplansdevelopedwithparentsandlegalguardians.
+14 IV. Automatic word recognition requires repeated practice with text at a reader’s precise
+15 skill level, which the school day alone does not supply for every student. It is therefore in the public
+16 interest for the state to provide, at state expense and without new cost or new mandate to school
+17 districts,portablematerialsandfamilyguidancethatmirrortheinstructioneachstudentreceivesat
+18 school.
+19 3 New Chapter; New Hampshire School-to-Home Literacy Act. Amend RSA by inserting after
+20 chapter189-Bthefollowingnewchapter:
+21 CHAPTER189-C
+22 NEWHAMPSHIRESCHOOL-TO-HOMELITERACYACT
+23 189-C:1 Definitions. Inthischapter:
+24 I. “Commissioner”meansthecommissionerofthedepartmentofeducation.
+25 II. “Department”meansthedepartmentofeducation.
+26 III. “Distribution” means a single delivery to an eligible student of a set of qualifying
+27 reading practice materials curated for that student on the basis of the student’s most recent reading
+28 assessmentorscreeningdata.
+29 IV. “Eligiblestudent”meansastudentenrolled inkindergarten,grade1,grade2, orgrade3
+30 inapublicschoolorcharteredpublicschoolinthisstate.
+31 V. “Program” means the New Hampshire school-to-home literacy program established in
+
+SB252-FN-A-ASINTRODUCED
+-Page2-
+1 RSA189-C:2.
+2 VI. “Qualifying reading practice materials” means materials that meet each of the criteria
+3 setforthinRSA189-C:3.
+4 189-C:2 NewHampshireSchool-to-HomeLiteracyProgramEstablished.
+5 I. There is established in the department the New Hampshire school-to-home literacy
+6 program. Subject to the availability of moneys in the school-to-home literacy fund established in
+7 RSA 189-C:6, the department shall provide, at the state's expense, qualifying reading practice
+8 materials to each eligible student in kindergarten through grade 3 on a recurring basis throughout
+9 theschoolyear,inthenumberofdistributionsdeterminedunderRSA189-C:3,II(e).
+10 II. Qualifying reading practice materials shall be delivered directly to the school in which
+11 the eligible student is enrolled, or to another location designated by that school, at no cost to the
+12 school district or chartered public school. Each distribution shall be curated for the individual
+13 student, and the materials shall become the property of the student and the student’s family upon
+14 distribution.
+15 III. Participation shall be at the option of each school district and chartered public school. A
+16 districtorcharteredpublicschoolthatelectstoparticipateshall:
+17 (a) Transmit to the department, or to a vendor under contract with the department, the
+18 reading assessment or screening data necessary to curate materials for each eligible student, using
+19 datathedistrictorschoolalreadycollectsunderRSA200:59orRSA193-C;
+20 (b) Distribute the materials received to the eligible students for whom they were
+21 curated;and
+22 (c) Designate an employee to coordinate with the department, or with a vendor under
+23 contract with the department, in order to notify educators and families of the professional
+24 development and family engagement sessions offered under RSA 189-C:4, V and, for a session the
+25 district or chartered public school elects to hold in person, to make a school or district facility
+26 available at a date and time of the district’s or chartered public school’s choosing. A district or
+27 chartered public school may satisfy this subparagraph by electing that such sessions be held
+28 virtually.
+29 IV. No duty other than those set forth in paragraph III shall be imposed on a school district
+30 or chartered public school by this chapter. Nothing in paragraph III shall be construed to require a
+31 school district or chartered public school to acquire, lease, construct, or keep open any facility, to
+32 compel the attendance of any educator, parent, or legal guardian at any session, or to expend any
+33 funds. Nothing in this chapter shall be construed to require a school district or chartered public
+34 school to adopt, replace, or modify any curriculum, instructional program, core instructional
+35 material,assessment,orstaffingarrangement.
+36 V. A parent or legal guardian may decline participation on behalf of the parent’s or legal
+37 guardian’s student by written notice to the school in which the student is enrolled. Neither the
+
+SB252-FN-A-ASINTRODUCED
+-Page3-
+1 department nor a participating district or chartered public school shall require a parent or legal
+2 guardian to complete any application, means test, or enrollment form as a condition of a student’s
+3 receiptofqualifyingreadingpracticematerials.
+4 VI. This chapter shall not mandate or assign a new, expanded, or modified program or
+5 responsibility to any political subdivision in such a way as to necessitate additional local
+6 expenditureswithinthemeaningofpartI,article28-aoftheNewHampshireconstitution,because:
+7 (a) Participationisatlocaloption;
+8 (b) Allmaterials,delivery,andsessionsareprocuredandpaidforbythestate;
+9 (c) The data transmission described in subparagraph III(a) uses data the district or
+10 charteredpublicschoolalreadycollectsunderexistinglaw;and
+11 (d) The coordination described in subparagraph III(c) requires only the use of a facility
+12 the district or chartered public school already operates, at a date and time of its own choosing, and
+13 maybesatisfiedbyvirtualsessions.
+14 189-C:3 CriteriaforQualifyingReadingPracticeMaterials.
+15 I. Moneysexpendedunderthischaptershallbeusedonlyformaterialsthat:
+16 (a) Areorganizedaroundacompleteandsystematic scopeandsequence groundedinthe
+17 science of reading, and are matched to each student’s current position within that scope and
+18 sequence;
+19 (b) Are supported by, at a minimum, moderate evidence of effectiveness from at least
+20 one well-designed and well-implemented quasi-experimental study, as described in 20 U.S.C. section
+21 7801(21)(A)(i)(II);
+22 (c) Consist of physical print materials designed and packaged for portability between
+23 schoolandhome;and
+24 (d) Include family-facing instructional guidance that enables a parent or legal guardian
+25 tosupportathomethesameinstructionthestudentreceivesatschool.
+26 II. The commissioner shall establish the detailed specifications for qualifying reading
+27 practicematerialsintherequestforproposalsissuedunderRSA189-C:4. Thespecificationsshallbe
+28 consistentwithparagraphIandshalladdress,ataminimum:
+29 (a) Placement of materials for each individual student using the student’s existing
+30 reading assessment or screening data, without requiring the school district or chartered public
+31 schooltoadministeranyadditionalassessment;
+32 (b) Teacher-led instructional video that corresponds to the materials, is accessible at the
+33 pointofuse,andrequiresnoseparateaccountorcredential;
+34 (c) The languages in which family-facing guidance and instructional video are provided,
+35 based on the languages most commonly spoken by the families of students enrolled in the state’s
+36 publicschoolsandcharteredpublicschools;
+37 (d) Differentiation of materials by the student’s stage within the scope and sequence,
+
+SB252-FN-A-ASINTRODUCED
+-Page4-
+1 including:
+2 (1) Short-form texts for students still completing the foundational phonics
+3 progression;and
+4 (2) Extended-format texts providing practice in multisyllabic word study and text
+5 structureforstudentswhohavecompletedit;and
+6 (e) The number of distributions to be provided to each eligible student per school year,
+7 which shall be the greatest number that the moneys available in the school-to-home literacy fund
+8 andtherateawardedunderRSA189-C:4willsupport.
+9 III. Thefollowingmaterialsshallnotqualifyforfundingunderthischapter:
+10 (a) Materialsconsistingofindividualtitlesnotorganizedaroundasystematicphonicsor
+11 wordstudyprogression;
+12 (b) Materialswhichlevelreadersbutarenotgroundedinadecodableprogression;
+13 (c) Softwareapplications;
+14 (d) Artificialintelligenceplatforms;and
+15 (e) Digital-onlyplatformswithoutaccompanyingportablephysicalprintmaterials.
+16 189-C:4 Procurement.
+17 I. Thecommissionershallprocurequalifyingreadingpracticematerialsonastatewidebasis
+18 through a competitive request for proposals process conducted in accordance with applicable state
+19 purchasing requirements, in order to obtain volume pricing for all participating school districts and
+20 charteredpublicschools.
+21 II. The request for proposals shall state the criteria set forth in RSA 189-C:3, I and the
+22 specifications established under RSA 189-C:3, II, and shall permit awards to more than one vendor.
+23 Thecommissionershallnotspecifyorrequireanyparticularbrand,publisher,orproduct.
+24 III. The commissioner may award a contract for a term of up to 4 years, subject to the
+25 availabilityofappropriatedfundsandtheapprovalbythegovernorandcouncilasrequiredbylaw.
+26 IV. A contract awarded under this section shall require the vendor to deliver materials on a
+27 schedule aligned to the school year and to the screening schedule required under RSA 200:59, and
+28 shall require the vendor to provide the department with delivery and utilization data sufficient for
+29 thereportrequiredunderRSA189-C:7,II.
+30 V. A contract awarded under this section shall further require the vendor, at no cost to the
+31 schooldistrictorcharteredpublicschool,to:
+32 (a) Organize and facilitate professional development sessions for educators, and family
+33 engagement sessions for parents and legal guardians, that correspond to the qualifying reading
+34 practicematerialsprovidedunderthischapter;
+35 (b) Offer each such session in both an in-person and a virtual format, at the election of
+36 thedistrictorcharteredpublicschool;and
+37 (c) Furnish the notification materials, in the languages described in RSA 189-C:3, II(c),
+
+SB252-FN-A-ASINTRODUCED
+-Page5-
+1 that the district or chartered public school needs in order to carry out the requirements of RSA 189-
+2 C:2,III(c).
+3 189-C:5 At-HomeReadingPracticePlans.
+4 I. For each eligible student who, upon a screening administered under RSA 200:59, fails to
+5 meet the relevant benchmarks for grade-typical development in specific foundational skills, the
+6 school shall include, in the written intervention and support plan developed with the student’s
+7 parent or legal guardian under RSA 200:59, III, an at-home reading practice component aligned to
+8 thequalifyingreadingpracticematerialsprovidedtothatstudentunderthischapter.
+9 II. The department shall develop, and make available to every school district and chartered
+10 public school at no cost, a customizable at-home reading practice plan template. The template shall
+11 include,ataminimum:
+12 (a) Information on the essential components of reading instruction and, for a student
+13 who is an English learner, information on the importance of developing both the student’s home
+14 languageandEnglishtosupportlong-termliteracyoutcomes;
+15 (b) Guidance on how to read with the student at home using the qualifying reading
+16 practicematerialsprovidedtothatstudent;
+17 (c) Suggested daily reading practice activities keyed to the phonics or word study skill
+18 thestudentiscurrentlyworkingonatschool;
+19 (d) Specificstrategiesandgamestobuildfoundationalreadingskills;and
+20 (e) Informationonhowaparentorlegalguardianmaymonitorthestudent’sprogress.
+21 III. The department shall make the template available in English and in the other
+22 languages most commonly spoken by the families of students enrolled in the state’s public schools
+23 andcharteredpublicschools.
+24 IV. Nothing in this section shall be construed to create a private right of action, to condition
+25 a student’s promotion or retention on the completion of an at-home reading practice plan, or to
+26 requireaparentorlegalguardiantoparticipate.
+27 189-C:6 School-to-HomeLiteracyFund.
+28 I. There is established in the state treasury a nonlapsing fund to be known as the school-to-
+29 home literacy fund, which shall be continually appropriated to the commissioner for the purposes of
+30 thischapter.
+31 II. Thestatetreasurershalldepositinthefund:
+32 (a) Appropriationsmadetothefundbythegeneralcourt;
+33 (b) Allgifts,grants,anddonationsofanykindacceptedunderparagraphIII;
+34 (c) Any federal funds received by the department that are available for the purposes of
+35 thischapter;and
+36 (d) Incomeearnedonmoneysinthefund.
+37 III. The commissioner is authorized to accept and expend gifts, grants, and donations of any
+
+SB252-FN-A-ASINTRODUCED
+-Page6-
+1 kind from anypublic or privatesource for thepurposes of this chapter, subject to theapproval of the
+2 fiscal committee of the general court and the governor and council. The commissioner may enter
+3 into an agreement with one or more charitable organizations for the purpose of receiving private
+4 contributionstothefund.
+5 IV.(a) Moneys accepted under paragraph III shall supplement and shall not supplant any
+6 state appropriation made under this chapter, and may be expended to provide reading practice
+7 materialsandalignedfamilysupportsinadditiontothoseprovidedunderRSA189-C:2,I,including:
+8 (1) Additionaldistributionsduringtheschoolyearorthesummermonths;
+9 (2) Additionalgradelevels;and
+10 (3) Familyengagementsupportsalignedtothematerials.
+11 (b) Not more than 3 percent of the gifts, grants, and donations accepted under
+12 paragraphIIIwithinafiscalyearshallbeexpendedforadministration.
+13 V. The commissioner shall not accept a gift, grant, or donation that is conditioned, directly
+14 or indirectly, upon the selection of a particular vendor, brand, publisher, or product, or that would
+15 otherwiselimitthedepartment’sobligationtoprocurematerialscompetitivelyunderRSA189-C:4.
+16 189-C:7 Rulemaking;ReportingRequirement.
+17 I. The commissioner may adopt rules under RSA 541-A as necessary to administer this
+18 chapter.
+19 II. On or before November 1 annually, the commissioner shall submit a report to the
+20 governor,thespeakerofthehouseofrepresentatives,thepresidentofthesenate,thechairpersonsof
+21 the house and senate education committees, and the fiscal committee of the general court. The
+22 reportshallstate,fortheprecedingschoolyear:
+23 (a) Thenumberofparticipatingschooldistrictsandcharteredpublicschools;
+24 (b) The number of eligible students served and the number of distributions delivered, by
+25 grade;
+26 (c) The number of professional development and family engagement sessions held under
+27 RSA189-C:4,Vandtheattendanceateach;
+28 (d) Total state moneys, private moneys, and federal moneys received by and expended
+29 from the school-to-home literacy fund, and the source and amount of each gift, grant, or donation
+30 acceptedunderRSA189-C:6,III;
+31 (e) Aggregatedataonthereadingprogress ofparticipatingstudents,includingresults of
+32 screenings administered under RSA 200:59, reported in a manner that does not identify any
+33 individualstudent;and
+34 (f) Anyrecommendationforlegislation.
+35 4 New Subparagraph; Adequate Education; Education Trust Fund Created and Established;
+36 Purpose Modified. Amend RSA 198:39, I by inserting after subparagraph (q) the following new
+37 subparagraph:
+
+SB252-FN-A-ASINTRODUCED
+-Page7-
+1 (r) To fund the New Hampshire school-to-home literacy program established in RSA
+2 189-C:2.
+3 5 New Subparagraph; State Treasurer and State Accounts; Application of Receipts; School-to-
+4 HomeLiteracyFund. AmendRSA6:12,I(b)byinsertingaftersubparagraph(419)thefollowingnew
+5 subparagraph:
+6 (420) Moneys deposited in the school-to-home literacy fund established in RSA 189-
+7 C:6.
+8 6 Appropriation;DepartmentofEducation;School-to-HomeLiteracyFund.
+9 I. The sumof$9,300,000forthefiscalyearendingJune30, 2028,andthesumof $9,300,000
+10 for the fiscal year ending June 30, 2029, are hereby appropriated to the department of education for
+11 deposit in the school-to-home literacy fund established in RSA 189-C:6. The appropriations made in
+12 thisparagraphshallbeachargeagainsttheeducationtrustfundestablishedinRSA198:39,andare
+13 calculated on the basis of approximately 8 distributions per eligible student per school year. The
+14 governor is authorized to draw a warrant from the education trust fund to satisfy the state's
+15 obligationunderthissection.
+16 II. The appropriations made in paragraph I shall be nonlapsing and shall be in addition to
+17 anyotherfundsappropriatedtothedepartmentofeducation.
+18 III. The department shall provide an equal number of distributions to eligible students in
+19 each of the 4 grade levels. If the moneys available in the school-to-home literacy fund in any fiscal
+20 year support fewer distributions per student than the number on which the appropriation in
+21 paragraph I was calculated, the commissioner shall report that difference to the fiscal committee of
+22 thegeneralcourtwithin30daysofmakingthatdetermination.
+23 7 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0258
+12/15/2026
+SB 252-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing the school-to-home literacy program and the school-to-home
+literacy fund, and making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures, but it does not include authorization or funding for a new position.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $9,300,000 $9,300,000 $0
+FundingSource(s) EducationTrustFund(totheNewSchool-to-HomeLiteracyFund)
+School-to-HomeLiteracyProgram
+$9,300,000inFY2028and$9,300,000inFY2029
+PotentialCosts $0
+DepartmentofEducationAdministrationCosts
+$255,000inFY2028,$137,000inFY2029,
+and$144,000inFY2030
+-School-to-HomeLiteracyFund
+FundingSource(s)
+-GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+This bill, effective July 1, 2027, establishes the School-to-Home Literacy Program within the Department of
+Education to provide individualized reading practice materials to students in kindergarten through grade 3
+attending participating public and chartered public schools. The bill establishes the nonlapsing School-to-
+
+HomeLiteracyFundandappropriates$9,300,000ineachofFY2028andFY2029fromtheEducationTrust
+Fundfordepositintothenewlyestablishedfund.
+The Department of Education estimates approximately 43,400 students would be eligible for the program in
+FY2028and42,800inFY2029.Assumingfullparticipation,theappropriationswouldprovideapproximately
+$214 and $217 per student, respectively. The number of distributions per student would be determined by
+available funding and vendor pricing. Accordingly, program expenditures are expected to approximate
+available fund balances regardless of participation or pricing. However, due to the time necessary for
+procurement and implementation, FY 2028 expenditures are expected to be less than the appropriation, with
+any remaining balance carried forward. Continued operation of the program beyond FY 2029 would be
+contingentupontheavailabilityoffundsintheSchool-to-HomeLiteracyFund.
+The Department of Education anticipates additional administrative responsibilities related to vendor
+procurement and oversight, data collection, fund administration, development of educational materials, and
+annual reporting. The Department does not currently collect student-level reading screening data under RSA
+200:59 and anticipates establishing a statewide data collection system to implement the program. As these
+responsibilities cannot be absorbed within existing resources, the Department estimates it would require at
+least one additional full-time Program Coordinator (SOC 11-08, Step 1), beginning July 1, 2027, and incur
+one-time data system and translation costs in FY 2028. Pursuant to proposed RSA 189-C:3, I, the
+appropriations provided in this bill appear to be restricted to the purchase of qualifying reading practice
+materials.Accordingly,thisbillprovidesneitherauthorizationforadditionalpersonnelnorspecificfundingfor
+administrativecosts.TheDepartment’sestimatedadministrativecostsareasfollows:
+FY2028 FY2029 FY2030
+PositionSalary $83,000 $87,000 $91,000
+PositionBenefits $47,000 $50,000 $53,000
+TotalPositionCosts $130,000 $137,000 $144,000
+DataSystemand
+$125,000 $0 $0
+TranslationCosts*
+Total $255,000 $137,000 $144,000
+*Departmentestimatesrangeof$100,000to$150,000
+School district participation in the program is optional. Participating districts would be responsible for
+transmitting existing student assessment data, distributing materials, and coordinating professional
+development and family engagement sessions. Costs, if any, would vary by district and would likely be
+absorbedwithinexistingoperatingbudgets.
+SOURCE(S)
+DepartmentofEducation

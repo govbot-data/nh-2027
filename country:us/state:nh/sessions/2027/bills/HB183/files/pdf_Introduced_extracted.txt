@@ -1,0 +1,113 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB183-FN-ASINTRODUCED
+2027SESSION
+27-0571
+12/09
+183-FN
+HOUSEBILL
+ANACT relativetopossessionoffirearmsonschoolproperty.
+SPONSORS: Rep.Horrigan, Straf. 10;Rep. Burton, Straf.10; Rep. Luneau,Merr. 9; Rep. Selig,
+Straf.10;Sen.Altschiller,Dist24
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits carrying a firearm on school property. This bill also prohibits the hiring of
+armed guards in public schools, chartered public schools, and public academies absent the
+satisfactionofacriminalbackgroundcheckandcertainotherqualifications.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB183-FN-ASINTRODUCED
+27-0571
+12/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetopossessionoffirearmsonschoolproperty.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Sections; Possession of Firearms on School Property. Amend RSA 159 by inserting after
+2 sections159:19-athefollowingnewsections:
+3 159:19-b PossessionofaFirearmonSchoolProperty.
+4 I. Forthepurposesofthissection:
+5 (a) "School property" means all real property owned or leased by schools, including but
+6 notlimitedtobuildings,land,orvehicles.
+7 (b) "School board" means any agent, committee, school board, or board of education
+8 entrusted with the hiring of teachers and the management of the prudential affairs of the district.
+9 Chartered public school boards of trustees and public academy school boards shall also be included
+10 inthisdefinition.
+11 II. No person shall knowingly possess a firearm on public school property, including
+12 buildings, grounds, school buses, and vans. Any person who violates the provisions of this
+13 paragraphshallbeguiltyofaclassAmisdemeanor.
+14 III. Thissectionshallnotapplyto:
+15 (a) Any person or persons picking up or dropping off a student, provided the firearm
+16 remainsinamotorvehicle.
+17 (b) Any person specifically authorized by name and in writing by the school board to
+18 possess a firearm on school property. Any school board considering granting such authorization
+19 shall first hold at least one public hearing, noticed in the usual manner. At the hearing, the board
+20 shall consider whether any persons should be authorized to possess firearms on school property.
+21 Following the public hearing, the school board may decide, in a nonpublic session, to authorize
+22 specific persons to possess firearms on school property. Any specific authorizations adopted shall
+23 specify the weapon that has been authorized, the purpose and scope of the authorization, and the
+24 time period for which the authorization applies. Such authorization shall not be subject to RSA 91-
+25 A.
+26 (c) Any law enforcement officer, when on or off duty or serving as a school resource
+27 officer.
+28 159:19-c Prohibition of Hiring Armed Guards. All public schools, chartered public schools, and
+29 public academies shall be prohibited from employing persons whose sole purpose is to serve as an
+30 armedguardfortheschool. Publicschools,charteredpublicschools,andpublicacademiesshallonly
+31 be permitted to employ an armed guard where the candidate for the position would otherwise be
+
+HB183-FN-ASINTRODUCED
+-Page2-
+1 qualified to work with students in such school, including the satisfaction of a criminal background
+2 check. School resource officers that are assigned to a school district, chartered public school, or
+3 public academy pursuant to a contract agreement with the local police department shall not be
+4 consideredanarmedguardforthepurposesofthissection.
+5 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0571
+12/10/2026
+HB 183-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to possession of firearms on school property.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFun
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf.
+PotentialSchoolDistrictImpact
+Costs, if any, for school districts to comply with this bill are indeterminable and would depend on whether a
+district currently employs someone solely as an armed guard or its school board considers authorizing an
+individualtopossessafirearmonschoolproperty.
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+
+AssociationofCounties,andNewHampshireMunicipalAssociation
