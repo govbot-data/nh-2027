@@ -88,6 +88,9 @@
     "division_id": "ocd-division/country:us/state:nh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-31T12:49:13Z"
+    "logs_latest_update": "2026-12-31T12:49:13Z",
+    "text_extraction_latest_update": "2026-12-31T12:50:57.495840Z",
+    "text_extraction_from_logs_update": "2026-12-31T12:49:13Z",
+    "text_extraction_from_content_update": ""
   }
 }
