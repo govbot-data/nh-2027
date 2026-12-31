@@ -1,0 +1,42 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB90-ASINTRODUCED
+2027SESSION
+27-0812
+08/05
+90
+SENATEBILL
+ANACT relative to the formula for determining appropriate rental payments for leased
+retailliquorstores.
+SPONSORS: Sen.Pearl,Dist17;Sen.Birdsell,Dist19;Sen.Carson,Dist14
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill removes the formula for determining appropriate rental payments for leased retail
+liquorstoresfromthestatestoreplan.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB90-ASINTRODUCED
+27-0812
+08/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the formula for determining appropriate rental payments for leased
+retailliquorstores.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 StateLiquorStores;StorePlan;FormulaRemoved. AmendRSA177:3,IItoreadasfollows:
+2 II. The optimum size, location, and staffing pattern of stores to maximize their profitability.
+3 This shall include a plan to increase use of part-time employees to reduce store personnel costs [and
+4 aformulafordeterminingappropriaterentalpaymentsforleasedstores].
+5 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

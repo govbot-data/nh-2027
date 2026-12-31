@@ -1,0 +1,58 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB48-ASINTRODUCED
+2027SESSION
+27-0490
+02/09
+48
+SENATEBILL
+ANACT relativetostatesponsoredlifeinsuranceformembersofthenationalguard.
+SPONSORS: Sen. Creighton, Dist 8; Sen. Abbas, Dist 22; Sen. Fenton, Dist 10; Sen.
+McLaughlin,Dist9;Rep.Roy,Rock.31;Rep.Moffett,Merr.4
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes the adjutant general as the official sponsor of the State Sponsored Life
+Insurance program for national guard members, and establishes the duties of the adjutant general
+forsponsoringtheStateSponsoredLifeInsuranceprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB48-ASINTRODUCED
+27-0490
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetostatesponsoredlifeinsuranceformembersofthenationalguard.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; State Sponsored Life Insurance Program for National Guard Members. Amend
+2 RSA110-Bbyinsertingaftersection19-athefollowingnewsection:
+3 110-B:19-b LifeInsuranceforNationalGuardMembers.
+4 I. For the purposes of this section, "State Sponsored Life Insurance program" means the life
+5 insuranceprogramexclusivelyofferedtoallmembersoftheNewHampshirenationalguardthrough
+6 the National Guard Association of New Hampshire pursuant to the federal Veterans’ Insurance Act
+7 of1974,PublicLaw93-289.
+8 II. The adjutant general shall be the official sponsor of the New Hampshire national guard
+9 StateSponsoredLifeInsuranceprogram. Astheofficialsponsor,theadjutantgeneralshall:
+10 (a) Allow, facilitate, and coordinate all efforts to make the State Sponsored Life
+11 InsuranceprogramavailabletoallmembersoftheNewHampshirenationalguard;
+12 (b) Provide an opportunity for members of the New Hampshire national guard to
+13 purchaseStateSponsoredLifeInsuranceprogramproducts;
+14 (c) Facilitate and coordinate requested allotments with the appropriate United States
+15 PropertyandFiscalOfficesforpurposesoftheStateSponsoredLifeInsuranceprogram;
+16 (d) Allow State Sponsored Life Insurance program representatives to provide New
+17 Hampshire national guard units with State Sponsored Life Insurance program briefings during
+18 annual training and drill weekends to educate members on the State Sponsored Life Insurance
+19 programbenefits;and
+20 (e) Allowmemberstochangeordesignatebeneficiaries.
+21 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

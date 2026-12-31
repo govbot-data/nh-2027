@@ -1,0 +1,82 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB191-FN-ASINTRODUCED
+2027SESSION
+27-0740
+02/09
+191-FN
+HOUSEBILL
+ANACT requiring the disclosure of the source of certain political donations in state
+elections.
+SPONSORS: Rep. Cook, Rock. 37; Rep. Marshall, Rock. 13; Rep. B. Ward, Rock. 39; Rep.
+Newsom, Merr. 9; Rep. Muirhead, Graf. 12; Rep. York, Merr. 4; Rep. Coriaty,
+Merr.10
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires persons or business organizations making certain independent campaign
+expenditurestodisclosetheexpenditures'originalsources.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB191-FN-ASINTRODUCED
+27-0740
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring the disclosure of the source of certain political donations in state
+elections.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Campaign Donation; Disclosure of Names. Amend RSA 664:6 by inserting
+2 afterparagraphVIIIthefollowingnewparagraph:
+3 IX. Any person or entity that makes an independent expenditure exceeding $10,000 in
+4 support of or in opposition to a candidate for governor, or exceeding $10,000 in aggregate in support
+5 of or in opposition to one or more candidates for executive council, state senate, or state
+6 representative, shall file with the secretary of state an itemized statement disclosing the name and
+7 address of each original source of the funds used for the expenditure. For the purpose of this
+8 paragraph, "original source" means the person or business organization that contributed to the
+9 personorentitymakingthedonation.
+10 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0740
+12/11/2026
+HB 191-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring the disclosure of the source of certain political donations in state
+elections.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

@@ -1,0 +1,101 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB179 -ASINTRODUCED
+2027SESSION
+27-0508
+12/05
+179
+HOUSEBILL
+ANACT reestablishing the commission to study revenue alternatives to the road toll, road
+toll registration charges, and revenue alternatives to vehicle registration fees to
+fundhighwayandbridgeimprovements.
+SPONSORS: Rep.Cloutier,Sull.6;Rep.Jack,Hills.10
+COMMITTEE: PublicWorksandHighways
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill reestablishes the commission to study revenue alternatives to the road toll, road toll
+registration charges, and revenue alternatives to vehicle registration fees, including electric vehicle
+registration fees, to fund improvements to the state's highways and bridges and their resulting
+improvementstotheenvironment.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB179-ASINTRODUCED
+27-0508
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT reestablishing the commission to study revenue alternatives to the road toll, road
+toll registration charges, and revenue alternatives to vehicle registration fees to
+fundhighwayandbridgeimprovements.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Commission to Study Revenue Alternatives to the Road Toll and Vehicle Registration Fees;
+2 CommissionReestablished. RSA21-J:49isrepealedandreenactedtoreadasfollows:
+3 21-J:49 Commission to Study Revenue Alternatives to the Road Toll and Vehicle Registration
+4 Fees.
+5 I. There is established a commission to study revenue alternatives to the road toll, road toll
+6 registration charges, and revenue alternatives to vehicle registration fees, including electric vehicle
+7 registration fees, to fund improvements to the state's highways and bridges and their resulting
+8 improvementstotheenvironment.
+9 II. NotwithstandingRSA14:49,themembersofthecommissionshallbeasfollows:
+10 (a) Six members of the house of representatives, appointed by the speaker of the house
+11 of representatives: 2 of whom shall be members of the house public works and highways committee;
+12 one of whom shall be a member of the house science, technology and energy committee; and one of
+13 whomshallbeamemberofthehousewaysandmeanscommittee.
+14 (b) Onememberofthesenate,appointedbythepresidentofthesenate.
+15 (c) Thecommissionerofthedepartmentofrevenueadministration,ordesignee.
+16 (d) Thecommissionerofthedepartmentofsafety,ordesignee.
+17 (e) Thecommissionerofthedepartmentofenvironmentalservices,ordesignee.
+18 (f) Thecommissionerofthedepartmentoftransportation,ordesignee.
+19 (g) OnememberfromtheNewHampshireAutomobileDealersAssociation,appointedby
+20 thatassociation.
+21 (h) One member representing an energy and transportation related non-profit
+22 organization,appointedbythegovernor.
+23 (i) Onememberofthepublic,appointedbythespeakerofthehouseofrepresentatives.
+24 III. Legislativemembersofthecommissionshallreceivemileageatthelegislativeratewhen
+25 attendingtothedutiesofthecommission.
+26 IV. Thecommissionshall:
+27 (a) Study revenue alternatives to the road toll, road toll registration charges, and
+28 revenue alternatives to vehicle registration fees, including electric vehicle registration fees, and may
+29 study other emerging vehicle fuels and technologies, to fund improvements to the state's highways
+
+HB179 -ASINTRODUCED
+-Page2-
+1 and bridges, ensuring that all motor vehicles contribute proportionally to their impact on New
+2 Hampshire'shighwayinfrastructure,includingvehiclesregisteredout ofstatethatmaynolonger be
+3 subjecttotheroadtoll.
+4 (b) Studytheimpactthevariousfuel-efficienttechnologieshaveontheenvironment.
+5 (c) Consider the interim report of the commission on taxation of alternative fuel and
+6 electric-poweredmotor vehicles of November 1, 2012, and thefinal report of thecommissiontostudy
+7 future sustainable revenue sources for funding improvements to state and municipal highways and
+8 bridges,datedNovember1,2010.
+9 (d) Track current road toll revenues and, as it deems appropriate, analyze related
+10 programsdevelopedinotherstatesandrecommendlegislation.
+11 (e) Consider the 2019-2020 federally-funded study of a prior road usage fee in New
+12 Hampshire.
+13 (f) Evaluate the future funding needs for the operation and maintenance of, and
+14 improvementsto,stateandmunicipalroadways.
+15 V. The members of the commission shall elect a chairperson from among the members. The
+16 first meeting of the commission shall be called by the first-named house member. The first meeting
+17 of the commission shall be held within 45 days of the effective date of this section. Seven members
+18 ofthecommissionshallconstituteaquorum.
+19 VI. The commission shall submit an interim report of its findings and any recommendations
+20 for proposed legislation to the speaker of the house of representatives, the president of the senate,
+21 the house clerk, the senate clerk, the governor, and the state library on or before December 1, 2027,
+22 andshallsubmitafinalreportonorbeforeDecember1,2028.
+23 2 Repeal. RSA 21-J:49, relative to the commission to study revenue alternatives to the road toll
+24 for the funding of improvements to the state’s highways and bridges and their resulting
+25 improvementstotheenvironment,isrepealed.
+26 3 EffectiveDate.
+27 I. Section2ofthisactshalltakeeffectDecember1,2028.
+28 II. Theremainderofthisactshalltakeeffectuponitspassage.

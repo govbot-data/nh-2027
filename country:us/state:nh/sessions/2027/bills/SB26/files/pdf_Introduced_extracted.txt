@@ -1,0 +1,140 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB26-FN-ASINTRODUCED
+2027SESSION
+27-0260
+05/08
+26-FN
+SENATEBILL
+ANACT relativetohealthinsurancecoverageandout-of-pocketcostsformedicalservices.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Creighton,
+Dist 8; Sen. Fenton, Dist 10; Sen. Gannon, Dist 23; Sen. Long, Dist 20; Sen.
+McConkey, Dist 3; Sen. Pearl, Dist 17; Sen. Perkins Kwoka, Dist 21; Sen.
+Prentiss,Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows an individual with a managed care plan to pay out-of-pocket for certain
+nonemergency services and receive credit toward their deductible if the cost of such services is less
+than the average allowed amount paid by the carrier for comparable services. The bill extends the
+requirementtothestatehealthinsuranceplan.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB26-FN-ASINTRODUCED
+27-0260
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetohealthinsurancecoverageandout-of-pocketcostsformedicalservices.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Managed Care Law; Out-of-Pocket Costs and Deductible Credits. Amend
+2 RSA420-Jbyinsertingaftersection33thefollowingnewsubdivision:
+3 Out-of-PocketCostsandDeductibleCredits
+4 420-J:34 Definitions. Inthissubdivision:
+5 I. "Health care service" means a nonemergency medical service and includes a prescription
+6 drugordevice.
+7 II. "Nonemergencymedicalservice":
+8 (a) Means the examination or treatment of an individual for the prevention of illness or
+9 the correction or treatment of any physical or mental condition resulting from an illness, injury, or
+10 otherhumanphysicalproblemthatdoesnotqualifyasanemergencymedicalservice;and
+11 (b) Includes:
+12 (1) Hospital services that include the general and usual care, services, supplies, and
+13 equipmentfurnishedbyhospitals;
+14 (2) Medical services that include the general and usual care and services rendered
+15 andadministeredbydoctorsofmedicine,dentistry,optometry,andotherhealthcareentities;and
+16 (3) Other medical services that, by way of illustration only and without limiting the
+17 scope of this part, include the provision of appliances and supplies; nursing care by a registered
+18 nurse; institutional services, including thegeneral and usual care, services, supplies, and equipment
+19 furnished by health care entities and agencies or entities other than hospitals; physiotherapy; drugs
+20 and medications; therapeutic services and equipment, including oxygen and the rental of oxygen
+21 equipment; hospital beds; iron lungs; orthopedic services and appliances, including wheelchairs,
+22 trusses, braces, crutches, and prosthetic devices, including artificial limbs and eyes; and any other
+23 appliance, supply, or service related to health care that does not qualify as an emergency medical
+24 service.
+25 420-J:35 Out-of-PocketPaymentsandDeductibleCredit.
+26 I. A covered person may choose to pay for health care services out-of-pocket. If a covered
+27 person negotiates for a lower cost for the health care services than the average allowed amount paid
+28 by the health carrier to network providers for a comparable health care service, and the covered
+29 person pays for health care services out-of-pocket, the health care provider shall send
+30 documentation,whichmaybesentelectronically,tothehealthcarrier,thatprovidesthefollowing:
+
+SB26-FN-ASINTRODUCED
+-Page2-
+1 (a) Whathealthcareservicesthecoveredpersonreceived;
+2 (b) Thenegotiatedcostofthehealthcareservicesthatthecoveredpersonreceived;and
+3 (c) Astatementthat:
+4 (1) Thecoveredpersonpaidout-of-pocketforthehealthcareservicesreceived;and
+5 (2) The health care provider is not making a claim against the carrier for payment
+6 forthehealthcareservicesprovidedtothecoveredperson.
+7 II. AhealthcarrierthatreceivesthedocumentationdescribedinparagraphIshallcountthe
+8 full amount that the covered person paid out-of-pocket toward the covered person's deductible,
+9 coinsurance,copayment,orothercost-sharingamount:
+10 (a) If the health care services are included under the covered person's health benefit
+11 plan;
+12 (b) The covered person negotiated for a lower cost for the health care service than the
+13 average allowed amount paid by the carrier to network providers for that comparable health care
+14 service;and
+15 (c) Regardless of whether the health care entity belongs to the provider network in the
+16 healthcareplan.
+17 III. The amount counted toward a covered person's out-of-pocket deductible, coinsurance,
+18 copayment, or other cost-sharing amount shall not exceed the total amount that the covered person
+19 is required to pay out-of-pocket during a contractually agreed upon period of time for health care
+20 services that are included under the covered person's health benefit plan, and does not carry over
+21 onceanewcontractoragreementperiodforthehealthbenefitplanbegins.
+22 2 New Paragraph; State Employee Group Insurance; Medical and Surgical Benefits. Amend
+23 RSA21-I:30byinsertingafterparagraphXVIthefollowingnewparagraph:
+24 XVII. The requirements of RSA 420-J:34 and 420-J:35, relative to out-of-pocket costs and
+25 deductiblecredits,shallapplytothestatehealthinsuranceplan.
+26 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0260
+12/01/2026
+SB 26-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to health insurance coverage and out-of-pocket costs for medical
+services.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 IndeterminableIncrease
+RevenueFund(s) EmployeeBenefitRiskManagementFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 IndeterminableIncrease
+FundingSource(s) EmployeeBenefitRiskManagementFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+The bill allows individuals covered under managed care plans to pay out-of-pocket for certain non-emergency
+health care services and receive credit toward deductibles, coinsurance, copayments, and other cost-sharing
+requirementsifthenegotiatedpriceislessthantheaverageamountpaidbythecarrierforcomparableservices.
+Thebillalsoappliestheserequirementstothestateemployeehealthinsuranceplan.
+The Department of Administrative Services indicates that the State Employee Health Benefit Plan is self-
+funded, meaning the state is responsible for paying medical and pharmacy claims costs. The state contracts
+withAnthem Blue Cross Blue Shield to administer benefits and manage claims. The bill may increase costs if
+coveredservicesareobtainedoutsidethenormalclaimsadministrationprocess,potentiallylimitingtheability
+tomanageutilizationandensureservicesmeetplanrequirements.
+Additionally, implementing the bill's credit provisions could require administrative system changes and
+
+additional processing by Anthem, which may increase administrative fees to the state. Because the extent to
+which individuals would negotiate out of pocket costs is unknown, any fiscal impact indeterminable. To the
+extenthigherplancostsrequireincreasedemployer/employeecontributions,revenuetotheEmployeeBenefit
+RiskManagementFundmayincreasebyanindeterminableamount.
+SOURCE(S)
+DepartmentofAdministrativeServices

@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB62 -ASINTRODUCED
+2027SESSION
+27-0233
+06/08
+62
+HOUSEBILL
+ANACT establishing an online voter registration portal to facilitate voting for voters with
+disabilities.
+SPONSORS: Rep.Sorensen,Rock.28;Rep.Lloyd,Hills.8;Rep.M.Paige,Rock.11
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill directs thesecretaryof statetoestablishand maintainanelectioninformationportal to
+facilitatevotingforvoterswithdisabilities.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB62-ASINTRODUCED
+27-0233
+06/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing an online voter registration portal to facilitate voting for voters with
+disabilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Online Election Information Portal. Amend RSA 652 by inserting after
+2 section27thefollowingnewsubdivision:
+3 OnlineElectionInformationPortal
+4 652:28 ElectionInformationPortal.
+5 I. The secretary of state may create and maintain, an online election information portal in
+6 consultationwiththedepartmentofinformationtechnology,thedepartmentofsafety,thedivisionof
+7 motorvehicles,cityandtownclerks,andsupervisorsofthechecklist. Thisportalshallallowcitizens
+8 to:
+9 (a) Submitanapplicationforvoterregistration;
+10 (b) Filearequestforanabsenteeballot;and
+11 (c) Propose modifications to the centralized voter database, including updates to their
+12 name,residentialdomicile,mailingaddress,orpartyaffiliation.
+13 II. Any submission made via the voter election information portal shall be routed to the
+14 relevant municipal official for authentication and administrative processing, adhering to the
+15 standards of RSA 654;7, RSA 654:8, RSA 654:16-19, and RSA 654:34. The secretary of state shall
+16 approve the use of an electronic means for this data submission. The handling of portal information
+17 shall remain consistent with existing election statutes, and the data shall be retrievable throughout
+18 theverificationprocess. Allnonpublicdetailsregardingindividualvotersshallbekeptconfidential.
+19 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

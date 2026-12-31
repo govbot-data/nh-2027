@@ -1,0 +1,132 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB68-FN-ASINTRODUCED
+2027SESSION
+27-0199
+07/08
+68-FN
+HOUSEBILL
+ANACT establishing an inclusive postsecondary education and career preparation pilot
+program for students with developmental disabilities, and making an
+appropriationtherefor.
+SPONSORS: Rep.Burton,Straf.10
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes an inclusive postsecondary education and career preparation pilot program
+forstudentswithdevelopmentaldisabilitiesandmakesanappropriationtherefor.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB68-FN-ASINTRODUCED
+27-0199
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing an inclusive postsecondary education and career preparation pilot
+program for students with developmental disabilities, and making an
+appropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Inclusive Postsecondary Education and Career Preparation Pilot Program.
+2 AmendRSA188-Fbyinsertingaftersection72thefollowingnewsubdivision:
+3 InclusivePostsecondaryEducationandCareerPreparationPilotProgram
+4 188-F:73 ProgramEstablished.
+5 I. The community college system of New Hampshire shall establish and administer the
+6 inclusivepostsecondaryeducationandcareerpilotprogram.
+7 II. The community college system of New Hampshire through one or more of its constituent
+8 collegesshallutilizefundspursuanttoRSA188-F:74toofferprogrammingandsupportthat:
+9 (a) Provides students with developmental disabilities opportunities to pursue
+10 postsecondary education and career preparation, including access to and support for participation in
+11 campus life, social activities and organizations, institution facilities, and other institution resources
+12 availabletostudentswithoutdevelopmentaldisabilities;
+13 (b) Provides students with developmental disabilities support and experience necessary
+14 toseekandsustaincompetitiveemployment;
+15 (c) Develops and promotes self-determination skills for students with developmental
+16 disabilities,includingbutnotlimitedtolifeskills,independentskills,andvocationalskills;
+17 (d) Supportsstudentswithdevelopmentaldisabilitiesinearningoneormoremeaningful
+18 credentials,andthatmayleadintocurricularpathwaysforcontinuedcredentialattainment;and
+19 (e) Demonstrates engagementwithstakeholders. The communitycollegesystem of New
+20 Hampshire shall determine best practices in its administration of the programming and services
+21 describedinthissectionandtheappropriateallocationofresources.
+22 III. The community college system of New Hampshire shall determine best practices in
+23 its administration of the programming and services described in this section and the
+24 appropriateallocationofresources.
+25 IV. The communitycollegesystem ofNewHampshireshallhavesoleauthoritytodetermine
+26 appropriate inclusion of students with developmental disabilities in its programs and courses and to
+27 determine the scope of appropriate supports. The community college system of New Hampshire
+28 shall not provide course enrollment or audit preference to students with developmental disabilities
+29 relativetootherindividualsseekingtoenrollinorauditacourse.
+
+HB68-FN-ASINTRODUCED
+-Page2-
+1 V. ThecommunitycollegesystemofNewHampshireshallissueareporttothepublichigher
+2 education study committee, established in RSA 187-A:28-a, on September 1, 2028, and every 6
+3 monthsthereafter. Thereportshallinclude:
+4 (a) Anevaluationoftheprogramplanandidentificationofbestpracticeswiththegoalof
+5 promoting the development of a statewide model program plan for use by other public institutions of
+6 highereducationinNewHampshire;
+7 (b) Data detailing the number of students participating and employment data as
+8 obtainedtothebestoftheabilityofthecommunitycollegesystemofNewHampshire;
+9 (c) Any needs for training, technical assistance, and any other support necessary to
+10 provideforcontinuationoftheprogramplan;and
+11 (d) A strategy for sustainability or plans for sunsetting services based on available
+12 funds.
+13 188-F:74 Program Fund Established. There is established in the office of the state treasurer a
+14 fund to be known as the inclusive postsecondary education and career preparation pilot program
+15 fund. The fund shall be administered by the community college system of New Hampshire. The
+16 fund shall be nonlapsing and continually appropriated to the community college system to support
+17 the program established in this subdivision. The community college system of New Hampshire may
+18 seekgrants,donations,andothersourcesofindividualandinstitutionalsupportfortheprogram.
+19 2 Appropriation. The sum of $100,000 is hereby appropriated to the community college system
+20 of New Hampshire for the fiscal year ending June 30, 2029, which shall be nonlapsing and for the
+21 purpose of funding a pilot program to enhance and expand programming for students with
+22 developmentaldisabilities.
+23 3 New Subparagraph; Application of Receipts; Inclusive Postsecondary Education and Career
+24 Preparation Pilot Program Fund. Amend RSA 6:12, I by inserting after subparagraph 419 the
+25 followingnewsubparagraph:
+26 (420) Moneys deposited in the New Hampshire inclusive postsecondary education
+27 andcareerpreparationpilotprogramfundasestablishedinRSA188-F:74.
+28 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0199
+11/30/2026
+HB 68-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing an inclusive postsecondary education and career preparation
+pilot program for students with developmental disabilities and making an
+appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures and includes an appropriation. Estimated impacts are outlined
+below.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $100,000 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $0 $100,000 Indeterminable
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill, effective January 1, 2028, requires the Community College System of New Hampshire (CCSNH) to
+establish and administer an inclusive postsecondary education and career preparation pilot program for
+students with developmental disabilities. This bill makes a nonlapsing appropriation of $100,000 from the
+General Fund to CCSNH in FY 2029 for the pilot program. It also establishes a separate, dedicated program
+fundandauthorizesCCSNHtoseekgrants,donations,andothersupportfromindividualsandinstitutions.
+It is assumed CCSNH would expend the $100,000 appropriation in FY 2029 to establish the pilot program at
+onecommunitycollegeandidentifycost-effectivewaystoexpandservicestoothercolleges.Thisbill’simpact
+inFY2030andbeyondisindeterminable,asitwoulddependonavailablefunding.
+SOURCE(S)
+CommunityCollegeSystemofNewHampshire

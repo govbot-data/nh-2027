@@ -1,0 +1,161 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB207-FN-ASINTRODUCED
+2027SESSION
+27-1147
+12/05
+207-FN
+SENATEBILL
+ANACT relative to the use of electric mobility devices and increasing safety requirements
+fortheuseofelectricbicyclesbypersonsundertheageof18.
+SPONSORS: Sen.Long,Dist20;Sen.Altschiller,Dist24;Sen.Bell,Dist18;Sen.Reardon,Dist
+15; Sen. Watters, Dist 4; Sen. Webber, Dist 2; Rep. A. Murray, Hills. 20; Rep.
+Seibert, Hills. 21; Rep. Staub, Hills. 25; Rep. Kerwin, Hills. 40; Rep. Tellez, Hills.
+40
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Defines electric mobility devices and specifies their permitted use on certain bicycle or multi-
+usepaths.
+II. Requireseverymanufacturer,distributor,dealer,orothersellerofelectricmobilitydevicesto
+provide a written disclosure that such devices may not qualify for insurance coverage and are not
+legalforoperationuponpublicways.
+III. Establishes a minimum age for the use of electric mobility devices and safety requirements
+forindividualsundertheageof18.
+IV. Adds class 2 electric bicycles to headgear safety requirements for persons under age of 18
+andauthorizesthedirectorofthedivisionofmotorvehiclestoapproveofrequiredheadgear.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB207-FN-ASINTRODUCED
+27-1147
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the use of electric mobility devices and increasing safety requirements
+fortheuseofelectricbicyclesbypersonsundertheageof18.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Electric Mobility Device. Amend RSA 259 by inserting after section 27-a the
+2 followingnewsection:
+3 259:27-b ElectricMobilityDevice.
+4 I. "Electricmobilitydevice"shallmeananywheeledmotorizeddevicethat:
+5 (a) Is equipped with an electric motor not otherwise defined in this chapter and not
+6 manufacturedtomeettherequirementsoffederalmotorvehiclesafetystandardsascontainedinthe
+7 codeoffederalregulations(CFR);or
+8 (b) Has been modified, altered, or equipped with a motor, controller, or other component
+9 thatpermitsoperationbeyondthelimitationsestablishedforanelectricbicycleunderRSA259:27-a.
+10 II. "Electricmobilitydevice"shallnotinclude:
+11 (a) AmopedasdefinedinRSA259:57;
+12 (b) Amotor-drivencycleasdefinedinRSA259:65;
+13 (c) AneighborhoodelectricvehicleasdefinedinRSA259:66-b;
+14 (d) AnOHRVasdefinedinRSA259:70;or
+15 (e) AnelectricpersonalassistivemobilitydeviceasdefinedinRSA269:1.
+16 III. A device shall be considered an electric mobility device regardless of its marketing,
+17 advertising, manufacturer classification, or designationas anelectric bicycle, electric moped, electric
+18 motorcycle, or other personal transportation device, if it meets the criteria established in paragraph
+19 IanddoesnotqualifyasanexceptionunderparagraphII.
+20 2 New Paragraph; Words and Phrases Defined; Motor Vehicle; Electric Mobility Devices Added.
+21 AmendRSA259:60byinsertingafterparagraphVthefollowingnewparagraph:
+22 VI. Notwithstanding any other provision of law, an electric mobility device as defined in
+23 RSA 259:27-b for purposes of enforcement and prosecution under RSA 265, RSA 265-A, and other
+24 applicablemotorvehiclelawswhenoperateduponapublicway.
+25 3 Special Rules for Bicycles and Mopeds; Electric Bicycles; Helmet Requirements Modified.
+26 AmendRSA265:144-a,Xtoreadasfollows:
+27 X. No person less than 18 years of age may ride or sit as a passenger on a class 2 electric
+28 bicycle or class 3 electric bicycle unless he or she wears a properly-fitted and fastened [bicycle
+29 helmet that meets standards provided by either the United States Consumer Product Safety
+30 Commission or the American Society for Testing and Materials, or standards subsequently
+
+SB207-FN-ASINTRODUCED
+-Page2-
+1 establishedbythoseentities]headgearofatypeapprovedbythedirector.
+2 4 New Subdivision; Special Rules for Electric Mobility Devices. Amend RSA 265 by inserting
+3 aftersection153thefollowingnewsubdivision:
+4 SpecialRulesforElectricMobilityDevices
+5 265:153-a ApplicationofMotorVehicleLawstoElectricMobilityDevices.
+6 I. Every person propelling a device by human power or riding an electric mobility device
+7 shallbesubject toall oftheduties applicabletothedriverof anyother vehicleundertherulesof the
+8 road,except:
+9 (a) AsprovidedinparagraphIIandastospecialregulationsinthissubdivision;and
+10 (b) Astothoseprovisionswhichbytheirnaturecanhavenoapplication.
+11 II.(a) Any peace officer, wearing a distinctive uniform, operating an electric mobility device
+12 during the course of his or her duties is exempt from the provisions of this subdivision, except as
+13 those provisions relate to driving under the influence of alcoholic beverages or drugs, if the electric
+14 mobilitydeviceisbeingoperatedunderanyofthefollowingcircumstances:
+15 (1) Inresponsetoanemergencycall.
+16 (2) Whileengagedinarescueoperation.
+17 (3) Intheimmediatepursuitofanactualorsuspectedviolatorofthelaw.
+18 (b) This paragraph shall not relieve a peace officer from the duty to operate an electric
+19 mobilitydevicewithdueregardforthesafetyofallpersonsusingthepublicway.
+20 265:153-b ElectricMobilityDevices.
+21 I. No person shall operate an electric mobility device upon any way or allow an electric
+22 mobility device owned by him or her to be operated upon any way. No electric mobility device shall
+23 beissuedavehicleregistrationorcertificateortitle.
+24 II. Anelectricmobilitydeviceshallnotberiddenonabicycleormulti-usepathunlessacity,
+25 town, or state agency having jurisdiction over the path permits the operation of electric mobility
+26 deviceonthatpath.
+27 III. Nopersonlessthan16yearsofagemayoperateanelectricmobilitydevice.
+28 IV. No person less than 18 years of age may drive or ride on an electric mobility device
+29 withinthisstateunlessheorshewearsprotectiveheadgearofatypeapprovedbythedirector. Such
+30 headgearshallbeequippedwitheitheraneckorchinstrap.
+31 V. Anyelectricmobilitydeviceoperatorshallbeguiltyofaviolationwheresuchoperator:
+32 (a) Transports a person under the age of 18 years on such device where the person fails
+33 towearprotectiveheadgearasdescribedinparagraphIV;or
+34 (b) Permits the transport of a person under the age of 18 years on an electric mobility
+35 deviceownedbythemwheresuchpersonfailstowearprotectiveheadgearasdescribedinparagraph
+36 IV.
+37 VI. Every manufacturer, distributor, dealer, or other seller of electric mobility devices shall
+
+SB207-FN-ASINTRODUCED
+-Page3-
+1 provideawrittendisclosure tobuyers at the timeof purchase that advises buyers that their existing
+2 insurance policies may not provide coverage for these devices and that they should contact their
+3 insurance agent or company to determine if coverage is provided. Such disclosure shall also advise
+4 buyersthatthedevicesarenotlegalforoperationuponpublicways.
+5 VII. The provisions of this section shall apply regardless of whether the device is being
+6 operatedbyelectricpower,humanpower,oracombinationthereof.
+7 5 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1147
+12/15/2026
+SB 207-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the use of electric mobility devices and increasing safety
+requirements for the use of electric bicycles by persons under the age of 18.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts $0 Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf.
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

@@ -1,0 +1,880 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB164-FN-ASINTRODUCED
+2027SESSION
+27-1006
+11/09
+164-FN
+SENATEBILL
+ANACT adoptingthedentistanddentalhygienistcompact.
+SPONSORS: Sen.Carson,Dist14;Rep.Chirichiello,Rock.13
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilladoptsthedentistanddentalhygienistcompact.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB164-FN-ASINTRODUCED
+27-1006
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT adoptingthedentistanddentalhygienistcompact.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Dentists and Dentistry; Interstate Compact Adopted. Amend RSA 317-A by
+2 insertingaftersection26thefollowingnewsection:
+3 317-A:26-a Interstate Compact Adopted. The state of New Hampshire hereby adopts the
+4 provisionsofthedentistanddentalhygienistcompactasfollows:
+5 SECTION1. TITLEANDPURPOSE
+6 Thisstatuteshallbeknownandcitedasthedentistanddentalhygienistcompact. Thepurposes
+7 of this compact are to facilitate the interstate practice of dentistry and dental hygiene and improve
+8 public access to dentistry and dental hygiene services by providing dentists and dental hygienists
+9 licensed in a participating state the ability to practice in participating states in which they are not
+10 licensed. The compact does this by establishing a pathway for a dentists and dental hygienists
+11 licensed in a participating state to obtain a compact privilege that authorizes them to practice in
+12 another participating state in which they are not licensed. The compact enables participating states
+13 to protect the public health and safety with respect to the practice of such dentists and dental
+14 hygienists, through the state’s authority to regulate the practice of dentistry and dental hygiene in
+15 thestate. Thecompact:
+16 A. Enables dentists and dental hygienists who qualify for a compact privilege to practice in
+17 other participating states without satisfying burdensome and duplicative requirements associated
+18 withsecuringalicensetopracticeinthosestates;
+19 B. Promotes mobility and addresses workforce shortages through each participating state’s
+20 acceptanceofacompactprivilegetopracticeinthatstate;
+21 C. Increases public access to qualified, licensed dentists and dental hygienists by creating a
+22 responsible,streamlinedpathwayforlicenseestopracticeinparticipatingstates:
+23 D. Enhancestheabilityofparticipatingstatestoprotectthepublic’shealthandsafety;
+24 E. Doesnotinterferewithlicensurerequirementsestablishedbyaparticipatingstate;
+25 F. Facilitates the sharing of licensure and disciplinary information among participating
+26 states;
+27 G. Requires dentists and dental hygienists who practice in a participating state pursuant to
+28 acompactprivilegetopracticewithinthescopeofpracticeauthorizedinthatstate;
+29 H. Extends the authority of a participating state to regulate the practice of dentistry and
+30 dental hygiene within its borders to dentists and dental hygienists who practice in the state through
+31 acompactprivilege;
+
+SB164-FN-ASINTRODUCED
+-Page2-
+1 I. Promotes the cooperation of participating state in regulating the practice of dentistry and
+2 dentalhygienewithinthosestates;
+3 J. Facilitates the relocation of military members and their spouses who are licensed to
+4 practicedentistryordentalhygiene.
+5 SECTION2. DEFINITIONS
+6 As used in this compact, unless the context requires otherwise, the following definitions shall
+7 apply:
+8 A. “Active military member” means any person with full-time duty status in the armed
+9 forcesoftheUnitedStates,includingmembersofthenationalguardandreserve.
+10 B. “Adverse action” means disciplinary action or encumbrance imposed on a license or
+11 compactprivilegebyastatelicensingauthority.
+12 C. “Alternative program” means a non-disciplinary monitoring or practice remediation
+13 process applicable to a dentist or dental hygienist approved by a state licensing authority of a
+14 participating state in which the dentist or dental hygienist is licensed. This includes, but is not
+15 limited to, programs to which licensees with substance abuse or addiction issues are referred in lieu
+16 ofadverseaction.
+17 D. “Clinical assessment” means examination or process, required for licensure as a dentist
+18 or dental hygienist as applicable, that provides evidenceof clinical competencein dentistry or dental
+19 hygiene.
+20 E. “Commissioner” means the individual appointed by a participating state to serve as the
+21 memberofthecommissionforthatparticipatingstate.
+22 F. “Compact”meansthisdentistanddentalhygienistcompact.
+23 G. “Compact privilege” means the authorization granted by a remote state to allow a
+24 licenseefromaparticipatingstatetopracticeasadentistordentalhygienistinaremotestate.
+25 H. “Continuing professional development” means a requirement, as a condition of license
+26 renewal, to provide evidence of successful participation in educational or professional activities
+27 relevanttopracticeorareaofwork.
+28 I. “Criminal background check” means the submission of fingerprints or other biometric-
+29 based information for a license applicant for the purpose of obtaining that applicant’s criminal
+30 history record information, as defined in 28 C.F.R. section 20.3(d) from the Federal Bureau of
+31 Investigation and the state’s criminal history record repository as defined in 28 C.F.R. section
+32 20.3(f).
+33 J. “Data system” means the commission’s repository of information about licensees,
+34 including but not limited to examination, licensure, investigative, compact privilege, adverse action,
+35 andalternativeprogram.
+36 K. “Dental hygienist” means an individual who is licensed by a state licensing authority to
+37 practicedentalhygiene.
+
+SB164-FN-ASINTRODUCED
+-Page3-
+1 L. “Dentist” means an individual who is licensed by a state licensing authority to practice
+2 dentistry.
+3 M. “Dentist and dental hygienist compact commission” or “commission” means a joint
+4 government agency established by this compact comprised of each state that has enacted the
+5 compact and a national administrative body comprised of a commissioner from each state that has
+6 enactedthecompact.
+7 N. “Encumbered license” means a license that a state licensing authority has limited in any
+8 wayotherthanthroughanalternativeprogram.
+9 O. “Executive board” means the chair, vice chair, secretary, and treasurer and any other
+10 commissionersasmaybedeterminedbycommissionruleorbylaw.
+11 P. “Jurisprudence requirement” means the assessment of an individual’s knowledge of the
+12 lawsandrulesgoverningthepracticeofdentistryordentalhygiene,asapplicable,inastate.
+13 Q. “License” means current authorization by a state, other than authorization pursuant to a
+14 compact privilege, or other privilege, for an individual to practice as a dentist or dental hygienist in
+15 thatstate.
+16 R. “Licensee” means an individual who holds an unrestricted license from a participating
+17 statetopracticeasadentistordentalhygienistinthatstate.
+18 S. “Model compact” the model for the dentist and dental hygienist compact on file with the
+19 councilofstategovernmentsorotherentityasdesignatedbythecommission.
+20 T. “Participating state” means a state that has enacted the compact and been admitted to
+21 thecommissioninaccordancewiththeprovisionshereinandcommissionrules.
+22 U. “Qualifying license” means a license that is not an encumbered license issued by a
+23 participatingstatetopracticedentistryordentalhygiene.
+24 V. “Remote state” means a participating state where a licensee who is not licensed as a
+25 dentistordentalhygienistisexercisingorseekingtoexercisethecompactprivilege.
+26 W. “Rule”meansaregulationpromulgatedbyanentitythathastheforceoflaw.
+27 X. “Scope of practice” means the procedures, actions, and processes a dentist or dental
+28 hygienist licensed in a state is permitted to undertake in that state and the circumstances under
+29 which the licensee is permitted to undertake those procedures, actions and processes. Such
+30 procedures, actions and processes and the circumstances under which they may be undertaken may
+31 beestablished throughmeans, including,but not limited to, statute,regulations, case law, and other
+32 processesavailabletothestatelicensingauthorityorothergovernmentagency.
+33 Y. “Significant investigative information” means information, records, and documents
+34 received or generated by a state licensing authority pursuant to an investigation for which a
+35 determination has been made that there is probable cause to believe that the licensee has violated a
+36 statute or regulation that is considered more than a minor infraction for which the state licensing
+37 authoritycouldpursueadverseactionagainstthelicensee.
+
+SB164-FN-ASINTRODUCED
+-Page4-
+1 Z. “State” means any state, commonwealth, district, or territory of the United States of
+2 Americathatregulatesthepracticesofdentistryanddentalhygiene.
+3 AA. “Statelicensingauthority”meansanagencyorotherentityofastatethatisresponsible
+4 forthelicensingandregulationofdentistsordentalhygienists.
+5 SECTION3. STATEPARTICIPATIONINTHECOMPACT
+6 A. In order to join the compact and thereafter continue as a participating state, a state
+7 must:
+8 1. Enact a compact that is not materially different from the model compact as
+9 determinedinaccordancewithcommissionrules;
+10 2. Participatefullyinthecommission’sdatasystem;
+11 3. Have a mechanism in place for receiving and investigating complaints about its
+12 licenseesandlicenseapplicants;
+13 4. Notify the commission, in compliance with the terms of the compact and commission
+14 rules, of any adverse action or the availability of significant investigative information regarding a
+15 licenseeandlicenseapplicant;
+16 5. Fully implement a criminal background check requirement, within a time frame
+17 establishedbycommissionrule,byreceivingtheresultsofaqualifyingcriminalbackgroundcheck;
+18 6. Complywiththecommissionrulesapplicabletoaparticipatingstate;
+19 7. Accept the national board examinations of the joint commission on national dental
+20 examinationsoranotherexaminationacceptedbycommissionruleasalicensureexamination;
+21 8. Accept for licensure that applicants for a dentist license graduate from a predoctoral
+22 dental education program accredited by the commission on dental accreditation, or another
+23 accrediting agency recognized by the United States Department of Education for the accreditation of
+24 dentistry and dental hygiene education programs, leading to the doctor of dental surgery (D.D.S.) or
+25 doctorofdentalmedicine(D.M.D.)degree;
+26 9. Accept for licensure that applicants for a dental hygienist license graduate from a
+27 dental hygiene education program accredited by the commission on dental accreditation or another
+28 accrediting agency recognized by the United States Department of Education for the accreditation of
+29 dentistryanddentalhygieneeducationprograms;
+30 10. Requireforlicensurethatapplicantssuccessfullycompleteaclinicalassessment;
+31 11. Have continuing professional development requirements as a condition for license
+32 renewal;and
+33 12. Payaparticipationfeetothecommissionasestablishedbycommissionrule.
+34 B. Providing alternative pathways for an individual to obtain an unrestricted license does
+35 notdisqualifyastatefromparticipatinginthecompact.
+36 C. Whenconductingacriminalbackgroundcheckthestatelicensingauthorityshall:
+37 1. Considerthatinformationinmakingalicensuredecision;
+
+SB164-FN-ASINTRODUCED
+-Page5-
+1 2. Maintain documentation of completion of the criminal background check and
+2 backgroundcheckinformationtotheextentallowedbystateandfederallaw;and
+3 3. Report to the commission whether it has completed the criminal background check
+4 andwhethertheindividualwasgrantedordeniedalicense.
+5 D. A licensee of a participating state who has a qualifying license in that state and does not
+6 hold an encumbered license in any other participating state, shall be issued a compact privilege in a
+7 remote state in accordance with the terms of the compact and commission rules. If a remote state
+8 has a jurisprudence requirement a compact privilege will not be issued to the licensee unless the
+9 licenseehassatisfiedthejurisprudencerequirement.
+10 SECTION4. COMPACTPRIVILEGE
+11 A. To obtain and exercise the compact privilege under the terms and provisions of the
+12 compact,thelicenseeshall:
+13 1. Haveaqualifyinglicenseasadentistordentalhygienistinaparticipatingstate;
+14 2. Be eligible for a compact privilege in any remote state in accordance with subsections
+15 D,G,andHofthissection;
+16 3. Submittoanapplicationprocesswheneverthelicenseeisseekingacompactprivilege;
+17 4. Pay any applicable commission and remote state fees for a compact privilege in the
+18 remotestate;
+19 5. Meet any jurisprudence requirement established by a remote state in which the
+20 licenseeisseekingacompactprivilege;
+21 6. Have passed a national board examination of the joint commission on national dental
+22 examinationsoranotherexaminationacceptedbycommissionrule;
+23 7. Foradentist,havegraduatedfromapredoctoraldentaleducationprogramaccredited
+24 by the commission on dental accreditation, or another accrediting agency recognized by the United
+25 States Department of Education for the accreditation of dentistry and dental hygiene education
+26 programs, leading to the doctor of dental surgery (D.D.S.) or doctor of dental medicine (D.M.D.)
+27 degree;
+28 8. For a dental hygienist, have graduated from a dental hygiene education program
+29 accredited by the commission on dental accreditation or another accrediting agency recognized by
+30 the United States Department of Education for the accreditation of dentistry and dental hygiene
+31 educationprograms;
+32 9. Havesuccessfullycompletedaclinicalassessmentforlicensure;
+33 10. Report to the commission adverse action taken by any non-participating state when
+34 applying for a compact privilege and, otherwise, within 30 days from the date the adverse action is
+35 taken;
+36 11. Report to the commission when applying for a compact privilege the address of the
+37 licensee’s primary residence and thereafter immediately report to the commission any change in the
+
+SB164-FN-ASINTRODUCED
+-Page6-
+1 addressofthelicensee’sprimaryresidence;and
+2 12. Consent to accept service of process by mail at the licensee’s primary residence on
+3 record with the commission with respect to any action brought against the licensee by the
+4 commission or a participating state, and consent to accept service of a subpoena by mail at the
+5 licensee’s primary residence on record with the commission with respect to any action brought or
+6 investigationconductedbythecommissionoraparticipatingstate.
+7 B. The licensee must comply with the requirements of subsection A of this section to
+8 maintain the compact privilege in the remote state. If those requirements are met, the compact
+9 privilege will continue as long as the licensee maintains a qualifying license in the state through
+10 which the licensee applied for the compact privilege and pays any applicable compact privilege
+11 renewalfees.
+12 C. A licensee providing dentistry or dental hygiene in a remote state under the compact
+13 privilege shall function within the scope of practice authorized by the remote state for a dentist or
+14 dentalhygienistlicensedinthatstate.
+15 D. A licensee providing dentistry or dental hygiene pursuant to a compact privilege in a
+16 remote state is subject to that state’s regulatory authority. A remote state may, in accordance with
+17 due process and that state’s laws, by adverse action revoke or remove a licensee’s compact privilege
+18 in the remote state for a specific period of time and impose fines or take any other necessary actions
+19 to protect the health and safety of its citizens. If a remote state imposes an adverse action against a
+20 compact privilege that limits the compact privilege, that adverse action applies to all compact
+21 privilegesinallremotestates. Alicenseewhosecompactprivilegeinaremotestateisremovedfora
+22 specified period of time is not eligible for a compact privilege in any other remote state until the
+23 specific time for removal of the compact privilege has passed and all encumbrance requirements are
+24 satisfied.
+25 E. If a license in a participating state is an encumbered license, the licensee shall lose the
+26 compact privilege in a remote state and shall not be eligible for a compact privilege in any remote
+27 stateuntilthelicenseisnolongerencumbered.
+28 F. Once an encumbered license in a participating state is restored to good standing, the
+29 licenseemustmeettherequirementsofsubsectionAofthissectiontoobtainacompactprivilegeina
+30 remotestate.
+31 G. If a licensee’s compact privilege in a remote state is removed by the remote state, the
+32 individual shall lose or be ineligible for the compact privilege in any remote state until the following
+33 occur:
+34 1. The specific period of time for which the compact privilege was removed has ended;
+35 and
+36 2. Allconditionsforremovalofthecompactprivilegehavebeensatisfied.
+37 H. Once the requirements of subsection G of this section have been met, the licensee must
+
+SB164-FN-ASINTRODUCED
+-Page7-
+1 meettherequirementsinsubsectionAofthissectiontoobtainacompactprivilegeinaremotestate.
+2 SECTION5. ACTIVEMILITARYMEMBERORTHEIRSPOUSES
+3 An active military member and their spouse shall not be required to pay to the commission for a
+4 compactprivilegethefeeotherwisechargedbythecommission. Ifaremotestatechoosestochargea
+5 fee for a compact privilege, it may choose to charge a reduced fee or no fee to an active military
+6 memberandtheirspouseforacompactprivilege.
+7 SECTION6. ADVERSEACTIONS
+8 A. A participating state in which a licensee is licensed shall have exclusive authority to
+9 imposeadverseactionagainstthequalifyinglicenseissuedbythatparticipatingstate.
+10 B. A participating sate may take adverse action based on the significant investigative
+11 information of a remote state, so long as the participating state follows its own procedures for
+12 imposingadverseaction.
+13 C. Nothing in this compact shall override a participating state’s decision that participation
+14 in an alternative program may be used in lieu of adverse action and that such participation shall
+15 remain non-public if required by the participating state’s laws. Participating states must require
+16 licensees who enter any alternative program in lieu of discipline to agree not to practice pursuant to
+17 a compact privilege in any other participating state during the term of the alternative program
+18 withoutpriorauthorizationfromsuchotherparticipatingstate.
+19 D. Any participating state in which a licensee is applying to practice or is practicing
+20 pursuant to a compact privilege may investigate actual or alleged violations of the statutes and
+21 regulationsauthorizingthepracticeofdentistryordentalhygiene inanyother participatingstatein
+22 whichthedentistordentalhygienistholdsalicenseorcompactprivilege.
+23 E. Aremotestateshallhavetheauthorityto:
+24 1. Take adverse actions as set forth in section 4.D against a licensee’s compact privilege
+25 inthestate;
+26 2. In furtherance of its rights and responsibilities under the compact and the
+27 commission’s rules issue subpoenas for both hearings and investigations that require the attendance
+28 and testimony of witnesses, and the production of evidence. Subpoenas issued by a state licensing
+29 authorityin a participatingstate for the attendanceand testimony of witnesses, or the production of
+30 evidence from another participating state, shall be enforced in the latter state by any court of
+31 competent jurisdiction, according to the practice and procedure of that court applicable to subpoenas
+32 issued in proceedings pending before it. The issuing authority shall pay any witness fees, travel
+33 expenses,mileage,andotherfeesrequiredbytheservicestatutesofthestatewherethewitnessesor
+34 evidencearelocated;and
+35 3. If otherwise permitted by state law, recover from the licensee the costs of
+36 investigationsanddispositionofcasesresultingfromanyadverseactiontakenagainstthatlicensee.
+37 F. Jointinvestigations.
+
+SB164-FN-ASINTRODUCED
+-Page8-
+1 1. In addition to the authority granted to a participating state by its dentist or dental
+2 hygienist licensure act or other applicable state law, a participating state may jointly investigate
+3 licenseeswithotherparticipatingstates.
+4 2. Participatingstatesshallshareanysignificantinvestigativeinformation,litigation,or
+5 compliance materials in furtherance of any joint or individual investigation initiated under the
+6 compact.
+7 G. Authoritytocontinueinvestigation.
+8 1. After a licensee's compact privilege in a remote state is terminated, the remote state
+9 may continue an investigation of the licensee that began when the licensee had a compact privilege
+10 inthatremotestate.
+11 2. If theinvestigationyields whatwould besignificantinvestigativeinformationhad the
+12 licensee continued tohave acompact privilegeinthat remotestate, theremotestateshall report the
+13 presence of such information to the data system as required by section 8.B.6 as if it was significant
+14 investigativeinformation.
+15 SECTION7. ESTABLISHMENTANDOPERATIONOFTHECOMMISSION.
+16 A. The compact participating states hereby create and establish a joint government agency
+17 whose membership consists of all participating states that have enacted the compact. The
+18 commission is an instrumentality of the participating states acting jointly and not an
+19 instrumentality of any one state. The commission shall come into existence on or after the effective
+20 dateofthecompactassetforthinsection11.A.
+21 B. Participation,voting,andmeetings.
+22 1. Each participating state shall have and be limited to one commissioner selected by
+23 that participating state’s state licensing authority or, if the state has more than one state licensing
+24 authority,selectedcollectivelybythestatelicensingauthorities.
+25 2. Thecommissionershallbeamemberordesigneeofsuchauthorityorauthorities.
+26 3. Thecommissionmaybyruleor bylawestablishatermofofficeforcommissioners and
+27 maybyruleorbylawestablishtermlimits.
+28 4. The commission may recommend to a state licensing authority or authorities, as
+29 applicable,removalorsuspensionofanindividualasthestate’scommissioner.
+30 5. A participating state’s state licensing authority, or authorities, as applicable, shall fill
+31 anyvacancyofitscommissioneronthecommissionwithin60daysofthevacancy.
+32 6. Each commissioner shall be entitled to one vote on all matters that are voted upon by
+33 thecommission.
+34 7. The commission shall meet at least once during each calendar year. Additional
+35 meetings may be held as set forth in the bylaws. The commission may meet by telecommunication,
+36 videoconferenceorothersimilarelectronicmeans.
+37 C. Thecommissionshallhavethefollowingpowers:
+
+SB164-FN-ASINTRODUCED
+-Page9-
+1 1. Establishthefiscalyearofthecommission;
+2 2. Establishacodeofconductandconflictofinterestpolicies;
+3 3. Adoptrulesandbylaws;
+4 4. Maintainitsfinancialrecordsinaccordancewiththebylaws;
+5 5. Meet and take such actions as are consistent with the provisions of this compact, the
+6 commission’srules,andthebylaws;
+7 6. Initiate and conclude legal proceedings or actions in the name of the commission,
+8 provided that the standing of any state licensing authority to sue or be sued under applicable law
+9 shallnotbeaffected;
+10 7. Maintain and certify records and information provided to a participating state as the
+11 authenticated business records of the commission, and designate a person to do so on the
+12 commission'sbehalf;
+13 8. Purchaseandmaintaininsuranceandbonds;
+14 9. Borrow, accept, or contract for services of personnel, including, but not limited to,
+15 employeesofaparticipatingstate;
+16 10. Conductanannualfinancialreview;
+17 11. Hire employees, elect or appoint officers, fix compensation, define duties, grant such
+18 individuals appropriate authority to carry out the purposes of the compact, and establish the
+19 commission’s personnel policies and programs relating to conflicts of interest, qualifications of
+20 personnel,andotherrelatedpersonnelmatters;
+21 12. As set forth in the commission rules, charge a fee to a licensee for the grant of a
+22 compactprivilegeinaremotestateandthereafter,asmaybeestablishedbycommissionrule,charge
+23 the licensee a compact privilege renewal fee for each renewal period in which that licensee exercises
+24 or intends to exercise the compact privilege in that remote state. Nothing herein shall be construed
+25 to prevent a remote state from charging a licensee a fee for a compact privilege or renewals of a
+26 compact privilege, or a fee for the jurisprudence requirement if the remote state imposes such a
+27 requirementforthegrantofacompactprivilege;
+28 13. Accept any and all appropriate gifts, donations, grants of money, other sources of
+29 revenue, equipment, supplies, materials, and services, and receive, utilize, and dispose of the same;
+30 provided that at all times the commission shall avoid any appearance of impropriety and/or conflict
+31 ofinterest;
+32 14. Lease, purchase, retain, own, hold, improve, or use any property, real, personal, or
+33 mixed,oranyundividedinteresttherein;
+34 15. Sell,convey,mortgage, pledge,lease,exchange,abandon, orotherwisedisposeof any
+35 propertyreal,personal,ormixed;
+36 16. Establishabudgetandmakeexpenditures;
+37 17. Borrowmoney;
+
+SB164-FN-ASINTRODUCED
+-Page10-
+1 18. Appoint committees, including standing committees, which may be composed of
+2 members, state regulators, state legislators or their representatives, and consumer representatives,
+3 andsuchotherinterestedpersonsasmaybedesignatedinthiscompactandthebylaws;
+4 19. Provideandreceiveinformationfrom,andcooperatewith,lawenforcementagencies;
+5 20. Elect a chair, vice chair, secretary and treasurer and such other officers of the
+6 commissionasprovidedinthecommission’sbylaws;
+7 21. Establishandelectanexecutiveboard;
+8 22. Adoptandprovidetotheparticipatingstatesanannualreport;
+9 23. Determine whether a state’s enacted compact is materially different from the model
+10 compactlanguagesuchthatthestatewouldnotqualifyforparticipationinthecompact;and
+11 24. Perform such other functions as may be necessary or appropriate to achieve the
+12 purposesofthiscompact.
+13 D. Meetingsofthecommission.
+14 1. All meetings of the commission that are not closed pursuant to this subsection shall
+15 be open to the public. Notice of public meetings shall be posted on the commission’s website at least
+16 30dayspriortothepublicmeeting.
+17 2. Notwithstanding subsection D.1 of this section, the commission may convene an
+18 emergency public meeting by providing at least 24 hours prior notice on the commission’s website,
+19 and any other means as provided in the commission’s rules, for any of the reasons it may dispense
+20 with notice of proposed rulemaking under section 9.L. The commission’s legal counsel shall certify
+21 thatoneofthereasonsjustifyinganemergencypublicmeetinghasbeenmet.
+22 3. Notice of all commission meetings shall provide the time, date, and location of the
+23 meeting, and if the meeting is to be held or accessible via telecommunication, video conference, or
+24 other electronic means, the notice shall include the mechanism for access to the meeting through
+25 suchmeans.
+26 4. The commission may convene in a closed, non-public meeting for the commission to
+27 receivelegaladviceortodiscuss:
+28 a. Non-complianceofaparticipatingstatewithitsobligationsunderthecompact;
+29 b. The employment, compensation, discipline or other matters, practices or
+30 procedures related to specific employees or other matters related to the commission’s internal
+31 personnelpracticesandprocedures;
+32 c. Current or threatened discipline of a licensee or compact privilege holder by the
+33 commissionorbyaparticipatingstate’slicensingauthority;
+34 d. Current,threatened,orreasonablyanticipatedlitigation;
+35 e. Negotiation of contracts for the purchase, lease, or sale of goods, services, or real
+36 estate;
+37 f. Accusinganypersonofacrimeorformallycensuringanyperson;
+
+SB164-FN-ASINTRODUCED
+-Page11-
+1 g. Trade secrets or commercial or financial information that is privileged or
+2 confidential;
+3 h. Information of a personal nature where disclosure would constitute a clearly
+4 unwarrantedinvasionofpersonalprivacy;
+5 i. Investigativerecordscompiledforlawenforcementpurposes;
+6 j. Information related to any investigative reports prepared by or on behalf of or for
+7 use of the commission or other committee charged with responsibility of investigation or
+8 determinationofcomplianceissuespursuanttothecompact;
+9 k. Legaladvice;
+10 l. Matters specifically exempted from disclosure to the public by federal or
+11 participatingstatelaw;and
+12 m. Othermattersaspromulgatedbythecommissionbyrule.
+13 5. If a meeting, or portion of a meeting, is closed, the presiding officer shall state that
+14 themeetingwill beclosed and reference eachrelevant exemptingprovision, and suchreference shall
+15 berecordedintheminutes.
+16 6. The commission shall keep minutes that fully and clearly describe all matters
+17 discussed in a meeting and shall provide a full and accurate summary of actions taken, and the
+18 reasons therefore, including a description of the views expressed. All documents considered in
+19 connectionwithanactionshallbeidentifiedinsuchminutes. Allminutesanddocumentsofaclosed
+20 meeting shall remain under seal, subject to release only by a majority vote of the commission or
+21 orderofacourtofcompetentjurisdiction.
+22 E. Financingofthecommission.
+23 1. The commission shall pay, or provide for the payment of, the reasonable expenses of
+24 itsestablishment,organization,andongoingactivities.
+25 2. The commission may accept any and all appropriate sources of revenue, donations,
+26 andgrantsofmoney,equipment,supplies,materials,andservices.
+27 3. The commission may levy on and collect an annual assessment from each
+28 participating state and impose fees on licensees of participating states when a compact privilege is
+29 granted,tocoverthecostoftheoperationsand activitiesofthecommissionanditsstaff,whichmust
+30 be in a total amount sufficient to cover its annual budget as approved each fiscal year for which
+31 sufficient revenue is not provided by other sources. The aggregate annual assessment amount for
+32 participating states shall be allocated based upon a formula that the commission shall promulgate
+33 byrule.
+34 4. The commission shall not incur obligations of any kind prior to securing the funds
+35 adequate to meet the same; nor shall the commission pledge the credit of any participating state,
+36 exceptbyandwiththeauthorityoftheparticipatingstate.
+37 5. The commission shall keep accurate accounts of all receipts and disbursements. The
+
+SB164-FN-ASINTRODUCED
+-Page12-
+1 receiptsanddisbursementsofthecommissionshallbesubjecttothefinancialreviewandaccounting
+2 procedures established under its bylaws. All receipts and disbursements of funds handled by the
+3 commission shall be subject to an annual financial review by a certified or licensed public
+4 accountant,andthereportofthefinancialreviewshallbeincludedinandbecomepartoftheannual
+5 reportofthecommission.
+6 F. Theexecutiveboard.
+7 1. Theexecutiveboardshallhavethepowertoactonbehalfofthecommissionaccording
+8 to the terms of this compact. The powers, duties, and responsibilities of the executive board shall
+9 include:
+10 a. Overseeing the day-to-day activities of the administration of the compact
+11 includingcompliancewiththeprovisionsofthecompact,thecommission’srulesandbylaws;
+12 b. Recommending to the commission changes to the rules or bylaws, changes to this
+13 compactlegislation,feeschargedtocompactparticipatingstates,feeschargedtolicensees,andother
+14 fees;
+15 c. Ensuring compact administration services are appropriately provided, including
+16 bycontract;
+17 d. Preparingandrecommendingthebudget;
+18 e. Maintainingfinancialrecordsonbehalfofthecommission;
+19 f. Monitoring compact compliance of participating states and providing compliance
+20 reportstothecommission;
+21 g. Establishingadditionalcommitteesasnecessary;
+22 h. Exercising the powers and duties of the commission during the interim between
+23 commission meetings, except for adopting or amending rules, adopting or amending bylaws, and
+24 exercisinganyotherpowersanddutiesexpresslyreservedtothecommissionbyruleorbylaw;and
+25 i. Otherdutiesasprovidedintherulesorbylawsofthecommission.
+26 2. Theexecutiveboardshallbecomposedofupto7members:
+27 a. The chair, vice chair, secretary, and treasurer of the commission and any other
+28 members of the commission who serve on the executive board shall be voting members of the
+29 executiveboard;and
+30 b. Other than the chair, vice chair, secretary, and treasurer, the commission may
+31 electupto3votingmembersfromthecurrentmembershipofthecommission.
+32 3. The commission may remove any member of the executive board as provided in the
+33 commission’sbylaws.
+34 4. Theexecutiveboardshallmeetatleastannually.
+35 a. Anexecutiveboardmeetingatwhichittakesorintendstotakeformalactionona
+36 matter shall be open to the public, except that the executive board may meet in a closed, non-public
+37 sessionofapublicmeetingwhendealingwithanyofthematterscoveredundersubsectionD.4.
+
+SB164-FN-ASINTRODUCED
+-Page13-
+1 b. The executive board shall give 5 business days’ notice of its public meetings,
+2 postedonitswebsiteandasitmayotherwisedeterminetoprovidenoticetopersonswithaninterest
+3 inthepublicmatterstheexecutiveboardintendstoaddressatthosemeetings.
+4 5. The executive board may hold an emergency meeting when acting for the commission
+5 to:
+6 a. Meetanimminentthreattopublichealth,safety,orwelfare;
+7 b. Preventalossofcommissionorparticipatingstatefunds;or
+8 c. Protectpublichealthandsafety.
+9 G. Qualifiedimmunity,defense,andindemnification.
+10 1. The members, officers, executive director, employees and representatives of the
+11 commissionshallbeimmunefromsuitandliability,bothpersonallyandintheirofficialcapacity,for
+12 any claim for damage to or loss of property or personal injury or other civil liability caused by or
+13 arising out of any actual or alleged act, error, or omission that occurred, or that the person against
+14 whom the claim is made had a reasonable basis for believing occurred within the scope of
+15 commission employment, duties or responsibilities; provided that nothing in this paragraph shall be
+16 construed to protect any such person from suit or liability for any damage, loss, injury, or liability
+17 caused by the intentional or willful or wanton misconduct of that person. The procurement of
+18 insurance of any type by the commission shall not in any way compromise or limit the immunity
+19 grantedhereunder.
+20 2. The commission shall defend any member, officer, executive director, employee, and
+21 representative of the commission in any civil action seeking to impose liability arising out of any
+22 actual or alleged act, error, or omission that occurred within the scope of commission employment,
+23 duties, or responsibilities, or as determined by the commission that the person against whom the
+24 claim is made had a reasonable basis for believing occurred within the scope of commission
+25 employment, duties, or responsibilities; provided that nothing herein shall be construed to prohibit
+26 that person from retaining their own counsel at their own expense; and provided further, that the
+27 actual or alleged act, error, or omission did not result from that person’s intentional or willful or
+28 wantonmisconduct.
+29 3. Notwithstanding subsection G.1 of this section, should any member, officer, executive
+30 director, employee, or representative of the commission be held liable for the amount of any
+31 settlement or judgment arising out of any actual or alleged act, error, or omission that occurred
+32 within the scope of that individual's employment, duties, or responsibilities for the commission, or
+33 thatthepersontowhomthatindividualisliablehadareasonablebasisforbelievingoccurredwithin
+34 the scope of the individual's employment, duties, or responsibilities for the commission, the
+35 commission shall indemnify and hold harmless such individual, provided that the actual or alleged
+36 act, error, or omission did not result from the intentional or willful or wanton misconduct of the
+37 individual.
+
+SB164-FN-ASINTRODUCED
+-Page14-
+1 4. Nothing herein shall be construed as a limitation on the liability of any licensee for
+2 professional malpractice or misconduct, which shall be governed solely by any other applicable state
+3 laws.
+4 5. Nothing in this compact shall be interpreted to waive or otherwise abrogate a
+5 participating state’s state action immunity or state action affirmative defense with respect to
+6 antitrust claims under the Sherman Act, Clayton Act, or any other state or federal antitrust or
+7 anticompetitivelaworregulation.
+8 6. Nothing in this compact shall be construed to be a waiver of sovereign immunity by
+9 theparticipatingstatesorbythecommission.
+10 SECTION8. DATASYSTEM
+11 A. The commission shall provide for the development, maintenance, operation, and
+12 utilization of a coordinated database and reporting system containing licensure, adverse action, and
+13 the presence of significant investigative information on all licensees and applicants for a license in
+14 participatingstates.
+15 B. Notwithstanding any other provision of state law to the contrary, a participating state
+16 shall submit a uniform data set to the data system on all individuals to whom this compact is
+17 applicableasrequiredbytherulesofthecommission,including:
+18 1. Identifyinginformation;
+19 2. Licensuredata;
+20 3. Adverse actions against a licensee, license applicant or compact privilege and
+21 informationrelatedthereto;
+22 4. Non-confidential information related to alternative program participation, the
+23 beginning and ending dates of such participation, and other information related to such
+24 participation;
+25 5. Any denial of an application for licensure, and the reason(s) for such denial,
+26 (excludingthereportingofanycriminalhistoryrecordinformationwhereprohibitedbylaw);
+27 6. Thepresenceofsignificantinvestigativeinformation;and
+28 7. Other information that may facilitate the administration of this compact or the
+29 protectionofthepublic,asdeterminedbytherulesofthecommission.
+30 C. Therecordsandinformationprovidedtoaparticipatingstatepursuanttothiscompactor
+31 through the data system, when certified by the commission or an agent thereof, shall constitute the
+32 authenticated business records of the commission, and shall be entitled to any associated hearsay
+33 exception in any relevant judicial, quasi-judicial or administrative proceedings in a participating
+34 state.
+35 D. Significant investigative information pertaining to a licensee in any participating state
+36 willonlybeavailabletootherparticipatingstates.
+37 E. It is the responsibility of the participating states to monitor the database to determine
+
+SB164-FN-ASINTRODUCED
+-Page15-
+1 whether adverse action has been taken against a licensee or license applicant. Adverse action
+2 information pertaining to a licensee or license applicant in any participating state will be available
+3 toanyotherparticipatingstate.
+4 F. Participating states contributing information to the data system may designate
+5 information that may not be shared with the public without the express permission of the
+6 contributingstate.
+7 G. Anyinformationsubmittedtothedatasystemthatissubsequentlyexpungedpursuantto
+8 federal law or the laws of the participating state contributing the information shall be removed from
+9 thedatasystem.
+10 SECTION9. RULEMAKING
+11 A. The commission shall promulgate reasonable rules in order to effectively and efficiently
+12 implement and administer the purposes and provisions of the compact. A commission rule shall be
+13 invalid and have no force or effect only if a court of competent jurisdiction holds that the rule is
+14 invalid because the commission exercised its rulemaking authority in a manner that is beyond the
+15 scope and purposes of the compact, or the powers granted hereunder, or based upon another
+16 applicablestandardofreview.
+17 B. The rules of the commission shall have the force of law in each participating state,
+18 provided however that where the rules of the commission conflict with the laws of the participating
+19 state that establish the participating state’s scope of practice as held by a court of competent
+20 jurisdiction,therulesofthecommissionshallbeineffectiveinthatstatetotheextentoftheconflict.
+21 C. The commission shall exercise its rulemaking powers pursuant to the criteria set forth in
+22 thissectionandtherulesadoptedthereunder. Rulesshallbecomebindingasofthedatespecifiedby
+23 thecommissionforeachrule.
+24 D. If a majority of the legislatures of the participating states rejects a commission rule or
+25 portion of a commission rule, by enactment of a statute or resolution in the same manner used to
+26 adopt the compact, within 4 years of the date of adoption of the rule, then such rule shall have no
+27 further force and effect in any participating state or to any state applying to participate in the
+28 compact.
+29 E. Rulesshallbeadoptedataregularorspecialmeetingofthecommission.
+30 F. Priortoadoptionofaproposedrule,thecommissionshallholdapublichearingandallow
+31 personstoprovideoralandwrittencomments,data,facts,opinions,andarguments.
+32 G. Priortoadoptionofaproposedrulebythecommission,andatleast30daysinadvanceof
+33 themeetingatwhichthecommissionwillholdapublichearingontheproposedrule,thecommission
+34 shallprovideanoticeofproposedrulemaking:
+35 1. Onthewebsiteofthecommissionorotherpubliclyaccessibleplatform;
+36 2. To persons who have requested notice of the commission’s notices of proposed
+37 rulemaking,and
+
+SB164-FN-ASINTRODUCED
+-Page16-
+1 3. Insuchotherway(s)asthecommissionmaybyrulespecify.
+2 H. Thenoticeofproposedrulemakingshallinclude:
+3 1. The time, date, and location of the public hearing at which the commission will hear
+4 public comments on the proposed rule and, if different, the time, date, and location of the meeting
+5 wherethecommissionwillconsiderandvoteontheproposedrule;
+6 2. If the hearing is held via telecommunication, video conference, or other electronic
+7 means, the commission shall include the mechanism for access to the hearing in the notice of
+8 proposedrulemaking;
+9 3. Thetextoftheproposedruleandthereasontherefor;
+10 4. Arequestforcommentsontheproposedrulefromanyinterestedperson;and
+11 5. Themannerinwhichinterestedpersonsmaysubmitwrittencomments.
+12 I. All hearings will be recorded. A copy of the recording and all written comments and
+13 documents received by the commission in response to the proposed rule shall be available to the
+14 public.
+15 J. Nothing in this section shall be construed as requiring a separate hearing on each
+16 commission rule. Rules may be grouped for the convenience of the commission at hearings required
+17 bythissection.
+18 K. The commission shall, by majority vote of all commissioners, take final action on the
+19 proposedrulebasedontherulemakingrecord.
+20 1. The commission may adopt changes to the proposed rule provided the changes do not
+21 enlargetheoriginalpurposeoftheproposedrule.
+22 2. The commission shall provide an explanation of the reasons for substantive changes
+23 made to the proposed rule as well as reasons for substantive changes not made that were
+24 recommendedbycommenters.
+25 3. The commission shall determine a reasonable effective date for the rule. Except for
+26 an emergency as provided in subsection L, the effective date of the rule shall be no sooner than 30
+27 daysafterthecommissionissuingthenoticethatitadoptedoramendedtherule.
+28 L. Upon determination that an emergency exists, the commission may consider and adopt
+29 an emergency rule with 24 hours’ notice, with opportunity to comment, provided that the usual
+30 rulemaking procedures provided in the compact and in this section shall be retroactively applied to
+31 the rule as soon as reasonably possible, in no event later than 90 days after the effective date of the
+32 rule. Forthepurposesof thisprovision, anemergencyruleis onethat mustbeadopted immediately
+33 inorderto:
+34 1. Meetanimminentthreattopublichealth,safety,orwelfare;
+35 2. Preventalossofcommissionorparticipatingstatefunds;
+36 3. Meet a deadline for the promulgation of a rule that is established by federal law or
+37 rule;or
+
+SB164-FN-ASINTRODUCED
+-Page17-
+1 4. Protectpublichealthandsafety.
+2 M. The commission or an authorized committee of the commission may direct revisions to a
+3 previously adopted rule for purposes of correcting typographical errors, errors in format, errors in
+4 consistency, or grammatical errors. Public notice of any revisions shall be posted on the website of
+5 thecommission. Therevisionshallbesubjecttochallengebyanypersonforaperiodof30daysafter
+6 posting. The revision may be challenged only on grounds that the revision results in a material
+7 change to a rule. A challenge shall be made in writing and delivered to the commission prior to the
+8 end of the notice period. If no challenge is made, the revision will take effect without further action.
+9 Iftherevisionischallenged,therevisionmaynottakeeffectwithouttheapprovalofthecommission.
+10 N. Noparticipatingstate’srulemakingrequirementsshallapplyunderthiscompact.
+11 SECTION10. OVERSIGHT,DISPUTERESOLUTION,ANDENFORCEMENT
+12 A. Oversight.
+13 1. The executive and judicial branches of state government in each participating state
+14 shallenforcethiscompactandtakeallactionsnecessaryandappropriatetoimplementthecompact.
+15 2. Venue is proper and judicial proceedings by or against the commission shall be
+16 brought solely and exclusively in a court of competent jurisdiction where the principal office of the
+17 commission is located. The commission may waive venue and jurisdictional defenses to the extent it
+18 adopts or consents to participate in alternative dispute resolution proceedings. Nothing herein shall
+19 affect or limit the selection or propriety of venue in any action against a licensee for professional
+20 malpractice,misconductoranysuchsimilarmatter.
+21 3. The commission shall be entitled to receive service of process in any proceeding
+22 regarding the enforcement or interpretation of the compact or commission rule and shall have
+23 standing to intervene in such a proceeding for all purposes. Failure to provide the commission
+24 service of process shall render a judgment or order void as to the commission, this compact, or
+25 promulgatedrules.
+26 B. Default,technicalassistance,andtermination.
+27 1. If the commission determines that a participating state has defaulted in the
+28 performance of its obligations or responsibilities under this compact or the promulgated rules, the
+29 commission shall provide written notice to the defaulting state. The notice of default shall describe
+30 thedefault,theproposedmeansofcuringthedefault,andanyotheractionthatthecommissionmay
+31 take,andshalloffertrainingandspecifictechnicalassistanceregardingthedefault.
+32 2. The commission shall provide a copy of the notice of default to the other participating
+33 states.
+34 C. If a state in default fails to cure the default, the defaulting state may be terminated from
+35 the compact upon an affirmative vote of a majority of the commissioners, and all rights, privileges,
+36 and benefits conferred on that state by this compact may be terminated on the effective date of
+37 termination. A cure of the default does not relieve the offending state of obligations or liabilities
+
+SB164-FN-ASINTRODUCED
+-Page18-
+1 incurredduringtheperiodofdefault.
+2 D. Terminationofparticipationinthecompactshallbeimposedonlyafterallothermeansof
+3 securingcompliancehavebeenexhausted. Noticeofintenttosuspendorterminateshallbegivenby
+4 the commission to the governor, the majority and minority leaders of the defaulting state’s
+5 legislature, the defaulting state’s state licensing authority or authorities, as applicable, and each of
+6 theparticipatingstates’statelicensingauthorityorauthorities,asapplicable.
+7 E. A state that has been terminated is responsible for all assessments, obligations, and
+8 liabilities incurred through the effective date of termination, including obligations that extend
+9 beyondtheeffectivedateoftermination.
+10 F. Upon the termination of a state’s participation in this compact, that state shall
+11 immediately provide notice to all licensees of the state, including licensees of other participating
+12 states issued a compact privilege to practice within that state, of such termination. The terminated
+13 state shall continue to recognize all compact privileges then in effect in that state for a minimum of
+14 180daysafterthedateofsaidnoticeoftermination.
+15 G. Thecommissionshallnotbearanycostsrelatedtoastatethatisfoundtobeindefaultor
+16 that has been terminated from the compact, unless agreed upon in writing between the commission
+17 andthedefaultingstate.
+18 H. The defaulting state may appeal the action of the commission by petitioning the United
+19 StatesDistrictCourtfortheDistrictofColumbiaorthefederaldistrictwherethecommissionhasits
+20 principal offices. The prevailing party shall be awarded all costs of such litigation, including
+21 reasonableattorney’sfees.
+22 I. Disputeresolution.
+23 1. Upon request by a participating state, the commission shall attempt to resolve
+24 disputes related to the compact that arise among participating states and between participating
+25 statesandnon-participatingstates.
+26 2. The commission shall promulgate a rule providing for both mediation and binding
+27 disputeresolutionfordisputesasappropriate.
+28 J. Enforcement.
+29 1. The commission, in the reasonable exercise of its discretion, shall enforce the
+30 provisionsofthiscompactandthecommission’srules.
+31 2. By majority vote, the commission may initiate legal action against a participating
+32 stateindefaultintheUnitedStatesDistrictCourtfortheDistrictofColumbiaorthefederaldistrict
+33 where the commission has its principal offices to enforce compliance with the provisions of the
+34 compact and its promulgated rules. The relief sought may include both injunctive relief and
+35 damages. In the event judicial enforcement is necessary, the prevailing party shall be awarded all
+36 costs of such litigation, including reasonable attorney’s fees. The remedies herein shall not be the
+37 exclusive remedies of the commission. The commission may pursue any other remedies available
+
+SB164-FN-ASINTRODUCED
+-Page19-
+1 underfederalorthedefaultingparticipatingstate’slaw.
+2 3. A participating state may initiate legal action against the commission in the United
+3 StatesDistrictCourtfortheDistrictofColumbiaorthefederaldistrictwherethecommissionhasits
+4 principal offices to enforce compliance with the provisions of the compact and its promulgated rules.
+5 The relief sought may include both injunctive relief and damages. In the event judicial enforcement
+6 is necessary, the prevailing party shall be awarded all costs of such litigation, including reasonable
+7 attorney’sfees.
+8 4. No individual or entity other than a participating state may enforce this compact
+9 againstthecommission.
+10 SECTION11. EFFECTIVEDATE,WITHDRAWAL,ANDAMENDMENT
+11 A. The compact shall come into effect on the date on which the compact statute is enacted
+12 intolawintheseventhparticipatingstate.
+13 1. Onoraftertheeffectivedateofthecompact,thecommissionshallconveneandreview
+14 the enactment of each of the states that enacted the compact prior to the commission convening
+15 (“charterparticipatingstates”)todetermineifthestatuteenactedbyeachsuchcharterparticipating
+16 stateismateriallydifferentthanthemodelcompact.
+17 a. A charter participating state whose enactment is found to be materially different
+18 fromthemodelcompactshallbeentitledtothedefaultprocesssetforthinsection10.
+19 b. If any participating state is later found to be in default, or is terminated or
+20 withdraws from the compact, the commission shall remain in existence and the compact shall
+21 remainineffectevenifthenumberofparticipatingstatesshouldbelessthan7.
+22 2. Participating states enacting the compact subsequent to the charter participating
+23 states shall be subject to the process set forth in section 7.C.23 to determine if their enactments are
+24 materially different from the model compact and whether they qualify for participation in the
+25 compact.
+26 3. Allactionstakenforthebenefitofthecommissionorinfurtheranceofthepurposesof
+27 the administration of the compact prior to the effective date of the compact or the commission
+28 coming into existence shall be considered to be actions of the commission unless specifically
+29 repudiatedbythecommission.
+30 4. Any state that joins the compact subsequent to the commission’s initial adoption of
+31 the rules and bylaws shall be subject to the commission’s rules and bylaws as they exist on the date
+32 on which the compact becomes law in that state. Any rule that has been previously adopted by the
+33 commission shall have the full force and effect of law on the day the compact becomes law in that
+34 state.
+35 B. Any participating state may withdraw from this compact by enacting a statute repealing
+36 thatstate’senactmentofthecompact.
+37 1. Aparticipatingstate’swithdrawalshallnottakeeffectuntil180daysafterenactment
+
+SB164-FN-ASINTRODUCED
+-Page20-
+1 oftherepealingstatute.
+2 2. Withdrawal shall not affect the continuing requirement of the withdrawing state’s
+3 licensing authority or authorities to comply with the investigative and adverse action reporting
+4 requirementsofthiscompactpriortotheeffectivedateofwithdrawal.
+5 3. Upon the enactment of a statute withdrawing from this compact, the state shall
+6 immediately provide notice of such withdrawal to all licensees within that state. Notwithstanding
+7 any subsequent statutory enactment to the contrary, such withdrawing state shall continue to
+8 recognize all compact privileges to practice within that state granted pursuant to this compact for a
+9 minimumof180daysafterthedateofsuchnoticeofwithdrawal.
+10 C. Nothing contained in this compact shall be construed to invalidate or prevent any
+11 licensure agreement or other cooperative arrangement between a participating state and a non-
+12 participatingstatethatdoesnotconflictwiththeprovisionsofthiscompact.
+13 D. This compact may be amended by the participating states. No amendment to this
+14 compact shall become effective and binding upon any participating state until it is enacted into the
+15 lawsofallparticipatingstates.
+16 SECTION12. CONSTRUCTIONANDSEVERABILITY
+17 A. This compact and the commission’s rulemaking authority shall be liberally construed so
+18 astoeffectuatethepurposes,andtheimplementationandadministrationofthecompact. Provisions
+19 of thecompact expresslyauthorizing or requiring thepromulgation of rules shall not beconstrued to
+20 limitthecommission’srulemakingauthoritysolelyforthosepurposes.
+21 B. The provisions of this compact shall be severable and if any phrase, clause, sentence or
+22 provision of this compact is held by a court of competent jurisdiction to be contrary to the
+23 constitution of any participating state, a state seeking participation in the compact, or of the United
+24 States, or the applicability thereof to any government, agency, person or circumstance is held to be
+25 unconstitutional by a court of competent jurisdiction, the validity of the remainder of this compact
+26 and the applicability thereof to any other government, agency, person or circumstance shall not be
+27 affectedthereby.
+28 C. Notwithstanding subsection B of this section, the commission may deny a state’s
+29 participation in the compact or, in accordance with the requirements of section 10.B, terminate a
+30 participating state’s participation in the compact, if it determines that a constitutional requirement
+31 ofaparticipatingstateisamaterialdeparturefromthecompact. Otherwise,ifthiscompactshallbe
+32 held to be contrary to the constitution of any participating state, the compact shall remain in full
+33 force and effect as to the remaining participating states and in full force and effect as to the
+34 participatingstateaffectedastoallseverablematters.
+35 SECTION13. CONSISTENTEFFECTANDCONFLICTWITHOTHERSTATELAWS
+36 A. Nothing herein shall prevent or inhibit the enforcement of any other law of a
+37 participatingstatethatisnotinconsistentwiththecompact.
+
+SB164-FN-ASINTRODUCED
+-Page21-
+1 B. Any laws, statutes, regulations, or other legal requirements in a participating state in
+2 conflictwiththecompactaresupersededtotheextentoftheconflict.
+3 C. All permissible agreements between the commission and the participating states are
+4 bindinginaccordancewiththeirterms.
+5 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1006
+12/06/2026
+SB 164-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT adoptingthedentistanddentalhygienistcompact.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+Revenue $0
+($10,000to ($10,000to ($10,000to
+$100,000) $100,000) $100,000)
+RevenueFund(s) OfficeofProfessionalLicensureandCertificationFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+PotentialCosts $0
+($10,000to ($10,000to ($10,000to
+$100,000) $100,000) $100,000)
+FundingSource(s) OfficeofProfessionalLicensureandCertificationFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill implements the dentist and dental hygienist compact to allow dentists and dental hygienists to
+practice across state lines,thereby enhancingpublic access tothese services.Itgrants licensedprofessionals in
+participatingstatestheabilitytoworkinotherstateswithinthecompactwithoutneedingadditionallicenses.
+The Office of Professional Licensure and Certification (OPLC) indicates that this bill may lead to an increase
+in licensure, resulting in additional processing costs. While the OPLC currently has sufficient staff to manage
+the potential additional workload, given the OPLC's fee allocation, an increase in licenses would result in
+higher operational costs, necessitating a fee increase. Despite already having trained staff capable of
+processing, handling, and reviewing license applications, including compact matters for other boards, the
+OPLCanticipatesasignificantnumberoflicenseswillbeissuesthroughthecompact.TheOPLCestimatesan
+
+overallfiscalimpactof$10,000to$100,000perfiscalyear.
+ItisassumedthatanyfiscalimpactwouldoccurafterFY2027.
+SOURCE(S)
+OfficeofProfessionalLicensureandCertification
+[AsthisbillisidenticaltoSB187,2025Session,weusedthesameinformationtheOPLCprovidedatthat
+timetopreparetheabovefiscalnote.]

@@ -1,0 +1,94 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB208-FN-ASINTRODUCED
+2027SESSION
+27-1148
+09/07
+208-FN
+SENATEBILL
+ANACT relativetotheoffenseofdisobeyinganofficer.
+SPONSORS: Sen. Gannon, Dist 23; Rep. Brooks, Rock. 9; Rep. Porcelli, Rock. 19; Sen. Carson,
+Dist14;Sen.Birdsell,Dist19
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillamendsthepenaltiesfortheoffenseofdisobeyinganofficer.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB208-FN-ASINTRODUCED
+27-1148
+09/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheoffenseofdisobeyinganofficer.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 DisobeyinganOfficer;Penalties. AmendRSA265:4,II-IIItoreadasfollows:
+2 II. Any person who violates any provision of paragraph I of this section may have his or her
+3 licenseorprivilegetodriveandanyregistrationsissuedinhisorhernamesuspended.
+4 III. InadditiontothepenaltylistedinparagraphII:
+5 (a) Any person who violates the provisions of subparagraphs I (a), (b), (d), (e), or (f) of
+6 thissectionshallbeguiltyofaclassAmisdemeanor.
+7 [III.(a) In addition to the penalties listed in paragraph II,] (b) Any person who violates the
+8 provisions of subparagraph I(c) shall be guilty of a class B felony who, at the time of the offense
+9 alleged:
+10 (1) Drivesor operatesata speedmore than30 milesper hour inexcessof the
+11 primafacielimit;
+12 (2) Extinguishesthevehicle'sexteriorlightingtoevadedetection;
+13 (3) Operates a vehicle against the designated flow of traffic on a one-way
+14 street,dividedhighway,oroff-ramp;
+15 (4) Intentionally causes a collision with, or damage to, a law enforcement
+16 vehiclewiththeintenttodisablesaidvehicleoreludeapprehension;or
+17 (5) Engages in any other extrahazardous behavior in addition to refusing to
+18 stop, that is intended to evade apprehension which a reasonable person would know
+19 creates a substantial risk of death or serious bodily injury to the officer, the person, or the
+20 generalpublic[Amisdemeanorandshallbefinednotlessthan$500].
+21 [(b)](c) AnypersonwhoviolatestheprovisionsofsubparagraphI(c),andisinvolvedina
+22 motor vehicle [accident] collision which causes serious bodily injury as defined in RSA 625:11, VI
+23 [whilebeingpursued],shallbeguiltyofaclassBfelony.
+24 [(c)] (d) Any person who violates the provisions of subparagraph I(c), and is involved in
+25 a motor vehicle [accident] collision which causes the death of another, shall be guilty of a class A
+26 felony.
+27 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1148
+12/09/2026
+SB 208-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the offense of disobeying an officer.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

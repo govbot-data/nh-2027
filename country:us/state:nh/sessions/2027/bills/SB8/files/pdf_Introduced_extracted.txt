@@ -1,0 +1,226 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB8-FN-ASINTRODUCED
+2027SESSION
+27-0297
+07/05
+8-FN
+SENATEBILL
+ANACT relativetoschoolmealsforstudents.
+SPONSORS: Sen. Fenton, Dist 10; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Chandley,
+Dist 11; Sen. Harned, Dist 7; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen.
+McLaughlin, Dist 9; Sen. Perkins Kwoka, Dist 21; Sen. Prentiss, Dist 5; Sen.
+Reardon, Dist 15; Sen. Roy, Dist 12; Sen. Telerski, Dist 13; Sen. Watters, Dist 4;
+Sen. Webber, Dist 2; Rep. N. Murphy, Hills. 12; Rep. Luneau, Merr. 9; Rep. M.
+Hall,Merr.9;Rep.Crawford,Carr.3
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Createsanopt-outfreeschoolmealprogramforparticipatingschoolsforcertainstudents.
+II. Prevents school district or chartered public schools participating in the national school lunch
+programorschoolbreakfastprogramfromchargingstudentsforareimbursablebreakfastorlunchif
+thatstudentqualifiesforareduced-pricemealunderfederalincomeeligibilityguidelines.
+III. Requires the department of education to reimburse certain school districts and chartered
+public schools for the amount that would have otherwise been charged to students for reduced-price
+meals.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB8-FN-ASINTRODUCED
+27-0297
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoschoolmealsforstudents.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 School Boards, Transportation and Instruction of Pupils; Food and Nutrition Programs. RSA
+2 189:11-a,Iisrepealedandreenactedtoreadasfollows:
+3 I.(a) Eachparticipatingschoolboardshallmakebreakfastandlunchavailableduringschool
+4 hours to every pupil under its jurisdiction. Such meals shall be served without cost to any pupil
+5 whose household income is at or below 200 percent of the federal poverty level, as annually
+6 establishedbytheUnitedStatesDepartmentofHealthandHumanServices.
+7 (b) Meals served to pupils who meet federal income eligibility guidelines shall continue
+8 tobereimbursedinaccordancewithfederallawandregulations.
+9 (c) For meals served without cost to pupils that are not fully reimbursed under federal
+10 law, the state shall reimburse school districts at a rate equal to 70 percent of the difference between
+11 the applicable federal reimbursement rate for a free meal and the federal reimbursement rate
+12 otherwiseapplicabletothepupil'smeal.
+13 (d) The remainder of such difference shall be the responsibility of the participating local
+14 schooldistrict.
+15 (e) The participating school district shall provide breakfast and lunch without charge to
+16 alleligiblepupils. Participationshallbeoptionalforallpublicschooldistricts.
+17 (f) The state board of education shall ensure compliance with this section and shall
+18 establish minimum nutritional standards for such meals and income guidelines based upon
+19 householdsizefordeterminingeligibility.
+20 (g) School districts shall adopt and enforce a meal charging policy in accordance with
+21 thisparagraph.
+22 (h) School districts shall pass a budget that includes an amount equal to the estimated
+23 cost of their student populations participation under this paragraph and agree to fund the student
+24 participants.
+25 2 New Subparagraph; School Boards, Transportation and Instruction of Pupils; Food and
+26 Nutrition Programs. Amend RSA 189:11-a, VIII by inserting after subparagraph (b) the following
+27 newsubparagraph:
+28 (c) To opt out of the optional program, districts shall seek to minimize school lunch debt
+29 for those who are able to pay such that they can focus their support toward the most vulnerable
+30 families. Districts shall adopt a meal charging policy designed to meet the goal of minimizing school
+31 mealdebt.
+
+SB8-FN-ASINTRODUCED
+-Page2-
+1 3 New Paragraph; School Boards, Transportation and Instruction of Pupils; Food and Nutrition
+2 Programs. AmendRSA189:11-abyinsertingafterparagraphVIIIthefollowingnewparagraph:
+3 IX.(a) No school district or chartered public school participating in the national school lunch
+4 program or school breakfast program shall charge a pupil for a reimbursable breakfast or lunch if
+5 suchpupilqualifiesforareduced-pricemealunderfederalincomeeligibilityguidelines.
+6 (b) The department of education shall reimburse participating school districts and
+7 chartered public schools for the amount otherwise chargeable to pupils eligible for reduced-price
+8 mealsunderapplicablefederallaw.
+9 (c) Reimbursements under this paragraph shall be calculated after accounting for
+10 federal reimbursement and any other state reimbursement provided for the same meal. No school
+11 districtorcharteredpublicschoolshallreceiveduplicatereimbursementforthesamemealexpense.
+12 (d) Nothing in this paragraph shall reduce or otherwise limit reimbursements available
+13 underparagraphVIIoranyotherprovisionoflaw.
+14 4 School Boards, Transportation and Instruction of Pupils; Food and Nutrition Programs.
+15 AmendRSA189:11-a,I(a)toreadasfollows:
+16 (a) Each participating school board shall make breakfast and lunch available during
+17 school hours to every pupil under its jurisdiction. Such meals shall be served without cost to any
+18 pupil [whose household income is at or below 200 percent of the federal poverty level, as annually
+19 establishedbytheUnitedStatesDepartmentofHealthandHumanServices].
+20 5 EffectiveDate.
+21 I. Section4ofthisactshall takeeffectJuly1,2028.
+22 II. TheremainderofthisactshalltakeeffectJuly1,2027.
+
+27-0297
+12/16/2026
+SB 8-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to school meals for students.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillwouldincreasestateandlocalexpenditures,butitdoesnotincludeanappropriationorauthorizenew
+positions. Any fiscal impact would need to be addressed either through the reallocation of existing resources,
+amending this bill to add funding, or through new future budget requests as part of the operating budget
+process.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+ReimbursementstoDistrictsandPublicCharterSchools
+IndeterminableIncrease
+PotentialCosts $0
+DepartmentofEducationAdministrativeCosts
+$269KinFY2028,$229KinFY2029,
+and$239KinFY2030
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 IndeterminableIncrease
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+Thisbill,effectiveJuly1,2027,establishesanoptionalschoolmealprogramunderwhichparticipatingschool
+districts must provide breakfast and lunch at no cost to students with household incomes at or below 200
+percentofthe federalpovertylevel.BeginningJuly 1,2028,participatingdistricts mustprovide these meals at
+no cost to all students, regardless of household income. Under this bill, the State is responsible for 70 percent
+
+ofthedifferencebetweenthefederalreimbursementrateforafreemealandthereimbursementrateotherwise
+applicabletothestudent,withparticipatingdistrictsresponsiblefortheremaining30percent.
+Beginning July 1, 2027, all school districts and chartered public schools participating in federal school meal
+programs would be prohibited from charging students eligible for reduced-price meals, regardless of
+participation in the optional state program. The State would be responsible for the full amount otherwise
+chargeabletothesestudents,inclusiveofanyreimbursementsprovidedundertheoptionalstateprogram.
+StateMealReimbursements
+TheDepartmentofEducationisunabletodeterminetheactualfiscalimpactofthisbill,asitisunknownhow
+many school districts and students would participate. However, to illustrate the potential fiscal impact, the
+Departmentassumesthefollowing:
+ Based on October 2026 enrollment data, 29,409 students qualify for free meals, 5,936 qualify for
+reduced-pricemeals,and122,075donotqualifyforeither.
+ Approximately15percentofstudentscurrentlypayingfullprice,or18,312students,wouldqualifyfor
+freemealsunderthe200percentincomethresholdinFY2028.
+ Based on current federal reimbursement rates, the State would reimburse 70 percent of the difference
+between the free and paid meal rates for students currently paying full price, resulting in a state
+reimbursementof$1.48perbreakfast[($2.54−$0.42)×70%]and$3.02perlunch[($4.85−$0.54)×
+70%].
+ The State would reimburse schools up to$0.40 per reduced-price lunch. Reduced-price breakfasts are
+alreadyprovidedatnocosttostudentsthroughexistingstatereimbursements.
+Assuming full district participation and all eligible students receiving both breakfast and lunch for 180 school
+daysannually,potentialadditionalstateexpendituresareestimatedasfollows:
+State EstimatedState
+#School
+FY2028 #Students Reimbursement Expenditures
+Days
+PerMeal (FullParticipation)
+Full-PriceBreakfast 18,312 $1.48 180 $4,878,317
+Full-PriceLunch 18,312 $3.02 180 $9,954,403
+Reduced-PriceLunch 5,936 $0.40 180 $427,392
+TotalStateReimbursements $15,260,112
+State EstimatedState
+#School
+FY2029andEachYearThereafter #Students Reimbursement Expenditures
+Days
+PerMeal (FullParticipation)
+Full-PriceBreakfast 122,075 $1.48 180 $32,520,780
+Full-PriceLunch 122,075 $3.02 180 $66,359,970
+Reduced-PriceLunch 5,936 $0.40 180 $427,392
+
+TotalStateReimbursements $99,308,142
+* Actual expenditures would vary based on district and student participation, enrollment, household income
+eligibility,andannualadjustmentstofederalreimbursementrates.
+Whiletheestimatesaboveassumefulldistrictandstudentparticipation,actualexpendituresareexpectedtobe
+considerably lower. Given the numerous variables associated with school district participation, student
+eligibility, and meal consumption, actual expenditures cannot be reliably estimated. For illustrative purposes,
+the following table presents potential state expenditures at varying percentages of the estimated
+reimbursementsunderfullparticipation.
+Percentageof
+FY2029and
+Estimated
+FY2028 EachYear
+Reimbursements
+Thereafter
+atFullParticipation
+10% $1,526,011 $9,930,814
+25% $3,815,028 $24,827,036
+50% $7,630,056 $49,654,071
+75% $11,445,084 $74,481,107
+100% $15,260,112 $99,308,142
+ThisbilldoesnotprovidefundingtotheDepartmentofEducationforthesereimbursements.
+StateAdministrativeExpenditures
+TheDepartmentstatestwoadditionalfull-timepositions(miscellaneousbusinessoperationsspecialists4,SOC
+13-05,step4,startdateJuly1,2027)wouldbenecessarytoadministertheprogram,determineeligibility,and
+provide technical assistance to participating schools. Additionally, the Department estimates one-time
+expenditures of $50,000 in FY 2028 to modify its existing application, monitoring, and reimbursement
+systems.Asummaryofestimatedcostsisbelow:
+EstimatedCosts FY2028 FY2029 FY2030
+PositionRelatedCosts**
+Salary $56,000 $59,000 $61,000
+Benefits $42,000 $44,000 $47,000
+MiscellaneousCosts
+(supplies,officeequipment,ITexpenses,etc…) $11,500 $11,500 $11,500
+TotalPositionRelatedCosts,PerPosition $109,500 $114,500 $119,500
+#Positions 2 2 2
+TotalPositionCosts $219,000 $229,000 $239,000
+Other–SystemModificationCosts $50,000 $0 $0
+TotalEstimatedCosts $269,000 $229,000 $239,000
+**Itshouldbenotedthisbillprovidesneitherauthorizationnorfundingfornewpositions.
+LocalExpenditures
+Participation in the expanded free meal program is optional. In addition to their 30 percent share of the
+reimbursement differential, participating school districts may incur additional costs associated with staffing,
+
+equipment, and meal preparation. Actual local expenditures are indeterminable and would vary by district
+basedonexistingfoodserviceoperationsandstudentparticipation.
+SOURCE(S)
+DepartmentofEducation

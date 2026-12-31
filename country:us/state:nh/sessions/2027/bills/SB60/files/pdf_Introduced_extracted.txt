@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB60-FN-ASINTRODUCED
+2027SESSION
+27-0527
+06/09
+60-FN
+SENATEBILL
+ANACT relative to the continuation of wastewater services when public sewer systems
+andwastewaterfacilitiesarereplaced,relocated,orceasetooperate.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Harned, Dist 7; Sen. McConkey, Dist 3; Sen. McLaughlin, Dist 9; Rep. Baldwin,
+Graf.4
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires municipalities and other government entities to continue to provide public
+wastewater services in the event that a public sewer, sewer system, wastewater treatment plant, or
+otherwastewaterfacilityisreplaced,relocated,orceasestooperate.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB60-FN-ASINTRODUCED
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the continuation of wastewater services when public sewer systems
+andwastewaterfacilitiesarereplaced,relocated,orceasetooperate.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Wastewater; Continuation of Service. Amend RSA 149-I by inserting after
+2 section25thefollowingnewsection:
+3 149-I:26 Continuation of Service. If a municipality or other governmental entity replaces,
+4 relocates, or ceases operating a public sewer, sewer system, wastewater treatment plant, or other
+5 wastewaterfacility,thenanypersonservedbysuchfacilitiesshallcontinuetobeservedbyandhave
+6 access to a replacement or alternative public sewer, sewer system, wastewater treatment plant, or
+7 other wastewater facility on the same term and conditions, and at the same rates, as all other
+8 persons. No municipality or other governmental entity shall, with respect to any such person,
+9 condition, limit, or restrict in any manner whatsoever such continued service on the payment of a
+10 fee, assessment, amount, sum, contribution, or exaction not charged to all other persons served by
+11 suchfacilitiesonthesamebasis.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0527
+12/15/2026
+SB 60-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the continuation of wastewater services when public sewer
+systems and wastewater facilities are replaced, relocated, or cease to
+operate.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 Indeterminable
+CountyPotentialCosts $0 IndeterminableIncrease
+LocalRevenue $0 Indeterminable
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+This bill requires municipalities and other governmental entities to continue providing public wastewater
+services when existing facilities are replaced, relocated, or cease to operate. Continued service must be
+provided under the same terms, conditions, and rates as those applicable to other customers. The bill also
+prohibits charging affected customers additional fees, such as reconnection fees, unless the same fees are
+imposedonallcustomersunderthesamecircumstances.
+The Department of Environmental Services states this bill may result in an indeterminable impact on county
+andlocalrevenuesandanindeterminableincreaseincountyandlocalexpenditures.TheDepartmentdoesnot
+maintain information on which municipalities currently charge sewer connection fees or the amount of such
+fees.Additionally,thenumberoffacilitiesthatmaybereplaced,relocated,orceasetooperateandthenumber
+ofcustomersthatmaybeimpactedareunknown.
+AnyfiscalimpactisnotanticipateduntilFY2028.
+SOURCE(S)
+DepartmentofEnvironmentalServices

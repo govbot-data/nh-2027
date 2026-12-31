@@ -1,0 +1,88 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB112 -ASINTRODUCED
+2027SESSION
+27-0139
+05/08
+112
+HOUSEBILL
+ANACT relative to the submission of digital evidence to the department of health and
+humanservices,administrativeappealsunit.
+SPONSORS: Rep. N. Murphy, Hills. 12; Rep. LaMontagne, Straf. 17; Rep. M. Pearson, Rock.
+34;Rep.Rung,Hills.12;Sen.Chandley,Dist11
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the administrative appeals unit of the department of health and human
+servicestopermit,withlimitedexception,audiorecordings,videorecordings,photographs,andother
+digital exhibits to be submitted electronically in commonly accessible and nonproprietary file
+formatsratherthanviathroughCD-ROMsorsimilarphysicalmedia.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB112-ASINTRODUCED
+27-0139
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the submission of digital evidence to the department of health and
+humanservices,administrativeappealsunit.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Department of Health and Human Services; Administrative Appeals Process;
+2 Electronic Submission of Digital Evidence. Amend RSA 126-A by inserting after section 5-f the
+3 followingnewsection:
+4 126-A:5-g ElectronicSubmissionofDigitalEvidence.
+5 For the purpose of submitting digital evidence as part of an administrative hearing before the
+6 departmentofhealthandhumansservices,administrativeappealsunit:
+7 I. The administrative appeals unit shall permit audio recordings, video recordings,
+8 photographs, and other digital exhibits to be submitted electronically in commonly accessible and
+9 nonproprietaryfileformatsthrough:
+10 (a) Anelectronicfilingportal;
+11 (b) Secureelectronicfiletransfer;
+12 (c) Electronic mail, when appropriate based upon file size and confidentiality
+13 requirements;or
+14 (d) Anothersecureelectronicmethodapprovedbythedepartment.
+15 II. Apartyshall not berequired tosubmit digital evidenceexclusivelybyCD-ROM, DVD, or
+16 other physical media when the evidence can reasonably and securely be transmitted and preserved
+17 throughanapprovedelectronicmethod.
+18 III. Theadministrativeappealsunitshallpublishclearwritteninstructionsidentifying:
+19 (a) Acceptablefileformats;
+20 (b) Maximumfilesizes;
+21 (c) Confidentialityandsecurityrequirements;
+22 (d) File-namingconventions;
+23 (e) Proceduresforconfirmingsuccessfulreceipt;
+24 (f) Procedures for preserving digital evidence as part of the official administrative
+25 record;and
+26 (g) Alternative submission procedures when electronic transmission is unavailable or
+27 impracticable.
+28 IV. The administrative appeals unit shall provide a reasonable alternative method of
+29 submission when a self-represented party, person with a disability, guardian, family member, or
+30 other participant encounters a technological, financial, or accessibility barrier that materially
+
+HB112 -ASINTRODUCED
+-Page2-
+1 interfereswiththeperson'sabilitytosubmitevidence.
+2 V. Evidenceshallnotberejectedsolelybecauseapartylackstheequipmentortechnological
+3 capability necessary to create or reproduce a CD-ROM or DVD when the evidence can otherwise be
+4 submittedinareliableandaccessibleformat.
+5 VI. Nothing in this section shall prohibit the administrative appeals unit from requiring
+6 physicalmediainanindividualproceedingwhenreasonablynecessaryto:
+7 (a) Preservetheintegrityoftheadministrativerecord;
+8 (b) Protectconfidentialorlegallyprotectedinformation;
+9 (c) Addressadocumentedtechnologicallimitation;
+10 (d) Ensurethatevidencecanbereliablyaccessedbythepartiesandhearingofficer;or
+11 (e) Createorpreservearecordsufficientforjudicialorappellatereview.
+12 VII. When physical media is required under paragraph VI, the administrative appeals unit
+13 shall provide written notice explaining the requirement and, when reasonably available, identify an
+14 alternativemeansofcomplianceforapartyexperiencinganaccessibilityortechnologicalbarrier.
+15 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

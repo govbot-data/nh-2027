@@ -1,0 +1,111 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB153-FN-ASINTRODUCED
+2027SESSION
+27-0390
+07/05
+153-FN
+HOUSEBILL
+ANACT relative to the use of education freedom account funds in religious schools and
+institutionsofhighereducation.
+SPONSORS: Rep. Horrigan, Straf. 10; Rep. Wellington, Hills. 2; Rep. Damon, Sull. 8; Rep.
+Burton,Straf.10
+COMMITTEE: EducationFunding
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Prevents education freedom account funds from being used at a religious school or for a
+religiouseducationortraining.
+II. Requires the education freedom account scholarship organization to be non-religious, not
+serve as an advocate or lobbyist for any religious group, and be incorporated and headquartered in
+NewHampshire.
+III. Repeals various provisions of the education freedom account chapter related to service
+providerindependenceandlegalproceedings.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB153-FN-ASINTRODUCED
+27-0390
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the use of education freedom account funds in religious schools and
+institutionsofhighereducation.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 EducationFreedomAccounts;Program. AmendRSA194-F:2,II(m)toreadasfollows:
+2 (m) Tuitionandfeesatanaccreditedinstitutionofhighereducation.
+3 2 EducationFreedomAccounts;Program. AmendRSA194-F:2,IIItoreadasfollows:
+4 III. The funds in an EFA may only be used for educational purposes in accordance with
+5 paragraph II, and shall not be used at a religious school or for a religious education or
+6 training. Parents of an EFA student may use existing funds to pay for their student's
+7 programsuntiltheendofthecurrentacademicyear.
+8 3 EducationTaxCredit;Definitions. AmendRSA77-G:1,XVIItoreadasfollows:
+9 XVII. "Scholarship organization" means a charitable organization incorporated,
+10 headquartered,[or]andqualifiedtodobusinessinthisstatethat:
+11 (a) Is exempt from federal income taxation pursuant to section 501(c)(3) of the Internal
+12 RevenueCode;
+13 (b) Complieswithapplicablestateandfederalantidiscriminationandprivacylaws;
+14 (c) Isregisteredwiththedirectorofcharitabletrusts;[and]
+15 (d) Has been approved by the department of revenue administration for the purpose of
+16 issuingscholarshipsasprovidedinthischapter;
+17 (e) Isnon-religious;and
+18 (f) Doesnotserveasanadvocateorlobbyistforanyreligiousgroup.
+19 4 Repeals. Thefollowingarerepealed:
+20 I. RSA 194-F:4, XVII, relative to disadvantaging education providers with religiously-based
+21 policiesorpractices.
+22 II. RSA 194-F:7, II through V relative to independence of education service providers in the
+23 EFAprogram.
+24 III. RSA194-F:9,relativetolegalproceedings.
+25 5 EffectiveDate.
+26 II. Section3ofthisactshalltakeeffectJanuary1,2028.
+27 II. TheremainderofthisactshalltakeeffectJuly1,2027.
+
+27-0390
+12/17/2026
+HB 153-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the use of education freedom account funds in religious schools
+and institutions of higher education.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 Indeterminable
+FundingSource(s) GeneralFundandEducationTrustFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This billprohibits the use ofEducationFreedom Accountfunds atreligious schools or for religious education
+ortraining.EffectiveJanuary1,2028,thisbillalsorequiresscholarshiporganizationsundertheEducationTax
+Credit program to be incorporated and headquartered in New Hampshire, be non-religious, and not advocate
+orlobbyforanyreligiousgroup.
+EducationFreedomAccountProgram(EFA)Impact
+The impact on state education trust fund expenditures is indeterminable as it is unknown to what extent
+affectedEFAparticipants wouldremainintheprogram andrepurposetheir available fundingor pursue other
+educationaloptionsusingEFAfunds.
+The Department of Education notes the restrictions on the use of EFA funds may conflict with the U.S.
+Supreme Court’s decision in Carson v. Makin (2022), which found a similar restriction in Maine violated the
+FirstAmendment.Tothisextent,thisbillcouldincreasestatelegalcosts.
+EducationTaxCredit(ETC)ProgramImpact
+TheonlyscholarshiporganizationcurrentlyapprovedundertheETCprogramisincorporatedoutsideofNew
+Hampshireandwouldnolongerqualifyunderthisbill.Totheextentnoqualifyingscholarshiporganizationis
+
+approved no education tax credits would be issued resulting in state general fund and education trust fund
+revenueincreasingbyanindeterminableamountbeginningasearlyasFY2028.Forreference,approximately
+$1.89millionineducationtaxcreditswereappliedagainstbusinesstaxesinFY2026.
+SOURCE(S)
+DepartmentofEducationandDepartmentofRevenueAdministration

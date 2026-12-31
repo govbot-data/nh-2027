@@ -1,0 +1,159 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB225 -ASINTRODUCED
+2027SESSION
+27-1310
+05/07
+225
+SENATEBILL
+ANACT relative to the recognition of drug shortages and authorizing the board of
+pharmacytorecognizesupplementaldrugshortagelists.
+SPONSORS: Sen. Prentiss, Dist 5; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Birdsell,
+Dist 19; Sen. Chandley, Dist 11; Sen. Fenton, Dist 10; Sen. Gannon, Dist 23; Sen.
+Harned,Dist7;Sen.Reardon,Dist15;Sen.Webber,Dist2
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Allows state pharmacy boards to recognize the American Society of Health-System
+Pharmacists(ASHP)drugshortagelistinadditiontotheFDA'sofficialshortagelist.
+II. Permits pharmacies and FDA-registered outsourcing facilities (503B) to compound and
+distributedrugsthatappearoneitherrecognizedlist,subjecttostateandfederalrequirements.
+III. Protects compounders from state disciplinary action solely because a drug appears on the
+supplementallistbutnottheFDAlist.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB225-ASINTRODUCED
+27-1310
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the recognition of drug shortages and authorizing the board of
+pharmacytorecognizesupplementaldrugshortagelists.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactmaybecitedasthe“DrugShortageAccessAct.”
+2 2 LegislativeFindings. Thelegislaturefindsthat:
+3 I. Drug shortages continue to pose a significant and growing threat to patient care in this
+4 stateandthroughoutthenation.
+5 II. Licensed compounding pharmacies and FDA-registered outsourcing facilities have
+6 repeatedly helped maintain continuity of care during national shortages of critical products,
+7 including sterile injectables, ophthalmic preparations, oncology support medications, and other
+8 essentialdrugs.
+9 III. The FDA Drug Shortage List is an important and authoritative federal resource, but, in
+10 practice,ithasupdatedslowlyrelativetothepaceatwhichshortagesdevelopinclinicalpractice.
+11 IV. The American Society of Health-System Pharmacists (ASHP), in partnership with the
+12 University of Utah Drug Information Service, independently tracks and publishes a national drug
+13 shortages list that in many cases identifies emerging shortages, and the addition or resolution of
+14 shortages,morequicklyandmorecomprehensivelythantheFDAlistalone.
+15 V. Reliance on a single, slower-updating list as the sole state-law trigger for shortage status
+16 creates a gap in which patients, pharmacists, prescribers, and pharmacies may lack timely, board-
+17 recognizedconfirmationofashortage.
+18 VI. Supplementing, rather than replacing, the FDA Drug Shortage List with a board-
+19 recognized supplemental resource can improve the timeliness and accuracy of shortage
+20 determinations under state law without diminishing the federal list’s primacy or creating conflicting
+21 standards.
+22 3 New Subdivision; Pharmacists and Pharmacies; Drug Shortage Access. Amend RSA 318 by
+23 insertingaftersection68thefollowingnewsubdivision:
+24 DrugShortageAccess
+25 318:69 Definitions. Inthissubdivision:
+26 I. “Board”meanstheNewHampshirepharmacyboard.
+27 II. “FDA Drug Shortage List” means the list of drugs determined to be in shortage
+28 maintained by the United States Food and Drug Administration under Section 506E of the Federal
+29 Food,Drug,andCosmeticAct,21U.S.C.section356e.
+30 III. “ASHPDrugShortagesList”meansthenationallistofcurrentdrugshortagespublished
+
+SB225 -ASINTRODUCED
+-Page2-
+1 by the American Society of Health-System Pharmacists in partnership with the University of Utah
+2 DrugInformationService,oranysuccessorlist.
+3 IV. “Recognized supplemental shortage list” means the ASHP Drug Shortages List and any
+4 other non-federal drug shortage list designated by the board under RSA 318:71, unless suspended or
+5 removedbytheboard.
+6 V. “Druginshortage”meansadrugthat,atthetimeoftherelevantact,appearsontheFDA
+7 DrugShortageListoronarecognizedsupplementalshortagelistascurrentlyinshortage.
+8 VI. “Pharmacy” has the same meaning as in RSA 318:1, XI, including a nonresident
+9 pharmacyandoutsourcingfacility.
+10 VII. “Outsourcing facility” means a facility that is registered with the United States Food
+11 and Drug Administration as an outsourcing facility under Section 503B of the Federal Food, Drug,
+12 and Cosmetic Act, 21 U.S.C. section 353b, and that is licensed, permitted, or registered by the board
+13 under RSA 318:51-c, including a facility located outside this state that distributes or dispenses
+14 compoundeddrugsintothisstate.
+15 VIII. “Compounder”meansapharmacyoranoutsourcingfacility.
+16 318:70 RecognitionofShortageStatusUnderStateLaw.
+17 I. For all purposes of statelaw and board rules that refer toadrugshortage, adrugshall be
+18 consideredinshortageifitisadruginshortageasdefinedinRSA318:69,V.
+19 II. The FDA Drug Shortage List shall remain the primary reference. Where the FDA Drug
+20 Shortage List and a recognized supplemental shortage list conflict, a drug listed on either shall be
+21 treated as in shortage for purposes of state law, except as otherwise provided by board rule for
+22 reasonsofpatientsafety.
+23 III. The board may rely on a recognized supplemental shortage list in issuing guidance on
+24 drugsourcing,therapeuticalternatives,patientcounseling,andemergencypreparedness.
+25 318:71 BoardDesignationandOversightofSupplementalLists.
+26 I. The ASHP Drug Shortages List is a recognized supplemental shortage list effective on the
+27 effectivedateofthissubdivision,subjecttosuspensionorremovalbytheboardunderthissection.
+28 II. The board may, by rule, designate additional non-federal drug shortage lists, or suspend
+29 orremovearecognizedsupplementalshortagelist,afterconsideringatminimum:
+30 (a) Thelist’sdatasourcesandmethodology;
+31 (b) Updatefrequency;
+32 (c) Licensing,access,andcostconsiderationsforlicenseesandthepublic;
+33 (d) ConsistencywithFDAshortagecriteria;and
+34 (e) Legal and regulatory considerations for incorporating a privately maintained list by
+35 reference.
+36 III. The board may adopt the version of a recognized supplemental shortage list as it exists
+37 fromtimetotime,andshallpublishonitswebsitealinktoeachrecognizedlist.
+
+SB225 -ASINTRODUCED
+-Page3-
+1 318:72 CompoundingofDrugsinShortagebyPharmaciesandOutsourcingFacilities.
+2 I. To the extent not prohibited by federal law, a pharmacy may compound a drug in
+3 shortage, or a drug that is essentially a copy of a drug in shortage, in compliance with state
+4 compounding standards adopted by the board pursuant to RSA 318:14-a, V and all other applicable
+5 requirementsofstatelaw.
+6 II. To the extent not prohibited by federal law, an outsourcing facility may compound, and
+7 maydistributeordispenseintothisstate,adruginshortage,oradrugthatisessentiallyacopyofa
+8 drug in shortage, in compliance with the conditions of 21 U.S.C. section 353b, current good
+9 manufacturing practice requirements applicable to outsourcing facilities, and all other applicable
+10 requirementsofstatelaw.
+11 III. The board shall not take disciplinary action under state law against a compounder, or
+12 against a pharmacist or other individual acting on behalf of a compounder, solely because a drug
+13 compounded, distributed, or dispensed under paragraph I or II did not appear on the FDA Drug
+14 Shortage List if the drug appeared on a recognized supplemental shortage list at the time of
+15 compounding,distribution,ordispensing.
+16 IV. A compounder acting under this section shall document, for each preparation or batch,
+17 thedrug inshortage, the list on which it appeared, and thedate the compounder verified the listing;
+18 shallretainthatdocumentationfor2years;andshallmakeitavailabletotheboardonrequest.
+19 V. When a drug is no longer listed as in shortage on any list described in RSA 318:1, V, a
+20 pharmacy may continue to fill prescriptions, and an outsourcing facility may continue to fill orders,
+21 receivedbeforethedateofremovalfor60daysafterthatdate.
+22 VI. Nothing in this section shall authorize compounding of a drug that has been withdrawn
+23 or removed from the market for reasons of safety or effectiveness, or that is otherwise prohibited by
+24 stateorfederallaw.
+25 VII. Nothing in this section shall alter the licensing, registration, inspection, or reporting
+26 requirementsotherwiseapplicabletooutsourcingfacilitiesunderstateorfederallaw.
+27 318:73 RelationshiptoFederalLaw.
+28 I. Nothing in this subdivision shall authorize any person to engage in conduct prohibited by
+29 the Federal Food, Drug, and Cosmetic Act or regulations or guidance of the United States Food and
+30 DrugAdministration,includingtheconditionsof21U.S.C.sections353aand353b.
+31 II. Nothing in this section shall diminish the role of the FDA Drug Shortage List as the
+32 primaryfederalresourcefordeterminingdrugshortages.
+33 318:74 Rulemaking. The board shall adopt rules under RSA 541-A necessary to implement this
+34 subdivision within 180 days after its effective date. Failure to adopt rules shall not delay the
+35 recognitionoftheASHPDrugShortagesListunderRSA318:71,I.
+36 4 Severability. If any provision of this act or its application is held invalid, the invalidity shall
+37 not affect other provisions or applications that can be given effect without the invalid provision or
+
+SB225 -ASINTRODUCED
+-Page4-
+1 application.
+2 5 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

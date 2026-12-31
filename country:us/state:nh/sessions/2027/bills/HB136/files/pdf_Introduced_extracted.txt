@@ -1,0 +1,255 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB136-FN-ASINTRODUCED
+2027SESSION
+27-0091
+12/07
+136-FN
+HOUSEBILL
+ANACT relative to the development of data centers and the prohibition of non-disclosure
+agreementsintheirproposeddevelopment.
+SPONSORS: Rep. Stavis, Graf. 13; Rep. Berch, Ches. 6; Rep. Burroughs, Carr. 2; Rep. Cloutier,
+Sull. 6; Rep. Colby, Merr. 9; Rep. Cormen, Graf. 17; Rep. Gilman, Rock. 11; Rep.
+Maggiore,Rock.23;Rep.Massimilla,Graf.1
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Defines data centers and specifies types of data centers, including large load data centers,
+colocationdatacenters,andhyperscaledatacenters.
+II. Prohibits agencies and municipalities from proposing to enter into and entering into non-
+disclosure agreements with parties seeking to contract for or receive governmental approval of the
+developmentoflargeload,colocation,andhyperscaledatacenters.
+III. Prohibits agencies and municipalities from entering into non-disclosure agreements for the
+development of other types of data centers where it is for the primary purpose of withholding
+developmentalplansorfinancialarrangementsfromthegeneralpublic.
+IV. Permits local legislative bodies to regulate or prohibit the development of large load,
+colocation,andhyperscaledatacenters.
+V. Clarifiesthatanyleaseorsaleagreementpertainingtoanexistingstructurethatproposesto
+alter the use of such structure to accommodate a large load, colocation, or hyperscale data center
+constitutesachangeinuseandissubjecttoapprovalofazoningboardofadjustment.
+VI. Establishes both a right of action for individuals aggrieved by violations of non-disclosure
+agreementprohibitionsandpenaltiesforpublicbodiesandofficialswhoviolatedsuchprohibitions.
+VII. Directs the department of administrative services, in consultation with the department of
+business and economic affairs to develop a remedial training program for public officials found by
+courtstohaveviolatednon-disclosureagreementprohibitions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB136-FN-ASINTRODUCED
+27-0091
+12/0
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the development of data centers and the prohibition of non-disclosure
+agreementsintheirproposeddevelopment.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Financial Information Regarding Requests for Bids and Proposals;
+2 Definitions Added. Amend RSA 21-G:36 by inserting after paragraph VII the following new
+3 paragraph:
+4 VIII.(a) "Datacenter"meansafacility:
+5 (1) Whose primary purpose is the storage, management, and processing of digital
+6 data;and
+7 (2) That is used to house computer and network systems, including associated
+8 components such as servers, network equipment, network appliances, telecommunications, and data
+9 storagesystems.
+10 (b) "Largeloaddatacenter"meansafacilitywithananticipatedmonthlypeakloadof50
+11 megawattsorgreater,calculatedbythehighestaverageloadovera15-minuteinterval:
+12 (1) Atasinglelocation;or
+13 (2) In adjacent buildings or lots which have a combined monthly peak load of a total
+14 of50megawattsorgreater.
+15 (c) "Colocationdatacenter"meansafacilityorfacilitiesthat:
+16 (1) Includeentitiesthathaveenteredintoanagreementat:
+17 (A) A single location which has a monthly peak load of 50 megawatts or greater,
+18 calculatedbythehighestaverageloadovera15-minuteinterval;or
+19 (B) Adjacent locations which have a combined monthly peak load of 50
+20 megawattsorgreater,calculatedbythehighestaverageloadovera15-minuteinterval;and
+21 (2) Offersharedhostingformultipleclientsonaleasebasis.
+22 (d) "Hyperscale data center" means a facility with an anticipated monthly peak load of
+23 100megawattsorgreater,calculatedatthehighestaverageloadovera15-minuteinterval:
+24 (1) Atasinglelocation;or
+25 (2) In adjacent buildings or lots which have a combined monthly peak load of a total
+26 of100megawattsorgreater.
+27 (e) "Edge data center" means a facility that offers local processing that is distributed to
+28 nearendusersandutilizesbetween1and10megawattspermonth.
+29 (f) "Enterprisedatacenter"meansafacilityownedandoperatedbyasingleorganization
+30 which provides internal information technology operations to such organization and which utilizes
+
+HB136-FN-ASINTRODUCED
+-Page2-
+1 between1and10megawattspermonth. Thisdefinitionshallincludelarge,centralized,onpremises
+2 hubswhereedgedatacentersarelocatednearenterprisedatacenterstoreducedelay.
+3 2 New Section; Financial Information Regarding Requests for Bids and Proposals; Data Center
+4 Non-DisclosureAgreementsProhibited. Amend RSA21-G byinsertingaftersection37thefollowing
+5 newsection:
+6 21-G:37-a DataCenterNon-DisclosureAgreementsProhibited.
+7 I. Agencies, as defined in RSA 21-G:36, I shall not propose to enter into a non-disclosure
+8 agreement and shall not enter into a non-disclosure agreement with any party contracting for or
+9 seeking state approval of the development of a data center, as defined in RSA 21-G:36, VIII(b)-(d).
+10 This prohibition shall apply to all contracting and negotiations by all executive branch entities,
+11 including, but not limited to, requests for applications (RFA), requests for bids (RFB), requests for
+12 proposals (RFP), the procurement of goods or services, the awarding of contracts, siting,
+13 development,theuseofexistingfacilities,leases,andanyspecialtaxtreatment.
+14 II. No agency may enter into a non-disclosure agreement with any party contracting for or
+15 seekingstateapprovalofthedevelopmentofadatacenter,asdefinedinRSA21-G:36,VIII(a),(e),or
+16 (f) for the primary purpose of withholding developmental plans or financial arrangements from the
+17 generalpublic.
+18 3 New Paragraph; Local Land Use Planning and Regulatory Powers; Grant of Power;
+19 Prohibition of Certain Data Centers. Amend RSA 674:16 by inserting after paragraph V the
+20 followingnewparagraph:
+21 V-a. Inits exerciseof thepowers grantedunder this subdivision, thelocal legislativebodyof
+22 a city, town, or county in which there are located unincorporated towns or unorganized places may
+23 regulate or prohibit the development of large load data centers, colocation data centers, and
+24 hyperscaledatacentersasdefinedinRSA21-G:36,VIII.
+25 4 Local Land Use Planning and Regulatory Powers; Zoning; Exception to Applicability of
+26 OrdinancesAdded. AmendRSA674:19toreadasfollows:
+27 674:19 ApplicabilityofZoningOrdinance.
+28 I. A zoning ordinance adopted under RSA 674:16 shall not apply to existing structures or to
+29 theexistinguseofanybuilding. Itshallapplytoanyalterationofabuildingforuseforapurposeor
+30 inamannerwhichissubstantiallydifferentfromtheusetowhichitwasputbeforealteration.
+31 II. For the purposes of this section, any lease or sale agreement pertaining to an
+32 existing structure that proposes to alter the use of such structure to accommodate a large
+33 load data center, a colocation data center, or hyperscale data center as defined in RSA 21-
+34 G:36,VIIIshall:
+35 (a) Constituteachangeinuseunderthischapter;and
+36 (b) Besubjecttoreviewbythelocalzoningboardofadjustment.
+37 5 New Section; Prohibition of Certain Non-Disclosure Agreements. Amend RSA 674 by
+
+HB136-FN-ASINTRODUCED
+-Page3-
+1 insertingaftersection21-bthefollowingnewsection:
+2 674:21-c ProhibitionofCertainNon-DisclosureAgreements.
+3 I. Municipalities shall not propose to enter into a non-disclosure agreement and shall not
+4 enter into a non-disclosure agreement with any party contracting for or seeking local approval of the
+5 development of a data center, as defined in RSA 21-G:36, VIII(b)-(d). This prohibition shall apply to
+6 allmunicipalactionsandtheapplicationofanymunicipalregulatorypowers.
+7 II. No municipality may enter into a non-disclosure agreement with any party contracting
+8 for or seeking local approval of the development of a data center, as defined in RSA 21-G:36, VIII(a),
+9 (e), or (f) for the primary purpose of withholding developmental plans or financial arrangements
+10 fromthegeneralpublic.
+11 6 New Paragraph; Emergency Temporary Zoning and Planning Ordinances; Commercial
+12 Exceptions Under Interim Zoning Ordinance; Certain Data Centers Prohibited. Amend RSA 674:27
+13 byinsertingafterparagraphVthefollowingnewparagraph:
+14 VI. No business, commercial, or industrial venture or use shall be permitted which involves
+15 the development, improvement to, or change in use relative to a large load data center, colocation
+16 datacenter, orhyperscaledatacenter,asdefinedinRSA21-G:36,VIII. Suchprohibitedventuresor
+17 uses shall not include a change in use where an existing large load data center, colocation data
+18 center, or hyperscale data center is to be no longer used for the purpose of any data center described
+19 inRSA21-G:36,VIII(b)-(d).
+20 7 Local Land Use Planning and Regulatory Powers; Governmental Land Uses; Development of
+21 CertainDataCentersLimited. AmendRSA674:54,II-atoreadasfollows:
+22 II-a. Any use, construction, or development of land occurring on governmentally owned or
+23 occupied land, including any use, construction, or development of land relative to a large
+24 load data center, colocation data center, or hyperscale data center, but which is not a
+25 governmentaluseasdefinedinparagraphI,shallbefullysubjecttolocallanduseregulations.
+26 8 Local Land Use Planning and Regulatory Powers; Governmental Land Uses; Exception for
+27 CertainDataCentersAdded. AmendRSA674:54,IVtoreadasfollows:
+28 IV. In the event of exigent circumstances where the delay entailed by compliance with this
+29 section would endanger public health or safety, the governor may declare a governmental use
+30 exempt from the requirements of this section. Any delay in the development of a large load
+31 data center, colocation data center, or hyperscale data center shall not be considered an
+32 exigentcircumstanceforthepurposesofthisparagraph.
+33 9 New Section; Organization of Executive Branch; Financial Information Regarding Requests
+34 for Bids and Proposals; Penalties and Right of Action Established. Amend RSA 21-G by inserting
+35 aftersection38thefollowingnewsection:
+36 21-G:39 PenaltiesandRightofAction.
+37 I. Any person aggrieved by a violation of RSA 21-G:37-a may petition the superior court for
+
+HB136-FN-ASINTRODUCED
+-Page4-
+1 injunctiverelief.
+2 II. If any public body or public agency or officer, employee, or other official thereof, violates
+3 RSA 21-G:37-a, such public body or public agency shall be liable for reasonable attorney's fees and
+4 any costs incurred in a lawsuit, provided that the court finds that such lawsuit was necessary in
+5 order to enforce compliance with RSA 21-G:37-a or to address a purposeful violation of such section.
+6 Feesshallnotbeawardedunlessthecourtfindsthatthepublicbody,publicagency, orpersonknew
+7 or should have known that the conduct engaged in was in violation of RSA 21-G:37-a, or if the
+8 partiesbyagreement,providethatnosuchfeesshallbepaid.
+9 III. The court may award attorney's fees to a public body or public agency or employee or
+10 member thereof, for having to defend against a lawsuit initiated under this section when the court
+11 findsthatthelawsuitisinbadfaith,frivolous,unjust,vexatious,wanton,oroppressive.
+12 IV. The court may invalidate an action of a public body or agency executed pursuant to RSA
+13 21-G:37-a,ifthecircumstancesjustifysuchinvalidation.
+14 V. The court may require any officer, employee, or other official of a public body or public
+15 agency found to have violated RSA 21-G:37-a to undergo appropriate remedial training, at such
+16 personorperson'sexpense.
+17 VI. If the court finds that an officer, employee, or other official of a public body or public
+18 agency has violated RSA 21-G:37-a in bad faith, the court shall impose against such person a civil
+19 penalty of not less than $250 and not more than $2,000. Upon such finding, such person or persons
+20 may also be required to reimburse the public body or public agency for any attorney's fees or costs it
+21 paid pursuant to paragraph II. If the person is an officer, employee, or official of the state or of an
+22 agency or body of the state, the penalty shall be deposited in the general fund. If the person is an
+23 officer,employee,orofficial ofapoliticalsubdivisionofthestateor ofanagencyor bodyofapolitical
+24 subdivisionofthestate,thepenaltyshallbepayabletothepoliticalsubdivision.
+25 VII. Additionalremedieswhichthecourtmayprovidetoanaggrievedpartyinclude:
+26 (a) Voiding a confidentiality clause or non-disclosure provision from a document
+27 executedinviolationofRSA21-G:37-a;
+28 (b) Orderingthedisclosureofimproperlywithheldrecords;and
+29 (c) Enjoining the execution or performance of an agreement entered into in violation of
+30 RSA21-G:37-a.
+31 10 New Section; Administrative and Enforcement Procedures; Penalties and Remedies;
+32 Penalties for Violation of Non-Disclosure Agreement Prohibition. Amend RSA676 byinserting after
+33 section15thefollowingnewsection:
+34 676:15-a PenaltiesforViolationofNon-DisclosureAgreementProhibition.
+35 I. Any person aggrieved by a violation of RSA 674:21-c may petition the superior court for
+36 injunctiverelief.
+37 II. If any public body or public agency or officer, employee, or other official thereof, violates
+
+HB136-FN-ASINTRODUCED
+-Page5-
+1 RSA674:21-c,suchpublicbodyorpublicagencyshallbeliableforreasonableattorney'sfeesandany
+2 costs incurred in alawsuit, provided that thecourt finds that suchlawsuit was necessary inorder to
+3 enforcecompliancewithRSA674:21-cortoaddressapurposefulviolationofsuchsection. Feesshall
+4 not be awarded unless the court finds that the public body, public agency, or person knew or should
+5 have known that the conduct engaged in was in violation of RSA 674:21-c, or if the parties by
+6 agreement,providethatnosuchfeesshallbepaid.
+7 III. The court may award attorney's fees to a public body or public agency or employee or
+8 member thereof, for having to defend against a lawsuit initiated under this section when the court
+9 findsthatthelawsuitisinbadfaith,frivolous,unjust,vexatious,wanton,oroppressive.
+10 IV. The court may invalidate an action of a public body or agency executed pursuant to RSA
+11 674:21-c,ifthecircumstancesjustifysuchinvalidation.
+12 V. The court may require any officer, employee, or other official of a public body or public
+13 agency found to have violated RSA 674:21-c to undergo appropriate remedial training, at such
+14 personorperson'sexpense.
+15 VI. If the court finds that an officer, employee, or other official of a public body or public
+16 agency has violated RSA 674:21-c in bad faith, the court shall impose against such person a civil
+17 penalty of not less than $250 and not more than $2,000. Upon such finding, such person or persons
+18 may also be required to reimburse the public body or public agency for any attorney's fees or costs it
+19 paid pursuant to paragraph II. If the person is an officer, employee, or official of the state or of an
+20 agency or body of the state, the penalty shall be deposited in the general fund. If the person is an
+21 officer,employee,orofficial ofapoliticalsubdivisionofthestateor ofanagencyor bodyofapolitical
+22 subdivisionofthestate,thepenaltyshallbepayabletothepoliticalsubdivision.
+23 VII. Additionalremedieswhichthecourtmayprovidetoanaggrievedpartyinclude:
+24 (a) Voiding a confidentiality clause or non-disclosure provision from a document
+25 executedinviolationofRSA674:21-c;
+26 (b) Orderingthedisclosureofimproperlywithheldrecords;and
+27 (c) Enjoining the execution or performance of an agreement entered into in violation of
+28 RSA674:21-c.
+29 11 AgencyDirective;DepartmentofAdministrativeServices. Thedepartmentofadministrative
+30 services, in consultation with the department of business and economic affairs, shall develop a
+31 remedial training program for officers, employees, or other officials of a public body or public agency
+32 whohavebeenfoundtohaveviolatedRSA21-G:37-aorRSA674:21-c.
+33 12 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0091
+12/11/2026
+HB 136-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the development of data centers and the prohibition of non-
+disclosure agreements in their proposed development.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillhasatotalfiscalimpactoflessthan$10,000ineachofthefiscalyears2027through2030.
+SOURCE(S)
+DepartmentofAdministrativeServicesandDepartmentofBusinessandEconomicAffairs

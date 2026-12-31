@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB30-ASINTRODUCED
+2027SESSION
+27-0401
+05/07
+30
+SENATEBILL
+ANACT relative to the authority of a physician associate or an advanced practice
+registered nurse to order seclusion or restraint during patient safety emergencies
+and to provide medical affidavits supporting a proposed ward's waiver of personal
+attendanceatguardianshiphearings.
+SPONSORS: Sen. Prentiss, Dist 5; Sen. Birdsell, Dist 19; Sen. Long, Dist 20; Sen. Reardon,
+Dist15;Rep.Hakken-Phillips,Graf.12;Rep.Roy,Rock.31
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Authorizes a physician, physician associate, or advanced practice registered nurse (APRN) to
+order seclusion or restraint during a personal safety emergency at New Hampshire hospital and
+otherdesignatedreceivingfacilities.
+II. Authorizes a physician, physician associate, or APRN to sign the medical affidavit seeking
+waiverofaproposedward'sappearanceataguardianshiphearing.
+Thebillisarequestofthedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB30-ASINTRODUCED
+27-0401
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the authority of a physician associate or an advanced practice
+registered nurse to order seclusion or restraint during patient safety emergencies
+and to provide medical affidavits supporting a proposed ward's waiver of personal
+attendanceatguardianshiphearings.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Hampshire Mental Health Services System; Treatment Rights; Seclusion or Restraint.
+2 AmendRSA135-C:57,Vtoreadasfollows:
+3 V. Freedomfromseclusionorphysicalorpharmacologicalrestraint. Notwithstandingany
+4 statelawtothecontrary,seclusionorrestraintshallbeadministeredonly[withtheconsentofthe
+5 person, who has made an informed decision, or as a form of emergency treatment imposed by] by
+6 order of a physician, physician associate, or APRN to ensure the immediate physical safety
+7 of a person during a personal safety emergency in accordance with law or [by] rules, adopted
+8 bythecommissionerunderRSA541-A.
+9 2 GuardiansandConservators;ConductofHearing. AmendRSA464-A:8,IItoreadasfollows:
+10 II. The court may waive personal attendance of the proposed ward at the hearing when the
+11 petitioner or the counsel for the proposed ward files a written statement with the court at least 24
+12 hours prior to the hearing indicating that the proposed ward does not express a desire to attend the
+13 hearing; provided, however, that upon a showing that the proposed ward first expressed a desire not
+14 to attend the hearing at such a time as to make it unreasonable to require the filing of the written
+15 statement at least 24 hours prior to the hearing, then the court may waive personal attendance of
+16 theproposed wardat thehearinguponthefilingoftherequiredwrittenstatementat anytimeup to
+17 the time of the hearing. Any statement filing in connection with a hearing under this paragraph
+18 shall include a [physician's] medical affidavit, signed by a physician, physician associate, or
+19 advanced practice registered nurse, indicating that the overall physical, emotional, or
+20 psychological condition of the proposed ward is such that he or she is likely to suffer harm or that
+21 theproposedwardhasnoabilitytounderstandthenatureandconsequencesoftheproceedings.
+22 3 GuardiansandConservators;ConductofHearing. AmendRSA464-A:8,IIItoreadasfollows:
+23 III. The medical affidavit shall be evidence only of the proposed ward's inability to attend
+24 the hearing and shall not be considered in determining his or her incapacity. [If the proposed ward
+25 isapatient at acountynursinghome, or statehospital, theaffidavit shall bebythemedical director
+26 ormedicalsuperintendentofsuchcountynursinghomeorstatehospital.]
+27 4 EffectiveDate. Thisactshalltakeeffectuponitspassage.

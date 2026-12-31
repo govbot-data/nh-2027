@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB11-ASINTRODUCED
+2027SESSION
+27-0245
+08/05
+11
+SENATEBILL
+ANACT declaringthethirdweekinSeptembertobeNewHampshireservicedogweek.
+SPONSORS: Sen. Watters, Dist 4; Sen. Abbas, Dist 22; Sen. Altschiller, Dist 24; Sen. Birdsell,
+Dist 19; Sen. Carson, Dist 14; Sen. Chandley, Dist 11; Sen. Gannon, Dist 23; Sen.
+Long, Dist 20; Sen. Pearl, Dist 17; Sen. Prentiss, Dist 5; Sen. Rochefort, Dist 1;
+Rep.Comtois,Belk.7
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbilldeclaresthethirdweekinSeptembertobeNewHampshireservicedogweek.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB11-ASINTRODUCED
+27-0245
+08/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT declaringthethirdweekinSeptembertobeNewHampshireservicedogweek.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Service Dog Week. Amend RSA 4 by inserting after section 13-ff the following
+2 newsection:
+3 4:13-gg Service Dog Week. In recognition of the profound impact that service dogs have on the
+4 lives of individuals with disabilities, enhancing their independence, mobility, and overall quality of
+5 life,andinvitingthegovernments,communities,andpeopleofthisstatetoobservesuchaweekwith
+6 appropriate ceremonies and activities, the governor shall proclaim the third week of September of
+7 each year as service dog week to honor the incredible contributions of service dogs, to honor the
+8 dedicated individuals who train and care for these remarkable animals, and to celebrate the
+9 profoundbondbetweenservicedogsandtheindividualstheyserve.
+10 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

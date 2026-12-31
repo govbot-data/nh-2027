@@ -1,0 +1,173 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB127 -ASINTRODUCED
+2027SESSION
+27-0498
+12/08
+127
+SENATEBILL
+ANACT modifying the payment of costs relative to the production of records by public
+bodiesoragenciesundertheright-to-knowlaw.
+SPONSORS: Sen. Fenton, Dist 10; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Long, Dist
+20; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen. Perkins Kwoka, Dist
+21; Sen. Reardon, Dist 15; Sen. Telerski, Dist 13; Sen. Watters, Dist 4; Rep.
+Maggiore,Rock.23
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Authorizes public bodies and agencies to charge the actual cost of postage, shipping, or
+deliveryservicesrelativetothedeliveryofrecordsforrecordsrequestsundertheright-to-knowlaw.
+II. Authorizes public bodies and agencies to charge for staff time which is reasonably necessary
+forthecompletionofapublic recordsrequest, notincludingthefirst4hoursofstaff timerequired to
+completesuchrequest.
+III. Authorizespublicbodiesoragencytorequireprepaymentofalloraportionoftheestimated
+costs to complete the request prior to the search, retrieval, compiling, redaction, and copying of the
+publicrecord,incertaincircumstances.
+IV. Modifies a cross-reference relative to the costs for production of records for financial
+informationofrequestsforbidsandrequestsforproposals.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB127-ASINTRODUCED
+27-0498
+12/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT modifying the payment of costs relative to the production of records by public
+bodiesoragenciesundertheright-to-knowlaw.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Access to Governmental Records and Meetings; Minutes and Records Available for Public
+2 Inspection;ChargesModified. AmendRSA91-A:4,IV-IXtoreadasfollows:
+3 IV.(a) Each public body or agency shall, upon request for any governmental record
+4 reasonably described, make available for inspection and copying any such governmental record
+5 within its files when such records are immediately available for such release or, if the record has
+6 been uploaded to the website in accordance with RSA 33-A:5-a, III, provide the domain name of the
+7 website.
+8 (b) If a public body or agency is unable to make a governmental record available for
+9 immediate inspection and copying the public body or agency shall, within 5 business days of a
+10 request:
+11 (1) Makesuchrecordavailable;
+12 (2) Denytherequest;or
+13 (3) Provide a written statement of the time reasonably necessary to determine
+14 whether the request shall be granted or denied and the reason for the delay, and an itemized
+15 estimate of the cost of making the record available if a charge would be incurred [under paragraph
+16 VIII]asdescribedinthissection.
+17 (c) A public body or agency denying the request in whole or in part shall provide a
+18 written statement of the specific exemption authorizing the withholding of the record and a brief
+19 explanationofhowtheexemptionappliestotherecordwithheld.
+20 (d) If a computer, photocopying machine, or other device maintained for use by a public
+21 body or agency is used by the public body or agency to copy the governmental record requested, the
+22 [person] requestor requesting the copy may be charged the actual cost of providing the copy, which
+23 cost may be collected by the public body or agency. No cost or fee shall be charged for the inspection
+24 [ordelivery,]withoutcopying[,]ofgovernmentalrecords,whetherinpaper,electronic,orotherform,
+25 except as provided in [paragraph VIII] this section. Nothing in this section shall exempt any
+26 [person] requestor from paying fees otherwise established by law for obtaining copies of
+27 governmental records or documents [, but if such fee is established for the copy, no additional costs
+28 orfeesshallbecharged]exceptasprovidedinparagraphVIII.
+29 (e) Apublicbodyoragencymaysuggesttotherequestorareasonablemodificationofthe
+30 scope of the request, if doing so would enable the body or agency to produce records sought more
+
+SB127 -ASINTRODUCED
+-Page2-
+1 efficientlyandaffordably.
+2 (f) A public body or agency responsible for responding to a records request shall not be
+3 liable for damages in a civil action caused by its fault or by fault attributable to it, arising out of
+4 disclosure of information exempt from disclosure pursuant to this chapter, provided that the public
+5 body or agency acted in good faith to redact any information that may be exempt from disclosure,
+6 unless the public body or agency can be shown to have acted in a wanton or reckless manner. The
+7 useofautomatedsoftwaretoproduceredactionsorotherautomatedprocessestospeedproductionin
+8 concertwithspotchecksshallqualifyasgoodfaith.
+9 V. In the same manner as set forth in RSA 91-A:4, IV, any public body or agency which
+10 maintains governmental records in electronic format may, in lieu of providing original records, copy
+11 governmental records requested to electronic media using standard or common file formats in a
+12 manner that does not reveal information which is confidential under this chapter or any other law.
+13 The public body or agency may charge the actual cost of providing electronic media. If
+14 copying to electronic media is not reasonably practicable, or if the [person] requestor or entity
+15 requesting access requests a different method, the public body or agency may provide a printout of
+16 governmental records requested, or may use any other means reasonably calculated to comply with
+17 the request in light of the purpose of this chapter as expressed in RSA 91-A:1. Access to work
+18 papers, personnel data, and other confidential information under RSA 91-A:5, IV shall not be
+19 provided.
+20 V-a. A public body may charge the actual cost of postage, shipping, or delivery
+21 servicesusedtodeliveryrecordstoarequestor.
+22 V-b. A public body or agency may charge for staff time related to completing a
+23 requestasdescribedinthisparagraph. Nofeeshallbechargedforthefirst4hoursofstaff
+24 time required to locate, retrieve, copy, redact or prepare records for disclosure. After the
+25 first 4 hours of staff time, a public body may charge the actual hourly rate of the lowest
+26 paid employee capable of performing the work. This time may include time reasonably
+27 necessaryfor:
+28 (a) Locatingandretrievingtherecords;
+29 (b) Reviewingrecordsforexemptorconfidentialinformation;
+30 (c) Redactingprotectedmaterial;
+31 (d) Reproducingrecords;and
+32 (e) Preparingtherecordsforinspectionordelivery.
+33 V-c. The public body or agency may require prepayment of all or a portion of the
+34 estimated costs to complete the request prior to the search, retrieval, compiling, redaction,
+35 and copying of the public record if the estimated total of applicable fees described in this
+36 sectionexceed$250,therequesterhaspreviouslyfailedtopayaproperlyassessedfeeunder
+37 this section in a timely manner, or both. If the public body or agency adopts a prepayment
+
+SB127 -ASINTRODUCED
+-Page3-
+1 policy,itmustbeprovidedtoallrequestors.
+2 VI. Every agreement to settle a lawsuit against a governmental unit, threatened lawsuit, or
+3 other claim, entered into by any political subdivision or its insurer, shall be kept on file at the
+4 municipal clerk's office and made available for public inspection for a period of no less than 10 years
+5 fromthedateofsettlement.
+6 VII. Nothinginthischaptershallbeconstruedtorequireapublicbodyoragencytocompile,
+7 cross-reference, or assemble information into a form in which it is not already kept or reported by
+8 thatbodyoragency.
+9 VIII. [A reasonable per electronic communication charge in addition to the actual cost of
+10 providing the copy under paragraph IV(d) may be made for requests for electronic communications
+11 in excess of 250 communications. Per electronic communication charges may not exceed $1.00 per
+12 communicationand maybe charged whether the records are delivered in hard copy or electronically.
+13 No charge may be incurred for the first 250 electronic communications. For the purposes of this
+14 paragraph, attachments to electronic communications shall be considered part of a single
+15 communication, and e-mails and responses under a single subject line shall be considered a single
+16 communication. Text or chat message threads regarding the same topic shall be considered a single
+17 communication unless exceeding 50 individual messages at which point each additional group of 50
+18 messages shall be considered another single message.] The public body or agency shall create a
+19 policy so that practices are transparent, uniform, and consistent, including a provision consistent
+20 with paragraph IX for the waiver of such fees for requestors who are deemed indigent, or who can
+21 demonstrate that such fees would present a financial hardship. Multiple requests from any person
+22 or entity to the same public body or agency within a 30 day time period shall be considered one
+23 request. If a [party] requestor believes that the estimated cost to make the records available is
+24 unreasonable or that a waiver under paragraph IX was improperly denied by the public body or
+25 agency, the party may seek relief according to RSA 91-A:7-b for a determination of whether the cost
+26 is reasonable or whether any waiver under paragraph IX applies. The burden shall be on the public
+27 body or agency in establishing that the cost to make the records available is reasonable. A
+28 determinationshallbemadewithin10businessdays.
+29 IX. The public body or agency or its designee shall waive any [per electronic
+30 communication charge] costs provided for in paragraph V-b [VIII for search or retrieval] when the
+31 [person] requestor requesting the records is an indigent individual as established by the federal
+32 poverty line or if the disclosure of the information is in the public interest because it is likely to
+33 contributesignificantlytopublicunderstandingoftheoperationsor activitiesofthegovernment and
+34 is not primarily in the commercial interest of the requestor, except media requestors. Media
+35 requestors are organizations or individuals who publish information in accepted digital, print, or
+36 broadcast formats and to standards generally recognized by professional news organizations that do
+37 not serve primarily as a platform to promote the interest and/or opinions of a special interest group,
+
+SB127 -ASINTRODUCED
+-Page4-
+1 government,individualorcause.
+2 2 FinancialInformationRegardingRequestsforBidsorRequestsforProposals;Cross-Reference
+3 Modified. AmendRSA21-G:37,VI(b)toreadasfollows:
+4 (b) If, within 2 years following the cancellation, termination, or other non-selection, a
+5 new RFB, RFP, RFA, or similar request for submissions is issued, which the issuing agency
+6 determinesissubstantiallyrelatedtotheoriginalRFB,RFP,RFA,orsimilarrequestforsubmission,
+7 informationconcerningtheoriginalbidorproposalshall,ifrequestedanduponpaymentofanycosts
+8 established pursuant to RSA 91-A:4, IV - V-c, be made available only after selection of a bidder on
+9 the new request for submission, but only to the extent that such information is not exempt from
+10 disclosureunderRSA91-A:5orotherlaw.
+11 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

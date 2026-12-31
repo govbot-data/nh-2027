@@ -1,0 +1,82 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB187 -ASINTRODUCED
+2027SESSION
+27-0734
+06/09
+187
+HOUSEBILL
+ANACT relativetomentalhealtheducationformiddleandhighschoolstudents.
+SPONSORS: Rep. Damon, Sull. 8; Rep. Balboni, Rock. 38; Rep. Cascadden, Coos 7; Rep. Darby,
+Hills. 11; Rep. Z. Hill, Graf. 15; Rep. Ramsey, Sull. 2; Rep. Selig, Straf. 10; Rep.
+Grazier, Rock. 11; Rep. Mosley, Hills. 16; Sen. Altschiller, Dist 24; Sen. Fenton,
+Dist10;Sen.Telerski,Dist13
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill expands the adequate education standards to include mental health education and
+providesrulemakingauthoritytothedepartmentofeducationtoaccommodatethischange.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB187-ASINTRODUCED
+27-0734
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetomentalhealtheducationformiddleandhighschoolstudents.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Adequate Public Education; Criteria; Mental Health. Amend RSA 193-E:2, VI to read as
+2 follows:
+3 VI. Sound wellness, mental health, and environmental practices, including outdoor
+4 recreation,toenablethemtoenhancetheirownwell-being,aswellasthatofothers.
+5 2 Adequate Public Education; Substantive Educational Content of an Adequate Education;
+6 MentalHealthEducation. AmendRSA193-E:2-a,I(a)(7)toreadasfollows:
+7 (7) Health [and], wellness, and mental health education, including a policy for
+8 violationsofRSA126-K:8,I(a).
+9 3 New Subparagraph; Adequate Public Education; substantive Educational Content of an
+10 Adequate Education; Rulemaking Authority. Amend RSA 193-E:2-a, V by inserting after
+11 subparagraph(b)thefollowingnewsubparagraph:
+12 (c) The department of education shall adopt rules, pursuant to RSA 541-A, on the
+13 provision of mental health curriculum identified in paragraph I of this section, including a
+14 consideration of the following: bullying and cyberbullying; suicide prevention; biological, social, and
+15 environmental influences on mental health; mental health disorders, including, but not limited to,
+16 anxiety, depression, panic attacks, obsessive-compulsive disorder, attention deficit hyperactivity
+17 disorder, and unhealthy behaviors; relationship of mental health and substance misuse; mental
+18 health coping strategies, including personal practices and relationships; mental health treatment
+19 information;andskillstorecognizepersonalmentalhealthissuesinthemselvesandinpeers.
+20 4 Electronically Available Curriculum; Agency Directive. The department of education shall
+21 makemodelcurriculumonmentalhealtheducationavailableelectronically.
+22 5 State Board of Education; Duties of State Board of Education; Exception for Mental Health
+23 Curriculum. AmendRSA186:11,IX-ctoreadasfollows:
+24 IX-c. Require School Districts to Adopt a Policy Allowing an Exception to Specific Course
+25 Material Based on a Parent's or Legal Guardian's Determination that the Material is Objectionable.
+26 Such policy shall include a provision requiring the parent or legal guardian to notify the school
+27 principal or designee in writing of the specific material to which they object and a provision
+28 requiring an alternative agreed upon by the school district and the parent, at the parent's expense,
+29 sufficient to enable the child to meet state requirements for education in the particular subject area.
+30 The policy shall also require the school district or classroom teacher to provide parents and legal
+31 guardians not less than 2 weeks advance notice of any curriculum course material used for
+
+HB187 -ASINTRODUCED
+-Page2-
+1 instruction or program of human sexuality, human sexual education, sexual orientation, gender,
+2 gender identity, or gender expression. The policy shall address the method of delivering notification
+3 toaparentorlegalguardian. Thepolicyshallalsoacknowledgethatnonoticeisrequiredifaschool
+4 employee is responding to a question from a student during class. A school district shall make
+5 curriculum course materials available to parents or legal guardians for review upon request. The
+6 name of the parent or legal guardian and any specific reasons disclosed to school officials for the
+7 objection to the material shall not be public information and shall be excluded from access under
+8 RSA 91-A. This paragraph shall specifically apply to any course material on mental
+9 health.
+10 6 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

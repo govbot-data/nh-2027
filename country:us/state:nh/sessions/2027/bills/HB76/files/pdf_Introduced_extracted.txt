@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB76 -ASINTRODUCED
+2027SESSION
+27-0161
+11/09
+76
+HOUSEBILL
+ANACT prohibiting first responders from using wearable recording devices except in
+certaincircumstances.
+SPONSORS: Rep.W.Thomas,Hills.12;Rep.L.Parshall,Ches.16;Rep.N.Murphy,Hills.12
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Prohibits first responders from wearing and using wearable recording devices while acting in
+an official capacity and creates exceptions if employing agencies adopt written policies concerning
+theuseofsuchdevices.
+II. Authorizes divisions, bureaus, and units, and the police standards and training council to
+adoptrulesandwrittenpoliciesconcerningtheuseofwearablerecordingdevices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB76-ASINTRODUCED
+27-0161
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibiting first responders from using wearable recording devices except in
+certaincircumstances.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; First Responders and Wearable Recording Device Privacy. Amend RSA 21-
+2 Pbyinsertingaftersection71thefollowingnewsubdivision:
+3 FirstRespondersandWearableRecordingDevicePrivacy
+4 21-P:72 Definitions. In this subdivision, "wearable recording device" means any device that is
+5 designed to be worn on or attached to the body that has the capacity to record sound or video,
+6 transmit information, or use artificial intelligence to analyze information captured by the device. A
+7 wearable recording device shall not include body-worn cameras issued under RSA 105-D, devices
+8 subjecttoawrittenagencypolicypursuanttoRSA21-P:74,orequipmentusedfortrainingortesting
+9 purposeswhenmembersofthepublicarenotatriskofunauthorizedrecording.
+10 21-P:73 Prohibition.
+11 I. First responders shall not operate a wearable recording device while acting in an official
+12 capacity,whichincludes:
+13 (a) Interactingwithmembersofthepublic;
+14 (b) Respondingtoanemergency;
+15 (c) Conductinganinvestigation;
+16 (d) Performinglawenforcementduties;
+17 (e) Providingemergencymedicalservices;and
+18 (f) Performingfirefightingorrescueoperations.
+19 II. A violation of paragraph I may constitute misconduct according to the written policy
+20 adopted by the violator's employing agency pursuant to RSA 106-L:19, the rules adopted by the
+21 commissioner of safety or state fire marshal pursuant to this chapter, or the rules adopted by the
+22 violator'slicensingboardoragency.
+23 21-P:74 Rulemaking. Divisions, bureaus, and units under RSA 21-P, and the police standards
+24 and training council under RSA 106-L may adopt rules authorizing wearable recording devices
+25 providedsuchuseissubjecttothefollowingwrittenpoliciesgoverning:
+26 I. Instances, times, periods, events, and other indicators where the use of a wearable
+27 recordingdeviceispermittedandprohibited.
+28 II. Notificationrequirements.
+29 III. The privacy of information collected through the use of a wearable recording device,
+30 includingdata ownership, storage, and retention, authorized access to the information collected, and
+
+HB76 -ASINTRODUCED
+-Page2-
+1 securityrequirementsfortheinformationcollected.
+2 IV. The preservation of the information collected through the use of a wearable recording
+3 deviceforevidentiarypurposes.
+4 V. Publicrecordingobligations.
+5 VI. Procedures for responding to instances of unauthorized use of wearable recording
+6 devices.
+7 2 New Paragraph; Police Standards and Training Council; Powers. Amend RSA 106-L:5 by
+8 insertingafterparagraphXXVIthefollowingnewparagraph:
+9 XXVII. Adopt rules for the use of wearable recording devices in accordance with RSA 21-
+10 P:74.
+11 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

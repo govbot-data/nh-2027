@@ -1,0 +1,38 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB178 -ASINTRODUCED
+2027SESSION
+27-0501
+02/05
+178
+HOUSEBILL
+ANACT addingavice-chairtotheorganizationofcountycommissioners.
+SPONSORS: Rep.Chirichiello,Rock.13
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillincludesavice-chairasoneofthepositionsforcountycommissioners.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB178-ASINTRODUCED
+27-0501
+02/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT addingavice-chairtotheorganizationofcountycommissioners.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 CountyCommissioners;Organization. AmendRSA28:1toreadasfollows:
+2 28:1 Organization. The county commissioners of each county shall choose from their number a
+3 [chairman]chairperson,vice-chairperson, andaclerk.
+4 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
