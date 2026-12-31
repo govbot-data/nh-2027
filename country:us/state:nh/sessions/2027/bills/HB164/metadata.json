@@ -1,0 +1,77 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB164",
+  "title": "increasing the speed limit on Interstate 93 between the Massachusetts border and the Interstate 89 junction.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-nh-2027-hb164"
+    }
+  ],
+  "actions": [
+    {
+      "description": "To Be  Introduced 01/06/2027 and referred to Transportation",
+      "date": "2026-12-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T10:09:35Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mark Pearson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mark Pearson\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://gc.nh.gov/bill_Status/pdf.aspx?id=5365&q=billVersion",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0135&sy=2027&sortoption=&txtsessionyear=2027",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "LSR": "0135",
+    "_code": "5007"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:nh/government",
+    "name": "New Hampshire",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:nh"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-31T10:09:35Z"
+  }
+}
