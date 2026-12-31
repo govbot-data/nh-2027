@@ -1,0 +1,40 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB242 -ASINTRODUCED
+2027SESSION
+27-1460
+05/08
+242
+SENATEBILL
+ANACT relativetopayparityfornaturopathicdoctors.
+SPONSORS: Sen.Prentiss,Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits health carriers from establishing payment or reimbursement provisions based
+solelyonaparticipatingdoctorofnaturopathicmedicine’slicensure.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB242-ASINTRODUCED
+27-1460
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetopayparityfornaturopathicdoctors.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Managed Care Law; Provider Contract Standards. Amend RSA 420-J:8,
+2 VIIIbyinsertingaftersubparagraph(f)thefollowingnewsubparagraph:
+3 (g) A health carrier shall not establish payment or reimbursement provisions based
+4 solelyonaparticipatingdoctorofnaturopathicmedicine’slicensure.
+5 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

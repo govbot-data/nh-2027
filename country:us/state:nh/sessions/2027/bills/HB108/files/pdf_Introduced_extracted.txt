@@ -1,0 +1,71 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB108-FN-ASINTRODUCED
+2027SESSION
+27-0205
+02/09
+108-FN
+HOUSEBILL
+ANACT requiring that probate court notices of acquisitions of real estate through
+inheritanceorsimilardeviseberecordedinacounty'sregistryofdeeds.
+SPONSORS: Rep.Maggiore,Rock.23;Rep.J.MacDonald,Carr.6
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires probate court notices for acquisitions of real estate through inheritance or
+similardeviseberecordedattherespectivecounty'sregisterofdeeds.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB108-FN-ASINTRODUCED
+27-0205
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring that probate court notices of acquisitions of real estate through
+inheritanceorsimilardeviseberecordedinacounty'sregistryofdeeds.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Probate Courts and Decedents' Estates; Inventory, Accounts, and Dealing With Assets; Real
+2 Estate;NotificationofTownsandCities. AmendRSA554:18-atoreadasfollows:
+3 554:18-a Real Estate; Notification of Towns and Cities. Prior to rendering his or her final
+4 account,everyadministratorasdefinedinRSA553:1shallnotifytheselectmenofeachtownandthe
+5 assessors of each city of those persons coming into the ownership of real estate through inheritance
+6 ordevise,andshallcertifytotheprobatecourt,onaformapprovedbythecourt,thatsuchnoticehas
+7 been given. All such notices shall also be recorded at the respective county's registry of
+8 deeds prior to the rendering of the final account, and the register of deeds shall be entitled
+9 to charge a fee pursuant to RSA 478:17-g. The provisions of this section shall not apply when
+10 realestateofadecedentissoldbylicenseorconsent.
+11 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0205
+12/01/2026
+HB 108-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring that probate court notices of acquisitions of real estate through
+inheritance or similar devise be recorded in a county's registry of deeds.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 IndeterminableIncrease
+CountyPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+Thisbillrequiresestateadministratorstonotifylocalofficialsofanyoneinheritingrealestateandcertifythisto
+the probate court, before filing a final account. The notice must also be recorded at the county registry of
+deeds,whichmaychargeafee.
+Thisbillwouldgeneraterevenueforcountiesthrougharecordingfee.PursuanttoRSA478:17-g,thefeeis$10
+for the first page and $4 for each additional page, as well as applicable postage. The total revenue is
+indeterminableasitdependsonthenumberofprobatecasesinvolvingrealestateinheritance.
+SOURCE(S)
+None

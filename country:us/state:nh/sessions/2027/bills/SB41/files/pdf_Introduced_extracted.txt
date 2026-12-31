@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB41-ASINTRODUCED
+2027SESSION
+27-0978
+04/09
+41
+SENATEBILL
+ANACT establishing a committee to study cell phone service in southwestern New
+Hampshire.
+SPONSORS: Sen.McLaughlin,Dist9
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a study committee to study cell phone service in southwestern New
+Hampshire.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB41-ASINTRODUCED
+27-0978
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a committee to study cell phone service in southwestern New
+Hampshire.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 CommitteeEstablished. Thereisestablishedacommitteetostudycellphoneservicecoverage
+2 insouthwesternNewHampshire.
+3 2 MembershipandCompensation.
+4 I. Themembersofthecommitteeshallbeasfollows:
+5 (a) Twomembersofthesenate,appointedbythepresidentofthesenate.
+6 (b) Three members of the house of representatives, appointed by the speaker of the
+7 houseofrepresentatives.
+8 II. Members of the committee shall receive mileage at the legislative rate when attending to
+9 thedutiesofthecommittee.
+10 3 Duties. The committee shall study cell phone service coverage in southwestern New
+11 Hampshire.
+12 4 Chairperson; Quorum. The members of the study committee shall elect a chairperson from
+13 among the members. The first meeting of the committee shall be called by the first-named senate
+14 member. The first meeting of thecommitteeshall be held within45days of theeffectivedateof this
+15 section. Fourmembersofthecommitteeshallconstituteaquorum.
+16 5 Report. The committee shall report its findings and any recommendations for proposed
+17 legislation to the president of the senate, the speaker of the house of representatives, the senate
+18 clerk,thehouseclerk,thegovernor,andthestatelibraryonorbeforeNovember1,2027.
+19 6 EffectiveDate. Thisactshalltakeeffectuponitspassage.

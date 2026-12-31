@@ -1,0 +1,128 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB177 -ASINTRODUCED
+2027SESSION
+27-0494
+04/08
+177
+HOUSEBILL
+ANACT prohibiting the use or distribution of single-use plastic bags at retail
+establishments.
+SPONSORS: Rep.N.Germana,Ches.15;Rep.Caplan,Merr.8;Rep.L.Parshall,Ches.16;Rep.
+Gruber,Ches.9;Rep.Jacobs,Ches.15
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillprohibitstheuseordistributionofsingle-useplasticbagsatretailestablishments.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB177-ASINTRODUCED
+27-0494
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibiting the use or distribution of single-use plastic bags at retail
+establishments.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Single-Use Plastic Bag Restriction. Amend RSA 149 by inserting after section
+2 M-29-athefollowingnewsection:
+3 149:M-29-b Single-UsePlasticBagRestriction.
+4 I. Asusedinthissection,unlessthecontextotherwiseindicates:
+5 (a) “Carryout bag” means a bag that is provided by a store or food service business to a
+6 customerforthepurposeoftransportingitems. “Carryoutbag”shallnotinclude:
+7 (1) A bag provided by a pharmacy to a customer for transporting a prescription
+8 medicationawayfromthestore;
+9 (2) A non-handled bag used to protect items from damaging or contaminating other
+10 purchaseditemsplacedinarecycledpaperbagorareusablegrocerybag;
+11 (3) A bag used solely to contain live animals, such as fish or insects sold in a pet
+12 storeorbaitshop;
+13 (4) Anewspaperbag;
+14 (5) Bags used by customers inside a retail establishment to package loose items,
+15 such as fruits, vegetables, nuts, coffee, grains, bakery goods, candy, greeting cards, or small
+16 hardwareitems;
+17 (6) Bagsusedtocontainorwrapfrozenfoods,meats,orfish;
+18 (7) Bagsused tocontainorwrapflowersorpottedplants;or
+19 (8) A non-handled bag that is designed to be placed over articles of clothing on a
+20 hanger.
+21 (b) “Department”meansthedepartmentofenvironmentalservices
+22 (c) “Food service business” means a business that sells or provides food for consumption
+23 on or off the premises, and includes, but is not limited to, any restaurant, café, delicatessen, coffee
+24 shop, convenience store, grocery store, vending truck or cart, food truck, movie theater, or business
+25 orinstitutionalcafeteria,includingthoseoperatedbyoronbehalfofanygovernmentalentity
+26 (d) “Person” means any individual, corporation, company, association, society, firm,
+27 partnership,jointstockcompany,orgovernmententity.
+28 (e) “Plastic” means a synthetic material made from linking monomers through a
+29 chemical reaction to create an organic polymer chain that can be molded or extruded at high heat
+30 intovarioussolidformsretainingtheirdefinedshapesduringthelifecycleandafterdisposal.
+
+HB177 -ASINTRODUCED
+-Page2-
+1 (f) “Postconsumer recycled material” means amaterial that would otherwise be destined
+2 for solid waste disposal, having completed its intended end use and product life cycle.
+3 "Postconsumer recycled material" shall not include materials and byproducts generated from, and
+4 commonlyreusedwithin,anoriginalmanufacturingandfabricationprocess.
+5 (g) “Retailestablishment”meansastoreorpremisesinwhichapersonisengagedinthe
+6 retail business of selling or providing merchandise, goods, groceries, prepared take-out food and
+7 beverages for consumption off-premises or the servicing of an item, directly to customers at such
+8 store or premises, including, but not limited to, grocery stores, department stores, pharmacies,
+9 convenience stores, restaurants, coffee shops and seasonal and temporary businesses, including
+10 farmers markets and public markets. A “retail establishment” shall also include a food truck or
+11 other motor vehicle, mobile canteen, trailer, market pushcart or moveable roadside stand used by a
+12 person from which to engage in such business directly with customers and business establishments
+13 without a storefront, including, but not limited to, a business delivering prepared foods or other food
+14 items, web-based or catalog business or delivery services used by a retail establishment; provided
+15 further, that a “retail establishment” shall include a non-profit organization, charity or religious
+16 institution that has a retail establishment and holds itself out to the public as engaging in retail
+17 activities that are characteristic of similar type retail businesses, whether or not for profit when
+18 engaginginsuchactivity. Thisdefinitiondoesnotincludefoodbanks,soupkitchens,andemergency
+19 foodproviders.
+20 (h) “Reusablecarryoutbag”meansabagwithstitchedhandlesthatis:
+21 (1) Specificallydesignedandmanufacturedforatleast125uses;
+22 (2) Cancarry22poundsatleast125timesoveradistanceofatleast175feet;and
+23 (3) Is made of cloth or other machine washable fabric other than polyethylene,
+24 polyvinylchloride,andpolypropylene.
+25 (i) “Single-usepaperbag”meansapaperbagthatis
+26 (1) 100percentrecyclable;and
+27 (2) Contains a minimum of 40 percent postconsumer recycled materials, provided,
+28 however, that an eight pound or smaller recycled paper bag shall contain a minimum of 20 percent
+29 postconsumerrecycledmaterial;and
+30 (j) “Single-use plastic carryout bag” means a carryout bag made of plastic that is not a
+31 reusablecarryoutbag.
+32 II. Beginning one year after the effective date of this section, retail establishments or food
+33 servicebusinesses:
+34 (a) Shall not provide or sell a single-use plastic carryout bag to a consumer at the point
+35 ofsaleorotherwisemakesingleusecarry-outbagsavailabletoconsumers.
+36 (b) Mayonly make availablefor purchase at the point of sale a reusable carryout bag, or
+37 asingle-usepapercarryoutbag.
+
+HB177 -ASINTRODUCED
+-Page3-
+1 (c) May make available for purchase a reusable carryout bag, for a charge of not less
+2 than$0.10.
+3 (d) May make available for purchase a single-use paper carryout bag, for a charge of not
+4 lessthan$0.10.
+5 III. All monies collected pursuant to this section shall be retained by the retail
+6 establishmentorfoodservicebusiness.
+7 IV. TherequirementtochargeafeeunderparagraphIIdoesnotapplyto:
+8 (a) Stores at which less than two percent of retail sales are attributed to the sale of food
+9 andthathavelessthan10,000squarefeetofretailarea;
+10 (b) Restaurants;or
+11 (c) A retail establishment exempt from charging a fee under this paragraph may charge
+12 afeeforarecycledpaperbagorareusablebagmadeofplastic.
+13 V. The department may adopt, under RSA 541-A, any rules and regulations necessary for
+14 theimplementation,administrationandenforcementofthissection.
+15 VI. Thedepartment mayenforcethis sectionpursuanttoits authorityunder RSA149-M:38.
+16 The commissioner may coordinate with the commissioner of the department of health and human
+17 servicesinenforcingthissection,ifnecessary.
+18 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,120 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB75-ASINTRODUCED
+2027SESSION
+27-0590
+12/07
+75
+SENATEBILL
+ANACT establishing a statutory commission to study possible improvements to the
+universitysystemofNewHampshire.
+SPONSORS: Sen. Altschiller, Dist 24; Sen. Fenton, Dist 10; Sen. Perkins Kwoka, Dist 21; Sen.
+Watters, Dist 4; Rep. Bolton, Graf. 8; Rep. Burton, Straf. 10; Rep. N. Germana,
+Ches.15;Rep.Luneau,Merr.9;Rep.N.Murphy,Hills.12
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a commission to study and recommend changes to the statutes governing
+theuniversitysystemofNewHampshireunderRSA187-A.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB75-ASINTRODUCED
+27-0590
+12/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingastatutorycommissiontostudypossibleimprovementstotheuniversity
+systemofNewHampshire.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 StatementofFindingsandPurpose.
+2 I. Thegeneralcourtfindsthat:
+3 (a) Our state’s university system is essential to the economic vitality, workforce
+4 development,civicwell-being,andlong-termprosperityofthestateofNewHampshire.
+5 (b) Institutions of higher education across the country are operating in a rapidly
+6 changing environment characterized by demographic shifts, workforce demands, technological
+7 innovation, changing student expectations, increasing financial pressures, and new models of
+8 educationaldelivery.
+9 (c) The general court recognizes the importance of maintaining appropriate public
+10 accountability while ensuring that the university system of New Hampshire possesses appropriate
+11 leadership, governance, autonomy, and flexibility to effectively and efficiently adapt to evolving
+12 educational,economic,andworkforcedemands.
+13 II. The purpose of the commission, as established by this act, shall be to determine whether
+14 existing statutory provisions provide sufficient authority, appropriate governance, and necessary
+15 operational autonomy and flexibility for the university system of New Hampshire to meet the post-
+16 secondaryeducation,research,andworkforceneedsofthestate.
+17 2 New Subdivision; Commission to Study University System of New Hampshire Strategic
+18 Governance and Statutory Modernization. Amend RSA 187-A by inserting after section 45 the
+19 followingnewsubdivision:
+20 CommissiontoStudyUniversitySystemofNewHampshireStrategicGovernanceandStatutory
+21 Modernization
+22 187-A:46 Commission to Study University System of New Hampshire Strategic Governance;
+23 Established.
+24 I. There is established a commission to study and recommend changes to the statutes
+25 governingtheuniversitysystemofNewHampshireunderRSA187-A.
+26 II.(a) Themembersofthecommissionshallbeasfollows:
+27 (1) Three members appointed by the chancellor of the university system of New
+28 Hampshire.
+29 (2) Thecommissionerofthedepartmentofeducation,ortheirdesignee.
+30 (3) The commissioner of the department of business and economic affairs, or their
+
+SB75-ASINTRODUCED
+-Page2-
+1 designee.
+2 (4) Thecommissionerofthedepartmentofemploymentsecurity,ordesignee
+3 (5) Two members of the senate appointed by the senate president, one from each
+4 party.
+5 (6) Three members of the house of representatives appointed by the speaker of the
+6 house,includingatleastonefromeachparty.
+7 (7) Threemembersappointedbythegovernor.
+8 (b) Any vacancy in membership shall be filled in the same manner as the commission
+9 membershiporiginallyestablished.
+10 III. Legislativemembersofthecommissionshallreceivemileageatthelegislativeratewhen
+11 attending to the duties of the commission. Members shall receive no compensation for their services
+12 butshallbereimbursedforexpensesreasonablyincurredbythemintheperformanceoftheirduties.
+13 IV. The commission shall study RSA 187-A and recommend legislation that modernizes and
+14 updates RSA 187-A and related statutes governing the university system of New Hampshire. In the
+15 development of the proposed legislation, the commission shall address and consider issues,
+16 including,butnotlimitedto,thefollowing:
+17 (a) Changes to state laws to improve the efficiency and effectiveness of the university
+18 systemofNewHampshire.
+19 (b) ChangestothegovernancestructureoftheuniversitysystemofNewHampshire.
+20 (c) Whether current statutory authority permits timely and effective responses to
+21 enrollment,workforce,fiscal,anddemographicchallenges.
+22 (d) Opportunities to improve institutional agility and responsiveness while maintaining
+23 appropriatepublicaccountability.
+24 (e) Opportunities to streamline existing statutory, administrative, or operational
+25 requirements.
+26 (f) Opportunities to improve efficiency through shared services, systemwide initiatives,
+27 andadministrativecollaboration.
+28 (g) Comparative governance structures utilized by public university systems in other
+29 states.
+30 (h) The impact of any recommended statutory changes on students, families, employers,
+31 taxpayers,faculty,andstaff.
+32 (i) Anyothermattersthecommissiondeemsrelevanttoitswork.
+33 V. Themembersofthestudycommissionshallelectachairpersonandvice-chairpersonfrom
+34 among the members. The first meeting of the commission shall be called by the first-named senate
+35 member. Thecommissionshallmeetatsuchtimesandplacesasitmaydetermine. Thechairperson
+36 shall call special meetings upon the written request of any 3 commission members or upon the
+37 chairperson'smotion. Sevenmembersofthecommissionshallconstituteaquorum.
+
+SB75-ASINTRODUCED
+-Page3-
+1 VI. The commission shall report its findings and any recommendations for proposed
+2 legislation to the speaker of the house of representatives, the president of the senate, the house
+3 clerk,thesenateclerk,thegovernor,andthestatelibraryonorbeforeNovember1,2027.
+4 3 Prospective Repeal. RSA 187-A:46, relative to the commission to study university system of
+5 NewHampshirestrategicgovernanceandstatutorymodernization,isrepealed.
+6 4 EffectiveDate.
+7 I. Section3ofthisactshalltakeeffectNovember1,2027.
+8 II. Theremainderofthisactshalltakeeffectuponitspassage.

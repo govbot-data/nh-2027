@@ -1,0 +1,788 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB140-FN-ASINTRODUCED
+2027SESSION
+27-0172
+07/05
+140-FN
+HOUSEBILL
+ANACT adoptingtheuniformassignmentforbenefitofcreditorsact.
+SPONSORS: Rep. Lynn, Rock. 17; Rep. D. Mannion, Rock. 25; Rep. Kuttab, Rock. 17; Rep.
+Berch,Ches.6;Sen.Reardon,Dist15
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals the state's insolvency proceedings and assignments for the benefit of creditors
+chaptersandreplacesthemwiththeuniformassignmentforbenefitofcreditorsact.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB140-FN-ASINTRODUCED
+27-0172
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT adoptingtheuniformassignmentforbenefitofcreditorsact.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Uniform Assignment for Benefit of Creditors Act. Amend RSA by inserting
+2 afterchapter568thefollowingnewchapter:
+3 CHAPTER568-A
+4 UNIFORMASSIGNMENTFORBENEFITOFCREDITORSACT
+5 568-A:1 Title. This chapter may be cited as the Uniform Assignment for Benefit of Creditors
+6 Act.
+7 568-A:2 Definitions. Asusedinthischapter:
+8 I. “Affiliate”means:
+9 (a) A person that directly or indirectly owns, controls, or holds, with power to vote, 20
+10 percentormoreoftheoutstandingvotinginterestsofanotherperson,otherthanapersonthatholds
+11 theinterests:
+12 (1) In a fiduciary or agency capacity without sole discretionary power to vote the
+13 interests;or
+14 (2) Solelytosecureadebt,ifthepersonhasnotinfactexercisedthepowertovote;
+15 (b) Apersonwith20percentormoreoftheperson’soutstandingvotinginterestsdirectly
+16 orindirectlyowned,controlled,orheld,withpowertovote,byanotherperson;
+17 (c) A person whose business is operated under a lease or operating agreement by
+18 anotherperson,orapersonsubstantiallyallofwhoseassetsarecontrolledbytheotherperson;or
+19 (d) A person that operates the business or substantially all the assets of another person
+20 underaleaseoroperatingagreement.
+21 II. “Asset” means a legal or equitable interest in property of an assignor, regardless of the
+22 person holding or in possession, custody, or control of the property or where the property is located.
+23 Thetermshallnotinclude:
+24 (a) A legal or equitable interest in property restricted from assignment if the restriction
+25 is effective under other law, unless the other law permits assignment with the consent of another
+26 personandthepersonconsentstotheassignmentinamannerpermittedbytheotherlaw;or
+27 (b) If the assignor is an individual, a legal or equitable interest in property to the extent
+28 itisexemptfromlegalprocessunderotherlaw.
+29 III. “Assignedasset”meansanassettransferredunderanassignment.
+30 IV. “Assignee”meansapersontowhichassetsaretransferredunderanassignment.
+31 V. “Assignment”meansatransferbyapersonofalltheperson’sassetstoanotherpersonfor
+
+HB140-FN-ASINTRODUCED
+-Page2-
+1 thebenefitofthetransferor’screditors.
+2 VI. “Assignmentagreement”meansanagreementthattransfersorprovidesforatransferof
+3 alltheassignor’sassets.
+4 VII. “Assignment estate” means the assets held at a given time by the assignee under an
+5 assignment.
+6 VIII. “Assignor”meansapersonwhoseassetsaretransferredunderanassignment.
+7 IX. “Claim” means a creditor’s right to payment or to an equitable remedy, regardless of
+8 whether the right is reduced to judgment, liquidated, unliquidated, fixed, contingent, matured,
+9 unmatured,disputed,undisputed,legal,equitable,secured,orunsecured.
+10 X. “Cohabitant”meanseachof2individualsnotmarriedtoeachotherwholivetogetherasa
+11 coupleaftereachhasreachedtheageofmajorityorbeenemancipated.
+12 XI. “Creditor”meansapersonthathasaclaimagainstanassignedassetortheassignor.
+13 XII. “Electronic” means relating to technology having electrical, digital, magnetic, wireless,
+14 optical,electromagnetic,orsimilarcapabilities.
+15 XIII. “Good faith” means honesty in fact and the observance of reasonable commercial
+16 standardsoffairdealing.
+17 XIV. “Insider”shallinclude:
+18 (a) Inthecaseofanindividual:
+19 (1) Arelativeoftheindividual;
+20 (2) Partnership or limited liability company in which the individual is a general
+21 partnerormanagingmember;or
+22 (3) Anorganizationinwhichtheindividualisadirector,officer,orpersonincontrol;
+23 (b) Inthecaseofanorganization:
+24 (1) A director, officer, manager, or other person in control of or with controlling
+25 equityinterestintheorganization;
+26 (2) A partnership or limited liability company in which the organization is a general
+27 partnerormanagingmember;
+28 (3) Ageneralpartnerormanagingmemberoftheorganization;or
+29 (4) A relative of a general partner, managing member, director, officer, manager, or
+30 otherpersonincontroloforwithcontrollingequityinterestintheorganization;
+31 (c) Anaffiliate;or
+32 (d) Amanagingagentofanorganization.
+33 XV. “Lien” means an interest in an asset that secures payment or performance of an
+34 obligation.
+35 XVI. “Organization”meansapersonotherthananindividual.
+36 XVII. “Perfectedlien”meansalienon:
+37 (a) Real property other than fixtures on which a bona fide purchaser of the property
+
+HB140-FN-ASINTRODUCED
+-Page3-
+1 cannotacquireaninterestsuperiortotheinterestofthelienholder;or
+2 (b) Fixtures or property other than real property on which a creditor cannot acquire a
+3 lienbyattachment,levy,orthelikethatissuperiortotheinterestofthelienholder.
+4 XVIII. “Person” means an individual, estate, business or nonprofit entity, government or
+5 governmentalsubdivision,agency,orinstrumentality,orotherlegalentity. Thetermshallincludea
+6 protected series, however denominated, of an entity if the protected series is established under law
+7 that limits, or limits if conditions specified under law are satisfied, the ability of a creditor of the
+8 entity or of any other protected series of the entity to satisfy a claim from assets of the protected
+9 series.
+10 XIX. “Proof of claim” means a record a creditor submits to an assignee to evidence the
+11 creditor’sclaim.
+12 XX. “Record”meansinformation:
+13 (a) Inscribedonatangiblemedium;or
+14 (b) Storedinanelectronicorothermediumandretrievableinperceivableform.
+15 XXI. “Relative” means an individual related by affinity or consanguinity within the third
+16 degreeoracohabitant.
+17 XXII. “Securityinterest”meansaliencreatedbyanagreement.
+18 XXIII. “Send”,inconnectionwitharecordornotification,means:
+19 (a) To deposit in the mail, deliver for transmission, or transmit by any other usual
+20 meansofcommunication,withpostageorcostoftransmissionprovidedfor,addressedtoanyaddress
+21 reasonableunderthecircumstances;or
+22 (b) To cause the record or notification to be received within the time it would have been
+23 receivedifproperlysentundersubparagraph(a).
+24 XXIV. “Sign”means,withpresentintenttoauthenticateoradoptarecord:
+25 (a) Executeoradoptatangiblesymbol;or
+26 (b) Attach to or logically associate with the record an electronic symbol, sound, or
+27 process.
+28 XXV. “State” means a state of the United States, the District of Columbia, Puerto Rico, the
+29 United States Virgin Islands, or any other territory or possession subject to the jurisdiction of the
+30 UnitedStates. ThetermshallincludeafederallyrecognizedIndiantribe.
+31 XXVI. “Transfer”meansdisposingoforpartingwithanassetorwithaninterestinanasset,
+32 regardlessofwhetherthedispositionorpartingisindirect,conditional,orinvoluntary.
+33 568-A:3 Scope. Thischaptershallapplytoanassignmentmadebyanassignorthatis:
+34 I. Anorganizationwhoseprincipalplaceofbusinessisinthisstate;
+35 II. Anorganizationwhoseinternalaffairsaregovernedbyotherlawsofthisstate;
+36 III. Anindividualwhoseprincipalresidenceisinthisstate;
+37 IV. An organization wholly owned, directly or indirectly, by an assignor that satisfies
+
+HB140-FN-ASINTRODUCED
+-Page4-
+1 paragraphI,II,orIII;or
+2 V. Anorganizationthat:
+3 (a) Is partly owned, directly or indirectly, and controlled by an assignor that satisfies
+4 paragraphI,II,orIII;
+5 (b) Hasnoplaceofbusinessoremployees;and
+6 (c) Relies on the services the organization receives from an assignor that satisfies
+7 paragraphI,II,orIII.
+8 568-A:4 RequirementsforAssigneeandAssignmentAgreement.
+9 I. Anassigneeshallbeapersonthat:
+10 (a) Isnotacreditor,affiliate,orinsideroftheassignor;
+11 (b) Isnotanaffiliateorinsiderofacreditoroftheassignor;
+12 (c) Does not have a claim against the assignment estate, other than a claim for fees and
+13 expensestobepaidundertheassignmentagreement;
+14 (d) Does not have a material financial interest in the outcome of the assignment, other
+15 thanaclaimforfeesandexpensestobepaidundertheassignmentagreement;
+16 (e) Does not hold an equity interest in the assignor other than a noncontrolling interest
+17 inapubliclytradedcompany;
+18 (f) IsnotanaffiliateofapersonthatfailstosatisfyparagraphI,II,III,IV,orV;
+19 (g) Ifanindividual,hasitsprincipalresidenceinthisstate;and
+20 (h) Ifanorganization,hasitsprincipalplaceofbusinessinthisstate.
+21 II. A person that satisfies paragraph I shall not be precluded from being an assignee merely
+22 becausethepersonperformedservicesfortheassignorbeforetheassignment.
+23 III. An assignment agreement shall be in a record signed by the assignor and the assignee.
+24 Therecordshall:
+25 (a) Statethenameandaddressoftheassignorandoftheassignee;
+26 (b) Transferorprovideforatransferofalltheassignor’sassets;
+27 (c) Describetheassignedassetsinsufficientdetailtoidentifytheassets;
+28 (d) Provideforthedistributionoftheassignmentestate;
+29 (e) Describe the fees to be charged by the assignee in connection with the assignment,
+30 includingthebasisonwhichtheyaretobecalculated;and
+31 (f) Include a representation by the assignor, under penalty of perjury, that the assignor
+32 isassigningalltheassignor’sassets.
+33 IV. If an assignee relies in good faith on the assignor’s representation made under
+34 subparagraph III(f), all the assignor’s assets shall be deemed to be assigned, even if the
+35 representationisinaccurate.
+36 568-A:5 EffectofAssignment;WhenAssignmentAgreementEffective.
+37 I. An assignee shall obtain the rights, title, and interests of the assignor in the assigned
+
+HB140-FN-ASINTRODUCED
+-Page5-
+1 assets.
+2 II. If the assignor is an organization, an assignee shall obtain the rights, title, and interests
+3 oftheassignorinassetsacquiredaftertheassignment.
+4 III. Except as provided in RSA 568-A:10, II(l), an assignee shall take each assigned asset
+5 subjecttoanexistinginterestintheassetheldbyanotherperson.
+6 IV. An assignee shall hold the assigned assets subject to the assignee’s duties under RSA
+7 568-A:9.
+8 V. An assignment shall be subject to other laws under which the assignment may be
+9 fraudulentorotherwisevoidable.
+10 VI. The effective dateof anassignment agreement shall be thedate theagreement is signed
+11 by the last party to the agreement that is required to sign the agreement unless a later date is
+12 identifiedintheagreementastheeffectivedate.
+13 568-A:6 Filing,Recording,andTitleTransferRequirements.
+14 I. Inthissection,“financingstatement”hasthesamemeaningasinRSA382-A:9-102(a)(39).
+15 II. An assignee of a legal or equitable interest in personal property may file a financing
+16 statementinthefilingofficeof:
+17 (a) ThisstateestablishedforpurposesofRSA382-A:9-502(a)(2);
+18 (b) Anyotherstateinwhich:
+19 (1) The assignor would be located under RSA 382-A:9-307 if the assignor were a
+20 debtorforthepurposeofthatsection;or
+21 (2) Anassetoftheassignmentestatemaybelocated.
+22 III. A financing statement filed under paragraph II shall indicate that it is filed in
+23 connectionwithanassignment.
+24 IV. WhenfilingafinancingstatementunderparagraphII,theassigneeshall:
+25 (a) Attachacopyoftheassignmentagreementtothefinancingstatement;or
+26 (b) State on the financing statement that a copy of the assignment agreement is
+27 availableonrequesttotheassignee.
+28 V. AfinancingstatementfiledunderparagraphIImay:
+29 (a) Designatetheassignoras“debtor”andtheassigneeas“securedparty”;or
+30 (b) Usetheterms“assignor”and“assignee”orwordsofsimilarimport.
+31 VI. The filing of a financing statement under paragraph II shall not itself be a factor in
+32 determining whether an asset secures an obligation. The rights of the assignee under the
+33 assignment shall not be affected if the assignee does not file a financing statement under paragraph
+34 II.
+35 VII. An assignee of a legal or equitable interest in real property shall record the assignment
+36 of the interest or notice of the assignment under the real estate recording law of the jurisdiction
+37 wherethepropertyislocated.
+
+HB140-FN-ASINTRODUCED
+-Page6-
+1 VIII. Anassigneeshallcomplywithotherlawgoverningthetransferoftitletoanasset.
+2 IX. By signing an assignment agreement, the assignor shall authorize the assignee to take
+3 theactionsrequiredbythissection.
+4 X. A transfer of real property pursuant to an assignment valid under this chapter shall not
+5 constituteaneventwhichmakesthetransfersubjecttotaxationunderRSA78-B.
+6 568-A:7 NotificationtoCreditors.
+7 I. Unlessacreditorwaivesinasignedrecordtherighttonotification,anassigneeshallsend
+8 a notification of the assignment to each creditor known to the assignee within a reasonable time not
+9 toexceed30daysaftertheeffectivedateoftheassignmentagreement.
+10 II. Thenotificationshall:
+11 (a) Beinarecordsignedbytheassignee;
+12 (b) Include the assignee’s name, address, and other contact information reasonably
+13 necessarytocommunicatewiththeassignee;
+14 (c) Provide reasonable instructions for submitting a proof of claim using the method
+15 establishedbytheassigneeunderRSA568-A:9,II(e);and
+16 (d) Identify the date established under RSA 568-A:9, II(f) by which each creditor whose
+17 claim is not otherwise allowed without a timely proof of claim under this chapter shall submit a
+18 proofofclaim.
+19 III. An assignee shall use reasonable means to provide the information in paragraph II to
+20 unknowncreditors,includingbyanymeanstheassignorregularlyusedto:
+21 (a) Provideinformationtotheassignor’screditors;or
+22 (b) Communicateinformationabouttheassignor,otherthanadvertising,tothepublic.
+23 568-A:8DutiesofAssignor.
+24 I. Subject to RSA 568-A:23, an assignor has a duty to take all reasonable actions necessary
+25 fortheassigneetoadministertheassignment,theassignedassets,andtheassignmentestate.
+26 II. InfurtheranceofthedutyunderparagraphI,theassignorshall:
+27 (a) Preserve and turn over to the assignee the assigned assets in the assignor’s
+28 possessionorcontrol;
+29 (b) Provide to the assignee information reasonably necessary to administer the
+30 assignment,theassignedassets,andtheassignmentestate;
+31 (c) Sign any record reasonably necessary to transfer an assigned asset and comply with
+32 anynotarizationrequiredunderotherlaw;
+33 (d) Designate, and provide the assignee with the name, address, and other contact
+34 information reasonably necessary to communicate with, an appropriate person willing and able to
+35 act as a representative on behalf of the assignor as may be reasonably necessary to administer the
+36 assignment,theassignedassets,andtheassignmentestate;
+37 (e) If the assignment includes a legal or equitable interest in real property or titled
+
+HB140-FN-ASINTRODUCED
+-Page7-
+1 personalproperty,cooperatewiththeassigneeintakingactionsunderRSA568-A:6;
+2 (f) On or as soon as practicable after the effective date of the assignment agreement,
+3 providetheassignee:
+4 (1) Alistofallassets;
+5 (2) A list of all the assignor’s employees, including those whose employment is
+6 terminatedinconnectionwiththeassignment;and
+7 (3) A list of all the assignor’s known creditors, including, for each creditor, the
+8 creditor’s address and other contact information reasonably necessary to communicate with the
+9 creditor;
+10 (g) Verify under penalty of perjury the accuracy of the lists required under
+11 subparagraph(f);
+12 (h) With respect to a legal or equitable interest in property restricted from assignment,
+13 cooperate with the assignee to obtain consent from a person whose consent to assign the interest is
+14 necessaryunderotherlaw;and
+15 (i) Helptheassigneeasrequiredbytheassignmentagreement.
+16 III. The duties in this section shall also apply to a representative designated under
+17 subparagraphII(d).
+18 568-A:9 DutiesofAssignee.
+19 I. Subject to RSA 568-A:23, an assignee shall have afiduciary duty tothe assignment estate
+20 forthebenefitofcreditors:
+21 (a) Ofloyalty,includingthedutytomanagetheassignmentingoodfaith;
+22 (b) TousereasonablecaretomaximizedistributionsunderRSA568-A:15;and
+23 (c) To wind up the assignment under RSA 568-A:19 in a manner compatible with the
+24 bestinterestsoftheassignmentestateandcreditors.
+25 II. Without limitation on the duties under paragraph I, and subject to RSA 568-A:23, the
+26 assigneeshallalsohaveadutyto:
+27 (a) Maintainaseparatedepositaccountforfundsrelatedtotheassignment;
+28 (b) Collectonordisposeofeachassignedasset,unlesstheassigneedeterminesitismore
+29 economicallyefficienttoabandontheasset;
+30 (c) Prepare and retain appropriate business records, including a record of each receipt,
+31 disbursement,andcollectiononordispositionofanassignedasset;
+32 (d) Pay administrative expenses of the assignment estate, to the extent the assignment
+33 estatehassufficientunencumberedassets;
+34 (e) Establishamethod thatis reasonablydesigned topermitacreditor tosubmit aproof
+35 ofclaim;
+36 (f) Establish a single date by which creditors whose claims are not otherwise allowed
+37 withouttimelyproofsofclaimunderthischaptershallsubmitproofsofclaim,whichshallbenotless
+
+HB140-FN-ASINTRODUCED
+-Page8-
+1 than90daysnormorethan210daysaftertheeffectivedateoftheassignmentagreement;
+2 (g) Unlessaclaimwouldreceiveminimalornodistributionwithoutregardtotheclaim’s
+3 validity or asserted priority, examine the validity and priority of claims against the assignment
+4 estate and, if necessary, consult with the representative designated by the assignor under RSA 568-
+5 A:8,II(d);
+6 (h) At least every 6 months, provide to each creditor a summary of the assets, liabilities,
+7 andexpensesoftheassignmentestate;
+8 (i) Comply with all requirements of the Internal Revenue Service and state and local
+9 taxingauthorities;
+10 (j) Send a notification to each creditor of the assignee’s compensation and any change in
+11 themethod of determiningthe assignee’s compensation from the method provided inthe assignment
+12 agreement;
+13 (k) SendafinalaccountingunderRSA568-A:19,I;and
+14 (l) Complywiththeotherrequirementsimposedontheassigneeunderthischapter.
+15 568-A:10 PowersofAssignee.
+16 I. An assignee shall have the powers necessary or appropriate to perform the assignee’s
+17 duties.
+18 II. Unless the assignment agreement expressly provides otherwise, the assignee shall have
+19 powerto:
+20 (a) Operate an existing business that uses an assigned asset, including preservation of
+21 theassetandcollectionon,orthesale,lease,license,orotherdispositionof,theasset;
+22 (b) Incur secured or unsecured debt and pay expenses incidental to the exercise of the
+23 powerundersubparagraph(a);
+24 (c) Assertaright,claim,causeofaction,ordefensetheassignorcouldhaveassertedthat
+25 relatestotheassignmentestate;
+26 (d) Engage professionals, including a professional previously engaged by the assignor, to
+27 give advice, to prosecute or defend litigation, or for other purposes as the assignee considers
+28 appropriate,andpayprofessionalsreasonablefeesforservicesfromtheassignmentestate;
+29 (e) Collect on, or sell, lease, license, or otherwise dispose of, an asset of the assignment
+30 estateregardlessofwhethertheassetissubjecttoalienorotherencumbrance;
+31 (f) Exercise a right to redeem an asset of the assignment estate that is subject to a
+32 mortgage,deedoftrust,securityinterest,oranotherencumbrance;
+33 (g) Settleamatterinvolvingadebtoroftheassignor;
+34 (h) Prosecute or defend a litigation pending on the effective date of the assignment
+35 agreementinfavoroforagainsttheassignorinthemannerandwiththesameeffectastheassignor
+36 couldhavedoneiftheassignmenthadnotbeenmade;
+37 (i) Recover an asset in the manner and with the same effect as the assignor could have
+
+HB140-FN-ASINTRODUCED
+-Page9-
+1 doneiftheassignmenthadnotbeenmade;
+2 (j) Settleclaimsagainsttheassignmentestate;
+3 (k) Abandonanassignedasset;
+4 (l) Subject to paragraphs III and V, avoid a transfer or the incurrence of an obligation
+5 whicha creditor that has filed a proof of claim could have avoided under other law if the assignment
+6 hadnotbeenmade;and
+7 (m) Investfunds,subjecttoapplicableprudentinvestorstandardsunderotherlaw.
+8 III. The power under subparagraph II(l) shall be exclusive to the assignee with respect to a
+9 creditor that submits a proof of claim. A recovery by the assignee in the exercise of this power shall
+10 be for the benefit of the assignment estate but may not exceed the amount, asset, or other value the
+11 creditorcouldhaveobtainedbytheavoidance.
+12 IV. Forthepurposeofexercisingtheassignee’spowerundersubparagraphII(l),exercisinga
+13 voidable-transaction remedy, or otherwise establishing the priority of the assignee’s interest, an
+14 assigneehasalienontheassignmentestateandthestatusof:
+15 (a) A lien creditor under RSA 382-A:9-102(a)(52)(B) as to an asset that is a legal or
+16 equitableinterestinpersonalpropertyorfixtures;
+17 (b) A bona fide purchaser or an attaching or judgment lien creditor without actual,
+18 constructive, or inquiry notice under RSA 477:3-a as to an asset that is a legal or equitable interest
+19 inrealproperty,otherthanfixtures,locatedinthisstate;and
+20 (c) A bona fide purchaser or an attaching or judgment lien creditor without actual,
+21 constructive, or inquiry notice under the law of another state as to an asset that is a legal or
+22 equitableinterestinrealproperty,otherthanfixtures,locatedintheotherstate.
+23 V. An assignee’s power under subparagraph II(l) to avoid a transfer made before the
+24 effective date of the assignment agreement, under or in connection with a swap agreement,
+25 securities contract, commodity contract, forward contract, repurchase agreement, or master netting
+26 agreement, shall be limited to the extent a trustee would not have the power to avoid the transfer
+27 undertheBankruptcyCode,11U.S.C.Section101etseq.asamended.
+28 VI. An assignee shall exercise the powers under this section consistent with the assignee’s
+29 fiduciarydutyunderRSA568-A:9,I(a).
+30 568-A:11 AllowedClaim.
+31 I. Anassigneeshallallowacreditor’sclaimif:
+32 (a) ThecreditorsubmitsaproofofclaimincompliancewithRSA568-A:13;and
+33 (b) The assignee does not dispute the claim under RSA 568-A:12 before final
+34 distribution.
+35 II. Anassigneemay:
+36 (a) Allow a claim, pay a known liquidated claim, or accept a notice to the assignee of a
+37 claim received by the date established by the assignee under RSA 568-A:9, II(f) even if the creditor
+
+HB140-FN-ASINTRODUCED
+-Page10-
+1 doesnotsubmitaproofofclaim;or
+2 (b) Allow and pay a claim evidenced by a late-filed proof of claim if the assignee
+3 determinesthereisareasonablebasisforexcusingthelatefiling.
+4 III. Any unsecured portion of an allowed claim shall be valued as of the effective date of the
+5 assignmentagreement.
+6 IV. A creditor’s claim shall be allowed if the creditor succeeds in a dispute under RSA 568-
+7 A:12,II.
+8 V. Subject to paragraph VI, after expiration of the time for submitting a proof of claim, the
+9 assignee shall create a complete list of creditors that have submitted a proof of claim in compliance
+10 withRSA568-A:13. Foreachcreditor’sclaim,thelistshallstate:
+11 (a) Theamountoftheclaim,iftheamountisknowntotheassignee;and
+12 (b) Whether the claim is secured or unsecured and, if secured, describe the collateral for
+13 theclaim.
+14 VI. If a class of creditors will receive no distribution on account of allowed claims, the
+15 assignee shall send a notice in a record to each creditor in that class that the creditor will receive no
+16 distributioninsteadofthelistrequiredinparagraphV.
+17 VII. If requested by a creditor or other party with an interest in the assignment estate, the
+18 assignee shall provide the list created under paragraph V to the person making the request to the
+19 extent permitted by privacy laws and subject to any privacy safeguards the assignee determines in
+20 theassignee’sbusinessjudgmentarereasonablynecessary.
+21 568-A:12 DisputedandDisallowedClaims.
+22 I. Anassigneemaydisputeacreditor’sclaimbeforefinaldistributionbysendingnotification
+23 inarecordstatingthenatureoftheassignee’sdisputetothecreditor.
+24 II. If a dispute cannot be resolved consensually, the assignee may commence a proceeding
+25 under RSA 568-A:21 to disallow the claim. The assignee shall commence the proceeding before final
+26 distributionunderRSA568-A:15. Iftheproceedingisnotfiledbeforefinaldistribution,theassignee
+27 shallallowtheclaimunderRSA568-A:11.
+28 III. An assignee shall create a dollar-for-dollar reserve for the estimated amount of the
+29 potentialdistributiononadisputedclaim.
+30 IV. Subject to paragraph II, an assignee shall disallow a claim for reimbursement or
+31 contribution of a person that is liable with the assignor on, or that has secured, the claim, to the
+32 extent:
+33 (a) Theclaimagainsttheassignmentestateisdisallowed;
+34 (b) Theclaimforreimbursementorcontributioniscontingentasofthetimeofallowance
+35 ordisallowance;or
+36 (c) Thepersonassertsarightofsubrogationtotherightsofacreditor.
+37 V. A claim for reimbursement or contributionof apersonliable withtheassignor on, or that
+
+HB140-FN-ASINTRODUCED
+-Page11-
+1 has secured, the claim that becomes fixed after the effective date of the assignment agreement shall
+2 be determined, and shall be allowed or disallowed, subject to paragraph II, as if the claim had
+3 becomefixedbeforetheeffectivedateoftheassignmentagreement.
+4 VI. Anassigneemayreconsidertheassignee’sdecisiontoallowordisallowaclaimforcause.
+5 If a reconsidered claim is allowed under RSA 568-A:11, before the assignee makes additional
+6 payments or transfers to other creditors that are equal or junior in priority under RSA 568-A:15 to
+7 the reconsidered claim, the creditor with the reconsidered claim shall receive a payment or transfer
+8 in an amount proportionate in value to the payments or transfers already received by the other
+9 creditors. This paragraph shall not modify the assignee’s right under other law to recover from a
+10 creditor an excess payment or transfer made to the creditor. If a reconsidered claim is disallowed,
+11 theassigneeshallcomplywithparagraphsIIandIII.
+12 568-A:13 ProofofClaim.
+13 I. Aproofofclaimshall:
+14 (a) State the name, address, and other contact information reasonably necessary to
+15 communicatewiththecreditor;
+16 (b) Statetheamountoftheclaim;
+17 (c) Brieflystatethenatureoftheclaim;
+18 (d) Identifyanyassetoftheassignmentestatesecuringtheclaim;
+19 (e) Besignedbythecreditorunderpenaltyofperjury;
+20 (f) Includeacopyofarecord,ifany,onwhichtheclaimisbased;
+21 (g) BesubmittedusingthemethodestablishedunderRSA568-A:9,II(e);and
+22 (h) BesubmittedbythedateestablishedbytheassigneeunderRSA568-A:9,II(f).
+23 II. A proof of claim submitted in compliance with this section shall be prima facie evidence
+24 ofthevalidityandamountoftheclaim.
+25 III. The submission by a creditor of a proof of claim in compliance with this section shall
+26 constitutethecreditor’s:
+27 (a) ConsenttothejurisdictionofthecourtunderRSA568-A:21;and
+28 (b) Assignmenttotheassigneeofanyrightofthecreditortobringavoidabletransaction
+29 actionrelatingtothecreditor’sclaim.
+30 568-A:14 RightsofTransferees.
+31 I. Anassignee’sdispositionofanassetshall:
+32 (a) Transfertoatransfereeforvaluealloftheassignee’srightsintheasset;
+33 (b) Discharge the assignee’s lien and, to the extent the assignment creates a security
+34 interestinfavoroftheassignee,theassignee’ssecurityinterest;and
+35 (c) Discharge any subordinate security interest or other lien subordinate to the
+36 assignee’slien.
+37 II. Atransfereethatactsingoodfaithshalltakefreeoftherightsandinterestsdescribedin
+
+HB140-FN-ASINTRODUCED
+-Page12-
+1 paragraph I, even if the assignee fails to comply with this chapter or the requirements of a judicial
+2 proceeding.
+3 III. IfatransfereedoesnottakefreeoftherightsandinterestsdescribedinparagraphI,the
+4 transfereeshalltaketheassetsubjectto:
+5 (a) Theassignee’srightsintheassetsoftheassignmentestate;
+6 (b) Theassignee’slienand,ifapplicable,securityinterest;and
+7 (c) Anyothersecurityinterestorotherlien.
+8 IV. Unless otherwise provided in a record, any warranty arising by operation of other law
+9 shallbedisclaimedtotheextentpermittedbyotherlaw.
+10 V. If a subordinate security interest or other lien is discharged under this section, the
+11 assignee may file a record with the official or office responsible for maintaining an official filing,
+12 recording, registration, or certificate-of-title system covering the asset secured by the security
+13 interest or other lien. The record shall state that the security interest or other lien is discharged as
+14 asubordinatesecurityinterestorotherlieninconnectionwithadispositionunderanassignmentfor
+15 thebenefitofcreditorsoftheassignorwhoseassetissubjecttothesecurityinterestorotherlien.
+16 568-A:15 Distributions.
+17 I. Inthissection,“protectedsecuredcreditor”meansasecuredcreditorwhoselien:
+18 (a) Isaperfectedlien;
+19 (b) CannotbeavoidedbytheassigneeunderRSA568-A:10,II(l);and
+20 (c) Isnotsubordinatetotheassignee’slien.
+21 II. Except as provided in RSA 568-A:16, the assignee shall pay claims from the assignment
+22 estateallowedunderRSA568-A:11intheorderofprioritystatedinthissection.
+23 III. Unless otherwise agreed between the assignee and a protected secured creditor, before
+24 distributions under paragraphs IV, V, VI, and VII, and in accordance with the priorities of creditors
+25 with liens under other law, the protected secured creditor shall receive the asset or the proceeds
+26 from the collection on or disposition of the asset to the extent of the value of the protected secured
+27 creditor’s interest in the asset, less the assignee’s reasonable and necessary expenses of preserving
+28 or disposing of the asset to the extent the expenses benefit the protected secured creditor and are
+29 incurred with the protected secured creditor’s consent or acquiescence. The protected secured
+30 creditor shall have an unsecured claim under subparagraph VII(b) for the amount of the claim that
+31 remains after deducting the amount or value of an asset the protected secured creditor receives
+32 under this paragraph. To the extent a claim is secured by an asset the value of which, after the
+33 deductions provided under this paragraph, is greater than the amount of the claim, the protected
+34 secured creditor may receive interest on the claim and any reasonable fees, costs, or charges
+35 providedforundertheagreementorotherlawunderwhichtheclaimarose.
+36 IV. AfterthedistributionsunderparagraphIII,theassigneeshallpaythenecessarycostsof
+37 theadministrationoftheassignmentestate. Thecostsshallinclude:
+
+HB140-FN-ASINTRODUCED
+-Page13-
+1 (a) Fees and reimbursements of the expenses of the assignee and any professionals
+2 engagedbytheassignee;
+3 (b) Post-assignmenttaxesincurredbytheassignee;
+4 (c) Post-assignmentrentincurredbytheassigneeinoccupyingpremisesonwhichassets
+5 oftheassignmentestatearelocatedorthebusinessoftheassignorisconducted;
+6 (d) Post-assignment lease payments incurred by the assignee in renting personal
+7 propertyusedinthebusinessoftheassignor;and
+8 (e) Amounts required to be paid under the assignment agreement for expenses of
+9 windinguptheassignmentunderRSA568-A:19.
+10 V. After the distributions under paragraphs III and IV, the assignee shall pay claims
+11 entitled to priority under federal law, including under 31 U.S.C. section 3713, as amended, from the
+12 assignmentestate.
+13 VI. After the distributions under paragraphs III, IV, and V, the assignee shall pay claims
+14 from the assignment estate for wages, salaries, or commissions earned not more than 180 days
+15 before the earlier of the effective date of the assignment agreement or the cessation of the assignor’s
+16 business. Paymentshallbelimitedtothegreaterof:
+17 (a) The amount of the claim allowed as a priority claim ahead of claims of other
+18 unsecuredcreditorsundertheBankruptcyCode,11U.S.C.section101etseq.,asamended;or
+19 (b) The amount allowed as a priority claim ahead of claims of other unsecured creditors
+20 underapplicablenon-bankruptcylaw.
+21 VII. AfterthedistributionsunderparagraphsIII,IV,V,andVI,eachcreditorshallreceivea
+22 distributionoftheassetsoftheassignmentestateinthefollowingorderofpriority:
+23 (a) Unsecured claims entitled to priority ahead of claims of other unsecured creditors
+24 underotherlaw;and
+25 (b) Unsecuredclaimsnotentitledtopriority.
+26 VIII. If the assets available for distribution to claims with equal priority under paragraph
+27 VII are insufficient to pay the total amount of the claims with that priority, each creditor with a
+28 claim with that priority shall receive a pro rata distribution of the available assets based on the
+29 proportion the amount of the creditor’s claim bears to the total amount of the claims with that
+30 priority.
+31 IX. If the claims entitled to the distribution under paragraphs III, IV, V, VI, and VIII are
+32 paidinfull,theresidueshallbedistributedtoallowedclaimsevidencedbyalate-filedproofofclaim,
+33 other than a late-filed claim allowed by the assignee under RSA 568-A:11, II(b), and, after the
+34 allowed claims evidenced by a late-filed proof of claim have been paid in full, as provided in the
+35 assignmentagreement.
+36 X. An assignee may make interim distributions after considering future expenses and the
+37 reservesfordisputedclaimsestablishedunderRSA568-A:12,III.
+
+HB140-FN-ASINTRODUCED
+-Page14-
+1 568-A:16 ClaimSubordination.
+2 I. A subordination agreement shall be enforceable under this chapter to the same extent the
+3 agreementisenforceableunderotherlaw.
+4 II. Subject to paragraph III, the following claims shall be subordinate to a claim or interest
+5 that is senior or equal in priority to a claim or interest represented by a security or other equity
+6 interestintheassignororanaffiliateoftheassignor:
+7 (a) A claim arising from rescission of a purchase or sale of the security or other equity
+8 interest;
+9 (b) A claim for damages arising from the purchase or sale of the security or other equity
+10 interest;and
+11 (c) A claim for reimbursement or contribution allowed on account of the rescission or
+12 damageclaim.
+13 III. If the security is common stock or another common equity interest, a claim subject to
+14 subordination under subparagraph II(b) shall have the same priority as common stock or another
+15 commonequityinterest.
+16 568-A:17 Liability.
+17 I. Anassignorshallnotbepersonallyliableforanactoromissionbytheassignee.
+18 II. Anassigneeshallnotbepersonallyliableforanactoromissionbytheassignor.
+19 III. ArepresentativedesignatedbyanassignorunderRSA568-A:8,II(d)shallbeexculpated
+20 to the same extent as a person acting on behalf of the assignor under other law had there been no
+21 assignment, except for an act or omission resulting from the representative’s gross negligence or
+22 willfulmisconduct.
+23 IV. A term of an assignment agreement relieving the assignee of liability shall be
+24 unenforceable to the extent the agreement relieves the assignee of liability for an act or omission
+25 committed in bad faith or with reckless indifference to the purposes of the assignment or the
+26 interestsofthecreditorsoftheassignmentestate.
+27 V. Subject to paragraph VI, an assignee shall be personally liable for breach of a fiduciary
+28 dutyunderRSA568-A:9,I.Iftheassigneeisliable:
+29 (a) The assignee shall bepersonallyliabletoacreditorfor anindividualized harm tothe
+30 creditoriftheharmisnotsharedbyallcreditorsoraclassofcreditors;and
+31 (b) Theassigneeshallbepersonallyliabletotheassignmentestateforaharmsharedby
+32 allcreditorsoraclassofcreditors.
+33 VI. An assignee shall not be liable if, in the performance of the assignee’s duties and
+34 exerciseoftheassignee’spowers,theassigneereliesingoodfaithon:
+35 (a) Arecordoftheassignor;
+36 (b) Information, an opinion, a report, or a statement presented to the assignee by the
+37 assignor’s officer or employee, a committee of the assignor’s board of directors, an independent
+
+HB140-FN-ASINTRODUCED
+-Page15-
+1 directorormanageroftheassignor,oranotherrepresentativeoftheassignor;or
+2 (c) Information, an opinion, a report, or a statement presented to the assignee by
+3 another person that has been selected with reasonable care by or on behalf of the assignee as to a
+4 matter the assignee reasonably believes is within the other person’s professional or expert
+5 competence.
+6 568-A:18 AssigneeRemoval;SuccessorAssignee.
+7 I. The assignor or a creditor may request the superior court to remove the assignee if the
+8 assignororcreditorhasareasonablebeliefthatgroundsforremovalexistunderparagraphII.
+9 II. After arequest under paragraphI. or onthecourt’s initiativeinanactionpending before
+10 thecourtunderRSA568-A:21,thecourtmayremoveanassignee:
+11 (a) For cause, including the assignee’s fraud, dishonesty, incompetence, gross
+12 mismanagement,orfailuretocomplywiththischapter;or
+13 (b) Ifremovaloftheassigneebestservestheinterestsofthecreditors.
+14 III. After an assignee resigns, or is removed, dies, or becomes incapacitated, a successor
+15 assignee provided for in the assignment agreement shall become the assignee, unless the successor
+16 assignee is not eligible to be an assignee under RSA 568-A:4, I or is subject to removal under
+17 paragraphII. Acourtshallappointasuccessorassigneeif:
+18 (a) Theassignmentagreementdoesnotprovideforasuccessorassignee;or
+19 (b) The successor assignee provided for in the assignment agreement is ineligible to be
+20 anassigneeunderRSA568-A:4,IorissubjecttoremovalunderparagraphII.
+21 IV. Subject to RSA 568-A:17, an assignee that resigns, or is removed, dies, or becomes
+22 incapacitated, shall be discharged from the assignee’s duties under this chapter when the assignee,
+23 orarepresentativeofadeceasedorincapacitatedassignee:
+24 (a) Accounts for and turns over to the successor assignee all assets of the assignment
+25 estate;and
+26 (b) Submits to creditors a report summarizing the receipts and disbursements made
+27 duringtheserviceoftheassignee.
+28 V. Subject to an applicable privilege, a court may order an attorney, accountant, or other
+29 person that has information in a record relating to the assignment estate or the assignor’s financial
+30 affairstoturnoverordisclosetherecordtothesuccessorassignee.
+31 568-A:19 WindingUp.
+32 I. On completion of an assignee’s duties, the assignee shall send a creditor whose claim is
+33 allowed under RSA 568-A:11, and not satisfied in full, a final accounting sufficient to inform the
+34 creditorofallmaterialaspectsoftheassignment,including:
+35 (a) Adescriptionoftheactionstakenbytheassigneeundertheassignment;
+36 (b) A summary of the assets received by the assignee at the commencement of the
+37 assignmentandtheassetsreceivedbytheassigneeduringtheassignment;
+
+HB140-FN-ASINTRODUCED
+-Page16-
+1 (c) A summary of disbursements made by the assignee during the assignment for the
+2 purpose of administering the assignment estate, including the fees charged by the assignee, and
+3 paymentstoprofessionals,forrent,andforbusinesspurchases;
+4 (d) Asummaryofcollectionsanddispositionsofassetsbytheassignee;
+5 (e) Asummary of distributions madeor proposed to bemade bythe assignee for creditor
+6 claims;
+7 (f) A description of additional work to be done by the assignee to complete the
+8 administrationoftheassignmentestateandthedistributionsunderRSA568-A:15;and
+9 (g) Otherinformationconsideredreasonablynecessarybytheassignee.
+10 II. Except as otherwise provided in the final accounting or if the assignee has not fulfilled
+11 the assignee’s duties under this chapter, the assignee shall be discharged from the assignee’s duties
+12 under this chapter when the assignee sends the final accounting and distributes all the assets of the
+13 assignmentestate.
+14 III. If the final accounting describes additional work under subparagraph I(f), the assignee
+15 shallexercisethepowersappropriatetocompletethework.
+16 568-A:20 InterstateMatters.
+17 I. Subject to paragraph II, an assignment made under the law of another state shall be
+18 recognized and enforced on an issue if the result for the issue would be substantially similar to the
+19 resultfortheissueiftheassignmenthadbeenmadeunderthischapter.
+20 II. If a claim for wages, salaries, or commissions or a claim of a governmental unit exists in
+21 another state, for the purpose of determining the priority of the claim under RSA 568-A:15, VI(b),
+22 theassigneeshallusetheamountassertedordeterminedunderthelawoftheotherstate.
+23 III. If an assignee determines that a creditor should receive the treatment the creditor
+24 would receive under an assignment made under the law of another state, the assignee may treat the
+25 creditorasthecreditorwouldbetreatedintheotherstate.
+26 568-A:21 CourtAction.
+27 I. The superior court may hear and resolve a matter involving the administration of an
+28 assignmentortheexerciseofanassignee’spowersandduties,includingarequestforinstructionsor
+29 approvalortodeclarerights.
+30 II. Without limiting the rights of the assignee or a creditor or other interested person to
+31 requestthecourttohearorresolveamatterunderparagraphI,onrequestoftheassignee,thecourt
+32 may issue an order relating to the administration of the assignment or the exercise of the assignee’s
+33 powersandduties,includinganorderfordispositionofanassetortheincurrenceofanobligation.
+34 III. Acceptance of the assignment by the assignee shall constitute the assignee’s consent to
+35 thejurisdictionofthecourt.
+36 568-A:22 AncillaryAssignee.
+37 I. Subject to other laws of this state governing a person from another state serving as a
+
+HB140-FN-ASINTRODUCED
+-Page17-
+1 fiduciary in this state, the superior court may appoint a person serving as an assignee in an
+2 assignment in another state, or the person’s nominee, as an ancillary assignee relating to assigned
+3 assetslocatedinthisstateorsubjecttothejurisdictionofacourtinthisstate,if:
+4 (a) The person or nominee would be eligible to serve as an assignee under RSA 568-A:4;
+5 and
+6 (b) The appointment furthers the person’s possession, custody, control, or disposition of
+7 anassignedassetundertheassignmentintheotherstate.
+8 II. The court may issue an order that implements an order entered in another state
+9 appointingordirectinganassigneeorotherwiseconcerninganassignmentintheotherstate.
+10 III. Unless the court orders otherwise, an ancillary assignee appointed under paragraph I
+11 shallhavetherights,powers,anddutiesofanassigneeappointedunderthischapter.
+12 IV. Apersoninpossession,custody,orcontrolofanassignedassetinthisstate,otherthana
+13 creditorholdingalienorarightofsetofforrecoupmentrelatingtotheasset,shall,onnotificationin
+14 a record by an ancillary assignee appointed under paragraph I, turn over the asset to the ancillary
+15 assignee.
+16 568-A:23 ProvisionsVariablebyAgreement.
+17 (a) Except as provided in this section and RSA 568-A:10, II, the provisions of this
+18 chaptermaynotbevariedbyagreement.
+19 (b) The duties under RSA 568-A:8, I and RSA 568-A:9, I may not be disclaimed by
+20 agreement. Anassignor and theassignee may determinebyagreement thestandards measuring the
+21 fulfillment of the duties of the assignor under RSA 568-A:8 and the assignee under RSA 568-A:9 if
+22 thestandardsarenotmanifestlyunreasonable.
+23 (c) Except as provided in RSA 568-A:17, IV, the assignment agreement may limit the
+24 assignee’s liability under RSA 568-A:17 and may require the assignee to be indemnified by the
+25 assignmentestate.
+26 (d) Except as provided under RSA 568-A:7, I, whenever this chapter requires an action
+27 to be taken within a reasonable time, a time not manifestly unreasonable may be fixed by
+28 agreement.
+29 (e) Theassignmentagreementmayprovidefordutiesoftheassigneeinadditiontothose
+30 inthischapter.
+31 568-A:24 Uniformity of Application and Construction. In applying and construing this uniform
+32 act,acourtshallconsiderthepromotionofuniformityofthelawamongstatesthatenactit.
+33 568-A:25 Relation to Electronic Signatures in Global and National Commerce Act. This chapter
+34 modifies, limits, or supersedes the Electronic Signatures in Global and National Commerce Act, 15
+35 U.S.C. section 7001 et seq., as amended, but shall not modify, limit, or supersede 15 U.S.C. section
+36 7001(c),orauthorizeelectronicdeliveryofanyofthenoticesdescribedin15U.S.C.section7003(b).
+37 568-A:26 Severability. If a provision of this chapter or its application to a person or
+
+HB140-FN-ASINTRODUCED
+-Page18-
+1 circumstance is held invalid, the invalidity shall not affect another provision or application that can
+2 begiveneffectwithouttheinvalidprovision.
+3 2 Applicability.
+4 I. RSA 568 shall apply to insolvency proceedings that began before the effective date of this
+5 act,asprovidedinRSA568:56.
+6 II. RSA 568-A, as inserted by section 1 of this act, shall apply to an assignment subject to
+7 568-A,asprovidedinRSA568-A:3,madeonoraftertheeffectivedateofthisact.
+8 3 Repeal. Thefollowingarerepealed:
+9 I. RSA568,relativetoinsolvencyproceedings.
+10 II. RSA569,relativetoassignmentsforthebenefitofcreditors.
+11 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0172
+12/15/2026
+HB 140-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT adopting the Uniform Assignment for Benefit of Creditors Act.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may decrease state and local revenues and increase state expenditures, but it does not include an
+appropriation or authorize new positions. Any fiscal impact would need to be addressed either through the
+reallocationofexistingresources, amendingthis bill toaddfunding, or throughnew future budgetrequests as
+partoftheoperatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable
+Revenue $0 $0
+Decrease Decrease
+GeneralFundandEducationTrustFundandMealsandRoomsMunicipal
+RevenueFund(s)
+RevenueFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+Indeterminable Indeterminable
+PotentialCosts $0 $0 Increase,upto Increase,upto
+$500,000 $500,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable
+LocalRevenue $0 $0
+Decrease Decrease
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+This bill repeals RSA 568, relative to insolvency proceedings, and RSA 569, relative to assignments for the
+benefitofcreditors,andreplacesthemwithRSA568-A,theUniformAssignmentforBenefitofCreditorsAct.
+The bill establishes a nonjudicial process for liquidating assets and distributing proceeds to creditors in an
+establishedorderofpriority.
+The Department of Revenue Administration states the changes to the priority of state tax claims, reduced
+
+transparencyofliquidationproceedings,lackofgeneraljudicialoversight,anduncertaintyregardingtaxfiling
+andpaymentobligationsmayresultinreducedtaxcollectionsandincreasedadministrativecosts.
+TheDepartmentcurrentlyhasformsandautomatedprocessesinplaceforfederalbankruptcyproceedingsbut
+manually processes the limited number of assignments for the benefit of creditors. Should assignments under
+this bill become more frequent, the Department may incur additional personnel and administrative costs,
+includingcostsassociatedwithdevelopingnewformsandmodifyingitsRevenueInformationSystem(RIMS).
+TheDepartmentisunabletodeterminewhethertheseexpenditurescanbeabsorbedwithinitsexistingbudget.
+If they can not be absorbed there would be an indeterminable increase in General Fund expenditures. The
+Departmentstatesitisunabletoestimatetheadditionalworkloadresultingfromthisbill,butthefiscalimpact
+could range from less than $10,000, to close to $500,000, depending on the number of assignments and the
+amountofchangesneededinRIMStoaccommodatethese.
+The Department anticipates an indeterminable decrease in state tax revenues due to reduced collections of
+outstandingtaxliabilities,resultinginadecreaseinrevenuestotheGeneralFundandEducationTrustFund.
+A reduction in Meals and Rooms Tax collections may also result in a decrease in revenue to the Meals and
+RoomsMunicipalRevenueFundanddistributiontolocals.
+The Judicial Branch states this bill changes the jurisdiction for assignment for the benefit of creditors cases
+fromtheprobatedivisionofthecircuitcourttothesuperiorcourt,expandsthedefinitionofpersonseligibleto
+utilize these proceedings, and removes the requirement to first proceed under federal bankruptcy law. The
+Branch is aware of few, if any, proceedings under the existing statutes in state courts over the past ten years
+andanticipatesaslightincreaseinthenumberofcasesfiled.
+TheJudicialBranchstatesadditionaladministrativeresourceswillbenecessarytodevelopandmaintainforms
+andprovidetrainingtojudicialofficersandcourtstaff.TheBranchestimatesexpendituresoflessthan$10,000
+inFY2028,whichcanbeabsorbedwithinitsexistingbudget.Thefiscalimpactcouldbegreaterifthenumber
+ofproceedingsfiledinstatecourtsincreasessignificantly.
+SOURCE(S)
+DepartmentofRevenueAdministrationandJudicialBranch

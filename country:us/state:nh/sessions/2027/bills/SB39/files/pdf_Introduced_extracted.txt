@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB39-FN-ASINTRODUCED
+2027SESSION
+27-0808
+09/08
+39-FN
+SENATEBILL
+ANACT relativetothepenaltyfortheoffenseofdomesticviolence.
+SPONSORS: Sen. Chandley, Dist 11; Sen. Carson, Dist 14; Sen. Altschiller, Dist 24; Sen.
+Fenton, Dist 10; Sen. Gannon, Dist 23; Sen. McCarthy, Dist 16; Sen. McLaughlin,
+Dist 9; Sen. Prentiss, Dist 5; Sen. Reardon, Dist 15; Sen. Watters, Dist 4; Rep. D.
+Mannion, Rock. 25; Rep. Foote, Rock. 13; Rep. N. Murphy, Hills. 12; Rep. A.
+Murray,Hills.20
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillenhancesthepenaltyforsubsequentdomesticviolenceoffenses.
+Thisbillisarequestofthedepartmentofjustice.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB39-FN-ASINTRODUCED
+27-0808
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothepenaltyfortheoffenseofdomesticviolence.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 DomesticViolence;Penalty. AmendRSA631:2-b,IItoreadasfollows:
+2 II. Domestic violence is a class Amisdemeanor for the first offense,unless theperson uses
+3 or threatens to use a deadly weaponas defined inRSA 625:11, V, in the commissionof an offense, in
+4 which case it is a class B felony. Any person convicted of a violation of this section for a
+5 second or subsequent offense, whether the first offense was in this state or another state for
+6 areasonablyequivalentoffense,shallbeguiltyofaclassBfelony,unlessthepersonusesor
+7 threatens to use a deadly weapon as defined in RSA 625:11, V, in the commission of an
+8 offense,inwhichcaseitisaclassAfelony.
+9 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0808
+11/23/2026
+SB 39-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the penalty for the offense of domestic violence.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

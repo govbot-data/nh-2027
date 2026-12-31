@@ -1,0 +1,335 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB74-ASINTRODUCED
+2027SESSION
+27-0587
+04/09
+74
+SENATEBILL
+ANACT makingtechnicalcorrectionstocertainstatebuildingcodelaws.
+SPONSORS: Sen.Pearl,Dist17;Rep.Thibault,Merr.25
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillmakestechnicalcorrectionstocertainstatebuildingcodelaws.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB74-ASINTRODUCED
+27-0587
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT makingtechnicalcorrectionstocertainstatebuildingcodelaws.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Hampshire Building Code; State Building Code. Amend RSA 155-A:2, V-a and V-b to
+2 readasfollows:
+3 V-a. Any event tent erected on public or private property shall comply with the applicable
+4 provisions of the state building code and state fire code. [Notwithstanding paragraph V,] Counties,
+5 towns, cities, and village districts shall not adopt any rule, regulation, or ordinance regarding event
+6 tents erected on public or private property in addition to those established in the state building code
+7 and state fire code. A building permit shall not be required for a tent of any size erected as an
+8 accessorystructureonpropertythatisanowner-occupied,oneor2-familydwelling.
+9 V-b. [Notwithstanding paragraph V,] No county, city, town, village district, local land use
+10 board, or other subdivision of this state shall adopt any ordinance, regulation, code, or
+11 administrative practice that prohibits or restricts a person or entity from installing a safe and
+12 commercially available heating or other energy system of their choice or to engage the services of an
+13 energy provider of their choice to install, connect, or resupply such energy system. In this
+14 paragraph, "energy provider" means a qualified and licensed distributor of oil, propane, natural gas,
+15 orothercompanyorentitythatsuppliesenergyorrelatedservicestothepublic.
+16 2 New HampshireBuildingCode; Enforcement Mechanism. Amend RSA155-A:3, IIthroughVI
+17 toreadasfollows:
+18 II. Amendments to the state building code implementing the issuance of permits and the
+19 collection of fees pursuant to RSA 155-A:2, III, and the issuance of permits and certificates of
+20 occupancy pursuant to RSA 155-A:2, IV, or other administrative functions shall be reserved for the
+21 municipalities, provided they are not less stringent than the state building code and confirmed
+22 pursuant to [RSA 155-A:3, IV] RSA 155-A:3, VI. No amendments to the technical requirements of
+23 thestatebuildingcodearepermitted.
+24 III. At a minimum, the municipality shall ensure by ordinance that implementation and
+25 enforcementincludes:
+26 (a) The date of the first enactment of any building code regulations in the municipality
+27 andofeachsubsequentamendmentthereto.
+28 (b) Provision for the establishment of a building code board of appeals as provided in
+29 RSA155-A:3-d.
+30 (c) Provision for the establishment of the position of building official as provided in RSA
+31 155-A:3,III(d).
+
+SB74-ASINTRODUCED
+-Page2-
+1 (d) Thebuildingofficialshallhavetheauthorityto:
+2 (1) Acceptandreviewappropriateconstructiondocuments;
+3 (2) IssuebuildingpermitsasprovidedinRSA155-A:4;
+4 (3) Perform inspections as may be necessary to assure compliance with the state
+5 buildingcode;and
+6 (4) Issue[any]certificatesofoccupancy[asenactedpursuanttoparagraphIV].
+7 (e) A schedule of fees, or a provision authorizing the governing body to establish fees, to
+8 be charged for building permits, inspections, and for [any certificate] certificates of occupancy
+9 [enactedpursuanttoparagraphIV].
+10 IV. The regulations adopted pursuant to paragraph I [may] shall include a requirement for
+11 a certificate of occupancy to be issued prior to the use or occupancy of any building or structure that
+12 is erected, remodeled, or undergoes a change or expansion of use subsequent to the effective date of
+13 such requirement. The municipality shall be responsible for implementation and enforcement of the
+14 requirementunderthisparagraph.
+15 V. MunicipalEmployeesandDepartments.
+16 (a) Theprovisions of thischapter shall notbeconstruedtorestrict orencumber thelocal
+17 governing body's authority relative to the appointment, removal, or duties of municipal employees
+18 andtheorganizationofmunicipaldepartmentsexceptasotherwiseregulatedbystatute.
+19 (b) Any provision of the state building code that conflicts with existing local ordinances,
+20 regulations, policies, practices, or procedures regarding the appointment, removal, or duties of
+21 municipal employees and the organization of municipal departments shall not apply, provided that
+22 the ordinances, regulations, policies, practices, or procedures do not prevent effective enforcement of
+23 thestatebuildingcode.
+24 VI. Anyordinanceadoptedunder[paragraph]paragraphsIorIIbyalocallegislativebody
+25 shallbesubmittedtothestatebuildingcodereviewboardforreviewandconfirmation.
+26 3 New Hampshire Building Code; Enforcement Mechanism. Amend RSA 155-A:3, XIII to read
+27 asfollows:
+28 XIII. The provisions of paragraph [I] XII shall not apply to a residence which is occupied by
+29 the owner and his or her immediate family, unless the condition of such premises constitutes a clear
+30 andimminentdangertothelifeorhealthofpersonsotherthantheoccupantoroccupants.
+31 4 New Hampshire Building Code; Building Code Board of Appeals. Amend the section heading
+32 ofRSA155-A:3-dandRSA155-A:3-d,I-IIItoreadasfollows:
+33 155-A:3-d BuildingCodeBoardofAppealsandAppealsofMunicipalBuildingOfficials.
+34 I. The building code board of appeals shall hear and decide appeals of orders, decisions, or
+35 determinations made by the building official [or fire official] relative to the application and
+36 interpretation of the state building code or state fire code as defined in RSA 155-A:1. If the zoning
+37 board of adjustment or board of selectmen is acting as the building code board of appeals under RSA
+
+SB74-ASINTRODUCED
+-Page3-
+1 155-A:3,itsjurisdictionshallbelimitedtohearingappealsoflocalamendmentstothestatebuilding
+2 code [or state fire code], and all other appeals shall be made to the building code review board under
+3 RSA 155-A:11-b. An application for appeal shall be based on a claim that the true intent of the code
+4 or the rules adopted thereunder have been incorrectly interpreted, the provisions of the code do not
+5 fully apply, or an equally good or better form of construction is proposed. The board shall have no
+6 authoritytowaiverequirementsofthestatebuildingcodeorthestatefirecode.
+7 II. Appeals of decisions of any local building code board of appeals shall be made within 30
+8 daysoftheboard'sdecisiontothestatebuildingcodereviewboardasoutlinedunder[RSA155-A:10,
+9 IV(c)] RSA 155-A:11-b. Appeals of decisions of any local building official shall be made
+10 within 30 days of the building official's decision to the state building code review board as
+11 outlinedunderRSA155-A:11-b.
+12 III. The building code board of appeals shall consist of 3 or 5 members who shall be
+13 appointedinamannerprescribedbythelocallegislativebody;provided,however,that[anelected]a
+14 zoning board of adjustment may act as the building code board of appeals. Each member of the
+15 boardshallbearesidentofthemunicipalityinordertobeappointed.
+16 5 NewHampshireBuildingCode;BuildingCodeBoardofAppeals. AmendRSA155-A:3-d,XVII
+17 throughXXVtoreadasfollows:
+18 XVII. Any fee which a building code board of appeals, acting pursuant to this [title]
+19 chapter, collects from an applicant to cover an expense lawfully imposed upon that applicant,
+20 including but not limited to the expense of notice, the expense of consultant services or investigative
+21 studies under this [title] chapter, or the implementation of conditions lawfully imposed as part of a
+22 conditional approval, may be paid out toward that expense without approval of the local legislative
+23 body. This paragraph shall not apply to application, permit, or inspection fees which have been set
+24 by the local legislative body as part of an ordinance, or by the selectmen under RSA 41:9-a.
+25 Notwithstanding RSA 155-A:1, a building official shall not be considered a "building code board of
+26 appeals"forpurposesofthissection. Suchfeesshall:
+27 (a) Be placed in the custody of the municipal treasurer whenever held by the
+28 municipality,subjecttothesameinvestmentlimitationsasforothermunicipalfunds;
+29 (b) Be paid out only for the purpose for which the expense was imposed upon the
+30 applicant;
+31 (c) Be held in a separate, nonlapsing account, and not commingled with other municipal
+32 funds; provided, however, that such fees may be used to reimburse any account from which an
+33 amounthasbeenpaidoutinanticipationofthereceiptofsaidfees;and
+34 (d) Be paid out by the municipal treasurer only upon order of the building code board of
+35 appealsoritsdesignatedagentforsuchpurpose.
+36 XVIII. Anyfeewhichacityortownimposesonanapplicantpursuanttothis[title] chapter
+37 shall be published in a location accessible to the public during normal business hours. Any fee not
+
+SB74-ASINTRODUCED
+-Page4-
+1 published in accordance with this section at the time an applicant submits an application shall be
+2 considered waived for purposes of that application. A city or town may comply with the
+3 requirements of this section by publicly posting a list of fees at the city or town hall or by publishing
+4 alistoffeesonthecityortown'sInternetwebsite.
+5 XIX. The chairperson of the building code board of appeals or, in the chairperson's absence,
+6 the acting chairperson may administer oaths. Whenever the board exercises its regulatory or quasi
+7 judicial powers it may, at its sole discretion, compel the attendance of witnesses. All expenses
+8 incurred under this section for compelling the attendance of a witness shall be paid by the party or
+9 partiesrequestingthatawitnessbecompelledtoattendameetingoftheboard.
+10 XX. Each building code board of appeals shall hold its meetings and maintain its records in
+11 accordancewithRSA91-A.
+12 XXI. Whenever a [building code is repealed] local enforcement agency is abolished, the
+13 recordsofthebuildingcodeboardofappealsshallbetransferredtotheplanningboard.
+14 XXII. Every building code board of appeals, and every zoning board of adjustment acting as
+15 a building code board of appeals, shall adopt rules of procedure concerning the method of conducting
+16 its business. Rules of procedure shall be adopted at a regular meeting of the board and shall be
+17 placed on file with city, town, village district clerk, or clerk for the county commissioners for public
+18 inspection. The rules of procedure shall include when and how an alternate may participate in
+19 meetingsofthebuildingcodeboardofappeals.
+20 XXIII. Anyone affected by a decision made by the building official can appeal to the board of
+21 adjustment except as provided in RSA 155-A:3-d, I. To do this, the person affected must file an
+22 appeal within [a reasonable time] 30 days of the building official's decision, in compliance with
+23 the board's rules, by submitting a notice of appeal to both the [inspector] building official who
+24 made the decision and the board, explaining the reasons for the appeal. The [inspector] building
+25 officialshallsendallrelateddocumentstotheboardwithina[reasonable]timesetbytheboard.
+26 XXIV. The building code appeals board may impose reasonable fees to cover its
+27 administrative expenses and costs of special investigative studies, review of documents, and other
+28 matterswhichmayberequiredbyparticularappealsorapplications.
+29 XXV. The effect of an appeal to the [board] building code board of appeals or to the
+30 building code review board is to maintain the current state of affairs. An appeal against the
+31 issuance of any permit or certificate shall suspend the permit or certificate, and no related
+32 construction, alteration, or change of use may begin. An appeal against any order or enforcement
+33 action shall halt all related proceedings unless the building official, after receiving the notice of
+34 appeal, certifies to the building code board of appeals that a stay would, in their opinion, cause
+35 imminent danger to life, health, safety, property, or the environment. In such cases, proceedings
+36 shall only be stayed by a restraining order granted by theboard or the superior court, upon notice to
+37 thebuildingofficialandforgoodcauseshown.
+
+SB74-ASINTRODUCED
+-Page5-
+1 6 New Hampshire Building Code; Innovative Housing Structure Construction Document
+2 ReviewsandInspections. AmendRSA155-A:3-k,IVtoreadasfollows:
+3 IV. [The off-site construction approval issued under this section for the manufactured
+4 elements, if conforming to state building code, shall be accepted by the local building official at the
+5 dwelling site for purposes of issuing a certificate of occupancy.] The building official approving
+6 the off-site construction shall issue a certificate of occupancy for the manufactured
+7 elements. This certificate of occupancy shall be accepted by the building official at the
+8 dwelling site who shall issue a certificate of occupancy for compliant work other than for
+9 themanufacturedelements.
+10 7 NewHampshireBuildingCode;PermitRequired. AmendRSA155-A:4,Vtoreadasfollows:
+11 V. The building official shall not issue any building permit or certificate of occupancy
+12 [permit] for any proposed construction, remodeling, or maintenance which will not comply with any
+13 or all zoning ordinances, [building codes] the state building code with applicable municipal
+14 amendments,orplanningboardregulationswhichareineffect.
+15 8 NewHampshireBuildingCode;InjunctiveRelief. AmendRSA155-A:8toreadasfollows:
+16 155-A:8 Injunctive Relief. In case any building or structure or part thereof is or is proposed to
+17 be erected, constructed, altered, or reconstructed, or is proposed to be used in violation of this [title]
+18 chapter or of any local ordinance, code, or regulation adopted under this [title] chapter, or of any
+19 provision or specification of an application, approved by, or any requirement or condition of a permit
+20 issued by, any local building official acting under the authority of this [title] chapter, the building
+21 official or other official with authority to enforce the provisions of this [title] chapter or any local
+22 ordinance, code, or regulation adopted under this [title] chapter, may, in addition to other remedies
+23 provided by law, institute injunction, mandamus, abatement, or any other appropriate action or
+24 proceeding to prevent, enjoin, abate, or remove such unlawful erection, construction, alteration, or
+25 reconstruction.
+26 9 New Hampshire Building Code; Fines and Penalties. Amend RSA 155-A:8-a to read as
+27 follows:
+28 155-A:8-a FinesandPenalties.
+29 I. Any person who violates any of the provisions of this [title] chapter, or any local
+30 ordinance, code, or regulation adopted under this [title] chapter, or any provision or specification of
+31 any application, approved by, or any requirement or condition of a permit or decision issued by, any
+32 local building official acting under the authority of this [title] chapter shall be guilty of a
+33 misdemeanor if a natural person, or guilty of a felony if any other person; and shall be subject to a
+34 civil penalty not exceeding $1,000 [of $275 for the first offense, and $550 for subsequent offenses,]
+35 for each day that such violation is found to continue after the conviction date or after the date on
+36 which the violator receives written notice from the municipality that the violator is in violation,
+37 whicheverisearlier. Eachdaythataviolationcontinuesshallbeaseparateoffense.
+
+SB74-ASINTRODUCED
+-Page6-
+1 II. In any legal action brought by a municipality to enforce, by way of injunctive relief as
+2 provided by RSA 155-A:8, I or otherwise, any local ordinance, code, or regulation adopted under this
+3 [title]chapter,ortoenforceanybuildingcodeboardofappealsdecisionmadepursuanttothis[title]
+4 chapter, or to seek the payment of any fine levied under paragraph II, the municipality shall
+5 recover its costs and reasonable attorney fees actually expended in pursuing the legal action if it is
+6 found to be a prevailing party in the action. For the purposes of this paragraph, recoverable costs
+7 shall include all out-of-pocket expenses actually incurred, including but not limited to, inspection
+8 fees,expertfeesandinvestigatoryexpenses.
+9 III. If any violation of a local ordinance, code, or regulation, or any violation of a building
+10 codeboardofappealsdecision,resultsintheexpenditureofpublicfundsbyamunicipalitywhichare
+11 not reimbursed under paragraph II, the court in its discretion may order, as an additional civil
+12 penalty,thataviolatormakerestitutiontothemunicipalityforsuchfundssoexpended.
+13 IV. The superior court may, upon a petition filed by a municipality and after notice and a
+14 preliminaryhearingasinthecaseofprejudgmentattachmentsunderRSA511-A,requireanalleged
+15 violatortopostabondwiththecourttosecurepaymentofanypenaltyorremedyortheperformance
+16 of any injunctive relief which may be ordered or both. At the hearing, the burden shall be on the
+17 municipality to show that there is a strong likelihood that it will prevail on the merits, that the
+18 penalties or remedies sought are reasonably likely to be awarded by the court in an amount
+19 consistent with the bond sought, and that the bond represents the amount of the projected expense
+20 ofcompliancewiththeinjunctivereliefsought.
+21 V. The building official or other local official with the authority to enforce the provisions of
+22 this [title] chapter or any local ordinance, code, or regulation adopted under this [title] chapter
+23 may commence an action under paragraph I either in the district court pursuant to RSA 502-A:11-a,
+24 or in the superior court. The prosecuting official in the official's discretion may, prior to or at the
+25 time of arraignment, charge the offense as a violation, and in such cases the penalties to be imposed
+26 by the court shall be limited to those provided for a violation under RSA 651:2 and the civil penalty
+27 provided in subparagraph I(b) of this section. The provisions of this section shall supersede any
+28 inconsistentlocalpenaltyprovision.
+29 10 New Hampshire Building Code; Cease and Desist Orders. Amend RSA the introductory
+30 paragraphof155-A:8-btoreadasfollows:
+31 155-A:8-b Cease and Desist Orders. The building official[, code enforcement officer, zoning
+32 administrator or other official designated as an enforcement authority by ordinance or resolution of
+33 the local legislative body] may issue a cease and desist order against any violation of this [title]
+34 chapter, any local ordinance[, code or regulation] adopted under this [title] chapter, or any
+35 provision or specification of an application, approved by, or any requirement or condition of a permit
+36 or decision issued by, any local building official acting under the authority of this [title] chapter,
+37 subjecttothefollowing:
+
+SB74-ASINTRODUCED
+-Page7-
+1 11 New Hampshire Building Code; Cease and Desist Orders. Amend RSA 155-A:8-b, III to read
+2 asfollows:
+3 III. Upon service of the order, the owner or their agent, occupying tenant or their agent, or
+4 any other person who is engaged in development, construction, excavation, or other changes of the
+5 land or buildings on the land shall cease immediately such activities, if so provided in the order,
+6 until such time as judgment is rendered under paragraph VI or VII. Failure to cease such activity
+7 shall constitute a separate violation of this [title] chapter in addition to the violation cited in the
+8 order,unlesssuchorderisannulledasprovidedinparagraphVII.
+9 12 New Hampshire Building Code; Local Building Code Citations; Pleas by Mail. Amend RSA
+10 155-A:8-c,IItoreadasfollows:
+11 II. No [local] building code citation as set forth in this section shall be served unless the
+12 defendant has first been given written notice of the violation by the municipality. If the notice
+13 involves or includes a decision which may be appealed to the building code board of appeals or
+14 building code review board pursuant to RSA 155-A:3-d, such notice shall set forth the time
+15 period [a reasonable period, as provided by the rules of the respective board, in no case less than 7
+16 days,] within which such appeal shall be filed after receipt of the written notice[, and the citation
+17 shall not be served until after the end of such period]. If such an appeal is filed, further proceedings
+18 shallbegovernedbyRSA155-A:3-d.
+19 13 New Hampshire Building Code; State Building Code Review Board. Amend RSA 155-A:10,
+20 IV(a)toreadasfollows:
+21 (a) The board shall review a newer version of a code that has been published for 1 year,
+22 and shall provide a summary of all significant changes, [cost estimates] relative increase or
+23 decrease in the cost of these changes, and documentation of the need for the change in any
+24 recommendedlegislation.
+25 14 New Hampshire BuildingCode; Appeals of Decisions of theState FireMarshal. Amend RSA
+26 155-A:11,I-IItoreadasfollows:
+27 I. Anypersonaggrievedbyadecisionofthestatefiremarshalrelativetotheapplicationand
+28 enforcement of the state building code pursuant to RSA 153:8-a, I(a), actions pursuant to RSA
+29 155-A:7,VI,ortheapplicationandenforcementof thestatefirecode,mayappealthedecisionto
+30 theboard.
+31 II. The board shall hold a hearing within [40] 70 days of receipt of a complaint, unless an
+32 extensionoftimehasbeengrantedbytheboardatthewrittenrequestofoneofthepartiesandshall
+33 renderadecisionwithin30daysoftheconclusionofahearing.
+34 15 New Hampshire Building Code; Appeal of Decisions. Amend RSA 155-A:11-a, II to read as
+35 follows:
+36 II. The board shall hold a hearing within [40] 70 days of the receipt of an appeal, unless an
+37 extensionoftimehasbeengrantedbytheboardatthewrittenrequestofoneofthepartiesandshall
+
+SB74-ASINTRODUCED
+-Page8-
+1 renderadecisionwithin30daysoftheconclusionofthehearing.
+2 16 New Hampshire Building Code; Appeal of Decision of Local Building Code Board of Appeals.
+3 AmendRSA155-A:11-btoreadasfollows:
+4 155-A:11-b Appeal of Decisions of Local Building Code Board of Appeals and Municipal
+5 BuildingOfficials.
+6 I. The board shall hear and decide appeals of orders, decisions, or determinations made by
+7 the local building official relative to the application and interpretation of the state building code and
+8 state fire code as defined in RSA 155-A:1, and shall hear appeals of final decisions of any local
+9 buildingcodeboardofappealsestablishedunder155-A:3.
+10 II. Anapplicationforappealshallbebasedonaclaimthattheintentofthecodeortherules
+11 legally adopted thereunder have been incorrectly interpreted, the provisions of the code do not fully
+12 apply, or an alternative construction is proposed. The board shall not have authority to waive or
+13 grantvariancestorequirementsofthecode.
+14 III. The board shall hold a hearing within [40] 70 days of the receipt of an appeal, unless an
+15 extension of time has been granted by the board at the written request of one of the parties, and
+16 shallrenderadecisionwithin30daysoftheconclusionofthehearing.
+17 17 New Hampshire Building Code; Youth Recreation Camp Cabins. Amend RSA 155-A:14, I to
+18 readasfollows:
+19 I. Residential cabins in youth recreation camps as defined in RSA 170-E:55 shall meet the
+20 applicable existing chapter in the state building code, provided however, that no new or renovated
+21 structures used as youth recreation camp cabins shall require automatic sprinkler systems. For
+22 purposes of this section only, all new residential facilities for youth summer recreation camps shall
+23 belimitedto2storiesabovegradeasdefinedbythestatebuildingcode.
+24 18 EffectiveDate.
+25 I. RSA 153-A:d, I, as amended by section 4 of this act, and RSA 155-A:11, I, as amended by
+26 section14ofthisactshalltakeeffectJuly1,2027.
+27 II. Theremainderofthisactshalltakeeffectuponitspassage.

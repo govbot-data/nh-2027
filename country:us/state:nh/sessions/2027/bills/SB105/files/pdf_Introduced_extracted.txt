@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB105-ASINTRODUCED
+2027SESSION
+27-0973
+09/05
+105
+SENATEBILL
+ANACT relativetotheregulationofpeptides.
+SPONSORS: Sen. Creighton, Dist 8; Sen. Prentiss, Dist 5; Sen. Webber, Dist 2; Rep. Rollins,
+Sull.3;Rep.Harb,Rock.20
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill permits the prescribing and compounding of certain peptides, and prohibits discipline
+againsthealthcareprovidersorpharmaciesforactionsincompliancewiththisauthorization.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB105-ASINTRODUCED
+27-0973
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheregulationofpeptides.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Regulation of Pharmacies; Peptides. Amend RSA 318 by inserting after section
+2 42-athefollowingnewsection:
+3 318:42-bPeptides.
+4 I. Asusedinthissection,"peptide":
+5 (a) Means an alpha amino acid polymer with a specific, defined sequence fewer than 40
+6 amino acids in size, which may be used in compounded products in accordance with applicable state
+7 andfederallaw.
+8 (b) Includes, but is not limited to, BPC–157 (free base), BPC–157 acetate; KPV (free
+9 base), KPV acetate; TB–500 (free base), TB–500 acetate; MOTS-C (free base), MOTS-C acetate;
+10 Emideltide (free base), Emideltide acetate; Semax (free base), Semax acetate; and Epitalon (free
+11 base),Epitalonacetate.
+12 II. No professional or occupational licensing board shall prohibit or discipline a health care
+13 providerlicensedinthisstateforprescribingorcompoundingapeptide.
+14 III. Theprescribinghealthcareprovidershalleither:
+15 (a) Compoundthepeptide;or
+16 (b) Ensure any peptide prescribed pursuant to this section is compounded by an FDA-
+17 registered section 503B outsourcing facility or state-licensed pharmacy authorized to compound
+18 products.
+19 IV. No professional or occupational licensing board shall prohibit or discipline a state-
+20 licensed pharmacy authorized to compound products for the act of compounding and dispensing a
+21 lawfullyprescribedpeptide.
+22 V. No professional or occupational licensing board shall prohibit a federally registered
+23 outsourcing facility from compounding or dispensing a peptide so long as the federally registered
+24 facilityisincompliancewith21U.S.C.section353b.
+25 VI. No professional or occupational licensing board shall prohibit or discipline a licensed
+26 pharmacistfortheactofcompoundingordispensingapeptidethatislawfullyprescribed.
+27 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

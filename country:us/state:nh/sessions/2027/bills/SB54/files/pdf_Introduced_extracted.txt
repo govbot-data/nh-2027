@@ -1,0 +1,783 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB54-ASINTRODUCED
+2027SESSION
+27-0290
+11/09
+54
+SENATEBILL
+ANACT adoptingtherespiratorycareinterstatecompact.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Abbas, Dist 22; Sen. Altschiller, Dist 24; Sen. Birdsell,
+Dist 19; Sen. Fenton, Dist 10; Sen. Pearl, Dist 17; Sen. Prentiss, Dist 5; Sen.
+Rochefort,Dist1;Sen.Watters,Dist4;Rep.Khan,Rock.30;Rep.Litchfield,Rock.
+32;Rep.L.Miner,Rock.7;Rep.Porcelli,Rock.19;Rep.L.Walsh,Rock.15
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilladoptsthemostrecentversionoftherespiratorycareinterstatecompact.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB54-ASINTRODUCED
+27-0290
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT adoptingtherespiratorycareinterstatecompact.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Respiratory Care; Interstate Compact Adopted. Amend RSA 326-E by inserting
+2 aftersection13thefollowingnewsection:
+3 326-E:14 Respiratory Care Interstate Compact Adopted. The state of New Hampshire hereby
+4 adoptstheprovisionsoftherespiratorycareinterstatecompactasfollows:
+5 SECTION1. TITLEANDPURPOSE
+6 A. The purpose of this compact is to facilitate the interstate practice of respiratory therapy
+7 with the goal of improving public access to respiratory therapy services by providing respiratory
+8 therapists licensed in a member state the ability to practice in other member states. The compact
+9 preserves the regulatory authority of states to protect public health and safety through the current
+10 systemofstatelicensure.
+11 B. Thiscompactisdesignedtoachievethefollowingobjectives:
+12 1. Increase public access to respiratory therapy services by creating a responsible,
+13 streamlined pathway for licensees to practice in member states with the goal of improving outcomes
+14 forpatients;
+15 2. Enhancestates’abilitytoprotectthepublic’shealthandsafety;
+16 3. Promote the cooperation of member states in regulating the practice of respiratory
+17 therapywithinthosememberstates;
+18 4. Ease administrative burdens on states by encouraging the cooperation of member
+19 statesinregulatingmulti-staterespiratorytherapypractice;
+20 5. Supportrelocatingactivemilitarymembersandtheirspouses;and
+21 6. Promotemobilityandaddressworkforceshortages.
+22 SECTION2. DEFINITIONS
+23 As used in this compact, unless the context requires otherwise, the following definitions shall
+24 apply:
+25 A. “Active military member” means any person with a full-time duty status in the armed
+26 forcesoftheUnitedStates,includingmembersofthenationalguardandreserve.
+27 B. “Adverse action” means any administrative, civil, equitable, or criminal action permitted
+28 by a state’s laws which is imposed by any state authority with regulatory authority over respiratory
+29 therapists, such as license denial, censure, revocation, suspension, probation, monitoring of the
+30 licensee, or restriction on the licensee’s practice, not including participation in an alternative
+31 program.
+
+SB54-ASINTRODUCED
+-Page2-
+1 C. “Alternative program” means a non-disciplinary monitoring or practice remediation
+2 process applicable to a respiratory therapist approved by any state authority with regulatory
+3 authority over respiratory therapists. This includes, but is not limited to, programs to which
+4 licenseeswithsubstanceabuseoraddictionissuesarereferredinlieuofadverseaction.
+5 D. “Charter member states” means thosemember states who were thefirst 7states to enact
+6 thecompactintothelawsoftheirstate.
+7 E. “Commission”or“respiratorycareinterstatecompactcommission”meansthegovernment
+8 instrumentality and body politic whose membership consists of all member states that have enacted
+9 thecompact.
+10 F. “Commissioner” means the individual appointed by a member state to serve as the
+11 memberofthecommissionforthatmemberstate.
+12 G. “Compact”meanstherespiratorycareinterstatecompact.
+13 H. “Compact privilege” means the authorization granted by a remote state to allow a
+14 licensee from another member state to practice as a respiratory therapist in the remote state under
+15 the remote state’s laws and rules. The practice of respiratory therapy occurs in the member state
+16 wherethepatientislocatedatthetimeofthepatientencounter.
+17 I. “Criminal background check” means the submission by the member state of fingerprints
+18 or other biometric-based information on license applicants at the time of initial licensing for the
+19 purpose of obtaining that applicant’s criminal history record information, as defined in 28 C.F.R.
+20 section 20.3(d) or successor provision, from the Federal Bureau of Investigation and the state’s
+21 criminalhistoryrecordrepository,asdefinedin28C.F.R. section20.3(f)orsuccessorprovision.
+22 J. “Data system” means the commission’s repository of information about licensees as
+23 furthersetforthinsection8.
+24 K. “Domicile” means the jurisdiction which is the licensee’s principal home for legal
+25 purposes.
+26 L. “Encumbered license” means a license that a state’s respiratory therapy licensing
+27 authorityhaslimitedinanyway.
+28 M. “Executivecommittee”meansagroupofdirectorselectedorappointedtoactonbehalfof,
+29 andwithinthepowersgrantedtothembythecommission.
+30 N. Home state” except as set forth in section 5, means the member state that is the
+31 licensee’sprimarydomicile.
+32 O. “Home state license” means an active license to practice respiratory therapy in a home
+33 statethatisnotanencumberedlicense.
+34 P. “Jurisprudence requirement” means an assessment of an individual’s knowledge of the
+35 statelawsandregulationsgoverningthepracticeofrespiratorytherapyinsuchstate.
+36 Q. “Licensee” means an individual who currently holds an authorization from the state to
+37 practiceasarespiratorytherapist.
+
+SB54-ASINTRODUCED
+-Page3-
+1 R. “Member state” means a state that has enacted the compact and been admitted to the
+2 commissioninaccordancewiththeprovisionshereinandcommissionrules.
+3 S. “Model compact” means the model for the respiratory care interstate compact on file with
+4 thecouncilofstategovernmentsorotherentityasdesignatedbythecommission.
+5 T. “Remote state” means a member state where a licensee is exercising or seeking to
+6 exercisethecompactprivilege.
+7 U. “Respiratory therapist” or “respiratory care practitioner” means an individual who holds
+8 a credential issued by the National Board for Respiratory Care (or its successor) and holds a license
+9 in a state to practice respiratory therapy. For purposes of this compact, any other title or status
+10 adopted by a state to replace the term “respiratory therapist” or “respiratory care practitioner” shall
+11 be deemed synonymous with “respiratory therapist” and shall confer the same rights and
+12 responsibilitiestothelicenseeundertheprovisionsofthiscompactatthetimeofitsenactment.
+13 V. “Respiratory therapy,” “respiratory therapy practice,” “respiratory care,” “the practice of
+14 respiratory care,” and “the practice of respiratory therapy” means the care and services provided by
+15 orunderthedirectionandsupervisionofarespiratorytherapistorrespiratorycarepractitioner.
+16 W. “Respiratory therapy licensing authority” means the agency, board, or other body of a
+17 statethatisresponsibleforlicensingandregulationofrespiratorytherapists.
+18 X. “Rule”meansaregulationpromulgatedbyanentitythathastheforceandeffectoflaw.
+19 Y. “Scope of practice” means the procedures, actions, and processes a respiratory therapist
+20 licensed in a state or practicing under a compact privilege in a state is permitted to undertake in
+21 that state and the circumstances under which the respiratory therapist is permitted to undertake
+22 those procedures, actions, and processes. Such procedures, actions, and processes, and the
+23 circumstances under which they may be undertaken may be established through means, including,
+24 but not limited to, statute, regulations, case law, and other processes available to the state
+25 respiratorytherapylicensingauthorityorothergovernmentagency.
+26 Z. “Significant investigative information” means information, records, and documents
+27 receivedor generated byastaterespiratorytherapylicensingauthoritypursuant toaninvestigation
+28 for which a determination has been made that there is probable cause to believe that the licensee
+29 has violated a statute or regulation that is considered more than a minor infraction for which the
+30 staterespiratorytherapylicensingauthoritycouldpursueadverseactionagainstthelicensee.
+31 AA. “State”meansanystate,commonwealth,district,orterritoryoftheUnitedStates.
+32 SECTION3. STATEPARTICIPATIONINTHISCOMPACT
+33 A. In order to participate in this compact and thereafter continue as a member state, a
+34 memberstateshall:
+35 1. Enactacompactthatisnotmateriallydifferentfromthemodelcompact;
+36 2. Licenserespiratorytherapists;
+37 3. Participateinthecommission’sdatasystem;
+
+SB54-ASINTRODUCED
+-Page4-
+1 4. Have a mechanism in place for receiving and investigating complaints against
+2 licenseesandcompactprivilegeholders;
+3 5. Notify the commission, in compliance with the terms of this compact and commission
+4 rules,ofanyadverseactionagainstalicensee,acompactprivilegeholder,oralicenseapplicant;
+5 6. Notify the commission, in compliance with the terms of this compact and commission
+6 rules,oftheexistenceofsignificantinvestigativeinformation;
+7 7. Complywiththerulesofthecommission;
+8 8. Grant the compact privilege to a holder of an active home state license and otherwise
+9 meettheapplicablerequirementsofsection4inamemberstate;and
+10 9. Complete a criminal background check for each new licensee at the time of initial
+11 licensure.
+12 a. Whereexpresslyauthorizedorpermittedbyfederallaw,whethersuchfederallaw
+13 is in effect prior to, at, or after the time of a member state’s enactment of this compact, a member
+14 state’s enactment of this compact shall hereby authorize the member state’s respiratory therapy
+15 licensing authority to perform criminal background checks as defined herein. The absence of such a
+16 federal law as described in this subsection shall not prevent or preclude such authorization where it
+17 maybederivedorgrantedthroughmeansotherthantheenactmentofthiscompact.
+18 B. Nothing in this compact prohibits a member state from charging a fee for granting and
+19 renewingthecompactprivilege.
+20 SECTION4. COMPACTPRIVILEGE
+21 A. To exercise the compact privilege under the terms and provisions of the compact, the
+22 licenseeshall:
+23 1. Holdandmaintainanactivehomestatelicenseasarespiratorytherapist;
+24 2. Hold and maintain an active credential from the National Board for Respiratory Care
+25 (or its successor) that would qualify them for licensure in the remote statein which they are seeking
+26 theprivilege;
+27 3. Havenothadanyadverseactionagainstalicensewithintheprevious2years;
+28 4. Notify the commission that the licensee is seeking the compact privilege within a
+29 remotestate(s);
+30 5. Payanyapplicablefees,includinganystateandcommissionfeesandrenewalfees,for
+31 thecompactprivilege;
+32 6. Meet any jurisprudence requirements established by the remote state in which the
+33 licenseeisseekingacompactprivilege;
+34 7. Report to the commission adverse action taken by any non-member state within 30
+35 daysfromthedatetheadverseactionistaken;
+36 8. Report to the commission, when applying for a compact privilege, the address of the
+37 licensee’s domicile and thereafter promptly report to the commission any change in the address of
+
+SB54-ASINTRODUCED
+-Page5-
+1 thelicensee’sdomicilewithin30daysoftheeffectivedateofthechangeinaddress;and
+2 9. Consent to accept service of process by mail at the licensee’s domicile on record with
+3 the commission with respect to any action brought against the licensee by the commission or a
+4 member state, and consent to accept service of a subpoena by mail at the licensee’s domicile on
+5 record with the commission with respect to any action brought or investigation conducted by the
+6 commissionoramemberstate.
+7 B. The compact privilege is valid until the expiration date or revocation of the home state
+8 license unless terminated pursuant to adverse action. The licensee must comply with all of the
+9 requirements of subsection A, above, to maintain the compact privilege in a remote state. If those
+10 requirements are met, no adverse actions are taken, and the licensee has paid any applicable
+11 compactprivilegerenewalfees,thenthelicenseewillmaintainthelicensee’scompactprivilege.
+12 C. A licensee providing respiratory therapy in a remote state under the compact privilege
+13 shall function within the scope of practice authorized by the remote state for the type of respiratory
+14 therapist license the licensee holds. Such procedures, actions, processes, and the circumstances
+15 under which they may be undertaken may be established through means, including, but not limited
+16 to, statute, regulations, case law, and other processes available to the state respiratory therapy
+17 licensingauthorityorothergovernmentagency.
+18 D. If a licensee’s compact privilege in a remote state is removed by the remote state, the
+19 individual shall lose or be ineligible for the compact privilege in that remote state until the compact
+20 privilegeisnolongerlimitedorrestrictedbythatstate.
+21 E. If a home state license is encumbered, the licensee shall lose the compact privilege in all
+22 remotestatesuntilthefollowingoccur:
+23 1. Thehomestatelicenseisnolongerencumbered;and
+24 2. Two years have elapsed from the date on which the license is no longer encumbered
+25 duetotheadverseaction.
+26 F. Once a licensee with a restricted or limited license meets the requirements of subsection
+27 E.1 and 2, the licensee must also meet the requirements of subsection A to obtain a compact
+28 privilegeinaremotestate.
+29 SECTION5. ACTIVEMILITARYMEMBERORTHEIRSPOUSE
+30 A. An active military member, or their spouse, shall designate a home state where the
+31 individual has a current license in good standing. The individual may retain the home state
+32 designationduringtheperiodtheservicememberisonactiveduty.
+33 B. An active military member and their spouse shall not be required to pay to the
+34 commission for a compact privilege any fee that may otherwise be charged by the commission. If a
+35 remote state chooses to charge a fee for a compact privilege, it may choose to charge a reduced fee or
+36 nofeetoanactivemilitarymemberandtheirspouseforacompactprivilege.
+37 SECTION6. ADVERSEACTIONS
+
+SB54-ASINTRODUCED
+-Page6-
+1 A. A member state in which a licensee is licensed shall have authority to impose adverse
+2 actionagainstthelicenseissuedbythatmemberstate.
+3 B. Amemberstatemaytakeadverseactionbasedonsignificantinvestigativeinformationof
+4 a remote state or the home state, so long as the member state follows its own procedures for
+5 imposingadverseaction.
+6 C. Nothing in this compact shall override a member state’s decision that participation in an
+7 alternative program may be used in lieu of adverse action and that such participation shall remain
+8 non-publicifrequiredbythememberstate’slaws.
+9 D. Aremotestateshallhavetheauthorityto:
+10 1. Take adverse actions as set forth herein against a licensee’s compact privilege in that
+11 state;
+12 2. Issue subpoenas for both hearings and investigations that require the attendance and
+13 testimonyofwitnesses,andtheproductionofevidence.
+14 a. Subpoenas may be issued by a respiratory therapy licensing authority in a
+15 memberstatefortheattendanceandtestimonyofwitnessesandtheproductionofevidence.
+16 b. Subpoenas issued by a respiratory therapy licensing authority in a member state
+17 for the attendance and testimony of witnesses shall be enforced in the latter state by any court of
+18 competent jurisdiction in the latter state, according to the practice and procedure of that court
+19 applicabletosubpoenasissuedinproceedingspendingbeforeit.
+20 c. Subpoenas issued by a respiratory therapy licensing authority in a member state
+21 for production of evidence from another member state shall be enforced in the latter state, according
+22 tothepracticeandprocedureofthatcourtapplicabletosubpoenasissuedintheproceedingspending
+23 beforeit.
+24 d. The issuing authority shall pay any witness fees, travel expenses, mileage, and
+25 otherfeesrequiredbytheservicestatutesofthestatewherethewitnessesorevidencearelocated;
+26 3. Unless otherwise prohibited by state law, recover from the licensee the costs of
+27 investigationsanddispositionofcasesresultingfromanyadverseactiontakenagainstthatlicensee;
+28 4. Notwithstanding subsection D.2, a member state may not issue a subpoena to gather
+29 evidence of conduct in another member state that is lawful in such other member state for the
+30 purpose of taking adverse action against a licensee’s compact privilege or application for a compact
+31 privilegeinthatmemberstate;and
+32 5. Nothing in this compact authorizes a member state to impose discipline against a
+33 respiratory therapist’s compact privilege in that member state for the individual’s otherwise lawful
+34 practiceinanotherstate.
+35 E. Jointinvestigations.
+36 1. In addition to the authority granted to a member state by its respective respiratory
+37 therapy practice act or other applicable state law, a member state may participate with other
+
+SB54-ASINTRODUCED
+-Page7-
+1 member states in joint investigations of licensees, provided, however, that a member state receiving
+2 such a request has no obligation to respond to any subpoena issued regarding an investigation of
+3 conductorpracticethatwaslawfulinamemberstateatthetimeitwasundertaken.
+4 2. Member states shall share any significant investigative information, litigation, or
+5 compliance materials in furtherance of any joint or individual investigation initiated under the
+6 compact. In sharing such information between member state respiratory therapy licensing
+7 authorities, all information obtained shall be kept confidential, except as otherwise mutually agreed
+8 uponbythesharingandreceivingmemberstate(s).
+9 F. Nothing in this compact may permit a member state to take any adverse action against a
+10 licenseeorholderofacompactprivilegeforconductorpracticethatwaslegalinthememberstateat
+11 thetimeitwasundertaken.
+12 G. Nothing in this compact may permit a member state to take disciplinary action against a
+13 licenseeorholderofacompactprivilegeforconductorpracticethatwaslegalinthememberstateat
+14 thetimeitwasundertaken.
+15 SECTION 7. ESTABLISHMENT OF THE RESPIRATORY CARE INTERSTATE COMPACT
+16 COMMISSION
+17 A. Thecompactmemberstatesherebycreateandestablishajointgovernmentagencywhose
+18 membership consists of all member states that have enacted the compact known as the respiratory
+19 care interstate compact commission. The commission is an instrumentality of the compact member
+20 states acting jointly and not an instrumentality of any one state. The commission shall come into
+21 existenceonoraftertheeffectivedateofthecompact,assetforthinsection11.
+22 B. Membership,voting,andmeetings.
+23 1. Each member state shall have and be limited to one commissioner selected by that
+24 memberstate’srespiratorytherapylicensingauthority.
+25 2. The commissioner shall be an administrator or their designated staff member of the
+26 memberstate’srespiratorytherapylicensingauthority.
+27 3. The commission shall by rule or bylaw establish a term of office for commissioners
+28 andmaybyruleorbylawestablishtermlimits.
+29 4. The commission may recommend to a member state the removal or suspension of any
+30 commissionerfromoffice.
+31 5. A member state’s respiratory therapy licensing authority shall fill any vacancy of its
+32 commissioneroccurringonthecommissionwithin60daysofthevacancy.
+33 6. Each commissioner shall be entitled to one vote on all matters before the commission
+34 requiringavotebycommissioners.
+35 7. A commissioner shall vote in person or by such other means as provided in the
+36 bylaws. The bylaws may provide for commissioners to meet by telecommunication, videoconference,
+37 orothermeansofcommunication.
+
+SB54-ASINTRODUCED
+-Page8-
+1 8. The commission shall meet at least once during each calendar year. Additional
+2 meetingsmaybeheldassetforthinthebylaws.
+3 C. Thecommissionshallhavethefollowingpowers:
+4 1. Establishandamendthefiscalyearofthecommission;
+5 2. Establish and amend bylaws and policies, including but not limited to, a code of
+6 conductandconflictofinterest;
+7 3. Establishandamendrules,whichshallbebindinginallmemberstates;
+8 4. Maintainitsfinancialrecordsinaccordancewiththebylaws;
+9 5. Meet and take such actions as are consistent with the provisions of this compact, the
+10 commission’srules,andthebylaws;
+11 6. Initiate and conduct legal proceedings or actions in the name of the commission,
+12 provided that the standing of any respiratory therapy licensing authority to sue or be sued under
+13 applicablelawshallnotbeaffected;
+14 7. Maintain and certify records and information provided to a member state as the
+15 authenticated business records of the commission, and designate an agent to do so on the
+16 commission’sbehalf;
+17 8. Purchaseandmaintaininsuranceandbonds;
+18 9. Acceptorcontractforservicesofpersonnel,including,butnotlimitedto,employees of
+19 amemberstate;
+20 10. Conductanannualfinancialreview;
+21 11. Hire employees, elect or appoint officers, fix compensation, define duties, grant such
+22 individuals appropriate authority to carry out the purposes of the compact, and establish the
+23 commission’s personnel policies and programs relating to conflicts of interest, qualifications of
+24 personnel,andotherrelatedpersonnelmatters;
+25 12. Assessandcollectfees;
+26 13. Accept any and all appropriate gifts, donations, grants of money, other sources of
+27 revenue, equipment, supplies, materials, and services, and receive, utilize, and dispose of the same,
+28 providedthatatalltimes:
+29 a. Thecommissionshallavoidanyappearanceofimpropriety;and
+30 b. Thecommissionshallavoidanyappearanceofconflictofinterest;
+31 14. Lease, purchase, retain, own, hold, improve, or use any property, real, personal, or
+32 mixed,oranyundividedinteresttherein;
+33 15. Sell,convey,mortgage, pledge,lease,exchange,abandon, orotherwisedisposeof any
+34 propertyreal,personal,ormixed;
+35 16. Establishabudgetandmakeexpenditures;
+36 17. Borrowmoneyinafiscallyresponsiblemanner;
+37 18. Appoint committees, including standing committees, composed of commissioners
+
+SB54-ASINTRODUCED
+-Page9-
+1 state regulators, state legislators or their representatives, and consumer representatives, and such
+2 otherinterestedpersonsasmaybedesignatedinthiscompactandthebylaws;
+3 19. Provideandreceiveinformationfrom,andcooperatewith,lawenforcementagencies;
+4 20. Establish and elect an executive committee, including a chair, vice-chair, secretary,
+5 treasurer,andsuchotherofficesasthecommissionshallestablishbyruleorbylaw;
+6 21. Enter into contracts or arrangements for the management of the affairs of the
+7 commission;
+8 22. Determinewhetherastate’sadoptedlanguageismateriallydifferentfromthemodel
+9 compactlanguagesuchthatthestatewouldnotqualifyforparticipationinthecompact;and
+10 23. Perform such other functions as may be necessary or appropriate to achieve the
+11 purposesofthiscompact.
+12 D. Theexecutivecommittee.
+13 1. The executive committee shall have the power to act on behalf of the commission
+14 according to the terms of this compact. The powers, duties, and responsibilities of the executive
+15 committeeshallinclude:
+16 a. Overseeing the day-to-day activities of the administration of the compact,
+17 including enforcement and compliance with the provisions of the compact, its rules and bylaws, and
+18 othersuchdutiesasdeemednecessary;
+19 b. Recommending to the commission changes to the rules or bylaws, changes to this
+20 compact legislation, fees charged to compact member states, fees charged to licensees, and other
+21 fees;
+22 c. Ensuring compact administration services are appropriately provided, including
+23 bycontract;
+24 d. Preparingandrecommendingthebudget;
+25 e. Maintainingfinancialrecordsonbehalfofthecommission;
+26 f. Monitoring compact compliance of member states and providing compliance
+27 reportstothecommission;
+28 g. Establishingadditionalcommitteesasnecessary;
+29 h. Exercising the powers and duties of the commission during the interim between
+30 commission meetings, except for adopting or amending rules, adopting or amending bylaws, and
+31 exercisinganyotherpowersanddutiesexpresslyreservedtothecommissionbyruleorbylaw;and
+32 i. Performingotherdutiesasprovidedintherulesorbylawsofthecommission.
+33 2. Theexecutivecommitteeshallbecomposedofupto9members,asfurthersetforthin
+34 thebylawsofthecommission:
+35 a. Seven voting members who are elected by the commission from the current
+36 membershipofthecommission;and
+37 b. Twoex-officio,non-votingmembers.
+
+SB54-ASINTRODUCED
+-Page10-
+1 3. The commission may remove any member of the executive committee as provided in
+2 thecommission’sbylaws.
+3 4. Theexecutivecommitteeshallmeetatleastannually.
+4 a. Executive committee meetings shall be open to the public, except that the
+5 executivecommitteemaymeetinaclosed,non-publicmeetingasprovidedinsubsectionF.4below;
+6 b. The executive committee shall give advance notice of its meetings, posted on its
+7 website and as determined to provide notice to persons with an interest in the business of the
+8 commission;and
+9 c. The executive committee may hold a special meeting in accordance with
+10 subsectionF.2below.
+11 E. Thecommissionshalladoptandprovidetothememberstatesanannualreport.
+12 F. Meetingsofthecommission.
+13 1. All meetings of the commission that are not closed pursuant to subsection 7.F.4 shall
+14 be open to the public. Notice of public meetings shall be posted on the commission’s website at least
+15 30dayspriortothepublicmeeting.
+16 2. Notwithstanding subsection 7.F.1, the commission may convene an emergency public
+17 meeting by providing at least 24 hours prior notice on the commission’s website, and any other
+18 means as provided in the commission’s rules, for any of the reasons it may dispense with notice of
+19 proposed rulemaking under subsection 9.G. The commission’s legal counsel shall certify that one of
+20 thereasonsjustifyinganemergencypublicmeetinghasbeenmet.
+21 3. Notice of all commission meetings shall provide the time, date, and location of the
+22 meeting, and if the meeting is to be held or accessible via telecommunication, video conference, or
+23 otherelectronicmeans,thenoticeshallincludethemechanismforaccesstothemeeting.
+24 4. The commission or the executive committee may convene in a closed, non-public
+25 meetingforthecommissionorexecutivecommitteetoreceiveorsolicitlegaladviceortodiscuss:
+26 a. Non-complianceofamemberstatewithitsobligationsunderthecompact;
+27 b. The employment, compensation, discipline or other matters, practices or
+28 proceduresrelatedtospecificemployees;
+29 c. Current or threatened discipline of a licensee or compact privilege holder by the
+30 commissionorbyamemberstate’srespiratorytherapylicensingauthority;
+31 d. Current,threatened,orreasonablyanticipatedlitigation;
+32 e. Negotiation of contracts for the purchase, lease, or sale of goods, services, or real
+33 estate;
+34 f. Accusinganypersonofacrimeorformallycensuringanyperson;
+35 g. Trade secrets or commercial or financial information that is privileged or
+36 confidential;
+37 h. Information of a personal nature where disclosure would constitute a clearly
+
+SB54-ASINTRODUCED
+-Page11-
+1 unwarrantedinvasionofpersonalprivacy;
+2 i. Investigativerecordscompiledforlawenforcementpurposes;
+3 j. Information related to any investigative reports prepared by or on behalf of or for
+4 use of the commission or other committee charged with responsibility of investigation or
+5 determinationofcomplianceissuespursuanttothecompact;
+6 k. Legaladvice;
+7 l. Mattersspecificallyexemptedfromdisclosurebyfederalormemberstatelaw;or
+8 m. Othermattersaspromulgatedbythecommissionbyrule.
+9 5. If a meeting, or portion of a meeting, is closed, the presiding officer shall state that
+10 themeetingwill beclosed and reference eachrelevant exemptingprovision, and suchreference shall
+11 berecordedintheminutes.
+12 6. The commission shall keep minutes in accordance with commission rules and bylaws.
+13 All documents considered in connection with an action shall be identified in such minutes. All
+14 minutes and documents of a closed meeting shall remain under seal, subject to release only by a
+15 majorityvoteofthecommissionororderofacourtofcompetentjurisdiction.
+16 G. Financingofthecommission.
+17 1. The commission shall pay, or provide for the payment of, the reasonable expenses of
+18 itsestablishment,organization,andongoingactivities.
+19 2. The commission may accept any and all appropriate revenue sources as provided
+20 herein.
+21 3. The commission may levy on and collect an annual assessment from each member
+22 state and impose fees on licensees of member states to whom it grants a compact privilege to cover
+23 the cost of the operations and activities of the commission and its staff. The aggregate annual
+24 assessment amount for member states, if any, shall be allocated based upon a formula that the
+25 commissionshallpromulgatebyrule.
+26 4. Thecommissionshallnotincurobligationsofanykindpriortosecuringthefundsora
+27 loan adequate to meet the same; nor shall the commission pledge the credit of any of the member
+28 states,exceptbyandwiththeauthorityofthememberstate.
+29 5. The commission shall keep accurate accounts of all receipts and disbursements. The
+30 receiptsanddisbursementsofthecommissionshallbesubjecttothefinancialreviewandaccounting
+31 procedures established under its bylaws. However, all receipts and disbursements of funds handled
+32 by the commission shall be subject to an annual financial review by a certified or licensed public
+33 accountant,andthereportofthefinancialreviewshallbeincludedinandbecomepartoftheannual
+34 reportofthecommission.
+35 H. Qualifiedimmunity,defense,andindemnification.
+36 1. Nothing herein shall be construed as a limitation on the liability of any licensee for
+37 professional malpractice or misconduct, which shall be governed solely by any other applicable state
+
+SB54-ASINTRODUCED
+-Page12-
+1 laws.
+2 2. The member states, commissioners, officers, executive directors, employees, and
+3 agents of the commission shall be immune from suit and liability, both personally and in their
+4 official capacity, for any claim for damage to or loss of property or personal injury or other civil
+5 liabilitycausedbyorarisingoutofanyactualorallegedact,error,oromissionthatoccurred,orthat
+6 the person against whom the claim is made had a reasonable basis for believing occurred within the
+7 scope of commission employment, duties or responsibilities; provided that nothing in this subsection
+8 shall be construed to protect any such person from suit or liability for any damage, loss, injury, or
+9 liability caused by the intentional or willful or wanton misconduct of that person. The procurement
+10 of insurance of any type by the commission shall not in any way compromise or limit the immunity
+11 grantedhereunder.
+12 3. The commission shall defend any commissioner, officer, executive director, employee,
+13 and agent of the commission in any civil action seeking to impose liability arising out of any actual
+14 or alleged act, error, or omission that occurred within the scope of commission employment, duties,
+15 or responsibilities, or as determined by the commission that the person against whom the claim is
+16 made had a reasonable basis for believing occurred within the scope of commission employment,
+17 duties, or responsibilities; provided that nothing herein shall be construed to prohibit that person
+18 from retaining their own counsel at their own expense; and provided further, that the actual or
+19 alleged act, error, or omission did not result from that person’s intentional or willful or wanton
+20 misconduct.
+21 4. The commission shall indemnify and hold harmless any commissioner, member,
+22 officer, executive director, employee, and agent of the commission for the amount of any settlement
+23 or judgment obtained against that person arising out of any actual or alleged act, error, or omission
+24 that occurred within the scope of commission employment, duties, or responsibilities, or that such
+25 person had a reasonable basis for believing occurred within the scope of commission employment,
+26 duties, or responsibilities, provided that the actual or alleged act, error, or omission did not result
+27 fromtheintentionalorwillfulorwantonmisconductofthatperson.
+28 5. Nothinginthiscompactshallbeinterpretedtowaiveorotherwiseabrogateamember
+29 state’s state action immunity or state action affirmative defense with respect to antitrust claims
+30 undertheShermanAct,ClaytonAct,oranyotherstateorfederalantitrustoranticompetitivelawor
+31 regulation.
+32 6. Nothing in this compact shall be construed to be a waiver of sovereign immunity by
+33 thememberstatesorbythecommission.
+34 SECTION8. DATASYSTEM
+35 A. The commission shall provide for the development, maintenance, operation, and
+36 utilization of a coordinated database and reporting system containing licensure, adverse action, and
+37 thepresenceofsignificantinvestigativeinformation.
+
+SB54-ASINTRODUCED
+-Page13-
+1 B. Notwithstanding any other provision of state law to the contrary, a member state shall
+2 submit a uniform data set to the data system as required by the rules of the commission, including
+3 butnotlimitedto:
+4 1. Identifyinginformation;
+5 2. Licensuredata;
+6 3. Adverse actions against a licensee, license applicant, or compact privilege holder and
+7 informationrelatedthereto;
+8 4. Non-confidential information related to alternative program participation, the
+9 beginningandendingdatesofsuchparticipation,andotherinformationrelatedtosuchparticipation
+10 notmadeconfidentialundermemberstatelaw;
+11 5. Anydenialofapplicationforlicensure,andthereason(s)forsuchdenial;
+12 6. Thepresenceofcurrentsignificantinvestigativeinformation;and
+13 7. Other information that may facilitate the administration of this compact or the
+14 protectionofthepublic,asdeterminedbytherulesofthecommission.
+15 C. No member state shall submit any information which constitutes criminal history record
+16 information,asdefinedbyapplicablefederallaw,tothedatasystemestablishedhereunder.
+17 D. The records and information provided to a member state pursuant to this compact or
+18 through the data system, when certified by the commission or an agent thereof, shall constitute the
+19 authenticated business records of the commission, and shall be entitled to any associated hearsay
+20 exceptioninanyrelevantjudicial,quasi-judicial,oradministrativeproceedingsinamemberstate.
+21 E. Significant investigative information pertaining to a licensee in any member state will
+22 onlybeavailabletoothermemberstates.
+23 F. It is the responsibility of the member states to report any adverse action against a
+24 licensee and to monitor the database to determine whether adverse action has been taken against a
+25 licensee. Adverse action information pertaining to a licensee in any member state will be available
+26 toanyothermemberstate.
+27 G. Member states contributing information to the data system may designate information
+28 thatmaynotbesharedwiththepublicwithouttheexpresspermissionofthecontributingstate.
+29 H. Anyinformationsubmittedtothedatasystemthatissubsequentlyexpungedpursuantto
+30 federal law or the laws of the member state contributing the information shall be removed from the
+31 datasystem.
+32 SECTION9. RULEMAKING
+33 A. The commission shall promulgate reasonable rules in order to effectively and efficiently
+34 implement and administer the purposes and provisions of the compact. A rule shall be invalid and
+35 have no force or effect only if a court of competent jurisdiction holds that the rule is invalid because
+36 the commission exercised its rulemaking authority in a manner that is beyond the scope and
+37 purposes of the compact, or the powers granted hereunder, or based upon another applicable
+
+SB54-ASINTRODUCED
+-Page14-
+1 standardofreview.
+2 B. For purposes of the compact, the rules of the commission shall have the force of law in
+3 eachmemberstate.
+4 C. The commission shall exercise its rulemaking powers pursuant to the criteria set forth in
+5 thissectionandtherulesadoptedthereunder. Rulesshallbecomebindingasofthedatespecifiedin
+6 eachrule.
+7 D. Ifamajorityofthelegislaturesofthememberstatesrejectsarule orportionofarule, by
+8 enactmentofastatuteorresolutioninthesamemannerused toadoptthecompact within4years of
+9 the date of adoption of the rule, then such rule shall have no further force and effect in any member
+10 state.
+11 E. Rulesshallbeadoptedataregularorspecialmeetingofthecommission.
+12 F. Priortoadoptionofaproposedrule,thecommissionshallholdapublichearingandallow
+13 personstoprovideoralandwrittencomments,data,facts,opinions,andarguments.
+14 G. Priortoadoptionofaproposedrulebythecommission,andatleast30daysinadvanceof
+15 themeetingatwhichthecommissionwillholdapublichearingontheproposedrule,thecommission
+16 shallprovideanoticeofproposedrulemaking:
+17 1. Onthewebsiteofthecommissionorotherpubliclyaccessibleplatform;
+18 2. To persons who have requested notice of the commission’s notices of proposed
+19 rulemaking,and
+20 3. Insuchotherway(s)asthecommissionmaybyrulespecify.
+21 H. Thenoticeofproposedrulemakingshallinclude:
+22 1. The time, date, and location of the public hearing at which the commission will hear
+23 public comments on the proposed rule and, if different, the time, date, and location of the meeting
+24 wherethecommissionwillconsiderandvoteontheproposedrule;
+25 2. If the hearing is held via telecommunication, video conference, or other electronic
+26 means, the commission shall include the mechanism for access to the hearing in the notice of
+27 proposedrulemaking;
+28 3. Thetextoftheproposedruleandthereasontherefor;
+29 4. Arequestforcommentsontheproposedrulefromanyinterestedperson;and
+30 5. Themannerinwhichinterestedpersonsmaysubmitwrittencomments.
+31 I. All hearings will be recorded. A copy of the recording and all written comments and
+32 documents received by the commission in response to the proposed rule shall be available to the
+33 public.
+34 J. Nothing in this section shall be construed as requiring a separate hearing on each rule.
+35 rulesmaybegroupedfortheconvenienceofthecommissionathearingsrequiredbythissection.
+36 K. The commission shall, by majority vote of all commissioners, take final action on the
+37 proposedrulebasedontherulemakingrecordandthefulltextoftherule.
+
+SB54-ASINTRODUCED
+-Page15-
+1 1. The commission may adopt changes to the proposed rule provided the changes are
+2 consistentwiththeoriginalpurposeoftheproposedrule.
+3 2. The commission shall provide an explanation of the reasons for substantive changes
+4 made to the proposed rule as well as reasons for substantive changes not made that were
+5 recommendedbycommenters.
+6 3. The commission shall determine a reasonable effective date for the rule. Except for
+7 an emergency as provided in section 9.L, the effective date of the rule shall be no sooner than 30
+8 daysafterissuingthenoticethatitadoptedoramendedtherule.
+9 L. Upon determination that an emergency exists, the commission may consider and adopt
+10 an emergency rule with 24 hours’ notice, and with opportunity to comment, provided that the usual
+11 rulemaking procedures provided in the compact and in this section shall be retroactively applied to
+12 the rule as soon as reasonably possible, in no event later than 90 days after the effective date of the
+13 rule. Forthepurposesof thisprovision, anemergencyruleis onethat mustbeadopted immediately
+14 inorderto:
+15 1. Meetanimminentthreattopublichealth,safety,orwelfare;
+16 2. Preventalossofcommissionormemberstatefunds;
+17 3. Meet a deadline for the promulgation of a rule that is established by federal law or
+18 rule;or
+19 4. Protectpublichealthandsafety.
+20 M. The commission or an authorized committee of the commission may direct revisions to a
+21 previously adopted rule for purposes of correcting typographical errors, errors in format, errors in
+22 consistency, or grammatical errors. Public notice of any revisions shall be posted on the website of
+23 thecommission. Therevisionshallbesubjecttochallengebyanypersonforaperiodof30daysafter
+24 posting. The revision may be challenged only on grounds that the revision results in a material
+25 change to a rule. A challenge shall be made in writing and delivered to the commission prior to the
+26 end of the notice period. If no challenge is made, the revision will take effect without further action.
+27 Iftherevisionischallenged,therevisionmaynottakeeffectwithouttheapprovalofthecommission.
+28 N. No member state’s rulemaking process or procedural requirements shall apply to the
+29 commission.
+30 1. The commission shall have no authority over any member state’s rulemaking process
+31 orproceduralrequirementsthatdonotpertaintothecompact.
+32 O. Nothing in this compact, nor any rule or regulation of the commission, shall be construed
+33 to limit, restrict, or in any way reduce the ability of a member state to enact and enforce laws,
+34 regulations, or other rules related to the practice of respiratory therapy in that state, where those
+35 laws,regulations,orotherrulesarenotinconsistentwiththeprovisionsofthiscompact.
+36 SECTION10. OVERSIGHT,DISPUTERESOLUTION,ANDENFORCEMENT
+37 A. Oversight.
+
+SB54-ASINTRODUCED
+-Page16-
+1 1. The executive and judicial branches of state government in each member state shall
+2 enforcethiscompactandtakeallactionsnecessaryandappropriatetoimplementthecompact.
+3 2. Venue is proper and judicial proceedings by or against the commission shall be
+4 brought solely and exclusively in a court of competent jurisdiction where the principal office of the
+5 commission is located. The commission may waive venue and jurisdictional defenses to the extent it
+6 adopts or consents to participate in alternative dispute resolution proceedings. Nothing herein shall
+7 affect or limit the selection or propriety of venue in any action against a licensee for professional
+8 malpractice,misconductoranysuchsimilarmatter.
+9 3. The commission shall be entitled to receive service of process in any proceeding
+10 regarding the enforcement or interpretation of the compact and shall have standing to intervene in
+11 suchaproceeding for all purposes. Failure toprovidethe commissionserviceof process shall render
+12 ajudgmentorordervoidastothecommission,thiscompact,orpromulgatedrules.
+13 B. Default,technicalassistance,andtermination.
+14 1. If the commission determines that a member state has defaulted in the performance
+15 of its obligations or responsibilities under this compact or the promulgated rules, the commission
+16 shall provide written notice to the defaulting state. The notice of default shall describe the default,
+17 the proposed means of curing the default, and any other action that the commission may take, and
+18 shalloffertrainingandspecifictechnicalassistanceregardingthedefault.
+19 2. The commission shall provide a copy of the notice of default to the other member
+20 states.
+21 C. If a state in default fails to cure the default, the defaulting state may be terminated from
+22 the compact upon an affirmative vote of a majority of the commissioners of the member states, and
+23 all rights, privileges and benefits conferred on that state by this compact may be terminated on the
+24 effective date of termination. A cure of the default does not relieve the offending state of obligations
+25 orliabilitiesincurredduringtheperiodofdefault.
+26 D. Terminationofmembershipinthecompactshallbeimposed onlyafterallothermeans of
+27 securingcompliancehavebeenexhausted. Noticeofintenttosuspendorterminateshallbegivenby
+28 the commission to the governor, the majority and minority leaders of the defaulting state’s
+29 legislature, the defaulting state’s respiratory therapy licensing authority and each of the member
+30 states’respiratorytherapylicensingauthorities.
+31 E. A state that has been terminated is responsible for all assessments, obligations, and
+32 liabilities incurred through the effective date of termination, including obligations that extend
+33 beyondtheeffectivedateoftermination,ifnecessary.
+34 F. Upon the termination of a state’s membership from this compact, that state shall
+35 immediately provide notice to all licensees and compact privilege holders (of which the commission
+36 hasarecord)withinthatstateofsuchtermination. Theterminatedstateshallcontinuetorecognize
+37 all licenses granted pursuant tothis compact for aminimum of 180days after the dateof said notice
+
+SB54-ASINTRODUCED
+-Page17-
+1 oftermination.
+2 G. Thecommissionshallnotbearanycostsrelatedtoastatethatisfoundtobeindefaultor
+3 that has been terminated from the compact, unless agreed upon in writing between the commission
+4 andthedefaultingstate.
+5 H. The defaulting state may appeal the action of the commission by petitioning the U.S.
+6 District Court for the District of Columbia or the federal district where the commission has its
+7 principal offices. The prevailing party shall be awarded all costs of such litigation, including
+8 reasonableattorney’sfees.
+9 I. Disputeresolution.
+10 1. Upon request by a member state, the commission shall attempt to resolve disputes
+11 related to the compact that arise among member states and between member and non-member
+12 states.
+13 2. The commission shall promulgate a rule providing for both mediation and binding
+14 disputeresolutionfordisputes,asappropriate.
+15 J. Enforcement.
+16 1. By majority vote, as may be further provided by rule, the commission may initiate
+17 legal action against a member state in default in the United States District Court for the District of
+18 Columbia or the federal district where the commission has its principal offices to enforce compliance
+19 with the provisions of the compact and its promulgated rules. A member state by enactment of this
+20 compactconsentstovenueandjurisdictioninsuchcourtforthepurposessetforthherein. Therelief
+21 sought may include both injunctive relief and damages. In the event judicial enforcement is
+22 necessary, the prevailing party shall be awarded all costs of such litigation, including reasonable
+23 attorney’s fees. The remedies herein shall not be the exclusive remedies of the commission. The
+24 commissionmaypursueanyotherremediesavailableunderfederalorthedefaultingmemberstate’s
+25 law.
+26 2. A member state may initiate legal action against the commission in the U.S. District
+27 Court for the District of Columbia or the federal district where the commission has its principal
+28 offices to enforce compliance with the provisions of the compact and its promulgated rules. The
+29 relief sought may include both injunctive relief and damages. In the event judicial enforcement is
+30 necessary, the prevailing party shall be awarded all costs of such litigation, including reasonable
+31 attorney’sfees.
+32 3. No person other than a member state shall enforce this compact against the
+33 commission.
+34 SECTION11. EFFECTIVEDATE,WITHDRAWAL,ANDAMENDMENT
+35 A. The compact shall come into effect on the date on which the compact statute is enacted
+36 intolawintheseventhmemberstate(“effectivedate”).
+37 1. Onoraftertheeffectivedateofthecompact,thecommissionshallconveneandreview
+
+SB54-ASINTRODUCED
+-Page18-
+1 the enactment of each of the first 7 member states (“charter member states”) to determine if the
+2 statuteenactedbyeachsuchchartermemberstateismateriallydifferentthanthemodelcompact.
+3 a. A charter member state whose enactment is found to be materially different from
+4 themodelcompactshallbeentitledtothedefaultprocesssetforthinsection10.
+5 b. If any member state is later found to be in default, or is terminated or withdraws
+6 from the compact, the commission shall remain in existence and the compact shall remain in effect
+7 evenifthenumberofmemberstatesshouldbelessthan7.
+8 2. Member states enacting the compact subsequent to the 7 initial charter member
+9 States shall be subject to the process set forth herein and commission rule to determine if their
+10 enactments are materially different from the model compact and whether they qualify for
+11 participationinthecompact.
+12 3. Allactionstakenforthebenefitofthecommissionorinfurtheranceofthepurposesof
+13 the administration of the compact prior to the effective date of the compact or the commission
+14 coming into existence shall be considered to be actions of the commission unless specifically
+15 repudiated by the commission. The commission shall own and have all rights to any intellectual
+16 property developed on behalf or in furtherance of the commission by individuals or entities involved
+17 inorganizingorestablishingthecommission,asmaybefurthersetforthinrulesofthecommission.
+18 4. Any state that joins the compact subsequent to the commission’s initial adoption of
+19 the rules and bylaws shall be subject to the rules and bylaws as they exist on the date on which the
+20 compact becomes law in that state. Any rule that has been previously adopted by the commission
+21 shallhavethefullforceandeffectoflawonthedatethecompactbecomeslawinthatstate.
+22 B. Any member state may withdraw from this compact by enacting a statute repealing the
+23 same.
+24 1. A member state’s withdrawal shall not take effect until 180 days after enactment of
+25 therepealingstatute.
+26 2. Withdrawal shall not affect the continuing requirement of the withdrawing state’s
+27 respiratorytherapylicensingauthoritytocomplywiththeinvestigativeandadverseactionreporting
+28 requirementsofthiscompactpriortotheeffectivedateofwithdrawal.
+29 3. Upon the enactment of a statute withdrawing from this compact, a state shall
+30 immediately provide notice of such withdrawal to all licensees and compact privilege holders (of
+31 which the commission has a record) within that state. Notwithstanding any subsequent statutory
+32 enactment to the contrary, such withdrawing state shall continue to recognize all licenses granted
+33 pursuanttothiscompactforaminimumof180daysafterthedateofsuchnoticeofwithdrawal.
+34 C. Nothing contained in this compact shall be construed to invalidate or prevent any
+35 licensure agreement or other cooperative arrangement between a member state and a non-member
+36 statethatdoesnotconflictwiththeprovisionsofthiscompact.
+37 D. This compact may be amended by the member states. No amendment to this compact
+
+SB54-ASINTRODUCED
+-Page19-
+1 shall become effective and binding upon any member state until it is enacted into the laws of all
+2 memberstates.
+3 SECTION12. CONSTRUCTIONANDSEVERABILITY
+4 A. This compact and the commission’s rulemaking authority shall be liberally construed so
+5 as toeffectuatethepurposes and theimplementationand administrationof thecompact. Provisions
+6 of thecompact expresslyauthorizing or requiring thepromulgation of rules shall not beconstrued to
+7 limitthecommission’srulemakingauthoritysolelyforthosepurposes.
+8 B. The provisions of this compact shall be severable, and if any phrase, clause, sentence or
+9 provision of this compact is held by a court of competent jurisdiction to be contrary to the
+10 constitution of any member state, a state seeking participation in the compact, or of the United
+11 States, or the applicability thereof to any government, agency, person or circumstance is held to be
+12 unconstitutional by a court of competent jurisdiction, the validity of the remainder of this compact
+13 and the applicability thereof to any other government, agency, person or circumstance shall not be
+14 affectedthereby.
+15 C. Notwithstanding subsection B of this section, the commission may deny a state’s
+16 participation in the compact or, in accordance with the requirements of section 10, terminate a
+17 member state’s participation in the compact, if it determines that a constitutional requirement of a
+18 member state is a material departure from the compact. Otherwise, if this compact shall be held to
+19 becontrary tothe constitutionof any member state, thecompact shall remainin full force and effect
+20 as to the remaining member states and in full force and effect as to the member state affected as to
+21 allseverablematters.
+22 SECTION13. CONSISTENTEFFECTANDCONFLICTWITHOTHERSTATELAWS
+23 A. Nothing herein shall prevent or inhibit the enforcement of any other law of a member
+24 statethatisnotinconsistentwiththecompact.
+25 B. Any laws, statutes, regulations, or other legal requirements in a member state in conflict
+26 with the compact are superseded to the extent of the conflict, including any subsequently enacted
+27 statelaws.
+28 C. All permissible agreements between the commission and the member states are binding
+29 inaccordancewiththeirterms.
+30 D. Other than as expressly set forth herein, nothing in this compact will impact initial
+31 licensure.
+32 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

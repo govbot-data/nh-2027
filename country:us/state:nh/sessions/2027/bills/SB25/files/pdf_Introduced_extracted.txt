@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB25-ASINTRODUCED
+2027SESSION
+27-0304
+07/09
+25
+SENATEBILL
+ANACT relativetoappealsofsuspensionsorrevocationsofhoteloperatorlicenses.
+SPONSORS: Sen.Rochefort,Dist1;Sen.Birdsell,Dist19;Sen.Creighton,Dist8;Sen.Gannon,
+Dist23;Sen.Gray,Dist6;Sen.McConkey,Dist3;Sen.Pearl,Dist17
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillallowsthecommissionerofthedepartmentofrevenueadministrationtorequirethatan
+operator that has failed to comply with certain meals and rooms tax statutes to use software that
+automaticallycollectstaxandpaysmealsandroomstax.
+Thisbillisarequestofthedepartmentofrevenueadministration.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB25-ASINTRODUCED
+27-0304
+07/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoappealsofsuspensionsorrevocationsofhoteloperatorlicenses.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Tax on Meals and Rooms; Suspension and Revocation of Licenses; Appeal. RSA 78-A:5 is
+2 repealedandreenactedtoreadasfollows:
+3 78-A:5 SuspensionandRevocationofLicenses;Appeal.
+4 I. When an operator fails to comply with the provisions of this chapter, or with rules and
+5 regulationsprescribedunderthischapter,thecommissionermay,afternoticeandhearing:
+6 (a) Suspendorrevoketheoperator’slicense;
+7 (b) Refusetoissuetheoperatororprospectiveoperatoralicense;and/or
+8 (c) Require as a condition of the continuation of or issuance of a license that the
+9 operator, at the operator’s expense, use a software tool or service that automatically collects tax
+10 based upon data from the operator’s point-of-sale (POS) system, transfers the collected tax to a
+11 secure holding account until returns and payment are due, and automatically files and pays the tax
+12 asrequiredunderRSA78-A:8.
+13 II. Any operator aggrieved by a suspension, revocation, refusal, or requirement of the
+14 commissioner may appeal from the ruling either by application to the board of tax and land appeals
+15 or by petition to the superior court in the county in which he or she resides or conducts his or her
+16 operation within 15 days after receiving written notice of the commissioner's ruling in the manner
+17 prescribedinRSA78-A:15. Theboardoftaxand landappealsorthecourt, asthecasemaybe, shall
+18 hear the appeal forthwith. If the appealing operator files a bond running to the state in an amount
+19 fixed by the board of tax and land appeals or the court, with a surety company authorized to do
+20 business in the state as surety, conditioned on the payment of taxes due and to become due during
+21 the pendency of the appeal, the ruling appealed from is inoperative if it is a ruling of suspension or
+22 revocation or a condition of continuation. If the ruling appealed from is a refusal to renew an
+23 existing license, with or without a condition imposed, the existing license shall remain valid during
+24 thependencyoftheappealiftheappealbondisgiven.
+25 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

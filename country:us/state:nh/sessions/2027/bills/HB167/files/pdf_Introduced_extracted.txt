@@ -1,0 +1,62 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB167 -ASINTRODUCED
+2027SESSION
+27-0362
+12/05
+167
+HOUSEBILL
+ANACT permitting bicyclists to treat stop signs as yield signs and stop lights as stop
+signs.
+SPONSORS: Rep. Miller, Straf. 21; Rep. Berch, Ches. 6; Rep. C. Harvey, Ches. 6; Rep. Kerr,
+Hills.2;Rep.Coker,Belk.2
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows bicyclists to yield instead of stop at stop signs and stop and proceed at red lights
+asifthelightwasayieldsign.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB167-ASINTRODUCED
+27-0362
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT permitting bicyclists to treat stop signs as yield signs and stop lights as stop
+signs.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Special Rules for Bicycles and Mopeds; Application of Motor Vehicle Laws to Bicycles. Amend
+2 RSA265:143,Itoreadasfollows:
+3 I. Every person propelling a vehicle by human power or riding a bicycle shall have all of the
+4 rights and be subject to all of the duties applicable to the driver of any other vehicle under the rules
+5 of the road, except as provided in [paragraph] paragraphs I-a and II and as to special regulations
+6 inthissubdivisionandexceptastothoseprovisionswhichbytheirnaturecanhavenoapplication.
+7 I-a.(a) A person operating a bicycle, human-powered vehicle, or an electric bicycle
+8 approaching a stop sign shall slow down and, if required for safety, stop before entering
+9 the intersection. After slowing to a reasonable speed or stopping, the person shall yield the
+10 right-of-way to any vehicle in the intersection or approaching on another highway so
+11 closely as to constitute an immediate hazard during the time the person is moving across
+12 or within the intersection or junction of highways, except that a person, after slowing to a
+13 reasonable speed and yielding the right-of-way, if required, may cautiously make a turn or
+14 proceedthroughtheintersectionwithoutstopping.
+15 (b) A person operating a bicycle, human-powered vehicle, or electric bicycle
+16 approaching a steady red traffic control light shall stop before entering the intersection
+17 and shall yield to all other traffic. Once the person has yielded, they may proceed through
+18 the steady red light with caution. Provided however, that a person, after slowing to a
+19 reasonable speed and yielding the right-of-way, if required, may cautiously make a right-
+20 hand turn. A left-hand turn onto a one-way highway may be made on a red light after
+21 stoppingandyieldingtoothertraffic.
+22 (c) A signal of intention to turn right or left shall be given according to RSA
+23 265:46.
+24 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

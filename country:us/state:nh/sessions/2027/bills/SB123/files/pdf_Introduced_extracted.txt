@@ -1,0 +1,99 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB123-FN-ASINTRODUCED
+2027SESSION
+27-1477
+05/08
+123-FN
+SENATEBILL
+ANACT relativetothebusinesspracticesofpharmacybenefitsmanagers.
+SPONSORS: Sen. Telerski, Dist 13; Sen. Prentiss, Dist 5; Rep. Wallner, Merr. 19; Rep. Nagel,
+Belk.6;Rep.Lucas,Graf.7;Rep.Rombeau,Hills.2
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires written agreements between health carriers and pharmacy benefits managers to
+statethatthepharmacybenefitsmanagerhasafiduciarydutytothehealthcarrier.
+II. Prohibits health carriers and pharmacy benefit managers from requiring or providing
+financial incentives to covered persons as incentives to use a specific pharmacy or a network
+pharmacyproviderthatisanaffiliateofthepharmacybenefitmanager.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB123-FN-ASINTRODUCED
+27-1477
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothebusinesspracticesofpharmacybenefitsmanagers.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Pharmacy Benefits Managers; Written Agreement; Fiduciary Duty.
+2 AmendRSA402-N:2-a,IIbyinsertingaftersubparagraph(c)thefollowingnewsubparagraph:
+3 (d) A statement that the pharmacy benefits manager has a fiduciary duty to the health
+4 carrier.
+5 2 New Section; Pharmacy Benefit Manager Business Practices. Amend RSA 402-N by inserting
+6 aftersection4-athefollowingnewsection:
+7 402-N:4-b Pharmacy Benefit Manager Business Practices. No health carrier or pharmacy
+8 benefit manager shall penalize, require, or provide financial incentives, including variations in
+9 premiums,deductibles,copayments,orcoinsurance,tocoveredpersonsasincentivestouseaspecific
+10 retail or mail-order pharmacy or another network pharmacy provider that is an affiliate of the
+11 pharmacybenefitmanager.
+12 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1477
+12/21/2026
+SB 123-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the business practices of pharmacy benefits managers.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase or decrease state revenues and county and local expenditures by indeterminable
+amounts.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable Indeterminable
+(Rangenot (Rangenot (Rangenot
+Revenue $0
+providedby providedby providedby
+agency) agency) agency)
+RevenueFund(s) GeneralFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+METHODOLOGY
+Thisbill,effectiveJanuary1,2028,amendsRSA402-N:2-a,II,torequirewrittenagreementsbyhealthcarriers
+and pharmacy benefits managers (PBM) to include a statement that PBMs have a fiduciary duty to health
+carriers. The bill also establishes RSA 402-N:4-b, prohibiting health carriers and PBMs from penalizing,
+requiring, or providing financial incentives, including variations in premiums, deductibles, copayments, or
+coinsurance, to covered persons to use a specific retail or mail-order pharmacy or another network pharmacy
+providerthatisanaffiliateofthePBM.
+
+The Insurance Department states the requirement to include a fiduciary duty statement in written agreements
+will have no fiscal impact, as this duty is already implied in existing contracts. The Department states it is
+unknownwhetherprohibitingthepracticesidentifiedinthisbillwouldresultinincreasedcostsorcostsavings.
+To the extent these costs or savings are reflected in health insurance premiums, state insurance premium tax
+revenuesmayincreaseordecreasebyanindeterminableamount.
+Totheextentthecountiesandmunicipalitiespurchasehealthinsuranceaffectedbythisbill,changesinhealth
+insurancepremiumscouldresultinanindeterminableincreaseordecreaseincountyandlocalexpenditures.
+SOURCE(S)
+InsuranceDepartment

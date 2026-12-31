@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB93-FN-ASINTRODUCED
+2027SESSION
+27-0049
+11/09
+93-FN
+HOUSEBILL
+ANACT relativetotheprofessionaltitleusedbyalicensedchiropractor.
+SPONSORS: Rep.Lundgren,Rock.16
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill permits licensed chiropractors to use professional titles and designations currently
+approved by the board of chiropractic examiners and requires the board to adopt rules related to
+appropriateprofessionaltitlesanddesignations.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB93-FN-ASINTRODUCED
+27-0049
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheprofessionaltitleusedbyalicensedchiropractor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Occupations and Professions; Chiropractic; Unlawful Practice. RSA 316-A:25, I is repealed
+2 andreenactedtoreadasfollows:
+3 I. Any person who is not licensed under RSA 316-A, or who has received notice that their
+4 license under RSA 316-A has been revoked, and who advertises, represents, or holds themselves out
+5 in any way as being qualified to practice chiropractic under RSA 316-A shall be guilty of a
+6 misdemeanor.
+7 I-a. Any person who is licensed under RSA 316-A and who advertises, represents, or holds
+8 themselves out, or allows themselves to be held out, in any way as being licensed to practice
+9 medicine under RSA 329, or uses any physician's or doctor's insignia, shall be guilty of a
+10 misdemeanor and, upon conviction, shall have their license revoked. Nothing in this paragraph
+11 shall prohibit a person licensed under RSA 316-A from using a professional title or designation
+12 authorized by statute or by the rules adopted by the board, provided such title or designation is not
+13 misleading.
+14 2 New Paragraph; Occupations and Professions; Chiropractic; Rulemaking. Amend RSA 316-
+15 A:3byinsertingafterparagraphXIXthefollowingnewparagraph:
+16 XX. Appropriate professional titles and designations used by licensees, pursuant to RSA
+17 316-A:25,I-a.
+18 3 EffectiveDate. Thisactshalltakeeffectuponpassage.
+
+27-0049
+11/23/2026
+HB 93-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the professional title used by a licensed chiropractor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

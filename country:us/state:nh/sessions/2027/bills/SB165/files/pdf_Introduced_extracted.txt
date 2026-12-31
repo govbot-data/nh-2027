@@ -1,0 +1,129 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB165-FN-ASINTRODUCED
+2027SESSION
+27-1116
+09/08
+165-FN
+SENATEBILL
+ANACT establishingaregistryoffinaldomesticviolenceprotectiveorders.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Birdsell, Dist 19; Sen. McLaughlin, Dist 9; Sen. Pearl,
+Dist 17; Sen. Rochefort, Dist 1; Sen. Watters, Dist 4; Sen. Webber, Dist 2; Rep. M.
+Pearson,Rock.34;Rep.Khan,Rock.30;Rep.L.Walsh,Rock.15
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the establishment of a registryof final domestic violence protectiveorders, and
+specifieswhichinformationisrequiredtobeincludedandexcluded.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB165-FN-ASINTRODUCED
+27-1116
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingaregistryoffinaldomesticviolenceprotectiveorders.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewSection;ProtectionofPersonsfromDomesticViolence;PublicRegistry. AmendRSA173-
+2 Bbyinsertingaftersection8thefollowingnewsection:
+3 173-B:8-a PublicRegistry.
+4 I. The judiciary shall establish a public registry that includes information as described in
+5 thissectionregardingallfinalprotectiveordersissuedpursuanttoRSA173-B:5.
+6 II. The registry shall include the name of the person against whom the domestic violence
+7 protectiveorder was obtained, that person's dateof birth, thedateof theentryof thefinal protective
+8 order, the court that entered the order, and such other identifying data as the court determines is
+9 necessary to properly identify the person and to exclude innocent persons. However, the registry
+10 available for public inquiry shall not include the person's address, social security number, driver's
+11 licensenumber,oranyotherstateorfederalidentificationnumber.
+12 III. The registry shall not include any information about the person who obtained the
+13 protectiveorder.
+14 IV. In addition to any other requirements established pursuant to this chapter, upon the
+15 issuance of a final protective order pursuant to RSA 173-B:5, the clerk of the court which issued the
+16 protective order shall enter or cause to be entered the final protective order into the registry
+17 establishedpursuanttothissection,within7daysoftheentryofthefinalprotectiveorder.
+18 V. If a final protective order is vacated or expires, the clerk of the court which entered the
+19 finalprotectiveordershallremoveorcausetoberemovedtheentryfromthepublicregistrywithin7
+20 daysoftheexpirationoftheordervacatingthefinalprotectiveorder.
+21 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1116
+12/21/2026
+SB 165-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a registry of final domestic violence protective orders.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+Indeterminable,at Indeterminable,
+PotentialCosts $0 $478,000
+least$117,000 atleast$119,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill, effective January 1, 2028, requires the establishment of a public registry of final domestic violence
+protective orders and specifies the information to be included and excluded. The bill requires the clerk of the
+courttoenterafinalprotectiveorderintotheregistrywithinsevendaysofitsissuanceandtoremovetheorder
+whenitisvacatedorexpires.
+TheJudicialBranchstatesitwouldincuradditionalexpendituresassociatedwithcreatingandmaintainingthe
+public registry. Based on the costs associated with developing its BOLT system, the Branch estimates third-
+party vendor expenditures of $325,000. The development of the BOLT system required approximately 1,300
+hoursofinternalstafftimeoverafive-monthperiod.Basedonthisexperience,theBranchanticipatesneeding
+one full-time and one part-time Project Manager (Grade 41, Step 1) on a contractual basis for six months,
+startingJuly1,2027,todevelopandimplementtheregistry.Assumingthepart-timepositionisa0.5FTE,the
+estimatedcostsassociatedwiththesepositionsareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+
+StartDateJuly1,2027
+ProjectManager(Full-time,Grade41,Step1)
+Salary $35,000 $0 $0
+Benefits $31,000 $0 $0
+MiscellaneousCosts $4,000 $0 $0
+TotalFull-TimeProjectManagerCosts $70,000
+ProjectManager(Part-time,Grade41,Step1)
+Salary $17,000 $0 $0
+Benefits $2,000 $0 $0
+MiscellaneousCosts $4,000 $0 $0
+TotalPart-TimeProjectManagerCosts $23,000 $0 $0
+TotalEstimatedCostsforTwoPositions $93,000 $0 $0
+The Branch states entering, updating, removing, and reviewing final protective orders would require
+approximately 21 to 30 minutes of staff time per order. In 2025, excluding stalking protective orders, there
+were 1,288 final domestic violence protective orders granted, 288 one-year extensions granted, 92 five-year
+extensions granted, and 191 requests to withdraw final protective orders granted. Based on the anticipated
+workload,theBranchestimatesitwouldneedonefull-timeDVRegistryAssistant(Grade19,Step1),starting
+January1,2028.Theestimatedcostsassociatedwiththispositionareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJanuary1,2028
+DVRegistryAssistant(Grade19,Step1)
+Salary $25,000 $52,000 $54,000
+Benefits $30,000 $63,000 $63,000
+MiscellaneousCosts $4,000 $1,000 $1,000
+TotalDVRegistryAssistantCosts $59,000 $116,000 $118,000
+TotalEstimatedCostforOnePosition $59,000 $116,000 $118,000
+Note:thisbilldoesnot provideauthorizationnorfundingfornewpersonnel.
+The Branch assumes a copy of the final protective order would be uploaded to the registry and estimates it
+would require five Adobe Pro licenses to redact confidential information at an annual cost of approximately
+$667. The Branch anticipates ongoing staff resources would be required to support the registry but has not
+identifiedadditionalexpendituresassociatedwiththeseresponsibilities.
+SOURCE(S)
+JudicialBranch

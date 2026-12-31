@@ -1,0 +1,135 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB70-FN-ASINTRODUCED
+2027SESSION
+27-0533
+02/09
+70-FN
+SENATEBILL
+ANACT relativetothevoterregistrationchecklistanddeadlines.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill amends ballot access deadlines as well as candidate nomination and filing deadlines to
+alignwithmovingthestateprimarydatetoJune.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB70-FN-ASINTRODUCED
+27-0533
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothevoterregistrationchecklistanddeadlines.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Checklists:AllStateElections;SessionforCorrection. AmendRSA654:27toreadasfollows:
+2 654:27 Session for Correction. In cities and towns, the supervisors of the checklist shall be in
+3 session for the correction of the checklist at some suitable place in the city or town on a day
+4 designated by the supervisors which shall be 6 to 13 days prior to the election and upon which all
+5 hearings shall be finally closed; provided that whenever more than one meeting is required within a
+6 21-day period, the first required meeting may serve to fulfill the requirements of the remaining
+7 meetings. For towns that hold town elections or town meetings on the second Tuesday in
+8 March in accordance with RSA 669:1 or RSA 39:1, the final session for correction shall be
+9 held on the Thursday before the first Friday in March during state general election years.
+10 All sessions for the correction of the checklist shall be for no less than 30 minutes and at the
+11 discretion of the supervisors for additional hours. Notice of the day, hour, and place of each session
+12 of the board of supervisors shall be given upon the checklists first posted in 2 appropriate places one
+13 of which shall be the city or town's Internet website, if such exists, or shall be published in a
+14 newspaper of general circulation in the city or town at least 7 days prior to each such session. The
+15 reconveningofanysessionwhichhasbeenadjournedshallnotrequirethepublicationofnotice.
+16 2 Voters and Checklists; Hearings on Alterations to Party Registration. Amend RSA 654:32 to
+17 readasfollows:
+18 654:32 Hearings onAlterations toPartyRegistration. Beforeeachstateor presidential primary
+19 election, the supervisors of the checklist shall be in session before each primary for the change of
+20 registration of legal voters as provided in RSA 654:11, RSA 654:34, [or] and 654:34-a [or both].
+21 Before the presidential primary, the session shall be on the Friday preceding the first day of the
+22 filing period, between 7:00 p.m. and 7:30 p.m. and at the discretion of the supervisors for extended
+23 hours. Before the state primary election, the session shall be on [Tuesday] Thursday before the
+24 first Friday in March between 7:00 p.m. and 7:30 p.m. and at the discretion of the supervisors for
+25 extendedhours.
+26 3 Conduct of Primary, Vacancy for Office on Party Ticket. Amend RSA 655:37 to read as
+27 follows:
+28 655:37 Vacancy for Office on Party Ticket. If, after the holding of a state primary election, a
+29 vacancy exists for any office on a party ticket, such vacancy may be filled as provided in this section.
+30 The appropriate party committee shall notify the secretary of state in writing of a person they
+31 designate to fill the vacancy. The person so designated shall, no later than the [first] second
+
+SB70-FN-ASINTRODUCED
+-Page2-
+1 Tuesday following the primary election, file with the secretary of state a declaration of candidacy as
+2 provided in RSA 655:17 with the understanding that, where the form says primary election, it shall
+3 be construed to mean general election. If the candidate is designated for the office of governor,
+4 executive councilor, state senator, or state representative, he or she shall also file, no later than the
+5 [first] second Tuesday following the primary, the appropriate affidavit as provided in RSA 655:29.
+6 Any candidate who has not filed all the forms required by this section within the required period of
+7 timeshallnothavehisorhernameprintedonthestategeneralelectionballotforthatoffice.
+8 4 Nomination by Nomination Papers; General Provisions. Amend RSA 655:40 to read as
+9 follows:
+10 655:40 General Provisions. As an alternative to nomination by party primary, a candidate may
+11 have his or her name placed on the ballot for the state general election by submitting the requisite
+12 number of nomination papers. Such papers shall contain the name and domicile of the candidate,
+13 the office for which the candidate is nominated, and the political organization or principles the
+14 candidate represents. Nomination papers shall be signed by such persons only as are registered to
+15 voteatthestategeneralelection. Novotershallsignmorethanonenominationpaperforeachoffice
+16 to be voted for, and no nomination paper shall contain the names of more candidates than there are
+17 offices to be filled. Each voter shall sign and date an individual nomination paper. Nomination
+18 papers shall be dated in the year of the election or in October, November, or December of the
+19 priorcalendaryear.
+20 5 Nomination by Nomination Papers; Nomination of Organization. Amend RSA 655:40-a to
+21 readasfollows:
+22 655:40-a Nomination of Organization. A political organization may have its name placed on the
+23 ballot for the state general election by submitting the requisite number of nomination papers, in the
+24 formprescribedbythesecretaryofstate,pursuanttoRSA655:42,III. Suchpapersshallcontainthe
+25 name of the political organization and shall be signed by such persons only as are registered to vote
+26 at the state general election. No voter shall sign more than one nomination paper which allows a
+27 political organization access to the state general election ballot. Nomination papers shall be signed
+28 and dated in the year of the election or in October, November, or December of the prior
+29 calendaryear.
+30 6 Canvass and Declaration: State Primary Election; Write-In Votes and Nominations. Amend
+31 RSA659:88,I(b)toreadasfollows:
+32 (b) Apersonwhosenamewasnotprintedanywhereontheofficialstateprimaryelection
+33 ballot, and who receives the nomination of a party by write-in vote in a primary election and wishes
+34 to accept the nomination, shall file a declaration of candidacy with the secretary of state no later
+35 than the [first] second Monday after the primary. The declaration of candidacy shall be filed with
+36 the understanding that, where the form says "primary election," it shall be construed to mean
+37 "general election." Such person shall not, however, be required to pay the administrative
+
+SB70-FN-ASINTRODUCED
+-Page3-
+1 assessmentunderRSA655:19-c.
+2 7 Hearing Date; General Provisions. Amend the introductory paragraph of RSA 665:5, I to read
+3 asfollows:
+4 I. If necessary, theballot law commissionshall meet onthe[third] fourth Thursdayof June
+5 in each general election year and the third Friday following the presidential primary election in
+6 ordertohearanddecide:
+7 8 EffectiveDate.
+8 I. Sections2and7ofthisactshalltakeeffectJanuary1,2028at12:01a.m.
+9 II. TheremainderofthisactshalltakeeffectJanuary1,2028.
+
+27-0533
+12/08/2026
+SB 70-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the voter registration checklist and deadlines.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill pending information from the Department of State due to
+theupcomingtransitioninleadershipandtheDepartment’sdesiretoallowtheSecretary-Electtoprovideinput
+as appropriate. The Secretary-Elect is scheduled to assume office on January 6, 2027. The Department was
+contacted on December 2, 2026, for a fiscal note worksheet. The fiscal note will be updated and completed
+upon receipt of the Department’s fiscal note worksheet. When completed, the fiscal note will be forwarded to
+theSenateClerk'sOffice.
+SOURCE(S)
+DepartmentofState

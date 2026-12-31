@@ -1,0 +1,183 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB157-FN-ASINTRODUCED
+2027SESSION
+27-0268
+07/05
+157-FN
+SENATEBILL
+ANACT relative to contributions received by the community development finance
+authorityanddefinitionspertainingtothehousingfinanceauthority.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Harned,Dist 7;Sen. McCarthy,Dist 16;Sen. McLaughlin,Dist 9;Sen. Pearl, Dist
+17; Sen. Prentiss, Dist 5; Sen. Reardon, Dist 15; Sen. Webber, Dist 2; Rep.
+Janigian,Rock.25;Rep.Bolton,Graf.8;Rep.Spahr,Graf.12
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill raises the cap for contributions received by the community development finance
+authority which are eligible for credit and changes and adds certain definitions pertaining to the
+housingfinanceauthority.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB157-FN-ASINTRODUCED
+27-0268
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to contributions received by the community development finance
+authorityanddefinitionspertainingtothehousingfinanceauthority.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act may be known and cited as the "Universal Design and Affordable
+2 HousingTaxCreditAct."
+3 2 StatementofFindings. Thegeneralcourtherebyfindsthat:
+4 I. Everyonedeservestheopportunitytoliveinasafe,affordablehomeandtoremainintheir
+5 community throughout every stage of life. As New Hampshire's population ages and housing costs
+6 continue to rise, creating housing options that support both aging in place, people with disabilities,
+7 andaffordabilityforfamilieshasbecomeincreasinglyimportant.
+8 II. The need for additional housing is well documented in the state housing needs
+9 assessment and by the New Hampshire council on housing stability. These reports identify a
+10 significant shortage of housing across a range of price points, limiting options for older adults,
+11 families,andpeoplewithdisabilitieslookingforaffordableplacestolive.
+12 III. For older adults and people with disabilities, the lack of accessible housing can force
+13 difficult choices, including leaving a community where they have established social connections,
+14 support systems, and access to services. At the same time, many people struggle to find housing
+15 that meets their needs and budget, contributing to workforce challenges and limiting economic
+16 opportunitythroughoutthestate.
+17 IV. Universal design offers a practical solution that benefits people of all ages and abilities.
+18 Features such as no-step entrances, wider doorways, first-floor living accommodations, and
+19 adaptable bathrooms can help residents remain in their homes as they age while also creating
+20 housing that is more functional for families with young children, individuals recovering from
+21 injuries,andpeoplewithdisabilities.
+22 V. Expanding the use of universal design in new construction and rehabilitation projects
+23 increases the availability of housing that can serve residents throughout their lifetimes. By
+24 incorporating these features from the outset, communities can reduce future costs associated with
+25 retrofitting homes and create more housing options that support independence, safety, and long-
+26 termaffordability.
+27 VI. Leveraging proven tax credit programs to incentivize universal design can help address
+28 multiple housing challenges simultaneously. These incentives encourage the construction of
+29 affordable homes that are accessible, adaptable, and inclusive, supporting the state's goals of
+30 expanding housing supply, enabling older adults to age in place and increasing housing
+
+SB157-FN-ASINTRODUCED
+-Page2-
+1 opportunitiesforpeoplewithdisabilities,families,andmembersoftheworkforce.
+2 VII. Providing a broader range of affordable and accessible housing choices strengthens
+3 communities, supports economic growth, and preserves the dignity and independence of New
+4 Hampshireresidentsbyallowingthemtochoosewhereandhowtheylive.
+5 3 Community Development Finance Authority; New Investment Tax Credit. Amend RSA 162-
+6 L:10,IV(b)toreadasfollows:
+7 (b) Contributions received by the authority for which credit is to be taken shall not
+8 exceed [$5,000,000] $15,000,000 in any state fiscal year. In awarding credits, the authority
+9 shall prioritize projects that incorporate universal design features established in
+10 accordance with RSA 203. Contributions received by the authority in excess of [$5,000,000]
+11 $15,000,000 in any state fiscal year shall not be eligible for credit in such fiscal year but may be
+12 carried forward to the next succeeding fiscal year or years and shall be given priority in determining
+13 thetotalcontributionseligibleforcreditinsuchfiscalyear.
+14 4 HousingFinanceAuthority;Definitions. AmendRSA204-C:1,Xtoreadasfollows:
+15 X. "Eligible persons and families" shall mean a person or persons, and families of 2 or more
+16 persons, irrespective of race, creed, national origin, sex, [or] gender identity, or disability,
+17 determined by the authority to require assistance under this chapter on account of insufficient
+18 personalorfamilyincometakingintoconsideration,withoutlimitation,suchfactorsasfollows:
+19 (a) The amount of the total income of such persons and families available for housing
+20 needs;
+21 (b) Thesizeofthefamily;
+22 (c) Thecostandconditionofhousingfacilitiesavailable;
+23 (d) The ability of such persons and families to compete successfully in the normal
+24 privatehousing market and to paythe amounts at which privateenterprise is providing decent, safe
+25 andsanitaryhousing;and
+26 (e) If appropriate, standards established for various federal programs determining
+27 eligibilitybasedonincomeofsuchpersonsandfamilies.
+28 5 Housing Finance Authority; Definition of Housing. Amend RSA 204-C:1, XV to read as
+29 follows:
+30 XV. "Housing" shall mean one or more new or existing dwelling units in this state and
+31 financed pursuant to this chapter, including homes for persons with disabilities, mobile homes,
+32 prefabricated homes, and any buildings, land, improvements, equipment, facilities, or other real or
+33 personal properties which are deemed by the authority to be necessary, convenient, ancillary, or
+34 desirable in connection with such dwelling units, including, but not limited to, streets, sewers,
+35 utilities, parks, site preparation, off-site facilities, landscaping, and other nonhousing facilities such
+36 as administrative, community, transportation, health, recreational, educational, commercial, retail,
+37 welfare,andpublicfacilities. "Housing" shall include homesfor personswithdisabilities that
+
+SB157-FN-ASINTRODUCED
+-Page3-
+1 are constructed or rehabilitated in accordance with universal design standards as defined
+2 inRSA204-C:1,XXVII.
+3 6 Housing Finance Authority; Definition of Universal Design Added. Amend RSA 204-C:1 by
+4 insertingafterparagraphXXVIthefollowingnewparagraph:
+5 XXVII. “Universal design” means the design of dwelling units and associated entrances,
+6 routes of travel, and common areas to be accessible, understandable, and usable, to the greatest
+7 extent practicable, by persons of all ages and abilities, including persons with physical, sensory, or
+8 cognitivedisabilities,withoutrequiringadaptationorspecializeddesign.
+9 7 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0268
+12/14/2026
+SB 157-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to contributions received by the community development finance
+authority and definitions pertaining to the housing finance authority.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The estimated impact may be overstated or understated for future years depending on whether actual
+utilization of the New Investment Tax Credit follows a similar pattern to prior years. The potential fiscal
+impactisoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+GeneralFund GeneralFund GeneralFund
+Estimated Estimated Estimated
+Decreaseof Decreaseof Decreaseof
+$4,300,000and $4,300,000and $4,300,000and
+Revenue $0
+EducationTrust EducationTrust EducationTrust
+FundEstimated FundEstimated FundEstimated
+Decreaseof Decreaseof Decreaseof
+$2,700,000 $2,700,000 $2,700,000
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill increases the New Investment Tax Credit related to contributions received by the Community
+DevelopmentFinanceAuthorityfrom$5,000,000to$15,000,000.
+ThisbillwouldresultinadecreasetoGeneralFundandEducationTrustFundrevenuestartinginFY2028as
+taxpayers utilize the increased credit awards against their Business Profits Tax (BPT) and Business Enterprise
+Tax (BET) liabilities. It should be noted that 61% of business tax revenue is distributed to the General Fund
+and39%isdistributedtotheEducationTrustFund.
+
+The Department of Revenue Administration is not able to estimate the exact impact on revenue as it cannot
+predict what the New Investment Tax Credit utilization will be in future years. The Department was able to
+provide an estimated impact using the utilization average as compared to the awarded amount for the last 5
+years.
+TheDepartmentprovidedthefollowingdata,roundedbytheOfficeofLegislativeBudgetAssistant:
+FiscalYear Estimated Estimated Proposed Yearly Yearly TotalYearly
+TaxCredit TaxCredit LawTax Estimated Estimated Estimated
+Utilization - Utilization- Credit General Education Fiscal
+CurrentLaw Proposed Utilization Fund Fiscal TrustFund Impact
+Annual LawAnnual Increase Impact Fiscal
+Limit=$5 Limit=$15 Impact
+million million
+2028 $3,500,000 $10,500,000 $7,000,000 ($4,300,000) ($2,700,000) ($7,000,000)
+2029 $3,500,000 $10,500,000 $7,000,000 ($4,300,000) ($2,700,000) ($7,000,000)
+2030 $3,500,000 $10,500,000 $7,000,000 ($4,300,000) ($2,700,000) ($7,000,000)
+2031and $3,500,000 $10,500,000 $7,000,000 ($4,300,000) ($2,700,000) ($7,000,000)
+forward
+The Department would need to update all necessary tax return forms and electronic management systems
+related to this bill, however the Department could absorb this additional administrative cost within its
+operatingbudget.
+SOURCE(S)
+DepartmentofRevenueAdministration

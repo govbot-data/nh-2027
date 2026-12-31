@@ -1,0 +1,38 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB52 -ASINTRODUCED
+2027SESSION
+27-0094
+07/08
+52
+HOUSEBILL
+ANACT repealingthelegislature'sdeclarationofauthorityoverpubliceducation.
+SPONSORS: Rep. Cloutier, Sull. 6; Rep. N. Murphy, Hills. 12; Rep. O'Rorke, Ches. 7; Rep.
+Burton,Straf.10
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrepealsthelegislature'sdeclarationofauthorityoverpubliceducation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB52-ASINTRODUCED
+27-0094
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealingthelegislature'sdeclarationofauthorityoverpubliceducation.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeal. RSA 2025, 141:389, relative to the legislative declaration of authority regarding
+2 publiceducation,isrepealed.
+3 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

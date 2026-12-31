@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+
+================================================================================
+
+SCR2 -ASINTRODUCED
+2027SESSION
+27-1571
+04/08
+2
+SENATECONCURRENTRESOLUTION
+ARESOLUTION recognizing the Mount Washington Observatory as the official state mesonet
+and an official repository of historical and real-time meteorological and other
+environmentalobservingdataforthestateofNewHampshire.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen.
+Birdsell,Dist19; Sen.Fenton, Dist10;Sen. Gannon,Dist 23;Sen. McCarthy,
+Dist 16; Sen. McConkey, Dist 3; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist 17;
+Sen. Reardon, Dist 15; Sen. Watters, Dist 4; Sen. Webber, Dist 2; Rep. D.
+Paige,Carr.1;Rep.Umiker,Coos6
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This resolution recognizes the Mount Washington Observatory as the official state mesonet and
+an official repository of historical and real-time meteorological and other environmental observing
+dataforthestateofNewHampshire.
+---------------------------------------------------------------------------
+
+SCR2-ASINTRODUCED
+27-1571
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ARESOLUTION recognizing the Mount Washington Observatory as the official state mesonet
+and an official repository of historical and real-time meteorological and other
+environmentalobservingdataforthestateofNewHampshire.
+1 Whereas, the Mount Washington Observatory is a private, nonprofit, member-supported
+2 scientificandeducationalinstitutionorganizedunderthelawsofthestateofNewHampshire;and
+3 Whereas, the Mount Washington Observatory has continuously staffed a weather station atop
+4 the summit of Mount Washington since 1932, extending an observational record of the summit that
+5 beganin1870;and
+6 Whereas, the Mount Washington Observatory operates the Mount Washington Regional
+7 Mesonet, a network of automated weather stations across the state of New Hampshire that collects
+8 near-surfacemeteorologicalandenvironmentalobservations;and
+9 Whereas, the Mount Washington Regional Mesonet is already an established contributing
+10 network within the National Mesonet Program, the National Oceanic and Atmospheric
+11 Administration's National Weather Service program that integrates non-federal observing networks
+12 intonationalweatherforecastingandwarningoperations;and
+13 Whereas, the Mount Washington Observatory sustains and expands its observing infrastructure
+14 through a Northern Border Regional Commission grant and a Congressionally Directed Spending
+15 appropriation directed toward mesonet expansion, together with a subaward under the National
+16 Science Foundation's EPSCoR Snow STORE project (Snow Science and Technology for Operations,
+17 Research, and Economic Development in Northern New England) and a NASA award funding new
+18 precipitationmonitoringstationsacrossthePresidentialRange;and
+19 Whereas, the Mount Washington Regional Mesonet is expanding beyond the White Mountains
+20 toward statewide coverage, with new stations sited in coordination with organizations such as the
+21 Appalachian Mountain Club, the New Hampshire fish and game department, multiple ski resorts,
+22 Plymouth state university, Dartmouth College, New Hampshire department of natural and cultural
+23 resources,andtheU.S.ForestService;and
+24 Whereas, data produced by the Mount Washington Observatory's summit station and mesonet
+25 supports emergency management, transportation, water resources, natural resource management,
+26 wildlife monitoring, recreation safety, air quality monitoring, and scientific research needs across
+27 thestate;now,therefore,beit
+28 ResolvedbytheSenate,theHouseofRepresentativesconcurring:
+29 That the Mount Washington Observatory is hereby recognized as the official state mesonet and
+30 an official repository of historical and real-time meteorological and other environmental observing
+31 data for the state of New Hampshire. The Mount Washington Observatory will as a consequence of
+
+SCR2 -ASINTRODUCED
+-Page2-
+1 thepassageofthisresolutionforthwithnamethenetworkasthe“NewHampshireStateMesonet.”

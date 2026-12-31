@@ -1,0 +1,95 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB215-FN-ASINTRODUCED
+2027SESSION
+27-1183
+06/09
+215-FN
+SENATEBILL
+ANACT relativetoeducationfreedomaccountsandhomeschoolingamidactivedivisionfor
+childrenyouthandfamiliesinvestigations.
+SPONSORS: Sen. McCarthy, Dist 16; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Fenton,
+Dist 10; Sen. Harned, Dist 7; Sen. Long, Dist 20; Sen. McLaughlin, Dist 9; Sen.
+PerkinsKwoka,Dist21;Sen.Telerski,Dist13;Sen.Watters,Dist4;Sen.Webber,
+Dist2
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes the department of health and human services to petition a court to suspend
+home education programs and instruction during an investigation into child abuse or neglect. This
+billprohibitsthewithdrawalofastudentfromfulltimeenrollmentinschoolduringaninvestigation
+intochildabuseorneglectwithoutpriorapproval.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB215-FN-ASINTRODUCED
+27-1183
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoeducationfreedomaccountsandhomeschoolingamidactivedivisionfor
+childrenyouthandfamiliesinvestigations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Petition to Suspend Home Education Amid Investigation. Amend RSA 169-C by
+2 insertingaftersection7-athefollowingnewsection:
+3 169-C:7-b Petition to Suspend Home Education Amid Investigation. The department of health
+4 and human services shall be authorized to petition the court to temporarily suspend home education
+5 programs under RSA 193-A, and primarily home-based educational instruction provided through
+6 education freedom accounts, during an active investigation into suspected child abuse or neglect.
+7 During an investigation, if the department closes the investigation as unfounded, or otherwise
+8 terminates the investigation without a finding of abuse or neglect, the department shall promptly
+9 notifythecourtandseekthevacatingoftheorder.
+10 2 New Section; Suspension of Program. Amend RSA 193-A by inserting after section 4 the
+11 followingnewsection:
+12 193-A:4-a Suspension of Program. During an active investigation into suspected child abuse or
+13 neglect, home education programs under this chapter may be temporarily suspended by court order,
+14 pursuanttoRSA169-C:7-b.
+15 3 New Paragraph; Education Freedom Account Funds During Investigation. Amend RSA 194-
+16 F:2byinsertingafterparagraphIXthefollowingnewparagraph:
+17 X. EFA funds being used primarily for home-based educational instruction may be
+18 temporarily suspended by court order during an investigation into child abuse or neglect, pursuant
+19 toRSA169-C:7-b.
+20 4 New Paragraph; Withdrawal of Student Amid Investigation. Amend RSA 193:1 by inserting
+21 afterparagraphIVthefollowingnewparagraph:
+22 V. Parents are prohibited from removing a child from a public school, public charter school,
+23 or non-public school if there is an active investigation into child abuse or neglect without prior
+24 approvalfromthedepartmentofhealthandhumanservicesoracourtorder.
+25 5 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1183
+12/11/2026
+SB 215-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to education freedom accounts and homeschooling amid active
+division for children youth and families investigations.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmaydecreasestateeducationtrustfundexpenditures.Thepotentialimpactisoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 Indeterminable
+FundingSource(s) EducationTrustFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill allows the Department of Health and Human Services to petition a court to temporarily suspend
+Education Freedom Account (EFA) funds used primarily for home-based instruction during an active
+investigationintosuspectedchildabuse or neglect.Tothe extentasuspensionleads toastudent’s withdrawal
+fromtheEFAprogramorclosureoftheaccount,anyunusedfundswouldreverttotheEducationTrustFund,
+potentiallyreducingfundexpenditures.
+SOURCE(S)
+None

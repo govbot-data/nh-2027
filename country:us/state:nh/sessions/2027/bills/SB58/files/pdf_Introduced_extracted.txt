@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB58-FN-ASINTRODUCED
+2027SESSION
+27-0454
+07/05
+58-FN
+SENATEBILL
+ANACT increasingthebudgetofthedepartment ofbusinessandeconomicaffairs, division
+oftravelandtourism.
+SPONSORS: Sen.Watters,Dist4;Sen.Altschiller,Dist24;Sen.Carson,Dist14;Rep.Baldwin,
+Graf.4;Rep.Knab,Rock.12
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the budget of the department of business and economic affairs, division of
+travelandtourism.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB58-FN-ASINTRODUCED
+27-0454
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT increasingthebudgetofthedepartment ofbusinessandeconomicaffairs, division
+oftravelandtourism.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 DivisionofTravelandTourismBudget;MealsandRoomsTaxRevenue. AmendRSA12-O:11-
+2 btoreadasfollows:
+3 12-O:11-b Division of Travel and Tourism Budget; Meals and Rooms Tax Revenue. The budget
+4 of the division of travel and tourism, including the travel and tourism development fund established
+5 by RSA 12-O:16, shall be funded at an amount no less than 3.15 percent of the net income identified
+6 by RSA 78-A:26, I, plus the amount identified under RSA 78-A:26, III, for the most recently
+7 completedfiscalyear.
+8 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0454
+12/14/2026
+SB 58-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT increasing the budget of the department of business and economic affairs,
+division of travel and tourism.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+IndeterminableIncreasetoDivisionofTravelandTourism
+Revenue $0 IndeterminableDecreasetoGeneralFund
+NetNeutral
+RevenueFund(s) GeneralFundandDivisionofTravelandTourism
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill increases funding for the Department of Business and Economic Affairs (BEA), Division of Travel
+and Tourism, including the Travel and Tourism Development Fund by modifying the calculation used to
+determinethe Division'sshare ofMeals andRooms TaxRevenue (M&R).The billexpands thecalculationof
+the Division's 3.15 percent share of M&R to include the amount distributed to municipalities under RSA 78-
+A:26,III.
+As a result, the bill would increase revenue to the Division of Travel and Tourism while correspondingly
+reducing revenue that would otherwise be available to the General Fund. Because future Meals and Rooms
+Taxcollectionsandmunicipaldistributionsareunknown,thebillwouldresultinanindeterminableincreasein
+fundingtothe DivisionofTravelandTourismandacorrespondingindeterminable decreaseinGeneralFund
+revenue.
+For reference, municipalities received approximately $140.2 million in Meals and Rooms Tax distribution in
+FY 2026. Applying the 3.15 percent allocation to that amount would have generated approximately $4.4
+millioninadditionalfundingfortheDivisionofTravelandTourism.
+
+ItisassumedthatanyfiscalimpactwouldbetimedforpassageoftheFY2028-2029budget.
+SOURCE(S)
+DepartmentofRevenueAdministrationandDepartmentofBusinessandEconomicAffairs

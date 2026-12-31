@@ -1,0 +1,91 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB137-FN-ASINTRODUCED
+2027SESSION
+27-0102
+07/05
+137-FN
+HOUSEBILL
+ANACT repealingtheeducationtrustfundtargetedaidcap.
+SPONSORS: Rep. Kerwin, Hills. 40; Rep. Foss, Hills. 41; Rep. Long, Hills. 26; Rep. A. Murray,
+Hills. 20; Rep. Seibert, Hills. 21; Rep. Staub, Hills. 25; Rep. Tellez, Hills. 40; Rep.
+Stewart,Hills.41;Sen.Long,Dist20
+COMMITTEE: EducationFunding
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals thefunding cap ontargeted aid for purposes of determiningeducation adequacy
+grants.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB137-FN-ASINTRODUCED
+27-0102
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealingtheeducationtrustfundtargetedaidcap.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Education; Adequate Education; Education Trust Fund. Amend RSA 198:41, I to read as
+2 follows:
+3 I. Exceptformunicipalitieswhereallschooldistrictsthereinprovideeducationtoalloftheir
+4 pupils by paying tuition to other institutions, the department of education shall determine the total
+5 educationgrantforthemunicipalityasfollows:
+6 (a) Add the per pupil cost of providing the opportunity for an adequate education for
+7 whicheachpupiliseligiblepursuanttoRSA198:40-a,I-III,andfromsuchamount;
+8 (b) Subtract the amount of the education tax warrant to be issued by the commissioner
+9 ofrevenueadministrationforsuchmunicipalityreportedpursuanttoRSA76:8forthenexttaxyear;
+10
+11 (c) Addthemunicipality'sextraordinaryneedgrantpursuanttoRSA198:40-f[.];and
+12 (d) Add the municipality's fiscal capacity disparity aid grant pursuant to RSA 198:40-g[;
+13 and]
+14 [(e) For municipalities with a total ADMR of 5,000 or more, subtract the amount
+15 necessarytolimitthetotaladditionaltargetedaidto$3,750perpupilinthemunicipality'sADMR.
+16 For the purpose of this paragraph, additional targeted aid shall be the sum of a municipality's
+17 extraordinaryneedsgrantandfiscalcapacitydisparityaidgrant].
+18 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027,at12:01a.m.
+
+27-0102
+12/10/2026
+HB 137-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT repealing the education trust fund targeted aid cap.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state education trust fund expenditures and revenue to the Manchester School District.
+Theestimatedimpactisoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Anyamountsnecessarytomakeadequateeducation
+Appropriation(s)* $0 paymentsaboveoperatingbudgetamountsisappropriatedto
+theDepartmentofEducationunderRSA198:42,II.
+FundingSource(s) EducationTrustFund
+PotentialCosts $0 Approximately$7.3MPerYear
+FundingSource(s) EducationTrustFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+Approximately$7.3MPerYear
+LocalRevenue $0
+(ManchesterSchoolDistrict)
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+Thisbillrepealsthecaponstateadequacytargetedaidformunicipalitieswithanaveragedailymembershipin
+residenceof5,000ormore.BasedonFY2028preliminaryestimatedata,Manchesteristheonlymunicipality
+projected to be affected by the cap. Repealing the cap will increase state expenditures and revenue to the
+Manchester School District by approximately $7.3M in FY 2028, with a similar annual impact expected in
+eachyearthereafter.
+SOURCE(S)
+DepartmentofEducation

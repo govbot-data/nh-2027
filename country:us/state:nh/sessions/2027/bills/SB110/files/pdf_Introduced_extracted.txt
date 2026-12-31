@@ -1,0 +1,203 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB110-A-ASINTRODUCED
+2027SESSION
+27-0244
+04/08
+110-A
+SENATEBILL
+ANACT relative to the energy efficiency fund and solar grants for public schools and
+makinganappropriationtherefor.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Harned, Dist 7; Sen.
+McLaughlin, Dist 9; Sen. Perkins Kwoka, Dist 21; Sen. Webber, Dist 2; Rep.
+McGhee,Hills.35;Rep.Cormen,Graf.17;Rep.Hakken-Phillips,Graf.12
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill creates a grant program for public school property tax and energy cost reduction solar
+andappropriatesfundingtherefor.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB110-A-ASINTRODUCED
+27-0244
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the energy efficiency fund and solar grants for public schools and
+makinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Energy Efficiency Fund and Use of Auction Proceeds. Amend RSA 125-O:23 to read as
+2 follows:
+3 125-O:23 EnergyEfficiencyFundandUseofAuctionProceeds.
+4 I. There is hereby established an energy efficiency fund. This nonlapsing, special fund shall
+5 be continually appropriated to the department of energy to be expended in accordance with this
+6 section. The state treasurer shall invest the moneys deposited therein, as provided by law. Income
+7 receivedoninvestmentsmadebythestatetreasurershallalsobecreditedtothefund. Allprograms
+8 supportedbythesefunds shallbesubjecttoaudit bythedepartmentof energyas deemed necessary.
+9 A portion of the fund moneys shall be used to pay for department of energy and department of
+10 environmental services costs to administer this subdivision, including contributions for the state's
+11 share of the costs of the RGGI regional organization. No fund moneys shall be used by the
+12 department of energy or the department of environmental services to contract with outside
+13 consultants. The department of energy shall transfer from the fund to the department of
+14 environmental services such costs as may be budgeted and expended, or otherwise approved by the
+15 fiscal committee of the general court and the governor and council, for the department's cost of
+16 administeringthissubdivision.
+17 II. All amounts in excess of the threshold price of [$1]$2 for any allowance sale, except as
+18 governed by funds in II-a, shall be rebated to all retail electric ratepayers in the state on a per-
+19 kilowatt-hourbasis,inatimelymannertobedeterminedbythecommission.
+20 II-a. There is established a voluntary customer rebate exemption program. A
+21 customer may elect to have any rebate amount otherwise payable to the customer under
+22 125-O:23, II deposited into the energy efficiency fund. Each state utility shall provide a
+23 mechanism through its billing system by which a customer may elect to participate in the
+24 program. A customer's election under this paragraph may be changed not more than once
+25 per year. The department of energy shall make information regarding the voluntary
+26 customerrebateexemptionprogramavailabletoNewHampshireratepayers.
+27 III. All remaining proceeds received by the state from the sale of allowances, excluding the
+28 amount used for department of energy and department of environmental services administration
+29 underparagraphI,shallbeallocatedbythedepartmentofenergyasfollows:
+30 (a) Beginning January 1, 2028, up to $2,500,000 annually for distributed energy
+
+SB110-A-ASINTRODUCED
+-Page2-
+1 projects, including solar energy, solar thermal energy, and battery storage to the
+2 department of energy for the public school property tax and energy cost reduction solar for
+3 schoolsgrantprogramestablishedinRSA125-O:23-a.
+4 [(a)](b) Atleast15percenttothelow-incomecoreenergyefficiencyprogram.
+5 [(b)] (c) Beginning January 1, 2014, up to $2,000,000 annually to utility core programs
+6 for municipal and local government energy efficiency projects, including projects by local
+7 governments that have their own municipal utilities. Funding elements shall include, but not be
+8 limited to, funding for direct technical and project management assistance to identify and encourage
+9 comprehensive projects and incentives structured to assist municipal and local governments funding
+10 energy efficiency projects. In calendar years 2014, 2015, and 2016, any unused funds allocated to
+11 municipalandlocalgovernmentprojectsunderthisparagraphremainingattheendoftheyearshall
+12 roll over and be added to the new calendar year program funds and continue to be made available
+13 exclusively for municipal and local government projects. Beginning in calendar year 2017, and all
+14 subsequent years, funds allocated to municipal and local government projects under this paragraph
+15 shall be offered first to municipal and local governments as described in this paragraph for no less
+16 than 4 full calendar months. If, at the end of this time, municipal and local governments have not
+17 submitted requests for eligible projects that will expend the funds allocated to municipal and local
+18 government projects under this paragraph within that program year, the funds shall be offered on a
+19 first-come, first-serve basis to business and municipal customers who fund the system benefits
+20 charge.
+21 [(c)] (d) The remainder to all-fuels, comprehensive energy efficiency programs
+22 administered by the department of energy or through a competitive bid process to retain a
+23 qualified [parties]administrator or administrators which may include electric distribution
+24 companies[ as selected through a competitive bid process]. The funding shall be distributed among
+25 residential, commercial, and industrial customers based upon each customer class's electricity usage
+26 to the greatest extent practicable as determined by the department of energy. Bids for a qualified
+27 administrator or administrators shall be evaluated based on, but not limited to, the following
+28 criteria:
+29 (1) Abenefit/costratioanalysisincludingallfuels.
+30 (2) Demonstratedabilitytoprovideacomprehensive,fuelneutralprogram.
+31 (3) Demonstratedinfrastructuretoeffectivelydeliversuchprogram.
+32 (4) Experienceofthebidderinadministeringenergyefficiencyprograms.
+33 (5) Abilitytoreachouttocustomers.
+34 (6) Thevalidityoftheenergysavingassumptionsdescribedinthebid.
+35 IV. The division of policy and programs of the department of energy shall conduct a
+36 competitive [bid] process for the selection of grants or of programs to be funded under
+37 subparagraph [III(c)] III(d) administered by a third party, [with such funding to begin January
+
+SB110-A-ASINTRODUCED
+-Page3-
+1 1, 2015. The department of energy may petition the governor and council to extend existing
+2 contractsuntilsuchtimeas thecompetitivebidsareapprovedbythegovernor andcouncil,butinno
+3 event later than July 1, 2015. The] Grants shall be awarded on at least an annual basis and
+4 the competitive bid process for a qualified administrator or administrators shall be repeated
+5 every 3 years[ thereafter]. Before extending any existing program, public comment on the proposed
+6 extensionshallbeaccepted.
+7 IV-a. The department of energy may establish grant program guidelines by rules
+8 adoptedunderRSA541-A.
+9 V. Each entity receiving funding under subparagraph III(c) shall file an annual report on
+10 the performance of the entity's program. The department of energy shall establish the format,
+11 content,andthemethodologiesusedtoprovidethecontentofthereports. Thedepartmentofenergy
+12 shall make use of, as applicable and appropriate, the monitoring and verification requirements used
+13 in the natural gas and electric utility core programs. The annual reports shall be delivered to the
+14 governor, the president of the senate, the speaker of the house of representatives, the chairmen of
+15 the senate and house standing committees with jurisdiction over energy matters, the commissioner
+16 ofthedepartmentofenergyandthechairpersonofthepublicutilitiescommission. Thereportsshall
+17 include,butnotbelimitedto,thefollowing:
+18 (a) Programexpenditures,includingdirectcustomerinstallationcosts.
+19 (b) Resulting actual and projected energy savings by fuel type and associated CO2
+20 emissionsreductions.
+21 (c) Anymeasurementandverificationdatathatcorroborateprojectedsavings.
+22 (d) Thenumberofcustomersservedbytheprograms.
+23 (e) Other data as required by the department of energy in order to determine program
+24 effectiveness.
+25 2 New Section; Public School Property Tax and Energy Cost Reduction Solar for School Grant
+26 Program. AmendRSA125-Obyinsertingaftersection23thefollowingnewsection:
+27 125-O:23-a Public School Property Tax and Energy Cost Reduction Solar for Schools Grant
+28 Program.
+29 I. Definitions:
+30 (a) "Eligible applicant" is a public school as defined in N.H. Admin. Code section Ed
+31 401.01andcharteredpublicschoolasdefinedinRSA194-B:1,IV.
+32 (b) "Eligible project costs" means costs related to the purchase and installation of
+33 equipmentandanyothercosts,includingbatterystorage,directlyrelatedtoasolarenergyproject.
+34 (c)"Geothermal energyproject" isaproject ataschoolfacilitythatconverts, transfers, or
+35 storesgeothermalenergy.
+36 (d) "Qualified provider" is a person or business that is capable of evaluating,
+37 recommending,designing,implementingandinstallingasolarenergyproject.
+
+SB110-A-ASINTRODUCED
+-Page4-
+1 (e) "School facility" means an educational building and surrounding premises owned by
+2 aneligibleapplicant.
+3 (f) "Solar energy project" means a project at a school facility related to photovoltaic or
+4 solar thermal energy, with any connected battery storage, that convert, transfer, or store solar
+5 energyinorintousableformsofthermalorelectricenergy.
+6 (g) "Solar or geothermal facility site assessment" is an evaluation of a school facility
+7 performed by a qualified provider to ascertain whether a school facility is capable of supporting a
+8 solar or geothermal energy project and estimates of the amounts by which an eligible applicant's
+9 energyoroperatingcostswillbereducedbyasolarorgeothermalenergyproject.
+10 (h) "Solar facility site assessment" is an evaluation of a school facility performed by a
+11 qualified provider to ascertain whether a school facility is capable of supporting a solar energy
+12 project and estimates of the amounts by which an eligible applicant’s energy or operating costs will
+13 bereducedbyasolarenergyproject.
+14 II. There is established the public school property tax and energy cost reduction solar for
+15 schoolsgrantprograminthedepartmentofenergytoawardgrantstoeligibleprojectcostsrelatedto
+16 asolarenergyprojecttotheextentthatfundingisavailableforthispurpose.
+17 III. Thedepartmentshallhavethepowersto:
+18 (a) Establishtheguidelinesnecessarytoimplementthisprogram;
+19 (b) Establishtheprocessthroughwhicheligibleapplicantsmayapplyforgrantmoney;
+20 (c) Developstandardsasneededfortheconductofasolarfacilitysiteassessment;
+21 (d) Provide technical assistance to eligible applicants as appropriate, including, but not
+22 limitedto,maintainingalistofqualifiedproviders;
+23 (e) Developinformationalmaterialsabouttheprogram;and
+24 (f) Require a cost and savings report of all solar energy projects submitted annually by
+25 the grant recipient, including the total cost of the project, an analysis of energy and cost savings,
+26 renewableenergycredits,andoperationandmaintenancecosts.
+27 IV. Theeligibleapplicantshallsubmitanapplicationonaformandinamannerdetermined
+28 bythedepartment,includingappropriateproviderbusinesscredentials,includingOSHAstandards.
+29 V. An eligible applicant may receive a grant of up to 75 percent of the eligible project costs
+30 forthesolarenergyproject,whichmaycoverpurchase,lease,orleasetopurchasecontracts.
+31 VI. In the event that an eligible entity that received a grant under the program sells,
+32 transfers, or conveys the school facility where the solar energy project is located, the eligible entity
+33 that received the grant shall notify the department and the new owner of record shall reimburse the
+34 department the amount of the grant related to the solar energy project at the school facility on a
+35 scalethatthedepartmentdeterminesbasedonthetimethathaspassedsincetheinstallation.
+36 VII. The department shall develop a rubric to prioritize grant awards under this section
+37 whichshallconsiderthefollowing:
+
+SB110-A-ASINTRODUCED
+-Page5-
+1 (a) Geographicaldisbursement;
+2 (b) Potentialamountofenergyandcostsavings;
+3 (c) Equalizedpropertyvaluationperpupil;and
+4 (d) Othercriteriadeemedrelevantbythedepartment
+5 VIII. Within90daysofeffectivedateofthisact,thedepartmentshallpublishtheguidelines
+6 requiredforeligibleapplicants.
+7 IX. Projects funded in this program shall qualify as municipal hosts provided the system
+8 meetsthestatutorycapacity,membership,andlocationrequirementsunderRSA362-A:1-a,II-c.
+9 X. The department may retain consultant services to administer this program, funded by
+10 theenergyefficiencyfund.
+11 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

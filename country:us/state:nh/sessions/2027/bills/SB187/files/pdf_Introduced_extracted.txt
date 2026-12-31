@@ -1,0 +1,206 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB187-FN-ASINTRODUCED
+2027SESSION
+27-0907
+06/09
+187-FN
+SENATEBILL
+ANACT relativetostateandlocalregulationofsubsurfacesewagedisposalsystems.
+SPONSORS: Sen.Abbas,Dist22
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes that the requirements developed by the department of environmental
+services for subsurface sewage disposal systems are the exclusive requirements applicable to these
+typeofsystems.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB187-FN-ASINTRODUCED
+27-0907
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetostateandlocalregulationofsubsurfacesewagedisposalsystems.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Subsurface Sewage Disposal Systems; Uniform Statewide Standards. Amend
+2 RSA485-Abyinsertingaftersection29thefollowingnewsection:
+3 485-A:29-a SubsurfaceSewageDisposalSystems;UniformStatewideStandards.
+4 I. The requirements established by this subdivision, and by the rules adopted under it,
+5 governingthedesign,siting,soilsuitability,separationdistances,receivinglayer,materials,loading,
+6 design flow, bedroom count, land area attributable to a system, construction, inspection, repair,
+7 operation, and maintenance of a subsurface sewage disposal system, shall be the exclusive
+8 requirements applicable to such systems in this state. For the purpose of this paragraph, the
+9 mattersgovernedbythedepartmentofenvironmentalservicesinclude,butarenotlimitedto:
+10 (a) The horizontal separation distance between a subsurface sewage disposal system or
+11 any of its components and any well, water supply, wellhead protection area, surface water, wetland,
+12 watercourse, property line, building, foundation, drainage way, or other feature specified by the
+13 department;
+14 (b) The vertical separation distance between the bottom or receiving surface of a
+15 subsurface sewage disposal system and groundwater, the seasonal high water table, bedrock, an
+16 impermeable substratum, a restrictive soil layer, or another limiting condition specified by the
+17 department;
+18 (c) Whether any separation distance, soil depth, or receiving layer may be achieved with
+19 fill,andthecriteriaapplicabletosuchfill;
+20 (d) The minimum land area, minimum disposal area, minimum leach field area,
+21 minimum bed area, minimum trench area, minimum soil absorption area, minimum reserve or
+22 replacement area, and minimum dimensions of any bed, trench, chamber, or other receiving
+23 component;
+24 (e) The sizing, configuration, materials, distribution, loading, construction, inspection,
+25 repair,operation,andmaintenanceofasubsurfacesewagedisposalsystem;and
+26 (f) Any other technical requirement governing the suitability, location, sizing,
+27 installation, performance, construction, inspection, repair, operation, or maintenance of a subsurface
+28 sewagedisposalsystem.
+29 II. Notwithstanding any other provision of law, including RSA 48-A, RSA 147, RSA 483-B,
+30 and RSA 674, no municipality shall adopt or enforce, by ordinance, code, health regulation, building
+31 regulation, subdivision regulation, site plan review regulation, innovative land use control, or
+
+SB187-FN-ASINTRODUCED
+-Page2-
+1 condition of any local permit or approval, any requirement described in paragraph I that is greater
+2 than or different from the requirement established by the department. For the purpose of this
+3 paragraph, a local requirement that a separation distance, soil depth, or receiving layer be achieved
+4 in undisturbed or naturally deposited soil, where the department permits that distance, depth, or
+5 layertobeachievedwithfillmeetingthedepartment'scriteria,shallbearequirementdifferentfrom
+6 thatestablishedbythedepartment.
+7 III. No municipality shall require municipal approval of a subsurface sewage disposal
+8 systemasaconditionofanapplicant'ssubmissionofplansandspecificationstothedepartment,and
+9 approvalbythedepartmentshallnotbeconditionedonpriormunicipalapprovalofthesystem.
+10 IV. No municipalityshall require apermit, approval, inspection, review, witnessingof a test
+11 pit or percolation test, or payment of a fee, whether by the municipality or by any third party acting
+12 at the municipality's direction or as a condition imposed by the municipality, for the design,
+13 construction, installation, repair, or replacement of a subsurface sewage disposal system. A
+14 municipality may include the system within the scope of a building permit issued for the structure
+15 served, provided that no separate fee is charged with respect to the system and no requirement
+16 describedinparagraphIisappliedtoit.
+17 V. An approval for construction or an approval to operate issued by the department shall be
+18 conclusive evidence that the subsurface sewage disposal system complies with all applicable
+19 requirements described in paragraph I. No municipality shall deny, condition, suspend, or revoke
+20 any local permit, inspection approval, or certificate of occupancy on the ground that the system does
+21 not conform to a requirement described in paragraph I. An approval issued by the department shall
+22 not authorize a use, structure, subdivision, land disturbing activity, or other development that is
+23 otherwiseprohibitedbyanapplicablelaw,ordinance,orregulationnotpreemptedbythissection.
+24 VI. Nothinginthissectionshallbeconstruedtolimit:
+25 (a) Municipal authority under RSA 147 to investigate, to order the correction of, or to
+26 abate a subsurface sewage disposal system that is a nuisance or that is in failure as defined in RSA
+27 485-A:2,IV;
+28 (b) MunicipalauthorityunderRSA147:8relativetoconnectiontoapublicsewer;
+29 (c) Any requirement adopted under RSA 674:16 establishing a minimum lot size or
+30 minimum lot area applicablegenerally tolots inadistrict, lot coverage, impervious surface, building
+31 setbacks, or vegetation, provided that no such requirement shall establish a separation distance, a
+32 water table or groundwater separation, a well separationdistance, a soil or site suitability standard,
+33 a minimum bed or disposal area, or an area required to be devoted to or reserved for a subsurface
+34 sewagedisposalsystemoritsreplacementarea;or
+35 (d) TheauthorityofthedepartmentunderRSA483-B.
+36 VII. A person aggrieved by municipal action taken in violation of this section may petition
+37 the superior court for declaratory or injunctive relief. The court shall award costs and reasonable
+
+SB187-FN-ASINTRODUCED
+-Page3-
+1 attorney'sfeestoaprevailingpetitioner.
+2 2 PriorApprovalPermits. RSA485-A:32,I-II-aisrepealedandreenactedtoreadasfollows:
+3 I. No person shall construct any building from which sewage or other wastes will discharge
+4 orconstructasewageorwastedisposalsystemwithoutpriorapprovaloftheplansandspecifications
+5 of the sewage or waste disposal system by the department. Nothing herein shall be construed to
+6 modify or lessen the powers conferred upon local authorities by other statutes except as provided in
+7 RSA485-A:29-a.
+8 II. The department shall not require an applicant to certify conformance with any local
+9 ordinance, code, or regulation as a conditionof thedepartment's review of anapplication or issuance
+10 ofanapprovalunderthissection.
+11 II-a. Within 10 days of issuance, the department shall provide a copy of each approval for
+12 construction and each approval to operate issued under this subdivision to the clerk and to the
+13 healthofficerofthemunicipalityinwhichthesystemislocated.
+14 3 Sewage Disposal Systems; Developed Waterfront Property. Amend RSA 485-A:29, IV to read
+15 asfollows:
+16 IV. Nothinginthissectionshallbeconstruedtolimitormodifytheauthorityconferredupon
+17 local governments under RSA 674:21 to require more stringent standards for developed waterfront
+18 property than required by this chapter or department administrative rules adopted pursuant to this
+19 chapter, except that no standard adopted under RSA 674:21 shall govern any matter
+20 describedinRSA485-A:29-a,whichshallbegovernedexclusivelybyRSA485-A:29-a.
+21 4 Approval to Increase Load on Sewage Disposal System. Amend RSA 485-A:38, I to read as
+22 follows:
+23 I. Priortoexpandinganystructureoranychangeinuse,whichwouldincreasetheloadona
+24 sewage disposal system, the owner of such structure shall submit an application for approval of the
+25 sewage disposal system to the department. Application for approval shall include one of the
+26 following:
+27 (a) Evidence that the existing sewage disposal system meets the requirements of the
+28 department for the intended usage [or the town's minimum standards for use or occupancy
+29 prescribedunderRSA48-A:11,whicheverismorestringent].
+30 (b) Thedesignforanewsystemwhichmeetstherequirementsofthedepartmentforthe
+31 intendeduse[orthetown'sminimumstandardsforuseoroccupancy,whicheverismorestringent].
+32 5 Shoreland Water Quality Protection Act; Consistency Required. Amend RSA 483-B:3, II to
+33 readasfollows:
+34 II. When the standards and practices established in this chapter conflict with other local or
+35 state laws and rules, the more stringent standard shall control. Notwithstanding the foregoing,
+36 the requirements of the department of environmental services governing any matter
+37 described in RSA 485-A:29-a, I, shall control any local standard or practice relating to a
+
+SB187-FN-ASINTRODUCED
+-Page4-
+1 subsurfacesewagedisposalsystem.
+2 6 Shoreland Water Quality Protection Act, Municipal Authority. Amend RSA 483-B:8, I
+3 toreadasfollows:
+4 I. Municipalities may adopt land use control ordinances relative to all protected shorelands
+5 which are more stringent than the minimum standards contained in this chapter, except that no
+6 suchordinanceshallestablishanyrequirementdescribedinRSA485-A:29-a,I.
+7 7 Nuisances;Regulations. AmendRSA147:10toreadasfollows:
+8 147:10 Nuisances; When; Regulations. No privy, toilet, sink, drain, cesspool, septic tank, or the
+9 discharges from such facilities, and no pen or sty for swine, shall be erected or continued in such
+10 place or condition as, in the judgment of the health officers, to be a nuisance or injurious to the
+11 public health. The health officer may make, in the manner provided in RSA 147:1, such regulations
+12 as necessary to ensure the safety and adequacy of subsurface sanitary disposal systems within the
+13 municipality. Nothing in this section shall be construed to limit the authority conferred upon the
+14 department of environmental services under RSA 485-A. No regulation adopted under this
+15 section shall establish any requirement described in RSA 485-A:29-a, I. Nothing in this
+16 paragraph shall limit the authority of a health officer to investigate, to order the
+17 correction of, or to abate a system that is a nuisance or that is in failure as defined in RSA
+18 485-A:2,IV.
+19 8 New Paragraph; Housing Standards; Minimum Standards Prescribed by Municipality.
+20 AmendRSA48-A:11byinsertingafterparagraphIIIthefollowingnewparagraph:
+21 IV. No standard prescribed under this section shall establish any requirement described in
+22 RSA485-A:29-a,I.
+23 9 Rulemaking; Certification of Conformance withLocal Requirements. The commissioner of the
+24 department of environmental services shall, pursuant to RSA 541-A, amend the rules of the
+25 department torepeal the requirement that anapplicant certifythat theplan conforms tolocal septic
+26 systemorwastewaterordinancesandregulationsinEnv-Wq1003.13(t)andEnv-Wq1003.06(b).
+27 10 Applicability;PendingApplications.
+28 I. This act shall apply to any application for approval submitted to the department on or
+29 aftertheeffectivedateofthisact.
+30 II. An application pending before the department on the effective date of this act may be
+31 amended,withdrawn,andresubmittedbytheapplicant,inordertoobtainthebenefitofthisact.
+32 III. Nothing in this act shall invalidate any approval issued by the department, or any
+33 municipalpermitgranted,beforetheeffectivedateofthisact.
+34 IV. No municipality shall enforce a condition of a municipal permit that established a
+35 requirement described in RSA 485-A:29-a, I with respect to work performed under an application
+36 submittedtothedepartmentonoraftertheeffectivedateofthisact.
+37 11 Severability. If any provision of this act or the application thereof to any person or
+
+SB187-FN-ASINTRODUCED
+-Page5-
+1 circumstanceisheldinvalid,theinvalidityshallnotaffectotherprovisionsorapplicationsofthisact
+2 which can be given effect without the invalid provision or application. The provisions of this act are
+3 severable.
+4 12 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0907
+12/21/2026
+SB 187-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to state and local regulation of subsurface sewage disposal systems.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill as it is awaiting information from the Department of
+EnvironmentalServicesandJudicialBranch. TheDepartmentandBranchwerecontactedon12/21/2026for
+afiscalnoteworksheet. Whencompleted,thefiscalnotewillbeforwardedtotheSenateClerk'sOffice.

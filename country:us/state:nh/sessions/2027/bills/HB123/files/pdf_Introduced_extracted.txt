@@ -1,0 +1,60 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB123 -ASINTRODUCED
+2027SESSION
+27-0407
+05/07
+123
+HOUSEBILL
+ANACT relativetodirectedbloodproducttransfusion.
+SPONSORS: Rep. DeRoy, Straf. 3; Rep. Bailey, Straf. 2; Rep. Bernardy, Rock. 36; Rep. D.
+Kelley,Hills.32;Rep.M.Murphy,Hills.27
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires licensed health care facilities to allow a patient to use the patient's own blood
+or the blood product of the patient's directed donor for transfusions related to such patient's health
+careundercertaincircumstances.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB123-ASINTRODUCED
+27-0407
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetodirectedbloodproducttransfusion.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Directed Blood Product Transfusion. Amend RSA 151 by inserting after section
+2 151:2-ithefollowingnewsection:
+3 151:2-j DirectedBloodProductTransfusion.
+4 I. In this section, "blood product" includes whole blood, blood plasma, blood derivatives,
+5 bloodplatelets,andbloodclottingagents.
+6 II. Except as provided inparagraphIII, ahealthcareprovider or facilityshall not prohibit a
+7 patient from providing, through a blood establishment complying with all federal requirements for
+8 the collection of blood products, the patient's own blood or the blood product of the patient's directed
+9 donorforanypotentialtransfusionrelatedtosuchpatient'shealthcare.
+10 III. ParagraphIIshallnotapplyif:
+11 (a) Thedonationortransfusionofthebloodproductwouldbedetrimentaltothedonoror
+12 patient;
+13 (b) Insufficient time exists to coordinate and arrange for the patient's provision of the
+14 bloodproductpriortoasurgeryormedicalprocedure;or
+15 (c) Asurgeryormedicalprocedureisforemergencymedicalservices.
+16 IV. A health care provider or facility operating within the scope of the health care provider
+17 or facility's license shall be immune from liability for injury, damages, or death occurring as a result
+18 of using the blood product provided by a patient pursuant to paragraph II, unless the health care
+19 provider or facility's gross negligence regarding the blood product or transfusion contributed to the
+20 injury,damages,ordeath.
+21 V. Nothing in this section shall be construed to conflict with federal law governing the
+22 collection,donation,sale,oruseofabloodproduct.
+23 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

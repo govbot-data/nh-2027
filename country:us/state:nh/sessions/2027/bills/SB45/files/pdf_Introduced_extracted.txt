@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB45-FN-ASINTRODUCED
+2027SESSION
+27-0299
+09/05
+45-FN
+SENATEBILL
+ANACT relativetotheoffenseofchangingmarksonfirearms.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Carson, Dist 14; Sen. Gray, Dist 6; Sen. Creighton,
+Dist8;Rep.Khan,Rock.30;Rep.M.Pearson,Rock.34;Rep.Roy,Rock.31
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill specifies which marks on a firearm cannot be changed, altered, removed, or obliterated.
+Thisbillfurtherextendsthisrequirementtoallfirearmsandenhancesthepenaltyfortheoffense.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB45-FN-ASINTRODUCED
+27-0299
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheoffenseofchangingmarksonfirearms.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Firearms;ChangingMarks. AmendRSA159:13toreadasfollows:
+2 159:13 ChangingMarks. No personshall change, alter, remove,or obliteratethe importer's or
+3 manufacturer's serial number required under federal law [name of the maker, model,
+4 manufacturer's number or other mark of identification] on any pistol, [or] revolver, or any other
+5 firearm. No person shall possess any such firearms. Possession of any such firearms upon
+6 which the same shall have been changed, altered, removed, or obliterated shall be presumptive
+7 evidence that such possessor has changed, altered, removed, or obliterated the same. Any person
+8 whoviolatestheprovisionsofthissectionshallbeguiltyofa[misdemeanor]classAfelony.
+9 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0299
+11/17/2026
+SB 45-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the offense of changing marks on firearms.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:
+https://gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

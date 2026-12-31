@@ -1,0 +1,168 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB300-FN-A-ASINTRODUCED
+2027SESSION
+27-1083
+05/07
+300-FN-A
+SENATEBILL
+ANACT relative to child nutrition, school meal accessibility, state supplemental funding
+for local education agencies, expanding SNAP outreach efforts, and making
+appropriationstherefor.
+SPONSORS: Sen.Telerski,Dist13;Sen.McCarthy,Dist16;Sen.Altschiller,Dist24;Sen.Bell,
+Dist 18; Sen. Chandley, Dist 11; Sen. Fenton, Dist 10; Sen. Harned, Dist 7; Sen.
+Long, Dist 20; Sen. McLaughlin, Dist 9; Sen. Perkins Kwoka, Dist 21; Sen.
+Prentiss, Dist 5; Sen. Reardon, Dist 15; Sen. Roy, Dist 12; Sen. Watters, Dist 4;
+Sen. Webber, Dist 2; Rep. M. Hall, Merr. 9; Rep. Raymond, Hills. 5; Rep. Hakken-
+Phillips,Graf.12;Rep.Paul,Straf.19
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Directs the department of education, in consultation with the department of health and
+human services, to apply for and participate in the USDA Demonstration Project to Evaluate Direct
+CertificationwithMedicaid.
+II. Mandates online meal application capability for districts and creates a state technology
+implementationgrantprogram.
+III. Makes an annual appropriation to the department of health and human services to
+administerSNAPoutreachefforts.
+IV. Makes an appropriation to the department of education to fund a grant program to enable
+each school district and chartered public school to offer online applications for federal meal
+programs.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB300-FN-A-ASINTRODUCED
+27-1083
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to child nutrition, school meal accessibility, state supplemental funding
+for local education agencies, expanding SNAP outreach efforts, and making
+appropriationstherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Human Service; Duties of the Department of Health and Human Services;
+2 SNAP Outreach Program. Amend RSA 161:2 by inserting after paragraph XIII-d the following new
+3 paragraph:
+4 XIII-e. The department shall administer a Supplemental Nutrition Assistance Program
+5 (SNAP) outreach program to inform low-income households and vulnerable populations of the
+6 availability,eligibilityrequirements,andapplicationproceduresforSNAPbenefits. Thedepartment
+7 shall allocate no less than $500,000 annually from general fund appropriations dedicated to SNAP
+8 outreach to partner with community-based organizations, food banks, and advocacy groups to
+9 maximizeenrollmentamongeligibleNewHampshireresidents.
+10 2 New Paragraph; Department of Education; Online School Meal Application and Grant
+11 Program. AmendRSA189:11-abyinsertingafterparagraphVIIIthefollowingnewparagraph:
+12 IX.(a) Every school district and chartered public school operating a federal meal program
+13 shall provide accessible online meal application forms for free and reduced-price school meals while
+14 continuingtomakepaperapplicationsreadilyavailable.
+15 (b) The department of education shall administer a technology grant program to assist
+16 school districts with software acquisition, portal integration, software licensing, and administrative
+17 setup costs for online application systems. Grants shall be awarded in an amount equal to actual
+18 initial setup and implementation costs, up to a maximum of $5,000 per school district, school
+19 administrativeunit,orcharteredpublicschool.
+20 3 New Section; Department of Education; Medicaid Direct Certification. Amend RSA 189 by
+21 insertingaftersection11-fthefollowingnewsection:
+22 189:11-g MedicaidDirectCertification.
+23 I. The department of education, in consultation and coordination with the department of
+24 health and human services, shall submit no later than September 30, 2027, and before the deadline
+25 setbytheUnitedStatesDepartmentofAgricultureforthe2028-29schoolyear,anapplicationtothe
+26 Food and Nutrition Service of the United States Department of Agriculture (USDA) to participate in
+27 the Demonstration Projects to Evaluate Direct Certification with Medicaid for the National School
+28 LunchProgramandSchoolBreakfastProgrampursuantto42U.S.C.section1758(b)(15).
+29 II. The department of health and human services shall provide the technical assistance,
+
+SB300-FN-A-ASINTRODUCED
+-Page2-
+1 data matching protocols, and system integration necessary to enable automated direct certification
+2 matchingbetweenstateMedicaiddataandschoolenrollmentrecords.
+3 4 Appropriations.
+4 I. For the purpose of funding the online grant application program established under RSA
+5 189:11-a, IX, the sum necessary to fund online school meal application technology, which shall be
+6 capped at $5,000 per school district, school administrative unit, or chartered public school, is hereby
+7 appropriatedtothedepartmentofeducationforthefiscalyearendingJune30,2028. Saidsumshall
+8 not lapse until June 30, 2029. The governor is authorized to draw a warrant for said sum out of any
+9 moneyinthetreasurynototherwiseappropriated.
+10 II. For the purpose of funding the SNAP outreach program pursuant to RSA 161:2, XIII-e,
+11 the sums of $500,000 for the fiscal year ending June 30, 2028, and the sum of $500,000 for the fiscal
+12 yearendingJune30,2029,areherebyappropriatedtothedepartmentofhealthandhumanservices.
+13 Said sums shall be drawn from the general fund and shall not lapse until June 30, 2029. The
+14 governor is authorized to draw a warrant for said sums out of any money in the treasury not
+15 otherwiseappropriated.
+16 5 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1083
+12/21/2026
+SB 300-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to child nutrition, school meal accessibility, state supplemental
+funding for local education agencies, expanding SNAP outreach efforts,
+and making appropriations therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateandlocalexpenditures.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $500,000+ $500,000 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $1.45million+ $615,000+ $620,000+
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 $795,000 $0 $0
+LocalPotentialCosts $0 $795,000 $0 $0
+The Department of Health and Human Services was contacted for a fiscal note worksheet on December 3,
+2026 for the original version of this bill, and on December 15, 2026 for a redrafted version of the bill. As of
+December21,2026,theDepartmenthasnotprovidedaworksheet.
+METHODOLOGY
+This bill: (1) requires the Department of Health and Human Services (DHHS) to administer a Supplemental
+NutritionAssistanceProgram(SNAP)outreachprogramtoinformlow-incomeandvulnerablepopulationsof
+the availability of SNAP benefits; (2) requires all school districts and chartered public schools operating a
+federalmealprogramtoprovideaccessibleonlinemealapplicationformsforfreeandreduced-pricemeals;and
+(3)requirestheDepartmentofEducation(DOE)andDHHStosubmitanapplicationtothefederalFoodand
+Nutrition Service to participate in the Demonstration Projects to Evaluate Direct Certification with Medicaid
+
+fortheNationalSchoolLunchProgramandSchoolBreakfastProgram.
+With respect to (1), the bill requires DHHS to allocate no less than $500,000 annually from general fund
+appropriations dedicated to SNAP outreach to partner with community-based and other organizations. It
+appropriates$500,000inFY28and$500,000inFY29forthispurpose.
+Withrespectto(2),DOEstatesthat,inordertoprovidefundingtodistrictstostartupanonlineapplication,it
+isassumedthatthetotalcosttothestatewouldbepotentially$795,000.Thisassumesthatall159schoolswith
+afederalmealprogramwillneedthemaximum$5,000infundingprovidedbythestate.Thebillcontainsopen
+warrant language in FY28 (not to lapse until the end of FY29) for the full amount needed to supply grants to
+each district, capped at $5,000 per district. It is assumed for the purposes of this fiscal note that this $795,000
+willbethetotalcosttomunicipalities.
+With respect to (3), DOE states that in order to apply for Medicaid Direct, it will need an additional person
+(MiscellaneousBusinessOperationsSpecialists-4)tooverseetheprocessoftheapplicationgrantsandtoapply,
+monitor,andcoordinatewithDHHS. Theestimatedcostsforthispositionarebelow:
+BusinessOperations FY2028 FY2029 FY2030
+Specialistposition(SOC
+13-05)
+Salary(Step4) $56,000 $59,000 $61,000
+Benefits $42,000 $44,000 $47,000
+OtherCosts $12,000 $12,000 $12,000
+Total $110,000 $115,000 $120,000
+·The DOE further notes that if an application for Medicaid Direct is approved, funding will be needed to pay
+for the current state funding for each breakfast served. The State currently pays $0.30 per reduced priced
+breakfast (which could decrease with additional federal funds) and $0.03 per free and paid breakfast. If the
+amount of breakfast meals increases, the state would be responsible for the increase in expenditures for the
+generalfund.Thecostisindeterminable.Further,ifanapplicationforMedicaidDirectisapproved,additional
+funding will be needed to update the state agency owned online system, that a vendor maintains, where the
+schooldistrictsapplyfortheprogramandsubmittheclaimsforreimbursement.Theseupdateswillincludethe
+update to the Direct Certification List, Program monitoring, claims system, and Program Application. It is
+estimatedthattheseupdateswillcost$50,000forFiscalYear2028.
+SOURCE(S)
+DepartmentsofEducationandHealthandHumanServices

@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB61 -ASINTRODUCED
+2027SESSION
+27-0345
+07/05
+61
+HOUSEBILL
+ANACT requiring businesses that allow automatic renewal or service offers online to also
+allow a consumer to terminate that renewal or continuous service online with
+immediateeffect.
+SPONSORS: Rep.Harb,Rock.20;Rep.Bernardy,Rock.36
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires businesses that allow automatic renewal or service offers online to also allow a
+consumertoterminatethatrenewalorcontinuousserviceonlineimmediately.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB61-ASINTRODUCED
+27-0345
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring businesses that allow automatic renewal or service offers online to also
+allow a consumer to terminate that renewal or continuous service online with
+immediateeffect.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Regulation of Automatic Renewal Offers. Amend RSA by inserting after
+2 chapter359-Vthefollowingnewchapter:
+3 CHAPTER359-W
+4 REGULATIONOFAUTOMATICRENEWALOFFERS
+5 359-W:1 TerminationofAutomaticRenewalOffers.
+6 I. A business that allows a consumer to accept an automatic renewal or continuous service
+7 offer online shall allow a consumer to terminate the automatic renewal or continuous service
+8 exclusively online, at will, and without engaging any further steps that obstruct or delay the
+9 consumer's ability to terminate the automatic renewal or continuous service immediately. The
+10 businessshallprovideamethodofterminationthatisonlineintheformofthefollowing:
+11 (a) A prominently located direct link or button which may be located within either a
+12 customeraccountorprofile,orwithineitherdeviceorusersettings;or
+13 (b) By an immediately accessible termination email formatted and provided by the
+14 businessthataconsumercansendtothebusinesswithoutadditionalinformation.
+15 II. Any person, natural or otherwise, that violates paragraph I shall be guilty of a violation.
+16 Anysuchviolationmaybeenjoinedbythesuperiorcourt,uponapplicationoftheattorneygeneral.
+17 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

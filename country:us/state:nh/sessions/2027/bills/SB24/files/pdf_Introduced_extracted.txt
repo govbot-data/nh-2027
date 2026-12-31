@@ -1,0 +1,75 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB24-ASINTRODUCED
+2027SESSION
+27-0254
+02/09
+24
+SENATEBILL
+ANACT limitingthegamedatesavailabletocharitiesatgamingfacilities.
+SPONSORS: Sen. Birdsell, Dist 19; Sen. Carson, Dist 14; Sen. Creighton, Dist 8; Sen. Gannon,
+Dist23;Sen.McConkey,Dist3;Sen.Pearl,Dist17;Sen.Rochefort,Dist1
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilllimitsthegamedatesavailabletocharitiesatgamingfacilities.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB24-ASINTRODUCED
+27-0254
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT limitingthegamedatesavailabletocharitiesatgamingfacilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 GameDates. AmendRSA284:23,I(d)toreadasfollows:
+2 (d) Each person, association, or corporation licensed to conduct historic horse race
+3 wagering shall collect a sum equal to 25 percent of revenues generated from historic horse race pari-
+4 mutuel pools after breakage and payment of winnings to patrons. Each licensee that conducts
+5 wagering on historic horse races shall distribute 35 percent of the amount collected under this
+6 paragraph to charitable organizations with whom the licensee contracts on each licensed game date.
+7 Charitableorganizationsfromwithintheexecutivecouncildistrictwherethelicenseeislocatedshall
+8 be given preference, and no charitable organization shall be eligible for more than [10] 7 dates of
+9 revenue under this section, within a 12 month period. Each licensee operating historic horse racing
+10 machinesmustcontract with2licensed charitableorganizationsfor eachgamedate. The remainder
+11 of the total amount collected by the licensee under this paragraph shall be paid to the lottery
+12 commissionforuseaccordingtothespecialfundestablishedunderRSA284:21-j.
+13 2 GameDates. AmendRSA287-D:4-a,Itoreadasfollows:
+14 I. Notwithstanding any provision of law to the contrary, game operator employers licensed
+15 under RSA 287-D:4 are required to annually operate [a minimum of 7 but not] no more than [10] 7
+16 gamedatesforthebenefitofthetownorcitywherethegameoperatoremployerislocated.
+17 3 CrossReference;GameDates. Amend287-D:4-a,IIItoreadasfollows:
+18 III. The game dates benefiting the host municipality shall be in place of a charity game
+19 date;[,] however, this shall not prevent the game operator employer from hosting [a charity] one or
+20 more charities on the same game dates when [2] additional charities would normally [operate]
+21 participateincharitablegaming.
+22 4 GameDates. AmendRSA287-D:6,IVtoreadasfollows:
+23 IV. Onlyonelicenseshallbeissuedtoeachapplicantperyeartooperategamesofchancefor
+24 [10]7days,which[10]7daysneednotbeconsecutive.
+25 5 GameDates. AmendRSA287-D:13,Itoreadasfollows:
+26 I. A charitable gaming license shall be $50, which shall entitle the charity up to [10] 7 game
+27 datespercalendaryear.
+28 6 GameDates. RSA287-D:14,XXII(b)toreadasfollows:
+29 (b) Any single facilities licensee shall not award the host municipality more than [10] 7
+30 dayspercalendaryear.
+31 7 Game Operator Employer; Distribution of Daily Gross Revenues. RSA 287-D:19, III(f) to read
+
+SB24-ASINTRODUCED
+-Page2-
+1 asfollows:
+2 (f) [No charitable organization] The game operator employer shall [receive less than]
+3 equally distribute 35 percent of the daily gross revenues from any games of chance minus any
+4 prizes paid, to the licensed charitable organizations or host community partnering with the
+5 gameoperatoronthatdate.
+6 8 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

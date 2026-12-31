@@ -1,0 +1,139 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB147-FN-ASINTRODUCED
+2027SESSION
+27-0557
+07/05
+147-FN
+SENATEBILL
+ANACT increasinggrantfundingforstudentsofcharteredpublicschools.
+SPONSORS: Sen. Abbas, Dist 22; Sen. Creighton, Dist 8; Sen. Pearl, Dist 17; Sen. Rochefort,
+Dist1
+COMMITTEE: EducationFinance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillincreasesthetuitionamountspaidbythestateeachyearforstudentsenrolledinpublic
+charterschoolsandvirtuallearningacademycharterschools.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB147-FN-ASINTRODUCED
+27-0557
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT increasinggrantfundingforstudentsofcharteredpublicschools.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ChartedPublicSchools;Funding. AmendRSA194-B:11,I(b)(1)toreadasfollows:
+2 (1)(A) Except as provided in subparagraph (2), for a chartered public school
+3 authorized by the state board of education pursuant to RSA 194-B:3-a, the state shall pay tuition
+4 amountspursuant toRSA198:40-a, II(a)-(c) and(e) plus anadditional grant of[$4,900] $6,500 toall
+5 chartered public schools for the fiscal year ending June 30, [2024] 2028 and each fiscal year
+6 thereafter, except for the Virtual Learning Academy Charter School, directly to the chartered public
+7 school for each pupil who is a resident of this state in the chartered public school's ADMA.
+8 Beginning July 1, [2024] 2027 and every fiscal year thereafter, the department of education shall
+9 adjust the per pupil amount of the additional grant pursuant to RSA 198:40-d. The state shall pay
+10 amountsrequiredpursuanttoRSA198:40-a,II(d)directlytotheresidentdistrict.
+11 (B) For the Virtual Learning Academy Charter School authorized pursuant to
+12 RSA 194-B:3-a, the state shall pay tuition amounts pursuant to RSA 198:40-a, II(a)-(c) and (e), plus
+13 an additional grant of [$2,036] $3,500 directly to the Virtual Learning Academy Charter School for
+14 each eligible full-time enrolled pupil in the chartered public school's ADMA. The state shall pay
+15 amounts required pursuant to RSA 198:40-a, II(d) directly to the resident district. The state shall
+16 also pay tuition amounts pursuant to RSA 198:40-a, II(a) plus an additional grant of [$2,036] $3,500
+17 directly to the Virtual Learning Academy Charter School for each full-time equivalent pupil.
+18 Beginning July 1, [2017] 2027 and every July 1 thereafter, the department of education shall adjust
+19 theperpupilamountoftheadditionalgrantpursuanttoRSA198:40-d.
+20 2 ChartedPublicSchools;Funding. AmendRSA194-B:11,I(b)(1)toreadasfollows:
+21 (1)(A) Except as provided in subparagraph (2), for a chartered public school
+22 authorized by the state board of education pursuant to RSA 194-B:3-a, the state shall pay tuition
+23 amountspursuant toRSA198:40-a, II(a)-(c) and(e) plus anadditional grant of[$6,500] $7,200 toall
+24 chartered public schools for the fiscal year ending June 30, [2028] 2029 and each fiscal year
+25 thereafter, except for the Virtual Learning Academy Charter School, directly to the chartered public
+26 school for each pupil who is a resident of this state in the chartered public school's ADMA.
+27 Beginning July 1, [2027] 2028 and every fiscal year thereafter, the department of education shall
+28 adjust the per pupil amount of the additional grant pursuant to RSA 198:40-d. The state shall pay
+29 amountsrequiredpursuanttoRSA198:40-a,II(d)directlytotheresidentdistrict.
+30 (B) For the Virtual Learning Academy Charter School authorized pursuant to
+31 RSA 194-B:3-a, the state shall pay tuition amounts pursuant to RSA 198:40-a, II(a)-(c) and (e), plus
+
+SB147-FN-ASINTRODUCED
+-Page2-
+1 an additional grant of [$3,500] $4,200 directly to the Virtual Learning Academy Charter School for
+2 each eligible full-time enrolled pupil in the chartered public school's ADMA. The state shall pay
+3 amounts required pursuant to RSA 198:40-a, II(d) directly to the resident district. The state shall
+4 also pay tuition amounts pursuant to RSA 198:40-a, II(a) plus an additional grant of [$3,500] $4,200
+5 directly to the Virtual Learning Academy Charter School for each full-time equivalent pupil.
+6 Beginning July 1, [2027] 2028 and every July 1 thereafter, the department of education shall adjust
+7 theperpupilamountoftheadditionalgrantpursuanttoRSA198:40-d.
+8 3 ChartedPublicSchools;Funding. AmendRSA194-B:11,I(b)(1)toreadasfollows:
+9 (1)(A) Except as provided in subparagraph (2), for a chartered public school
+10 authorized by the state board of education pursuant to RSA 194-B:3-a, the state shall pay tuition
+11 amountspursuant toRSA198:40-a, II(a)-(c) and(e) plus anadditional grant of[$7,200] $7,488 toall
+12 chartered public schools for the fiscal year ending June 30, [2029] 2030 and each fiscal year
+13 thereafter, except for the Virtual Learning Academy Charter School, directly to the chartered public
+14 school for each pupil who is a resident of this state in the chartered public school's ADMA.
+15 Beginning July 1, [2028] 2029 and every fiscal year thereafter, the department of education shall
+16 adjust the per pupil amount of the additional grant pursuant to RSA 198:40-d. The state shall pay
+17 amountsrequiredpursuanttoRSA198:40-a,II(d)directlytotheresidentdistrict.
+18 (B) For the Virtual Learning Academy Charter School authorized pursuant to
+19 RSA 194-B:3-a, the state shall pay tuition amounts pursuant to RSA 198:40-a, II(a)-(c) and (e), plus
+20 an additional grant of [$4,200] $4,500 directly to the Virtual Learning Academy Charter School for
+21 each eligible full-time enrolled pupil in the chartered public school's ADMA. The state shall pay
+22 amounts required pursuant to RSA 198:40-a, II(d) directly to the resident district. The state shall
+23 also pay tuition amounts pursuant to RSA 198:40-a, II(a) plus an additional grant of [$4,200] $4,500
+24 directly to the Virtual Learning Academy Charter School for each full-time equivalent pupil.
+25 Beginning July 1, [2028] 2029 and every July 1 thereafter, the department of education shall adjust
+26 theperpupilamountoftheadditionalgrantpursuanttoRSA198:40-d.
+27 4 ChartedPublicSchools;Funding. AmendRSA194-B:11,I(b)(1)toreadasfollows:
+28 (1)(A) Except as provided in subparagraph (2), for a chartered public school
+29 authorized by the state board of education pursuant to RSA 194-B:3-a, the state shall pay tuition
+30 amounts pursuant to RSA 198:40-a, II(a)-(c) and (e) plus an additional grant of $7,488 plus an
+31 additional 4 percent over the rate of the preceding school year's total to all chartered public
+32 schools for the fiscal year ending June 30, [2030] 2031 and each fiscal year thereafter, except for the
+33 Virtual Learning Academy Charter School, directly to the chartered public school for each pupil who
+34 is a resident of this state in the chartered public school's ADMA. Beginning July 1, [2029] 2030 and
+35 every fiscal year thereafter, the department of education shall adjust the per pupil amount of the
+36 additional grant pursuant to RSA 198:40-d. The state shall pay amounts required pursuant to RSA
+37 198:40-a,II(d)directlytotheresidentdistrict.
+
+SB147-FN-ASINTRODUCED
+-Page3-
+1 (B) For the Virtual Learning Academy Charter School authorized pursuant to
+2 RSA 194-B:3-a, the state shall pay tuition amounts pursuant to RSA 198:40-a, II(a)-(c) and (e), plus
+3 an additional grant of $4,500 plus an additional 4 percent over the rate of the preceding
+4 school year's total directly to the Virtual Learning Academy Charter School for each eligible full-
+5 time enrolled pupil in the chartered public school's ADMA. The state shall pay amounts required
+6 pursuant to RSA 198:40-a, II(d) directly to the resident district. The state shall also pay tuition
+7 amounts pursuant to RSA 198:40-a, II(a) plus an additional grant of $4,500 plus an additional 4
+8 percent over the rate of the preceding school year's total directly to the Virtual Learning
+9 Academy Charter School for each full-time equivalent pupil. Beginning July 1, [2029] 2030 and
+10 every July 1 thereafter, the department of education shall adjust the per pupil amount of the
+11 additionalgrantpursuanttoRSA198:40-d.
+12 5 EffectiveDate.
+13 I. Section2ofthisactshalltakeeffectJuly1,2028.
+14 II. Section3ofthisactshalltakeeffectJuly1,2029.
+15 III. Section4ofthisactshalltakeeffectJuly1,2030.
+16 IV. TheremainderofthisactshalltakeeffectJuly1,2027.
+
+27-0557
+12/21/2026
+SB 147-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT increasing grant funding for students of chartered public schools.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+DepartmentofEducation. TheDepartmentwasinitiallycontactedon12/02/2026forafiscalnoteworksheet,
+withfollow-upcontactmadeon12/17/2026. Whencompleted,thefiscalnotewillbeforwardedtotheSenate
+Clerk'sOffice.

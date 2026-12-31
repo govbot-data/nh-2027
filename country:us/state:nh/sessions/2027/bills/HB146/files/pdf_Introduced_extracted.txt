@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB146 -ASINTRODUCED
+2027SESSION
+27-0344
+07/05
+146
+HOUSEBILL
+ANACT repealing the school district local tax cap and administrative fixed cap questions
+forthestategeneralelectionin2028.
+SPONSORS: Rep. E. Kelly, Merr. 8; Rep. Luneau, Merr. 9; Rep. Damon, Sull. 8; Rep. M.
+Murray, Hills. 37; Rep. N. Germana, Ches. 15; Rep. Schamberg, Merr. 6; Rep.
+Bricchi,Merr.15;Rep.Spratt,S,Hills.36
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals the school district local tax cap and administrative fixed cap questions for the
+stategeneralelectionin2028.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB146-ASINTRODUCED
+27-0344
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealing the school district local tax cap and administrative fixed cap questions
+forthestategeneralelectionin2028.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeal. Thefollowingarerepealed:
+2 I. RSA 32:5-i, relative to the school district local tax cap and administrative fixed cap
+3 questionsforthestategeneralelectionin2028.
+4 II. RSA 21-J:13, XV, relative to the commissioner of the department of revenue
+5 administration'srulemakingauthorityunderRSA32:5-i.
+6 III. 2026,324:3,relativetotheprospectiverepealofRSA32:5-ionJanuary1,2032.
+7 2 Applicability. Paragraphs I and II of section 1 of this act shall apply only to the November
+8 2028 state general election and shall not affect the outcome or validity of a local tax cap adopted
+9 pursuanttoRSA32:5-iduringtheNovember2026stategeneralelection.
+10 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

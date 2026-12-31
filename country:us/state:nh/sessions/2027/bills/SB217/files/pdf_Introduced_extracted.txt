@@ -1,0 +1,102 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB217 -ASINTRODUCED
+2027SESSION
+27-1218
+04/09
+217
+SENATEBILL
+ANACT relative to installation of solar photovoltaic energy systems by condominium unit
+ownersandownerssubjecttodeedrestrictionsinahomeownersassociation.
+SPONSORS: Sen. Webber, Dist 2; Sen. Altschiller, Dist 24; Sen. Fenton, Dist 10; Sen.
+McLaughlin,Dist9;Sen.Watters,Dist4
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits condominiums and homeowners' associations from prohibiting or restricting
+theinstallationoroperationofasolarphotovoltaicenergysystem.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB217-ASINTRODUCED
+27-1218
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to installation of solar photovoltaic energy systems by condominium unit
+ownersandownerssubjecttodeedrestrictionsinahomeownersassociation.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewSection;CondominiumAct. AmendRSA356-Bbyinsertingaftersection19thefollowing
+2 newsection:
+3 356-B:19-a InstallationofSolarPhotovoltaicEnergySystems.
+4 I. Notwithstanding any contrary provision in a condominium instrument or bylaws, no unit
+5 owners'associationshallprohibitorcreateunreasonablebarrierstotheinstallationandoperationof
+6 a solar photovoltaic energy system which conforms to all applicable building codes in a unit, on its
+7 exterior,oronanadjoiningroof.
+8 II. Whenever approval is required for the installation or use of a solar photovoltaic energy
+9 system, the application for approval shall be processed and reviewed by the unit owners' association
+10 in the same manner as an application for approval of an architectural modification to the property,
+11 andapprovalshallnotbeunreasonablywithheldordelayed.
+12 III. An "unreasonable barrier" includes purely aesthetic considerations when there is no
+13 competent basis for claiming that the claimed unsightliness would result in an actual diminution of
+14 propertyvaluegreaterthanthevalueaddedbyallowingasolarphotovoltaicenergysystem.
+15 IV. A unit owners' association shall not adopt and shall not enforce any rule related to the
+16 installation or maintenance of solar photovoltaic energy systems if compliance with a rule would
+17 increase the solar photovoltaic energy system's installation or maintenance costs by an amount
+18 which is estimated to be greater than 10 percent of the total cost of the initial installation of the
+19 system, including the costs of labor and equipment. A unit owners' association shall not adopt and
+20 shall not enforce any rule related to the installation or maintenance of solar photovoltaic energy
+21 systems,ifcompliancewithsuchrulesinhibitsthesolarcollectorsfromfunctioningattheirintended
+22 maximumefficiency.
+23 2 Condominium; Alterations Within Units; Installation of Solar Photovoltaic System. Amend
+24 RSA356-B:30,Itoreadasfollows:
+25 I.(a) Except to the extent prohibited by the condominium instruments, and subject to any
+26 restrictions and limitations specified therein, any unit owner may make any improvements or
+27 alterations within his or her unit that do not impair the structural integrity of any structure or
+28 otherwise lessen the support of any portion of the condominium. [But] Except as provided in
+29 subparagraph (b), no unit owner shall do anythingwhich would change theexterior appearance of
+30 his or her unit or of any other portion of the condominium except to such extent and subject to such
+
+SB217 -ASINTRODUCED
+-Page2-
+1 conditionsasthecondominiuminstrumentsmayspecify.
+2 (b)(1) No unit owner shall be prohibited from the installation, operation, and
+3 maintenance of a solar photovoltaic energy system which conforms to all applicable
+4 building codes. A unit owners' association policy, condominium instrument, or bylaw
+5 governing such installation, operation, and maintenance shall not be unreasonably
+6 applied. Whenever approval is required for the installation or use of a solar photovoltaic
+7 energy system, the application for approval shall be processed and approved by the unit
+8 owners'associationinthe samemannerasanapplicationfor approvalofanarchitectural
+9 modificationtotheproperty,andshallnotbewillfullyavoidedordelayed.
+10 (2) A unit owners' association shall not adopt and shall not enforce any rule
+11 related to the installation or maintenance of solar photovoltaic energy systems if
+12 compliance with a rule would increase the solar photovoltaic energy system's installation
+13 or maintenance costs by an amount which is estimated to be greater than 10 percent of the
+14 total cost of the initial installation of the system, including the costs of labor and
+15 equipment. A unit owners' association shall not adopt and shall not enforce any rule
+16 related to the installation or maintenance of solar photovoltaic energy systems, if
+17 compliance with such rules inhibits the solar photovoltaic energy system from functioning
+18 attheirintendedmaximumefficiency.
+19 3 New Subdivision; Solar Photovoltaic Systems; Unreasonable Restrictions. Amend RSA 477 by
+20 insertingaftersection22-fthefollowingnewsubdivision:
+21 SolarPhotovoltaicSystems;UnreasonableRestrictions
+22 477:22-g SolarPhotovoltaicSystems;UnreasonableRestrictions.
+23 I. Any covenant, condition, or restriction contained in any deed, contract, mortgage, security
+24 instrument, or other instrument pertaining to a conveyance, sale, or transfer of real property or
+25 interest therein which prohibits or unreasonably limits the installation or use of a solar photovoltaic
+26 energysystemshallbevoidandunenforceable.
+27 II. A covenant, condition, or restriction shall be considered "unreasonable" for the purposes
+28 of this section if it significantly increases the cost and expense of the solar photovoltaic system to its
+29 owner or user, or significantly decreases its efficiency, or otherwise effectively discourages the
+30 installationoruseofasolarphotovoltaicsystem.
+31 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

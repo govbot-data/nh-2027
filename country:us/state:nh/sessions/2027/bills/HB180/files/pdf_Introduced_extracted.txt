@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB180 -ASINTRODUCED
+2027SESSION
+27-0532
+09/07
+180
+HOUSEBILL
+ANACT repealingtheprohibitionofsanctuarycitiesandpolicies.
+SPONSORS: Rep. A. Murray, Hills. 20; Rep. Shams, Hills. 11; Rep. Tellez, Hills. 40; Rep.
+Newell,Ches.4;Rep.Wade,Straf.21;Rep.Schultz,Merr.29
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Repeals the anti-sanctuary city act, which prohibits local governmental entities from
+prohibiting or impeding with any law enforcement agency from complying with title 8 of the United
+StatesCode,andincludesrelatedenforcementprovisions.
+II. Repeals the anti-sanctuary act, which prohibits any governmental entity or law enforcement
+agency from enacting or otherwise permitting a sanctuary policy, requires compliance with
+immigration detainers for inmates to the extent possible, and includes related enforcement
+provisions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB180-ASINTRODUCED
+27-0532
+09/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealingtheprohibitionofsanctuarycitiesandpolicies.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeal. Thefollowingarerepealed:
+2 I. RSA106-Q,relativetotheanti-sanctuarycityact.
+3 II. RSA106-R,relativetotheanti-sanctuaryact.
+4 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

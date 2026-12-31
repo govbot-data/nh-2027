@@ -1,0 +1,179 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB184-FN-ASINTRODUCED
+2027SESSION
+27-0814
+11/07
+184-FN
+SENATEBILL
+ANACT establishing the New Hampshire growing real-world opportunities and well-being
+fundandanadvisorycommissiontoadministerandmanagethefund.
+SPONSORS: Sen. Long, Dist 20; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. McCarthy,
+Dist 16; Sen. Watters, Dist 4; Sen. Webber, Dist 2; Rep. A. Murray, Hills. 20; Rep.
+Seibert,Hills.21;Rep.Georges,Hills.23
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishes the growing real-world opportunities and well-being (GROW) trust fund for the
+purpose of administering grants, loans, and distributions to recipients who seek to protect the well-
+being of youth, promote safe digital engagement, or promote positive youth development, and
+establishestheGROWfundadvisorycommission.
+II. AuthorizesthecommissionerofthedepartmentofhealthandhumanservicesandtheGROW
+fundadvisorycommitteetoadministerthefundstoeligiblerecipients.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB184-FN-ASINTRODUCED
+27-0814
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing the New Hampshire growing real-world opportunities and well-being
+fundandanadvisorycommissiontoadministerandmanagethefund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; New Hampshire Growing Real-World Opportunities and Well-Being Fund.
+2 AmendRSA135-Fbyinsertingaftersection9thefollowingnewsubdivision:
+3 NewHampshireGrowingReal-WorldOpportunitiesandWell-BeingFund
+4 135-F:10 Fund Established. There is hereby established in the state treasury the New
+5 Hampshire growing real-world opportunities and well-being (GROW) trust fund, which shall be kept
+6 distinct and separate from all other funds. All proceeds received by the state from all consumer
+7 protectionsettlementsorjudgmentsagainstsocialmediacompaniesshallbedepositedinaccordance
+8 with RSA 7:6-f. Notwithstanding any provision of law to the contrary, any amount that would have
+9 otherwise been deposited in the general fund under RSA 7:6-f shall instead be placed in the trust
+10 fund. All social media settlement funds or judgments from New Hampshire counties and political
+11 subdivisions shall also be placed in the trust fund. The state treasurer shall be the trustee of the
+12 trust fund, and shall invest the trust fund in accordance with RSA 6:8. Any earnings on trust fund
+13 moneys shall be added to the trust fund. All moneys in the trust fund shall be nonlapsing and shall
+14 be continually appropriated to the state treasury. The state treasurer shall disburse funds from the
+15 trustfundsolelyforthepurposesandinthemannersetforthinRSA135-F:11.
+16 135-F:11 ManagementandDistributionofFunds.
+17 I. The commissioner of the department of health and human services, in consultation with
+18 the GROW trust fund advisory commission established in RSA 135-F:12, shall administer the
+19 GROW fund established in RSA 135-F:10. The commissioner shall draw from the GROW fund for
+20 qualifyingprojectsandprogramspursuanttoRSA135-F:13.
+21 II. The commissioner of the department of health and human services shall make
+22 distributions from the trust fund under this section for as long as defendants in social media
+23 litigation make payments to the state, or until such time that the funds in the GROW fund are
+24 exhausted.
+25 III. On or before September 1, 2027, each project or program that receives funds shall
+26 annually provide to the department of health and human services and the GROW fund advisory
+27 commission a detailed account of all moneys spent on approved uses, including, but limited to, an
+28 analysisandevaluationoftheprojectsandprogramsithasfunded.
+29 IV. Thedepartmentofhealthandhumanservicesshalladoptrules,pursuanttoRSA541-A,
+30 as necessary to implement this subdivision. Such rules shall include funding qualifications,
+
+SB184-FN-ASINTRODUCED
+-Page2-
+1 application procedures, timelines for receiving, reviewing and acting upon application requests, and
+2 reportingrequirements.
+3 V. OnorbeforeNovember1,2027,thecommissionerofthedepartmentofhealthandhuman
+4 services shall submit an annual report to the governor and fiscal committee of the general court
+5 detailing the activities of the GROW fund advisory commission, the administration of the GROW
+6 fund, the amount distributed in the past year, including available measures of success and
+7 corresponding data of projects and programs funded, the amount remaining in the trust fund, a
+8 summaryofhowfundswereusedinthepastyear,andanyrecommendationsforfuturelegislation.
+9 135-F:12 AdvisoryCommissionEstablished.
+10 I. There is hereby established the GROW trust fund advisory commission, which shall
+11 consult with and advise the commissioner of the department of health and human services relative
+12 to the proper administration and management of the GROW trust fund, as established in RSA 135-
+13 F:10, and approve all qualifying grants, loans, and matching funds from that fund under RSA 135-
+14 F:13.
+15 II. Thecommissionshallconsistofthefollowingmembers:
+16 (a) Thegovernor,ordesignee.
+17 (b) Theattorneygeneral,ordesignee.
+18 (c) Thestatetreasurer,ordesignee.
+19 (d) Thecommissionerofthedepartmentofhealthandhumanservices,ordesignee.
+20 (e) Thecommissionerofthedepartmentofeducation,ordesignee.
+21 (f) Onememberofthehouseofrepresentatives,appointedbythespeakerofthehouse of
+22 representatives.
+23 (g) Onememberofthesenate,appointedbythepresidentofthesenate.
+24 (h) One member representing the New Hampshire Afterschool Network, appointed by
+25 theorganization.
+26 (i) One member representing New Hampshire Environmental Educators, appointed by
+27 theorganization.
+28 (j) One member representing New Hampshire/Vermont Big Brothers Big Sisters,
+29 appointedbytheorganization.
+30 (k) One member with expertise in children’s behavioral health, appointed by the
+31 departmentofhealthandhumanservices.
+32 (l) One member with expertise in public health, appointed by the department of health
+33 andhumanservices.
+34 (m) One member with expertise in pediatric medicine, appointed by the department of
+35 healthandhumanservices.
+36 (n) One member representing the children’s behavioral health system of care, appointed
+37 bythedepartmentofhealthandhumanservices.
+
+SB184-FN-ASINTRODUCED
+-Page3-
+1 (o) Onememberwithexpertiseineducation,appointedbythedepartmentofeducation.
+2 (p) Apersonrepresentingtheyouthcommunity,appointedbythegovernor.
+3 (q) Apersonrepresentingparentsandcaregivers,appointedbythegovernor.
+4 III. Appointments shall reflect, to the extent practicable, geographic diversity and relevant
+5 professionalorlivedexperience.
+6 IV. Members appointed under subparagraphs (h) through (q) shall be appointed for
+7 staggered 2-year terms. Members appointed under subparagraphs (a) through(g) shall servea term
+8 coterminous with their term in office. The advisory commission shall elect a chairperson every year
+9 with no person serving as chairperson for more than 2 consecutive one-year terms. The governor
+10 mayremoveanynon-legislativememberwithcause.
+11 V. Each member of the advisory commission shall have one vote, with all actions being
+12 takenby anaffirmative voteof themajority of present members. Thirteenmembers shall constitute
+13 aquorum.
+14 VI. Members of the advisory commission shall receive no compensation, except for
+15 legislative members who shall receive the legislative rate for mileage when attending to their duties
+16 onthecommission.
+17 VII. MeetingsshallcomplywithRSA91-Aandoccuratleastquarterly.
+18 VIII. The department of health and human services shall provide administrative support to
+19 theadvisorycommission.
+20 135-F:13 AdvisoryCommission;Duties.
+21 I. TheGROWfundadvisorycommission,inalignmentwithrelevantstateplans,shall:
+22 (a) Consult with and advise the commissioner of the department of health and human
+23 services on the administration and management of the GROW trust fund, and approve the selection
+24 ofeligiblefundrecipients.
+25 (b) Award grants, revolving loan funds, and matching funds to projects and programs
+26 from the GROW trust fund under RSA 135-F:10 in a manner consistent with the following criteria.
+27 Fundsmaybeawardediftheprojectorprogrammeetsoneofthefollowingcriteria:
+28 (1) Protectsandsupportsyouthwell-beingandmentalhealth;
+29 (2) Promotes real life alternatives establishing, expanding, improving, making
+30 accessible,orsustainingprimarilyin-personopportunitiespromotingpositiveyouthdevelopment;or
+31 (3) Promotessafedigitalengagement.
+32 II. The commission or the commissioner of the department of health and human services
+33 may identify additional responsibilities, including reporting on projects and programs related to
+34 addressing social media harms, developing priorities, goals and recommendations for spending on
+35 such projects and programs, working with state agencies or outside entities to develop measures for
+36 projectsandprogramsthataddresssocialmediaharms,makingrecommendationsforpolicychanges
+37 onastateandlocallevel,includingstatutorylawandadministrativeagencyregulations.
+
+SB184-FN-ASINTRODUCED
+-Page4-
+1 III. The commission shall create and maintain a website on which it shall publish its
+2 minutes, attendance rolls, and votes, including records of all votes on funding requests, funding
+3 awards,andreportsoffundingbyrecipients.
+4 2 NewSubparagraph;StateTreasurerandStateAccounts;ApplicationofReceipts. AmendRSA
+5 6:12,I(b)byinsertingaftersubparagraph(419)thefollowingnewsubparagraph:
+6 (420) MoneysdepositedintheNewHampshiregrowingreal-worldopportunitiesand
+7 well-being(GROW)fundestablishedinRSA135-F:10.
+8 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0814
+12/21/2026
+SB 184-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing the New Hampshire growing real-world opportunities and
+well-being fund and an advisory commission to administer and manage the
+fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was contacted on 12/07/2026 for a fiscal note
+worksheet.Whencompleted,thefiscalnotewillbeforwardedtotheSenateClerk'sOffice.

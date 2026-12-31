@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB91 -ASINTRODUCED
+2027SESSION
+27-0057
+09/05
+91
+HOUSEBILL
+ANACT prohibiting the recognition, enforcement, or cooperation with any foreign country
+judgment, order, or demand that seeks to penalize constitutionally protected
+speech.
+SPONSORS: Rep.TomMannion,Hills.1
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillprohibitstheenforcementofanyjudgment,order,fine,orotherdeterminationissuedby
+a court or authority outside the United States that seeks to penalize constitutionally protected
+speech, and prohibits certain efforts by agencies or officials of the state to cooperate with any such
+judgment,order,fine,orotherdetermination.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB91-ASINTRODUCED
+27-0057
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibiting the recognition, enforcement, or cooperation with any foreign country
+judgment, order, or demand that seeks to penalize constitutionally protected
+speech.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act shall be known as and may be cited as the “New Hampshire GRANITE
+2 Act.”
+3 2 PurposeandFindings. Thegeneralcourtherebyfinds:
+4 I. New Hampshire has a strong public policy favoring robust protection of speech,
+5 association,andinnovation,includingdigitalcommunication,blockchain,andInternetservices.
+6 II. Foreign states and international organizations increasingly seek to restrict or penalize
+7 speech protected under the New Hampshire and United States constitutions by enforcing foreign
+8 censorshiplawsextraterritorially.
+9 III. SuchactionschilltheconstitutionallyprotectedspeechofNewHampshireresidentsand
+10 businesses.
+11 IV. New Hampshire courts and agencies should not recognize, enforce, or cooperate with
+12 foreign judgments or orders that impose liability or restrictions for speech that would be protected
+13 undertheFirstAmendmenttotheUnitedStatesConstitutionandtheNewHampshireconstitution.
+14 3 New Section; Judgments; Foreign Country Judgments and Foreign Censorship Laws. Amend
+15 RSA524byinsertingaftersection13thefollowingnewsection:
+16 524:14 ForeignCountryJudgmentsandForeignCensorshipLaws.
+17 I. Inthissection:
+18 (a) “Foreign censorship law” means any law, order, judgment, or demand of a foreign
+19 state or international organization that restricts, penalizes, or compels disclosure regarding speech,
+20 expression,association,orcontentthatwouldbeprotectedundertheFirstAmendmenttotheUnited
+21 StatesConstitutionandpartI,article22oftheNewHampshireconstitution.
+22 (b) “Foreign country judgment” includes any judgment, order, fine, or other
+23 determinationissuedbyacourtorauthorityoutsidetheUnitedStates.
+24 II. No court in this state shall recognize, enforce, or execute any foreign country judgment,
+25 fine,order,ordemandthatisbasedinwholeorinpartonaforeigncensorshiplaw.
+26 III. No agency, official, or employee of this state shall cooperate with, assist in the
+27 enforcement of, or provide any support, including service of process, information sharing, or other
+28 assistance,foranyforeigncountryjudgment,order,ordemandbasedonaforeigncensorshiplaw.
+29 4 EffectiveDate. Thisactshalltakeeffectuponitspassage.

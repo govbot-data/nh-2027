@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB87-ASINTRODUCED
+2027SESSION
+27-0752
+08/05
+87
+SENATEBILL
+ANACT designatingthehoarybat,Lasiuruscinereus,asthestatebat.
+SPONSORS: Sen. Watters, Dist 4; Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Harned,
+Dist7;Sen.McLaughlin,Dist9;Sen.Webber,Dist2;Rep.Goley,Hills.21
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillmakesthehoarybatthestatebat.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB87-ASINTRODUCED
+27-0752
+08/0
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT designatingthehoarybat,Lasiuruscinereus,asthestatebat.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Findings. Thegeneralcourtfinds:
+2 I. The hoary bat (Lasiurus cinereus) is a species of bat in the vesper bat family,
+3 Vespertilionidae. It averages 5.1 to 5.7 in long with 15.5 in wingspan. It is the largest bat normally
+4 foundinNewHampshire. Itscoatisdarkbrown,withwhitehairtipstocreateahoaryappearance.
+5 II. The bat is a migratory bat that roosts alone in New Hampshire woodlands, especially its
+6 conifer forests, and hunts on moths and mosquitos over lakes and fields, ranging up to 24 miles. Its
+7 coloration and furred tail are essential adaptations fit for New Hampshire’s habitat. It is a long-
+8 distancemigrant,spendingthewinterinCentralAmerica. Itcanfly13mphatupto8,000feet. It’s
+9 hoary appearance and independent, solitary spirit make it an appropriate bat representative of the
+10 GraniteState.
+11 III. ThehoarybathangsintheleavesandbranchesofNewHampshiretrees,wrappedinits
+12 furrytailmembraneascamouflagetohangfromonefootappearingtobeadriedleaf.
+13 IV. Female bats give birth, frequently to twin pups, from May to July in New Hampshire,
+14 continuing the species presence in the state. It is a resilient species, not endangered by diseases as
+15 areotherNewHampshirebatspecieswhooverwinterinhibernacula.
+16 2 NewSection;StateBat. AmendRSA3byinsertingaftersection32thefollowingnewsection:
+17 3:33 State Bat. The hoary bat (Lasiurus cinereus) is hereby designated as the state bat of New
+18 Hampshire.
+19 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

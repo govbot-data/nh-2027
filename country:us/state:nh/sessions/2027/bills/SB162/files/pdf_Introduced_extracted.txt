@@ -1,0 +1,121 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB162 -ASINTRODUCED
+2027SESSION
+27-0818
+09/08
+162
+SENATEBILL
+ANACT relativetothestatebuildingcodeandthird-partyinspections.
+SPONSORS: Sen. Reardon, Dist 15; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Fenton, Dist 10; Sen. Harned, Dist 7; Sen. Watters, Dist 4; Rep. Newell, Ches. 4;
+Rep.D.Paige,Carr.1;Rep.Howland,Straf.20
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows trade-specific approved agencies to perform certain construction document
+reviews, inspections, affidavits, and certifications, and lowers the insurance minimum policy limits
+that an approved agency must have in order to review construction documents or provide
+inspections.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB162-ASINTRODUCED
+27-0818
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothestatebuildingcodeandthird-partyinspections.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 SpeedingDevelopmentAct;Purpose. Amend2025,246:2toreadasfollows:
+2 246:2 Purpose. The purpose of this act is to facilitate speedier and more efficient development
+3 while ensuring public safety by authorizing licensed or certified third parties to certify documents
+4 and inspect buildings, and workmanship/installation in compliance with applicable building and
+5 othercodes.
+6 2 SpeedingDevelopmentAct;ApprovedAgency. Amend2025,246:3,I(b)toreadasfollows:
+7 (b) "Approved agency" means an individual or entity that is authorized as permitted by
+8 this section to perform building code inspection services and construction document reviews as an
+9 alternative to those conducted by local government agencies. Private providers may include
+10 professionals such as engineers, architects, or ICC-certified building officials or trade-specific
+11 approvedagenciesmeetingtherequirementsofsubparagraph(j).
+12 3 New Subparagraph; Speedier Development Act; Definition Added. Amend 2025, 246:3, I by
+13 insertingaftersubparagraph(i)thefollowingnewsubparagraph:
+14 (j) "Trade-specificapprovedagency"meansanindividualwho:
+15 (1) Holds an active and unrestricted New Hampshire master plumber license,
+16 masterelectricianlicense,orfuelgasservicetechnicianlicense;
+17 (2) Is in good standing with the office of professional licensure and certification and
+18 theapplicablelicensingboard;and
+19 (3) Has not performed, contracted to perform, supervised, been responsible for, or
+20 had a direct or indirect financial interest in any work performed on the property that is the subject
+21 of the permit, other than compensation solely for construction document review or inspection
+22 servicesprovidedunderthisact.
+23 4 SpeedierDevelopmentAct;ApprovedAgencies. Amend2025,246:4,II-Vtoreadasfollows:
+24 II. An approved agency shall be objective, competent, and independent from the contractor
+25 responsible for the work being inspected. The agency shall disclose to the building official possible
+26 conflicts of interest so that objectivity can be confirmed. Individuals shall perform services only
+27 withinthescopeoftheircompetenceand,whereapplicable,licenseorcertificationand,foratrade-
+28 specificapprovedagency,onlyasexpresslyauthorizedunderparagraphIIIofsection6.
+29 III. An approved agency shall have adequate equipment to perform required tests. The
+30 equipmentshallbeperiodicallycalibrated.
+31 IV. An approved agency shall employ or contract with experienced personnel educated in
+
+SB162 -ASINTRODUCED
+-Page2-
+1 conducting,supervising,andevaluatingconstructiondocumentreviewsandinspectionsofthework.
+2 V. Anapprovedagencymayreviewconstructiondocumentsorprovideinspectionsonlyifthe
+3 approved agency maintains insurance for professional liability covering all services performed as an
+4 independent provider, unless such regulatory authority waives such requirement. Such insurance
+5 shall have minimum policy limits of [$2] $1 million per occurrence and [$4] $2 million in the
+6 aggregatefor any project [with aconstruction cost of $5million or less and $4 millionper occurrence
+7 and $8 million in the aggregate for any project with a construction cost of over $5 million]. A
+8 certificate of insurance indicating the above shall be provided to the building official before services
+9 under this section are started, and such certificate shall require notification to the building official
+10 14dayspriortoanycancellationorchangestothepolicy.
+11 5 Speedier Development Act; Approved Agencies Services. Amend 2025, 246:5, II to read as
+12 follows:
+13 II. Approved agencies shall be licensed professionals, including engineers, architects, or
+14 ICC-certified building officials or trade-specific approved agencies meeting the requirements
+15 of subparagraph I(j) of section 3. A trade-specific approved agency shall provide only the
+16 servicesexpresslyauthorizedunderparagraphIIIofsection6.
+17 6 New Paragraphs; Speedier Development Act; Scope of Approved Agency Services. Amend
+18 2025,246:6byinsertingafterparagraphIIthefollowingnewparagraphs:
+19 III. A trade-specific approved agency shall be authorized to perform only the following
+20 constructiondocumentreviews,inspections,affidavits,andcertifications:
+21 (a) Aperson holdinga New Hampshire master electrician license may perform electrical
+22 constructiondocumentreviewsandelectricalinspectionsonly.
+23 (b) A person holding a New Hampshire master plumber license may perform plumbing
+24 constructiondocumentreviewsandplumbinginspectionsonly.
+25 (c) A person holding a New Hampshire fuel gas service technician license may perform
+26 gas-pipingconstructiondocumentreviewsandgas-pipinginspectionsonly.
+27 IV. No trade-specific approved agency shall review construction documents, conduct
+28 inspections, prepare an affidavit, or certify compliance for any work outside the trade for which that
+29 personislicensed.
+30 V. A trade-specific approved agency shall not inspect, review, approve, certify, or otherwise
+31 provide approved agency services for work performed by that person; by a business in which that
+32 person is an owner, officer, director, member, partner, employee, or agent; or by a contractor,
+33 subcontractor, or other person with whom that person has a direct or indirect financial interest in
+34 thepermittedwork.
+35 7 Speedier Development Act; Municipal Responsibilities. Amend 2025, 246:9, V(d) to read as
+36 follows:
+37 (d) The building official may, upon clear and convincing evidence, decide that an
+
+SB162 -ASINTRODUCED
+-Page3-
+1 independent provider has been negligent in providing construction document reviews or building
+2 inspections,suspendtheapprovedagencyfromfurtherworkonthatprojectandinthatmunicipality
+3 for not more than one year. Notwithstanding any provision of this section, the building official may
+4 file a complaint per RSA 310-A:22 for engineers, per RSA 310-A:47 for architects, or with the
+5 building code review board for ICC-certified building officials, or with the office of professional
+6 licensure and certification or the applicable licensing board for a master plumber, master
+7 electrician,orfuelgasservicetechnician.
+8 8 EffectiveDate. Thisactshalltakeeffectuponitspassage.

@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB113-FN-ASINTRODUCED
+2027SESSION
+27-0294
+07/05
+113-FN
+SENATEBILL
+ANACT appropriatingfundstothedepartmentofeducationforonlinetutoringprograms.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Reardon, Dist 15; Sen. Carson, Dist 14; Rep. Luneau,
+Merr.9;Rep.Bricchi,Merr.15
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill appropriates funds to the department of education for online tutoring programs from
+theeducationtrustfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB113-FN-ASINTRODUCED
+27-0294
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT appropriatingfundstothedepartmentofeducationforonlinetutoringprograms.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation; Department of Education. Notwithstanding RSA 198:39, I, the sum of
+2 $700,000 for the fiscal year ending June 30, 2028, and $700,000 for the fiscal year ending June 30,
+3 2029, are hereby appropriated from the education trust fund to the department of education for the
+4 purpose of funding Tutor.com, the state’s online tutoring program. The governor is hereby
+5 authorized to draw a warrant from the education trust fund for such sum to satisfy the state's
+6 obligationunderthissection.
+7 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0294
+12/08/2026
+SB 113-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT appropriating funds to the department of education for online tutoring
+programs.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures and includes an appropriation from the state education trust fund.
+Theestimatedimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $700,000 $700,000 $0
+FundingSource(s) EducationTrustFund
+PotentialCosts $0 $700,000 $700,000 $0
+FundingSource(s) EducationTrustFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill appropriates $700,000 in each FY 2028 and FY 2029 from the Education Trust Fund to the
+DepartmentofEducationforthepurposeoffundingthestate'sonlinetutoringprogram.Itisassumedallfunds
+wouldbeexpendedineachfiscalyear.
+SOURCE(S)
+DepartmentofEducation

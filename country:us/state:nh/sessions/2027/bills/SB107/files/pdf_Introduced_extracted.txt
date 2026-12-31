@@ -1,0 +1,109 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB107-FN-ASINTRODUCED
+2027SESSION
+27-0984
+05/09
+107-FN
+SENATEBILL
+ANACT establishing labor inspector positions in the department of labor and making an
+appropriationtherefor.
+SPONSORS: Sen. McLaughlin, Dist 9; Sen. Altschiller, Dist 24; Sen. Reardon, Dist 15; Sen.
+Watters,Dist4;Sen.Webber,Dist2
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes classified labor inspector positions in the department of labor and makes an
+appropriationforthispurpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB107-FN-ASINTRODUCED
+27-0984
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing labor inspector positions in the department of labor and making an
+appropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 DepartmentofLabor;NewClassifiedPositions;Appropriation.
+2 I. Fourfull-time,classifiedlaborinspectorpositions,atlaborgrade22,areestablishedinthe
+3 departmentoflabor,toassistthedepartmentinconductinginspectionsandenforcementactions.
+4 II. The amount necessary to fund the positions established in paragraph I is hereby
+5 appropriated to the department of labor for the biennium ending June 30, 2029. The governor is
+6 authorized to draw a warrant for such sum out of any money in the treasury not otherwise
+7 appropriated.
+8 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0984
+12/15/2026
+SB 107-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing labor inspector positions in the department of labor and
+making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+ThisbillprovidesanopenwarrantappropriationfromtheGeneralFundtofundthefourpositionsauthorized
+in this bill for the biennium ending June 30, 2029. While expenditures are expected to continue in FY 2030,
+thebilldoesnotprovideanappropriationtofundthesepositionsbeyondFY2029.Seefiscalimpactsbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable Indeterminable Indeterminable
+RevenueFund(s) GeneralFund
+Appropriation(s)* $0 $392,000 $388,000 $0
+FundingSource(s) GeneralFund
+Positions: Positions: Positions:
+$392,000 $388,000 $404,000
+PotentialCosts $0 OfficeSpace: OfficeSpace: OfficeSpace
+Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+FundingSource(s) GeneralFund,AgencyIncome
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill, effective July 1, 2027, establishes four full-time classified labor inspector positions at labor grade 22
+within the Department of Labor to assist the Department in conducting inspections and enforcement actions.
+ThebillappropriatestheamountnecessarytofundthefourpositionsfromtheGeneralFundforthebiennium
+ending June 30, 2029. The Department of Labor is a self-funded agency and does not receive General Fund
+appropriationstosupportitsoperations.
+The Department of Labor states the positions established in this bill would be equivalent to SOC 13-1040,
+band5,underthecurrentclassificationsystem.Thebilldoesnotdesignatethepositionstoaparticularareaof
+labor law, allowing the positions to conduct inspections and enforcement activities across the areas of labor
+law under the Department's jurisdiction. However, certain boiler and elevator inspection activities may be
+excluded, as those inspector positions are classified at a higher level. The Department estimates position-
+
+relatedexpendituresasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+LaborInspector(SOC13-05,Step1)
+Salary $50,000 $52,000 $54,000
+Benefits $41,000 $43,000 $45,000
+MiscellaneousCosts $7,000 $2,000 $2,000
+TotalLaborInspectorCosts $98,000 $97,000 $101,000
+TotalEstimatedCostsforFourPositions $392,000 $388,000 $404,000
+Note:thebillappropriatesGeneralFundsforthesefourpositionsinFYs2028and2029,butnotFY
+2030.
+TheDepartmentstatesitscurrentofficebuildingisatmaximumcapacityandadditionalofficespacewouldbe
+necessary to accommodate the four positions. The cost of additional office space is indeterminable and it is
+assumed that agency income would be used as the appropriation contained in this bill is specific to the
+positions.
+Although the bill provides funding for the four positions through FY 2029, it does not eliminate the positions
+at the end of the biennium. It is assumed funding for the positions in FY 2030 and subsequent fiscal years
+wouldberequestedthroughtheoperatingbudgetprocess.Itisunknownwhetherthepositionswouldcontinue
+tobefundedfromtheGeneralFundorthroughtheDepartment'sexistingfundingsources.
+The Department states there may be an increase in state revenues as a result of increased enforcement
+activities. However, as the bill does not change existing enforcement requirements or monetary penalties
+associatedwithnoncompliance,the Departmentdoes not anticipate the increase inrevenues tobe significant.
+Theextentofanyincreaseisindeterminable.
+SOURCE(S)
+DepartmentofLabor

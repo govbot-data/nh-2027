@@ -1,0 +1,83 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB125-FN-ASINTRODUCED
+2027SESSION
+27-1484
+02/09
+125-FN
+SENATEBILL
+ANACT relativetoassaultagainstmunicipalandschooldistrictelectionofficers.
+SPONSORS: Sen. Bell, Dist 18; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen. Fenton,
+Dist 10; Sen. McLaughlin, Dist 9; Sen. Telerski, Dist 13; Sen. Watters, Dist 4;
+Sen.Webber,Dist2
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill includes municipal and school district election officers in the prohibited acts against
+electionofficers.Additionally,itdefinesthescopeofelectionofficerscovered.
+Thisbillisarequestoftheofficeofthesecretaryofstate.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB125-FN-ASINTRODUCED
+27-1484
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoassaultagainstmunicipalandschooldistrictelectionofficers.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ProhibitedActs;Assault,Etc. AmendRSA659:41toreadasfollows:
+2 659:41 Assault, Etc. Any person who shall assault, as provided in RSA 631, a town, city, [or]
+3 ward, or school district election officer [as provided in RSA 631] in the discharge of any duty of
+4 his office at any election, annual or special town meeting including deliberative session and
+5 business session, or annual or special school district meeting including deliberative
+6 session and business session, shall be guilty of a class A felony or a class B felony, but never less
+7 than a class B felony, other provisions of the law to the contrary notwithstanding. Any person who
+8 shall take away, tamper with, injure, attempt to injure, destroy, or attempt to destroy the ballot box
+9 or checklist when in use at any election shall be guilty of a class B felony. For purposes of this
+10 section, "election officer" includes any moderator, clerk, selectman, school board member,
+11 supervisor of the checklist, inspector of election, ballot clerk, and assistant school official,
+12 aswellasanydeputy,assistant,andprotemofsuchoffices.
+13 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1484
+12/02/2026
+SB 125-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relativetoassaultagainstmunicipalandschooldistrictelectionofficers.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

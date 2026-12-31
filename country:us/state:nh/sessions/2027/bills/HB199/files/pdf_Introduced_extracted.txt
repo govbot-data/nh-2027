@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB199 -ASINTRODUCED
+2027SESSION
+27-0882
+06/09
+199
+HOUSEBILL
+ANACT requiring that one poll worker at each polling location be trained on all available
+accessiblevotingdevices.
+SPONSORS: Rep. Beaudoin, Merr. 18; Rep. N. Murphy, Hills. 12; Rep. Beer, Merr. 12; Rep.
+Horrigan,Straf.10
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires that one poll worker at each polling location is trained on all accessible voting
+devices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB199-ASINTRODUCED
+27-0882
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring that one poll worker at each polling location be trained on all available
+accessiblevotingdevices.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Preparation of Polling Place; Accessibility. Amend RSA 658:9-a by inserting
+2 afterparagraphVIthefollowingnewparagraph:
+3 VII. The moderator shall ensure that at least one election official who has completed
+4 training approved by the secretary of state is present and available to assist voters at each polling
+5 place throughout voting hours. The training shall include hands-on instruction in the setup,
+6 operation, and basic troubleshooting of all accessible voting devices and related accessories provided
+7 for use at that polling place, and in assisting voters while preserving their privacy and
+8 independence. At least one poll worker at each polling location shall be trained on all available
+9 accessiblevotingdevices.
+10 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

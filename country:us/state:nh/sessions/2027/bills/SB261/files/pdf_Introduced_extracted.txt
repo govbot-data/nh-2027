@@ -1,0 +1,103 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB261-FN-ASINTRODUCED
+2027SESSION
+27-0662
+09/07
+261-FN
+SENATEBILL
+ANACT relativetounauthorizedcampingonprivateproperty.
+SPONSORS: Sen.Reardon,Dist15
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits camping without permission on another's private property and adds penalties
+forsuchviolations.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB261-FN-ASINTRODUCED
+27-0662
+09/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetounauthorizedcampingonprivateproperty.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 FindingsandPurpose. Thegeneralcourtfindsthat:
+2 I. Municipalities have an interest in ensuring that land is not used for habitation without
+3 appropriateconsent,oversight,andprovisionforwastedisposalandemergencyaccess.
+4 II. While current law prohibits camping on public rights-of-way and public property without
+5 permission, there is no parallel prohibition governing unauthorized camping on private land, which
+6 hasresultedinconflictsbetweenlandowners,municipalities,andlawenforcement.
+7 III. Itisthereforethepurposeofthisacttoextendexistingprotectionsagainstunauthorized
+8 camping to private property in all municipalities, to clarify the role of law enforcement in such
+9 matters,andtopreservebothpublicorderandprivatepropertyrights.
+10 2 Private Property Camping Restriction. Amend RSA 236:58 and the subdivision heading
+11 precedingRSA236:58toreadasfollows:
+12 CampingAlongHighwaysandonPublicandPrivateProperty
+13 236:58 CampingRestricted.
+14 I. No person shall pitch a tent or place or erect any other camping device or sleep on the
+15 ground within the public right-of-way or on public property unless permission is received from the
+16 governing board of the governmental authority having jurisdiction over such public right-of-way or
+17 property.
+18 II.(a) In any municipality, no person shall camp, erect a tent, place or erect any
+19 othercampingdevice,orsleeponthegrounduponprivatepropertyunless:
+20 (1) Thepersonhaswrittenpermissionfromtheowneroftheproperty;or
+21 (2) The property owner is continuously present on the premises at the time of
+22 suchcampingandconsentstotheactivity.
+23 (b) This paragraph shall not apply to campsites, recreational campgrounds, or
+24 campingparksregulatedpursuanttoRSA216-I.
+25 III. In enforcement of paragraph II of this section, law enforcement officials shall
+26 not be required to obtain or rely upon a written no trespass order from the property owner
+27 ifthepersoncannotsatisfyeithersubparagraphII(a)(1)or(2).
+28 3 AdditionalPenaltyforCampingonPrivateProperty. AmendRSA236:59toreadasfollows:
+29 236:59 Penalty. Any person who violates RSA 236:58 shall be guilty of a violation if a natural
+30 person,orguiltyof amisdemeanorifanyotherperson;and,inaddition,shallbeliableforthecost of
+31 restoration for any damage caused to a highway easement or right-of-way or to private land
+
+SB261-FN-ASINTRODUCED
+-Page2-
+1 disturbedbysuchunlawfulcamping.
+2 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0662
+12/03/2026
+SB 261-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to unauthorized camping on private property.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

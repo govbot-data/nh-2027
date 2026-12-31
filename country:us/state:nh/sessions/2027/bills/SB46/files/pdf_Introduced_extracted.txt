@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB46-ASINTRODUCED
+2027SESSION
+27-0323
+12/08
+46
+SENATEBILL
+ANACT requiring information for the suicide and crisis lifeline to be included on all
+receiptsfrompurchasesatstateliquorstores.
+SPONSORS: Sen. Watters, Dist 4; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen.
+Prentiss,Dist5;Sen.Telerski,Dist13;Rep.LaMontagne,Straf.17
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires that the liquor commission include a statement providing information for the
+suicideandcrisislifelineonallphysicalandelectronicreceiptsfrompurchasesatstateliquorstores.
+This bill also requires that such statement be displayed in the same font and size as shown on the
+majorityofthetextofthereceipt.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB46-ASINTRODUCED
+27-0323
+12/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring information for the suicide and crisis lifeline to be included on all
+receiptsfrompurchasesatstateliquorstores.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Suicide and Crisis Lifeline Information Required. Amend RSA 177 by inserting
+2 aftersection8-bthefollowingnewsection:
+3 177:8-c SuicideandCrisisLifelineInformationRequired.
+4 I. The commission shall require that all receipts of purchases at state liquor stores, whether
+5 inphysicalorelectronicform,includethefollowingstatement:
+6 "If you or someone you know needs immediate support, please call or text 988 or use the chat at
+7 988lifeline.org.Youarenotalone-helpisavailable24/7."
+8 II. The statement required pursuant to this section shall be displayed in the same font and
+9 sizeasshownonthemajorityofthetextofthereceipt.
+10 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

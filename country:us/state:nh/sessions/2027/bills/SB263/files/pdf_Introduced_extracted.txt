@@ -1,0 +1,98 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB263-FN-ASINTRODUCED
+2027SESSION
+27-0795
+05/08
+263-FN
+SENATEBILL
+ANACT allowing a fixed indemnity benefit for preventative care within an accident-only
+policy.
+SPONSORS: Sen.Reardon,Dist15
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill permits carriers to offer a limited, fixed indemnity benefit for preventative care as part
+ofanaccident-onlypolicy.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB263-FN-ASINTRODUCED
+27-0795
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT allowing a fixed indemnity benefit for preventative care within an accident-only
+policy.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Standards for Accident and Health Insurance; Minimum Standards for Benefits. Amend RSA
+2 415-A:3,IItoreadasfollows:
+3 II. [Nothing in this section shall preclude the issuance of] Any policy or contract, including
+4 a policy or contract providing accident-only coverage, may combine [which combines] 2 or
+5 more of the categories of coverage enumerated in subparagraphs I(a) through (m). A fixed
+6 indemnity benefit payable upon the occurrence of one or more preventive, wellness, or
+7 health screening services may be included in the categories of coverage enumerated in
+8 subparagraphs (a) through (m) so long as the service is provided under the supervision of
+9 orrecommendedbyalicensedmedicalprofessional.
+10 2 New Subparagraph; Exclusion from Definition of Health Coverage. Amend RSA 420-G:2, IX
+11 byinsertingaftersubparagraph(l)thefollowingnewsubparagraph:
+12 (m) Limitedbenefithealthcoverage.
+13 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0795
+12/14/2026
+SB 263-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT allowing a fixed indemnity benefit for preventative care within an accident-
+only policy.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+ThisbillmayincreaseStateGeneralFundrevenuebyanindeterminableamountinFY2028andforward.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+Revenue $0 (Rangenot (Rangenot (Rangenot
+providedby providedby providedby
+agency) agency) agency)
+RevenueFund(s) GeneralFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+METHODOLOGY
+This bill, effective January 1, 2028, permits insurance carriers to include a fixed indemnity benefit for
+preventative wellness, or health screening services within an accident-only policy or other specified categories
+of coverage, provided such services are preformed under the supervision of or recommended by a licensed
+medical professional. The bill also excludes limited benefit health coverage from the definition of health
+coverageunderRSA420-G:2,IX.
+The Insurance Department states federal law may prevent the implementation of this bill as intended. To the
+
+extentfederallawpermitsthesebenefitstobeincludedinsuchpolicies,theDepartmentanticipatesanincrease
+in the cost of these policies and potentially an increase in the number of policies insured in New Hampshire.
+An increase in total insurance premiums written in New Hampshire would result in an increase in insurance
+premium tax revenues. The increase in state revenues is indeterminable as it is unknown how many insures
+would offer such products, what the consumer demand would be, and the resulting increase in insurance
+premiums.
+To the extent counties and municipalities purchase insurance policies affected by this bill, county and local
+expendituresmayincreaseduetoahigherinsurancepremiums.Theextentofanyincreaseisindeterminable.
+SOURCE(S)
+InsuranceDepartment

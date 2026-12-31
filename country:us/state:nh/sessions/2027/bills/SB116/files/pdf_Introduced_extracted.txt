@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB116-FN-ASINTRODUCED
+2027SESSION
+27-0355
+07/08
+116-FN
+SENATEBILL
+ANACT enablingmunicipalitiestoreceivereimbursementsforhousinghomelesspersons.
+SPONSORS: Sen. Long, Dist 20; Sen. Fenton, Dist 10; Sen. McCarthy, Dist 16; Sen.
+McLaughlin, Dist 9; Sen. Prentiss, Dist 5; Sen. Telerski, Dist 13; Sen. Watters,
+Dist4;Rep.A.Murray, Hills.20;Rep.Tellez,Hills. 40;Rep.Staub,Hills.25; Rep.
+Kerwin,Hills.40
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill enables municipalities to receive reimbursements for the housing of homeless persons
+uponfilinganapplicationwiththedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB116-FN-ASINTRODUCED
+27-0355
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT enablingmunicipalitiestoreceivereimbursementsforhousinghomelesspersons.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Housing Reimbursements for Homeless Persons. Amend RSA 126-A by
+2 insertingaftersection106thefollowingnewsubdivision:
+3 HousingReimbursementsforHomelessPersons
+4 126-A:107 HousingReimbursementsforHomelessPersons.
+5 I. Upon receipt of an application by a municipality, the department shall reimburse a
+6 municipality for the housing of homeless persons in the amount of $35 per housed person per day.
+7 The department shall reimburse municipalities every quarter. Municipalities shall only be eligible
+8 to receive reimbursements that would otherwise not be covered or for which they cannot receive
+9 reimbursementsunderanyotherexistingstateorfederalprogram.
+10 II. The commissioner of the department shall develop an application form to enable
+11 municipalities to file reimbursement claims with the department. The form shall include a section
+12 inwhichmunicipalities shall attest that the reimbursements sought could not otherwisebe obtained
+13 throughanexistingstateorfederalprogram.
+14 III. In its application to the department, municipalities shall include a confidential
+15 headcountofpersonshousedandatotalsumsought.
+16 IV. The commissioner of the department may adopt rules, pursuant to RSA 541-A, to
+17 implementtheprovisionsofthissubdivision.
+18 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0355
+12/21/2026
+SB 116-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT enabling municipalities to receive reimbursements for housing homeless
+persons.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 12/07/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

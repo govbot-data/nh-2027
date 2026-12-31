@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB196 -ASINTRODUCED
+2027SESSION
+27-0870
+06/09
+196
+HOUSEBILL
+ANACT renamingthebureauofspecialeducation.
+SPONSORS: Rep.Beaudoin,Merr.18;Rep.Harriott-Gathright,Hills.10
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill renames the bureau of special education support to the bureau of special services and
+inclusiveeducation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB196-ASINTRODUCED
+27-0870
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT renamingthebureauofspecialeducation.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Findings and Purpose. The general court finds that one of the main purposes of special
+2 education is "to ensure that all children with disabilities have available to them a free appropriate
+3 public education in the least restrictive environment that emphasizes special education and related
+4 services designed to meet their unique needs and prepare them for further education, employment,
+5 and independent living" (RSA 186-C:1, I and 20 U.S.C. section 1400(d)(1)(A)). The general court
+6 further finds that education, employment, and independent living occur in inclusive settings where
+7 people with and without disabilities live, work, and learn together. New Hampshire has a
+8 responsibility to prepare children with and without disabilities for that reality by educating children
+9 with and without disabilities in inclusive educational settings including general education
+10 classrooms, and inclusive extracurricular and nonacademic activities. The name of New
+11 Hampshire'sbureauresponsibleforoverseeingspecialeducationshouldreflectthatpurpose.
+12 2 SpecialEducation;Definitions. AmendRSA186-C:2,I-ctoreadasfollows:
+13 I-c. "Bureau" means the bureau of special services and inclusive education [support]
+14 withinthedivisionoflearnersupportinthedepartmentofeducation.
+15 3 CommissionfortheDeafandHardofHearing;CommissionEstablished;Bureau. AmendRSA
+16 125-Q:1,I(e)toreadasfollows:
+17 (e) Three representatives of the department of education, 2 of whom shall be from the
+18 bureau of vocational rehabilitation and one of whom shall be from the bureau of special services
+19 andinclusiveeducation,appointedbythecommissioner.
+20 4 Special Education; Program Approval, Monitoring, and Corrective Action; Bureau. Amend
+21 RSA186-C:5,V(b)toreadasfollows:
+22 (b) At the conclusion of the time limit specified for the school district, public agency,
+23 private provider of special education, or other non-school district based program to have completed
+24 the corrective action specified in the orders of compliance, the administrator of the bureau of special
+25 services and inclusive education of thedepartment of education shall forward tothe commissioner
+26 of the department of education a written report indicating the extent to which the agency took
+27 correctiveactiontoachievecompliancewithstateandfederallaw.
+28 5 Education Freedom Accounts; Authority and Responsibilities of the Scholarship
+29 Organizations;Bureau. AmendRSA194-F:4,IIItoreadasfollows:
+30 III. The scholarship organization shall ensure that parents of students with disabilities
+31 receive a written explanation of their rights to services pursuant to federal and state law specific to
+
+HB196 -ASINTRODUCED
+-Page2-
+1 the education options available in the EFA program. The explanation shall be developed and
+2 maintained by the department of education, bureau of special services and inclusive education
+3 [support].
+4 6 EffectiveDate. Thisactshalltakeeffect30daysafteritspassage.

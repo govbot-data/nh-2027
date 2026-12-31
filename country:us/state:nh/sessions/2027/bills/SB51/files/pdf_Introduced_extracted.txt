@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB51-ASINTRODUCED
+2027SESSION
+27-0614
+07/08
+51
+SENATEBILL
+ANACT enabling certain governing bodies responsible for public property to designate a
+committeetoactonbehalfofthebodyincertaininstances.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill enables certain governing bodies responsible for public property to designate a
+committeetoactonbehalfofthebodyincertaininstances.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB51-ASINTRODUCED
+27-0614
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT enabling certain governing bodies responsible for public property to designate a
+committeetoactonbehalfofthebodyincertaininstances.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Unauthorized Entries; Order Against Trespass on Public Property. Amend
+2 RSA635:2-abyinsertingafterparagraphVIIthefollowingnewparagraph:
+3 VIII. When the governing body does not meet monthly, it may designate a committee,
+4 including an executive committee, to take action in its place. Decisions made by that committee
+5 shallbereviewedandapprovedbythegoverningbodyatitsnextregularlyscheduledmeeting.
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

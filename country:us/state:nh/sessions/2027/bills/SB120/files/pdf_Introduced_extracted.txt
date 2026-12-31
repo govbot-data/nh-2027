@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB120-ASINTRODUCED
+2027SESSION
+27-1389
+06/09
+120
+SENATEBILL
+ANACT relative to references to nondriver picture identification cards issued for voting
+purposes.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes the name "voter identification card" for nondriver picture identification
+cardsissuedforvotingpurposes.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB120-ASINTRODUCED
+27-1389
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to references to nondriver picture identification cards issued for voting
+purposes.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 IdentificationCardsforVotingPurposes. AmendRSA260:21,Itoreadasfollows:
+2 I. The department shall upon application issue a nondriver's picture identification card to
+3 any resident who is 12 years of age or older and does not possess a drivers license. Nondriver
+4 picture identification cards issued for voting purposes only shall be know as "voter
+5 identificationcards".
+6 2 IdentificationCardVoucher. AmendRSA260:21,Vtoreadasfollows:
+7 V.(a) The fee for such card shall be $20 and is not refundable, except that no fee shall be
+8 charged to any person who, for reason of health or age, turns in his or her driver's license before the
+9 expiration date of such license. For purposes of this section, reasons of age shall be deemed to apply
+10 onlytothosepersonsoverage65. Apersonwhorequiresanondriver photoidentificationcard only
+11 for voter identification purposes may obtain a voucher in the form provided for in subparagraph (b)
+12 from his or her town or city clerk exempting the voter from the identification card fee. Upon
+13 presentation of the voucher to the division, the actual costs of issuing the card shall be paid by the
+14 secretaryofstatefromtheelectionfundestablishedunderRSA5:6-d. Anidentificationcardpaidfor
+15 by the secretary of state shall be valid for voter identification purposes only, and the card, which
+16 shallbeknownasavoteridentificationcard,shallbemarked"forvoteridentificationonly."
+17 (b) Theidentificationcardvouchershallbeinthefollowingform:
+18 VOTERIDENTIFICATIONCARDVOUCHER
+19 Tobecompletedbyapplicant:
+20 Name:____________________________________________________
+21 DomicileAddress:____________________________________________________
+22 MailingAddress:____________________________________________________
+23 IherebyswearoraffirmthatIrequireanondriverphotoidentificationcardforvotingpurposesand
+24 that I do not possess a form of identification that meets the requirements of the election laws of this
+25 state.
+26 IherebyswearoraffirmthatIamtheidenticalpersonwhomIrepresentmyselftobeandthattothe
+27 bestofmyknowledgeandbelieftheinformationaboveistrueandcorrect.
+28 ____________________________________________________
+29 (Signatureofapplicant)
+30 I, the clerk of _________________________ (town or city, hereby swear or affirm that the person
+
+SB120-ASINTRODUCED
+-Page2-
+1 identifiedonthisvoucherpresentedproofofdomicileinthiscityortown.
+2 _________________________________________________________________
+3 (Signatureoftownorcityclerk)
+4 In accordance with RSA 659:34, the penalty for knowingly or purposefully providing false
+5 informationwhenvotingisaclassAmisdemeanorwithamaximumsentenceofimprisonmentnotto
+6 exceed one year and afine not toexceed $2,000. Fraudulentlyregisteringtovoteor votingis subject
+7 toacivilpenaltynottoexceed$5,000.
+8 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

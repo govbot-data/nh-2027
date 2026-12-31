@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB64 -ASINTRODUCED
+2027SESSION
+27-0229
+05/07
+64
+HOUSEBILL
+ANACT relativetotherighttotryact.
+SPONSORS: Rep.Bernardy,Rock.36;Rep.Kofalt,Hills.32;Rep.Mazur,Hills.44
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbillrevisesthedefinitionsofeligiblepatientandqualifyingsevereillnessundertheRightto
+TryActtocorrespondtothefederaldefinitionofseverelydebilitatingillness. Thebillpermitsdrugs,
+biologics, and devices not approved by the FDA to be prescribed to eligible patients in accordance
+withthetermsandconditionsestablishedundertheact.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB64-ASINTRODUCED
+27-0229
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotherighttotryact.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Right to Try Act; Definition of Eligible Patient. RSA 126-Z:1, I-a is repealed and reenacted to
+2 readasfollows:
+3 I-a. "Eligiblepatient"meansapersontowhomallofthefollowingapply:
+4 (a) The person has a terminal or qualifying severe illness as determined by the person's
+5 physicianandaconsultingphysician.
+6 (b) The person's physician has determined there are no comparable or satisfactory
+7 United States Food and Drug Administration (FDA) approved treatment options available to treat
+8 thediseaseorconditioninvolved.
+9 (c) The patient has given written informed consent for the use of the drug, biologic, or
+10 deviceor,ifthepatientisaminororlacksthementalcapacitytoprovideinformedconsent,aparent
+11 or legal guardian has given written informed consent on the patient's behalf and, if the patient is a
+12 legaladult,theconsentshallnotbecontrarytothepriordocumentedwishesofthepatient.
+13 (d) The treatment is administered in good faith and is not intended to hasten the death
+14 ofthepatient.
+15 (e) If the drug, biologic, or device is an individualized investigational treatment, it is
+16 administeredbyahealthcareproviderincooperationwithaneligiblefacility.
+17 2 Right to TryAct; Definitionof Qualifying SevereIllness. Amend RSA126-Z:1, III-ato read as
+18 follows:
+19 III-a.[(a)] "Qualifyingsevereillness"[meansanillnessthatisbothchronicanddebilitating.
+20 (b) "Chronic and debilitating"] shall have the same meaning as "severely debilitating"
+21 definedunder21C.F.R.section312.81(b).
+22 3 Right to Try Act; Cost and Availability of Drugs, Biologics, and Devices; Liability of Physician
+23 orFacility. AmendRSA126-Z:2and126-Z:3toreadasfollows:
+24 126-Z:2 Availabilityof[Investigational]Drugs,Biologics,orDevices;Costs;Coverage.
+25 I. A manufacturer [of an investigational drug, biologic, or device] may make available [an
+26 investigational] a drug, biologic, or device not approved by the United States Food and Drug
+27 Administrationtoeligiblepatientspursuanttothischapter. Amanufacturermay:
+28 (a) Provide [an investigational] a drug, biologic, or device to an eligible patient without
+29 receivingcompensation.
+30 (b) Require an eligible patient to pay [the costs of or associated with the manufacture of
+31 the investigational] for the treatment and establish payment arrangements for the drug,
+
+HB64 -ASINTRODUCED
+-Page2-
+1 biologic,ordevice.
+2 (c) Require an eligible patient to participate in data collection relating to the use of the
+3 [investigational]drug,biologic,ordevice.
+4 II. This chapter shall not require a health care insurer or any state agency to provide
+5 coverageforthecostofany[investigational]drug,biologic,ordevice.
+6 III. Nothing in this chapter shall require the manufacturer of [an investigational] a drug,
+7 biologic,ordevicetoincludeaneligiblepatientinaparticularclinicaltrialorstudy.
+8 IV. Nothing in this chapter shall require a health care provider, health care facility, or the
+9 manufacturer of [an investigational] a drug, biological product, or device, to make an experimental
+10 treatmentavailabletoaneligiblepatient.
+11 126-Z:3 LiabilityofPhysician;Facility.
+12 I. Notwithstanding any provision of law to the contrary, the board of medicine shall not
+13 revoke, fail to renew, or take any other action against a physician's license issued pursuant to RSA
+14 329basedprimarilyonaphysician'srecommendationtoaneligiblepatientregardingorprescription
+15 forortreatmentwith[aninvestigational]a drug,biologic,ordevicepursuanttothischapter.
+16 II. Notwithstanding any provision of law to the contrary, the department of health and
+17 human services shall not take action against a facility licensed under RSA 151 based primarily on
+18 the institution's participation in the treatment or use of [an investigational] a drug, biologic, or
+19 deviceunderthischapter.
+20 III. Notwithstandinganyprovisionoflawtothecontrary,amanufacturerofadrug,biologic,
+21 or device, a pharmacist, a health care facility, a health care provider, or a person or entity involved
+22 in the care of a patient using a drug, biologic, or device is immune from suit for any harm done to a
+23 patientresultingfromthedrug,biologic,ordeviceif:
+24 (a) The person has a terminal or qualifying severe illness as determined by the person's
+25 physicianandaconsultingphysician;
+26 (b) The person's physician has determined that the person has no comparable or
+27 satisfactory United States Food and Drug Administration (FDA) approved treatment options
+28 available[notapprovedbytheFDA]totreatthediseaseorconditioninvolved;
+29 (c) The patient has given written informed consent for the use of the drug, biologic, or
+30 deviceor,ifthepatientisaminororlacksthementalcapacitytoprovideinformedconsent,aparent
+31 or legal guardian has given written informed consent on the patient's behalf and, if the patient is a
+32 legaladult,theconsentisnotcontrarytothepriordocumentedwishesofthepatient;
+33 (d) The manufacturer, pharmacist, facility, provider, or other person or entity has not
+34 engaged in willful or reckless misconduct or other bad faith conduct. "Willful or reckless
+35 misconduct" shall include, but is not limited to, any conduct intended to hasten the death of the
+36 patient;and
+37 (e) If the drug, biologic, or device is an individualized investigational treatment, it is
+
+HB64 -ASINTRODUCED
+-Page3-
+1 administeredbyahealthcareprovider[at]incooperationwithaneligiblefacility.
+2 4 Repeal. RSA126-Z:1,II,relativetothedefinitionofinvestigationaldrug,biologic,ordevice,is
+3 repealed.
+4 5 EffectiveDate. Thisactshalltakeeffectuponitspassage.

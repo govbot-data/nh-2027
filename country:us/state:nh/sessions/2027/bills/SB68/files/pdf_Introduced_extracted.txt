@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB68-ASINTRODUCED
+2027SESSION
+27-0496
+05/07
+68
+SENATEBILL
+ANACT relativetomembershipoftheopioidabatementadvisorycommission.
+SPONSORS: Sen.Rochefort,Dist1;Sen.Fenton,Dist10
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill adds a representative of the New Hampshire Association of Counties to the opioid
+abatementadvisorycommission.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB68-ASINTRODUCED
+27-0496
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetomembershipoftheopioidabatementadvisorycommission.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; New Hampshire Opioid Abatement Advisory Commission; Membership;
+2 Representative of the New Hampshire Association of Counties Added. Amend RSA 126-A:85, II by
+3 insertingaftersubparagraph(w)thefollowingnewsubparagraph:
+4 (x) A representative of the New Hampshire Association of Counties, appointed by the
+5 association.
+6 2 New Hampshire Opioid Abatement Advisory Commission; Membership; Terms. Amend RSA
+7 126-A:85,IIItoreadasfollows:
+8 III. Members appointed under subparagraphs (n) through [(w)] (x) shall be appointed for
+9 staggered 2-year terms. Members appointed under subparagraphs (a) through (m) shall serve a
+10 term coterminous with their term in office. The advisory commission shall elect a chairperson every
+11 year with no person serving as chairperson for more than 2 consecutive one-year terms. The
+12 governormayremoveanynon-legislativememberwithcause.
+13 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

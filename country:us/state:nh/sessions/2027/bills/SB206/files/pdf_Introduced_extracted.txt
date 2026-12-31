@@ -1,0 +1,101 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB206-FN-ASINTRODUCED
+2027SESSION
+27-1137
+12/07
+206-FN
+SENATEBILL
+ANACT authorizing the issuance of disaster relief and emergency assistance bonds
+relativetoNewHampshire'scriticaltransportationinfrastructure.
+SPONSORS: Sen.McConkey,Dist3;Rep.S.Smith,Sull.3;Rep.Ebel,Merr.7;Rep.Jack,Hills.
+10;Rep.Cloutier,Sull.6
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes the state treasurer to issue disaster relief and emergency assistance bonds
+relative to the state's critical transportation infrastructure. This bill permits bonds to be issued
+upon the commissioner of the department of transportation deeming certain circumstances
+extremelyhazardousordangeroustothestate'scriticaltransportationinfrastructure.
+Thisbillisarequestofthedepartmentoftransportation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB206-FN-ASINTRODUCED
+27-1137
+12/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT authorizing the issuance of disaster relief and emergency assistance bonds
+relativetoNewHampshire'scriticaltransportationinfrastructure.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Disaster Relief and Emergency Assistance Bonds. Amend RSA 228 by inserting
+2 aftersection8-athefollowingnewsection:
+3 228:8-b DisasterReliefandEmergencyAssistanceBonds.
+4 I. The state may issue bonds under this section to be known as "disaster relief and
+5 emergency assistance bonds." The bonds may be issued by the treasurer whenever such conditions,
+6 situations, or set of circumstances are deemed by the commissioner to be so extremely hazardous or
+7 dangerous to the state's critical transportation infrastructure that it is necessary and essential to
+8 invoke,require,orutilizeextraordinarymeasures,actions,andprocedures:
+9 (a) Tolessenormitigatepossibleharm;or
+10 (b) So that the state may match federal funding where no other state funding is
+11 available.
+12 II. Bonds issued hereunder shall be general obligations of the state and the principal of all
+13 bonds, premiums, if any, on all bonds, and interest on all bonds shall be payable solely from the
+14 appropriateunrestrictedfund.
+15 III. Bondsofeachissueshall:
+16 (a) Bedated;
+17 (b) Bear interest at such rate or rates, including rates variable from time to time as
+18 determined by such index, a banker's loan rate, or another method as may be determined by the
+19 treasurer;and
+20 (c) Mature at such time or times as may be determined by the treasurer, except that no
+21 bondshallmaturemorethan20yearsfromthedateofitsissue.
+22 IV. Bondsmaybe:
+23 (a) Redeemable before maturity either at the option of the state or at the option of the
+24 holder, or on the occurrence of specified events, at such price or prices and under such terms and
+25 conditionsasmaybefixedbythetreasurerpriortotheissuanceofbonds;and
+26 (b) Sold in such manner, either at public or private sale, for such price, at such rate or
+27 ratesofinterest,oratsuchdiscountinlieuofinterest,asthetreasurermaydetermine.
+28 V. The treasurer shall determine the form and details of the bonds. Subject to RSA 93-A,
+29 thebondsshallbesignedbythetreasurerandcountersignedbythegovernor.
+30 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1137
+12/18/2026
+SB 206-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT authorizing the issuance of disaster relief and emergency assistance bonds
+relative to New Hampshire's critical transportation infrastructure.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 Indeterminable
+FundingSource(s) GeneralFund,HighwayFund,TurnpikeFund,OtherFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill authorizes the State Treasurer to issue disaster relief and emergency assistance bonds when the
+CommissionerofTransportationdeterminesextraordinarymeasuresarenecessarytoprotecttheState’scritical
+transportationinfrastructureortomatchfederalfundingwhennootherstatefundingisavailable.Bondsissued
+underthisbillwouldbegeneralobligationsoftheStatewithmaturitiesofupto20years.
+TheTreasuryDepartmentindicatesitisunabletodeterminethefiscalimpactofthisbill,asnospecificamount
+of bonding authority is provided. Additionally, the Department is unable to determine whether bonds issued
+under this bill would impact the State’s debt limit calculation pursuant to RSA 6-B, as the bill requires debt
+servicetobepaidfromtheappropriateunrestrictedfundwithoutidentifyingaspecificfundingsource.
+SOURCE(S)
+TreasuryDepartment

@@ -1,0 +1,113 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB226-FN-ASINTRODUCED
+2027SESSION
+27-1316
+05/07
+226-FN
+SENATEBILL
+ANACT prohibiting hospital ownership and licensure by foreign adversaries and certain
+foreignpersons.
+SPONSORS: Sen. Birdsell, Dist 19; Sen. McConkey, Dist 3; Sen. Webber, Dist 2; Rep. Moffett,
+Merr.4
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits specified foreign persons from having majority ownership or control of a
+hospital or applying for or holding a hospital license. This bill exempts United States citizens and
+nationalsandrequirescertificationofcompliance.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB226-FN-ASINTRODUCED
+27-1316
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibiting hospital ownership and licensure by foreign adversaries and certain
+foreignpersons.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Hospital Ownership and Licensure. Amend RSA 151 by inserting after section
+2 2-ithefollowingnewsection:
+3 151:2-j HospitalOwnershipandLicensure;ForeignAdversaries.
+4 I. Inthissection:
+5 (a) “Hospital”meansahospitalasdefinedinRSA151:2,I(a),whetheroperatedforprofit
+6 ornotforprofit.
+7 (b)(1) “Foreignadversary”meansaforeigngovernmentorforeignnongovernmentperson
+8 designatedbytheUnitedStatesSecretaryofCommerceunder15C.F.R.section791.4,asamended.
+9 (2) “Foreignadversary country” means a countrywhose government is so designated
+10 orwhichiscontrolledbyaforeignnongovernmentpersonsodesignated.
+11 (c) “Prohibitedforeignperson”meansaforeignadversary;thegovernment,anagency,or
+12 an instrumentality of a foreign adversary country; an individual who is a citizen of such a country;
+13 an entity organized under the laws of or having its principal place of business in such a country; or
+14 an entity majority owned by one or more such persons. An individual who is a citizen or national of
+15 the United States is not a prohibited foreign person, regardless of any additional citizenship. This
+16 individualexemptionshallnotindependentlyexemptaseparatelegalentity.
+17 (d) “Majority ownership” means ownership of more than 50 percent of an entity’s equity
+18 or voting interests, held by one or more prohibited foreign persons in the aggregate. Interests held
+19 by entities that are themselves majority owned by prohibited foreign persons shall be included in
+20 full. This rule applies successively through each ownership tier, with each interest counted only
+21 once.
+22 (e) “Control” means the power, directly or through a parent entity or agreement, to
+23 direct a hospital’s management or policies or to appoint or remove a majority of its governing body.
+24 Minority investment or service as an individual director, without such power, shall not alone
+25 constitutecontrol.
+26 II. No prohibited foreign person shall have majority ownership or control of a hospital or
+27 hospital licensee in this state, or apply for or hold a license to establish, conduct, or maintain a
+28 hospital. Nopersonshalluseanomineeorintermediarytoevadethisparagraph.
+29 III. Ahospitallicenseeshallnotifythedepartmentatleast60daysbeforeaproposedchange
+30 in majority ownership or control. The change shall not be completed until the department
+
+SB226-FN-ASINTRODUCED
+-Page2-
+1 determines compliance with this section. Other changes affecting compliance shall be reported
+2 within30daysafterdiscovery.
+3 IV. SubjecttoparagraphVI,thedepartmentshalldenyaninitialorrenewalhospitallicense
+4 for noncompliance and shall suspend or revoke an existing license that remains noncompliant.
+5 Notice, rehearings, and appeals shall be governed by RSA 151:8. A prohibited application may be
+6 receivedsolelytodetermineeligibilityandissueanappealabledenial.
+7 V. The attorney general may seek an injunction or an order requiring the elimination of
+8 prohibited ownership or control in superior court. The court shall provide notice and an opportunity
+9 to be heard to affected parties and establish a reasonable compliance schedule that protects
+10 continuity of patient care. The commissioner may adopt rules under RSA 541-A to administer this
+11 section.
+12 VI. A hospital licensed on the effective date of this section whose ownership or control
+13 arrangement violates paragraph II shall disclose the violation to the department and submit a
+14 compliance plan within 90 days after the effective date. The plan shall provide for compliance
+15 within 12 months after the effective date of this section. If a subsequent amendment to 15 C.F.R.
+16 section791.4firstcausesanexistinghospitalownershiporcontrolarrangementtoviolateparagraph
+17 II, the hospital shall meet the same disclosure, plan submission, and compliance deadlines,
+18 measured from the effective date of that amendment. During either transition, the department may
+19 continue or renew an otherwise eligible existing license under an approved compliance plan. The
+20 transition shall not permit a new prohibited acquisition, an increase in prohibited ownership or
+21 control, or an initial license for a prohibited person. Before licensing action takes effect, the
+22 department shall oversee arrangements for continuity of patient care and preservation of patient
+23 records. Sucharrangementsshallnotextendthe12-monthcompliancedeadline.
+24 2 Severability. Theprovisionsofthischaptershallbeseverable. Ifanyprovisionofthischapter
+25 or its application is held invalid, that invalidity shall not affect other provisions or applications that
+26 canbegiveneffectwithouttheinvalidprovisionorapplication.
+27 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1316
+12/21/2026
+SB 226-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT prohibiting hospital ownership and licensure by foreign adversaries and
+certain foreign persons.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 12/11/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

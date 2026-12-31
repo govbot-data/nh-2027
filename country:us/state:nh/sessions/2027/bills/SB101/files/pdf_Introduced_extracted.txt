@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB101-FN-ASINTRODUCED
+2027SESSION
+27-0910
+11/05
+101-FN
+SENATEBILL
+ANACT relativetomakingaffiliationsofrealestatelicenseespubliclyavailable.
+SPONSORS: Sen. Carson, Dist 14; Sen. Pearl, Dist 17; Rep. Baroody, Hills. 16; Rep.
+Chirichiello,Rock.13
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the office of professional licensure and certification to maintain a publicly
+available list of current affiliation information identifying the supervising broker and managing
+brokerresponsibleforeachlicensedrealestatesalesperson.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB101-FN-ASINTRODUCED
+27-0910
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetomakingaffiliationsofrealestatelicenseespubliclyavailable.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Real Estate Practice Act; Supervision of Real Estate Office; Branch Offices.
+2 AmendRSA331-A:16byinsertingafterparagraphIVthefollowingnewparagraph:
+3 V. A licensed salesperson's affiliation with a supervising principal or managing broker shall
+4 constitute public information. The office of professional licensure and certification shall maintain
+5 and make publicly accessible, through its online license lookup system or other publicly available
+6 means, current affiliation information identifying the supervising principal and managing broker
+7 responsibleforeachlicensedsalesperson.
+8 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0910
+12/10/2026
+SB 101-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to making affiliations of real estate licensees publicly available.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillhasatotalfiscalimpactoflessthan$10,000ineachofthefiscalyears2027through2030.
+SOURCE(S)
+OfficeofProfessionalLicensureandCertification

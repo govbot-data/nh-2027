@@ -1,0 +1,155 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB233-FN-ASINTRODUCED
+2027SESSION
+27-1405
+07/05
+233-FN
+SENATEBILL
+ANACT prohibitingtheuseofdigitalassettransactionkiosksandpointsofsale.
+SPONSORS: Sen. Birdsell, Dist 19; Sen. Fenton, Dist 10; Sen. Gannon, Dist 23; Rep. M.
+Pearson,Rock.34;Rep.Weber,Ches.5;Rep.M.Paige,Rock.11
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillprohibitstheuseofdigitalassettransactionkiosksandpointsofsaleandempowersthe
+attorneygeneraltobringactionsagainstviolatorsunderthestate'sconsumerprotectionlaws.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB233-FN-ASINTRODUCED
+27-1405
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibitingtheuseofdigitalassettransactionkiosksandpointsofsale.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Digital Assets Transaction Kiosks; Prohibition on Points of Sale. RSA 358-U is repealed and
+2 reenactedtoreadasfollows:
+3 PROHIBITIONONDIGITALASSETTRANSACTIONKIOSKS
+4 358-U:1 Definitions. Asusedinthischapter:
+5 I. “Funds”meansanyofthefollowing:
+6 (a) CoinandpapermoneyoftheUnitedStatesorofanyothercountrythatisdesignated
+7 as legal tender and that circulates and is customarilyused and accepted as amedium of exchange in
+8 thecountryofissuance.
+9 (b) A stored value denominated in fiat currency or otherwise usable to conduct
+10 transactions with multiple, unaffiliated merchants for goods or services, at automated teller
+11 machines,ortoconductperson-to-persontransfers.
+12 II. “Digital asset” means any digital representation of value that is issued or transferred
+13 using a cryptographically secured distributed ledger, blockchain technology, or any other similar
+14 technology.
+15 III. "Digital asset point of sale" means a kiosk, automated teller machine, or other business-
+16 operated physical point of salethrough whichfunds are accepted, processed, or exchanged for digital
+17 asset as part of an in-person transaction, including a transaction conducted with the assistance of a
+18 cashier,clerk,employee,agent,contractor,orotherrepresentative.
+19 IV. "Digital asset point of sale transaction" means an in-person transaction in which funds
+20 areusedtobuyorexchangefordigitalassetthrough,at,orbymeansofadigitalassetpointofsale.
+21 358-U:2 ProhibitiononDigitalAssetPointofSale.
+22 I. A person shall not own, operate, establish, maintain, market, arrange, or facilitate a
+23 digitalassetpointofsaleinthisstate.
+24 II. A property owner, lessor, lessee, or other person shall not permit any digital asset point
+25 ofsaletobeplacedoroperatedonpropertythepersonowns,leases,orcontrols.
+26 III. A person shall not facilitate, assist with, process, arrange, or otherwise enable a digital
+27 asset point of sale transaction, whether conducted directly by the consumer or with the assistance of
+28 anotherperson.
+29 IV. A property owner, lessor, lessee, or other person shall not knowingly permit a digital
+30 assetpointofsaletransactiontooccuronpropertythepersonowns,leases,orcontrols.
+31 V. Any digital asset point of sale operating within this state shall be rendered inoperable
+
+SB233-FN-ASINTRODUCED
+-Page2-
+1 upontheeffectivedateofthischapter.
+2 VI. This section shall not apply to transactions through a domestic branch of, or at an
+3 automated teller machine operated by, an insured depository institution as defined in 12 U.S.C.
+4 section1813(c)(2)oraninsuredcreditunionasdefinedin12U.S.C.section1752(7).
+5 358-U:3 Enforcement. Theattorneygeneralshallhavetheauthoritytoenforcetheprovisionsof
+6 this chapter. The public enforcement authority and remedies provided for in RSA 358-A shall apply
+7 toaviolationofthischapter.
+8 358-U:4 No Limitation on Other Remedies. The rights, remedies, and prohibitions accorded by
+9 this chapter shall be in addition to and cumulative of any right, remedy, or prohibition accorded by
+10 the common law or any other statute. This chapter shall not be construed to deny, abrogate, or
+11 impairanysuchcommonlaworstatutoryright,remedy,orprohibition.
+12 358-U:5 Severability. If anyprovision of this chapter or theapplication thereof to anyperson or
+13 circumstances is held invalid, such invalidity shall not affect other provisions or applications of the
+14 chapter which can be given effect without the invalid provision or application, and to this end the
+15 provisionsofthischapteraredeclaredtobeseverable.
+16 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-1405
+12/10/2026
+SB 233-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT prohibiting the use of digital asset transaction kiosks and points of sale.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+DOJPosition: DOJPosition: DOJPosition:
+$164,000/ $166,000/ $168,000/
+Indeterminable Indeterminable Indeterminable
+PotentialCosts $0
+Impactonjudicial Impactonjudicial Impactonjudicial
+andcorrectional andcorrectional andcorrectional
+systems systems systems
+FundingSource(s) ConsumerProtectionFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+Thisbill,effectiveuponpassage,repealsRSA358-U,whichpreviouslyimposedlimitationsonoperatorsofon
+
+digital asset transaction kiosks ("crypto kiosks"). It is replaced with language banning crypto kiosks by
+prohibiting the ownership, operation, establishment, maintenance, marketing, and facilitation of any crypto
+kiosk. The bill also prohibits property owners, landlords, and tenants from allowing crypto kiosks on their
+premisesorknowinglypermittingacryptokiosktransactiontooccurontheir premises.Itrequiresallexisting
+crypto kiosks to be rendered inoperable upon the law's passage, and prohibits anyone from assisting with or
+enabling transactions conducted via crypto kiosks. The bill authorizes the Attorney General to enforce these
+provisions,withthepublicenforcementauthorityandremediesinRSA358-Aapplyingforviolations.
+DepartmentofJusticeImpact
+The Department of Justice stated this bill would increase the number of complaints the Consumer Protection
+and Antitrust Bureau receives, and could increase the number of investigations and enforcement actions
+pursued. While the Department cannot determine the exact number of additional complaints, investigations,
+andlitigationmatters thatmay resultfromthe bill,itestimatedoneadditionalattorneywouldbenecessary to
+perform the duties associated, starting 07/01/2027. The estimated costs associated with this provision is as
+follows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+Attorney(Unclassified)
+Salary $105,000 $105,000 $105,000
+Benefits $51,000 $53,000 $55,000
+MiscellaneousCosts $8,000 $8,000 $8,000
+TotalAttorneyCosts $164,000 $166,000 $168,000
+TotalEstimatedCostforOnePosition $164,000 $166,000 $168,000
+Note:thisbilldoesnot provideauthorizationnorfundingfornewpersonnel.
+The Department anticipates these expenditures would be paid via agency income. The actual fiscal impact is
+indeterminable,asthenumberofadditionalcomplaintsandenforcementactionsisunknown.
+JudicialandCorrectionalSystemsImpact
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+DepartmentofJustice

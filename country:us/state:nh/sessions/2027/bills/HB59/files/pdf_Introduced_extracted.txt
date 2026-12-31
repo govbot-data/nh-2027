@@ -1,0 +1,42 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB59 -ASINTRODUCED
+2027SESSION
+27-0366
+02/09
+59
+HOUSEBILL
+ANACT relativetopre-electionproceduresformunicipalitieswithoutselectmen.
+SPONSORS: Rep.Fellows,Graf.8;Rep.Lane,Merr.16
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes pre-election procedures for the governing body of municipalities without
+selectmenshouldtherebeanabsenceofelectionofficers.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB59-ASINTRODUCED
+27-0366
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetopre-electionproceduresformunicipalitieswithoutselectmen.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Municipalities Without Selectmen. Amend RSA 658 by inserting after section
+2 21-athefollowingnewsection:
+3 658:21-b MunicipalitiesWithoutSelectmen.
+4 If a municipality does not have selectmen, the provisions of part II, article 32 of the constitution
+5 shall apply to all members of the governing body and make them subject to the provisions of RSA
+6 658:21-a.
+7 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

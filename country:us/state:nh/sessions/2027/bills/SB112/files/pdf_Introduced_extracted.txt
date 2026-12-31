@@ -1,0 +1,161 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB112-FN-ASINTRODUCED
+2027SESSION
+27-0272
+07/05
+112-FN
+SENATEBILL
+ANACT increasing the amount of meals and rooms tax revenue that is distributed to
+municipalities.
+SPONSORS: Sen. Birdsell, Dist 19; Sen. Fenton, Dist 10; Sen. Abbas, Dist 22; Rep. Newell,
+Ches.4;Rep.Marshall,Rock.13
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the percentage of meals and rooms tax revenue deposited into the meals and
+roomsmunicipalrevenuefundeachyearfora5-yearperiod.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB112-FN-ASINTRODUCED
+27-0272
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT increasing the amount of meals and rooms tax revenue that is distributed to
+municipalities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+2 III. On or before December 1, 2021 and each December 1 thereafter, [30] 32 percent of the
+3 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+4 year, after deductions for the cost of administration and revenues deposited in the education trust
+5 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+6 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+7 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+8 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+9 town, unorganized place, town, or city and the denominator of which shall be the population of the
+10 state. The population figures shall be based on the latest resident population figures furnished by
+11 theofficeofplanninganddevelopment.
+12 2 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+13 III. On or before December 1, 2021 and each December 1 thereafter, [32] 34 percent of the
+14 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+15 year, after deductions for the cost of administration and revenues deposited in the education trust
+16 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+17 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+18 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+19 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+20 town, unorganized place, town, or city and the denominator of which shall be the population of the
+21 state. The population figures shall be based on the latest resident population figures furnished by
+22 theofficeofplanninganddevelopment.
+23 3 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+24 III. On or before December 1, 2021 and each December 1 thereafter, [34] 36 percent of the
+25 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+26 year, after deductions for the cost of administration and revenues deposited in the education trust
+27 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+28 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+29 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+30 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+
+SB112-FN-ASINTRODUCED
+-Page2-
+1 town, unorganized place, town, or city and the denominator of which shall be the population of the
+2 state. The population figures shall be based on the latest resident population figures furnished by
+3 theofficeofplanninganddevelopment.
+4 4 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+5 III. On or before December 1, 2021 and each December 1 thereafter, [36] 38 percent of the
+6 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+7 year, after deductions for the cost of administration and revenues deposited in the education trust
+8 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+9 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+10 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+11 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+12 town, unorganized place, town, or city and the denominator of which shall be the population of the
+13 state. The population figures shall be based on the latest resident population figures furnished by
+14 theofficeofplanninganddevelopment.
+15 5 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+16 III. On or before December 1, 2021 and each December 1 thereafter, [38] 40 percent of the
+17 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+18 year, after deductions for the cost of administration and revenues deposited in the education trust
+19 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+20 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+21 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+22 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+23 town, unorganized place, town, or city and the denominator of which shall be the population of the
+24 state. The population figures shall be based on the latest resident population figures furnished by
+25 theofficeofplanninganddevelopment.
+26 6 EffectiveDate.
+27 I. Section2ofthisactshalltakeeffectJuly1,2028.
+28 II. Section3ofthisactshalltakeeffectJuly1,2029.
+29 III. Section4ofthisactshalltakeeffectJuly1,2030.
+30 IV. Section5ofthisactshalltakeeffectJuly1,2031.
+31 V. TheremainderofthisactshalltakeeffectJuly1,2027.
+
+27-0272
+12/14/2026
+SB 112-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT increasing the amount of meals and rooms tax revenue that is distributed to
+municipalities.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Itisunknownyeartoyearifthemealsandroomstaxrevenuecollectionwillincreaseordecreasethereforethe
+estimatedimpactofthisbillbelowmaybeoverstatedorunderstatedforfutureyears.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+GeneralFund GeneralFund GeneralFund
+Decrease: Decrease: Decrease:
+$9,300,000 $18,700,000 $28,000,000
+Revenue $0 M&RMunicipal M&RMunicipal M&RMunicipal
+RevenueFund RevenueFund RevenueFund
+Increase: Increase: Increase:
+$9,300,000 $18,700,000 $28,000,000
+RevenueFund(s) GeneralFund,M&RMunicipalRevenueFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $9,300,000 $18,700,000 $28,000,000
+FundingSource(s) M&RMunicipalRevenueFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 $0 $0 $0
+LocalRevenue $0 $9,300,000 $18,700,000 $28,000,000
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+This bill increases the Meals and Rooms (M&R) revenue distribution to the M&R Municipal Revenue Fund
+fromadistributionof30percenttoadistributionof40percentbyincreasingthedistributionby2percentfrom
+
+FY 2028 until FY2032, when the distribution reaches 40 percent. The result of these increases would be a
+decrease to General Fund revenue, an increase in M&R Municipal Revenue Fund revenue and expenditures
+and increase in revenue to municipalities. The exact fiscal impact on revenue and expenditures cannot be
+predicted as it is not known if M&R revenue will increase, remain the same, or decrease in future years.
+However, the Department of Revenue Administration is able to provide a potential impact assuming M&R
+revenueandthetransfertotheM&RMunicipalRevenueFundremainstaticattheFY2026level. TheM&R
+MunicipalRevenueFundtransferwas$140,200,000inFY2026.
+Impact
+(MuniFundIncrease/GF
+CurrentLaw ProposedLaw Decrease)
+FiscalYear Transfer Transfer% Transfer Transfer% EachYear
+FY2028 $140,200,000 30% $149,500,000 32% $9,300,000
+FY2029 $140,200,000 30% $158,900,000 34% $18,700,000
+FY2030 $140,200,000 30% $168,200,000 36% $28,000,000
+FY2031 $140,200,000 30% $177,600,000 38% $37,400,000
+FY2032
+and
+Forward $140,200,000 30% $186,900,000 40% $46,700,000
+The Department of Revenue Administration states this bill would not result in any additional administrative
+coststhatcouldnotbeabsorbedinitsoperatingbudget.
+SOURCE(S)
+DepartmentofRevenueAdministration

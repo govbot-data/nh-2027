@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB192 -ASINTRODUCED
+2027SESSION
+27-0771
+05/09
+192
+HOUSEBILL
+ANACT relativetoadministrationofthetherapeuticcannabisprogram.
+SPONSORS: Rep.Thomas,Hills.12
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill modifies the explanation of how federal law may apply to patients of the therapeutic
+cannabis program who possess a registry identification card. This bill also expands the authority of
+alternativetreatmentcenterstoselltootherbusinessesifpermittedunderfederallaw.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB192-ASINTRODUCED
+27-0771
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoadministrationofthetherapeuticcannabisprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Therapeutic Cannabis Program; Definition of Alternative Treatment Center. Amend RSA
+2 126-X:1,Itoreadasfollows:
+3 I. "Alternativetreatment center"meansanot-for-profit entityregisteredunderRSA126-X:7
+4 that acquires, possesses, cultivates, manufactures, delivers, transfers, transports, sells, supplies,
+5 and dispenses cannabis, and related supplies and educational materials, to qualifying patients,
+6 designated caregivers, other alternative treatment centers, other businesses as permitted under
+7 RSA126-X:7,XII,andvisitingqualifyingpatients.
+8 2 Therapeutic Cannabis Program; Registry Identification Cards. Amend RSA 126-X:4, VI to
+9 readasfollows:
+10 VI. The department shall provide each applicant and each approved qualifying patient and
+11 designated caregiver a statement with the registry identification card explaining current federal law
+12 on the possession of cannabis, [that possession of a state registry identification card does not protect
+13 a person from federal criminal penalties,] and that by using cannabis the qualifying patient may be
+14 subjecttothedenialofrightsandprivilegesbyfederalagenciesincluding,butnotlimitedto,theloss
+15 of rights related to employment such as driving a commercial vehicle, and the inability to pass a
+16 security clearance[, and the right to own, possess, or purchase a firearm and/or ammunition]. The
+17 statementshallbeupdatedbasedonanyrelevantchangesinfederallaw.
+18 3 NewParagraph;AlternativeTreatmentCenters;Commerce. AmendRSA126-X:7byinserting
+19 afterparagraphXIthefollowingnewparagraph:
+20 XII. If federal law or policy allows commerce between alternative treatment centers and
+21 other businesses that are registered with or otherwise authorized by the Drug Enforcement
+22 Administration, or that are lawfully authorized to import or export cannabis in other countries, the
+23 department may adopt rules, pursuant to RSA 541-A, to permit and regulate such commerce,
+24 including interstate purchases and sales and international imports and exports. Notwithstanding
+25 any other provision of this chapter, an alternative treatment center and its agents may engage in
+26 commerce permitted by such rules and, when doing so, shall have the protections provided in RSA
+27 126-X:2,IXandX.
+28 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

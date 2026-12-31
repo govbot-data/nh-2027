@@ -1,0 +1,219 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB197 -ASINTRODUCED
+2027SESSION
+27-0877
+05/09
+197
+HOUSEBILL
+ANACT makingcertaintechnicalchangestotheinsurancestatutes.
+SPONSORS: Rep.Hunt,Ches.14
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill makes technical changes to the insurance statutes, including adding definitions to RSA
+417-B, clarifying regulation of continuing care communities and hearings under the consumer
+servicesprogram.
+Thebillisarequestoftheinsurancedepartment.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB197-ASINTRODUCED
+27-0877
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT makingcertaintechnicalchangestotheinsurancestatutes.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Self-Service Storage Insurance; Marketing Requirements for Sale of Self-Service Storage
+2 Insurance. AmendRSA402-O:3,IItoreadasfollows:
+3 II. Self-servicestorageinsurancemaybeofferedonamonth-to-monthorotherperiodicbasis
+4 underanindividualpolicyoragroupormastercommercialpolicycoveragewithlimitsnotexceeding
+5 $10,000 in aggregate. All self-service storage insurance policy forms, endorsements, and other
+6 contract language shall besubmitted pursuant toRSA412:5, [II] I. RSA412:5, VIshall not apply to
+7 self-servicestorageinsuranceregardlessofthetypeofinsurance.
+8 2 New Section; Cancellation, Refusal to Write, Refusal to Renew Certain Property and Liability
+9 Insurance; Definitions Added. Amend RSA 417-B by inserting after section 1 the following new
+10 section:
+11 417-B:1-a Definitions. Inthischapter:
+12 I. "Renewal" or "to renew" means the issuance and delivery by an insurer of a policy
+13 superseding at the end of the policy period a policy previously issued and delivered by the same
+14 insurer, such renewal policy to provide types and limits of coverage at least equal to those contained
+15 in the policy being superseded, or the issuance and delivery of a certificate or notice extending the
+16 term of a policy beyond its policy period or term with types and limits of coverage at least equal to
+17 those contained in the policy being extended; provided, however, that any policy with a policy period
+18 or term of less than 12 months or any period with no fixed expiration date shall for the purpose of
+19 thischapterbeconsideredasifwrittenforsuccessivepolicyperiodsortermsof12months.
+20 II. "Insurer" means any insurance company, association, or exchange authorized to issue
+21 policies of insurance on personal, family, and household risks other than automobile insurance and
+22 workers'compensationinthestateofNewHampshire.
+23 III. "Nonpayment of premium" means failure of the named insured to discharge when due
+24 any of the named insured's obligations in connection with the payment of premiums on a policy, or
+25 any installment of such premium, whether the premium is payable directly to the insurer or its
+26 agentorindirectlyunderanypremiumfinanceplanorextensionofcredit.
+27 3 License Denial, Nonrenewal, or Revocation. RSA 402-J:12, I(k) is repealed and reenacted to
+28 readasfollows:
+29 (k) Knowingly or intentionally engaging in any unauthorized conduct during an
+30 insurance licensing examination, including but not limited to using notes or other unauthorized
+31 materials, receiving or providing unauthorized assistance, impersonating or permitting
+
+HB197 -ASINTRODUCED
+-Page2-
+1 impersonation, falsifying examination materials or records, using unauthorized electronics or
+2 artificial intelligence tools, tampering with examination-monitoring systems, permitting any
+3 unauthorized person to be present at any time during the examination, or any other act or practice
+4 that provides an examinee with an unfair or unauthorized advantage for the purpose of attaining a
+5 passinggrade.
+6 4 Continuing Care Communities; Entrance Fee Escrow Account. Amend RSA 420-D:10, III to
+7 readasfollows:
+8 III. Release of escrowed amounts or determination no escrow is needed shall be made as
+9 follows:
+10 (a) Forlivingunitsthathavebeenpreviouslyoccupied:
+11 (1) If occupancy is greater than 80 percent for independent living, the days cash on
+12 handismorethan100days,andthereisnoviolationofRSA420-Dormaterialloancovenants,there
+13 is no entrance fee escrow requirement. When there are violations of RSA 420-D, entrance fee
+14 funds shall be placed in an escrow account and released only when the violation is
+15 remediedorotherarrangementsaremadewiththecommissioner.
+16 (2) Ifoccupancyislessthanorequalto80percentforindependentlivingand/orcash
+17 onhandis lessthan100dayswhenthenew residentand theproviderbothsignthecontract,and 15
+18 days have passed without the new resident canceling the continuing care contract, the entrance fee
+19 paid by the new resident may be paid to the provider. Until that time it shall be placed in the
+20 entrancefeeescrowaccount.
+21 (3) [Forotherviolationsofsubparagraph(1),entrancefeefundsshallbeplacedinan
+22 escrow account and released only when the violation is remedied or other arrangements are made
+23 withthecommissioner.
+24 (4)] Any funds due to the resident previously occupying the unit of the resident, or
+25 the resident's estate, trust, or other designee, pursuant to the previous resident's contract shall be
+26 refunded within 45 days of the lapse of the cancellation period. If termination occurs during the
+27 cancellation period, the prospective resident shall be entitled to a refund within 45 days written
+28 notice of rescission, and the former resident may not be paid, at the latest, until a new resident is
+29 obtained and the new cancellation period expires plus 45 days. Refund payments after the
+30 cancellation period may be reduced as provided in the continuing care contract by fees and costs
+31 incurred by the former resident. A contract shall not be deemed canceled under this provision or
+32 RSA420-D:10-aunlesstheresidentmovesoutordoesnotmovein.
+33 (b) For living units not previously occupied, other than expansions or additions of units
+34 when the 15-day cancellation period has passed, payment may be made to the provider from the
+35 entrance fee account, provided that subparagraph (1), (2), (3) or (6) is satisfied. Otherwise, the
+36 entrance fee shall be held in the entrance fee escrow account until subparagraph (1), (2), (3) or (6) is
+37 satisfied and the cancellation period has expired, whichever is later. If termination occurs during
+
+HB197 -ASINTRODUCED
+-Page3-
+1 the cancellation period, then the requirements of subparagraph (1), (2), (3) or (6) shall not apply and
+2 theresidentshallbeentitledtoarefundwithin45dayswrittennoticeofrescission.
+3 (1) Theaggregateentrancefeesreceivedorreceivableareequalto50percentoftotal
+4 entrance fees due at full occupancy, except that any entrance fee payments that are less than 35
+5 percentoftheamountduefromaresidentshallnotbecounted.
+6 (2) Whenentrancefeesplusproceedsofanyfirstmortgageorotherlongtermloanor
+7 capitalinfusionplusfundsonhandequal50percentofthetotalcostofthefacility.
+8 (3) When a permanent mortgage has been received and all conditions have been
+9 satisfiedotherthancompletingconstructionandclosingpurchase.
+10 (4) For a resident that has not moved into the facility, 15 days after the contract is
+11 fullyexecutedbyallparties.
+12 (5) Notwithstanding anything to the contrary in this section and as long as the
+13 provider is in compliance with this chapter, a provider shall be permitted to take non-binding
+14 depositstosecureaunitpriortothepaymentoftheentrancefee. Suchpaymentshallbeknownasa
+15 "waitlistdeposit." Anywaitlistdepositshallbecreditedagainsttheentrancefeewhenitispaid,or
+16 it shall be refunded if requested prior to payment of the entrance fee. All wait list deposits shall
+17 berefundable.
+18 (6) Otherwise, at the discretion of the commissioner for good cause after request by
+19 theprovideronnoticetotheresident.
+20 (c)(1) If a wait list deposit exceeds 10 percent of the entrance fee per resident unit, any
+21 amounts[more]greaterthan10percentoftheentrancefeeshallbeescrowed.
+22 (2) [Amounts below] Wait list deposits less than or equal to 10 percent of the
+23 entrance fee need not be escrowed, as long as the provider has at least 80 percent occupancy for
+24 independent living occupancy and 100 days cash on hand, and is otherwise in compliance with RSA
+25 420-D and its material loancovenants. [All wait list deposits shall berefundable.] A resident shall
+26 be notified that their payment will not be escrowed if the payment is being placed in a non-
+27 escrowaccount.
+28 (3) Amaintenancefeemaybechargedofupto$1,500,asmaybeadjustedfromtime
+29 totimebythecommissioner.
+30 (4) The wait list agreement shall be provided to the department annually and the
+31 resident shall be given an estimate of when the resident will be reached on the wait list at the time
+32 the resident executes the wait list agreement. [A resident shall also be told that their payment will
+33 not be escrowed if the payment is being placed in a non-escrow account.] Deposits existing as of the
+34 effective date of this chapter are exempt. However, the provider shall contact all prospective
+35 residents on any wait list within one year of the effective date of this chapter to determine whether
+36 theyaredueanyrefundofexistingdeposits,andthereafterevery3years.
+37 [(2)](5) Foranydepositsmadewhenaunitbecomesavailable,whichshallbeknown
+
+HB197 -ASINTRODUCED
+-Page4-
+1 as "hold fees", the hold fees shall be applied towards the resident's entrance fee when paid and shall
+2 berefundableduringtherescissionperiod.
+3 [(3)] (6) Any fees expended by the provider for upgrades to a unit may be non-
+4 refundable,attheoptionoftheprovider,iftheresidentcancelsthecontract.
+5 (d) If the funds deposited pursuant to this section in an escrow account are not released
+6 to the provider under the conditions enumerated in paragraph III within 5 years of the escrow date,
+7 unless the prospective resident has previously requested a refund, then the funds shall be returned
+8 to the resident or prospective resident. The commissioner may extend this period for 2 additional
+9 yearsuponwrittenapplicationbytheprovider.
+10 (e) The escrow provisions for an operating entity under this section shall not apply to
+11 nonrefundable application fees that do not exceed one month's periodic payments for services
+12 renderedbytheprovider.
+13 (f) Ifapprovedbythecommissioner,aprovidermaypostabond,negotiablesecurities,or
+14 aletterofcreditwiththecommissionerinlieuofescrow. Theinstitutionprovidingabondoraletter
+15 of credit shall meet all requirements of and have the full approval of the commissioner. The amount
+16 of the bond, negotiable securities, or letters of credit shall be in the same amount as if the funds
+17 receivedfromresidentsorprospectiveresidentshadbeenplacedinescrow.
+18 (g) An escrow agent shall return funds to the person, or to the estate of the person if
+19 deceased, who paid the entrance fee, if a request is made to the provider. A request to return funds
+20 toanyotherpersonshallbeapprovedbythecommissioner.
+21 5 ProviderContractStandards. AmendRSA420-J:8,IVtoreadasfollows:
+22 IV. No contract between a health carrier and a [physician] health care provider, for the
+23 purpose of delineating the rights and obligations of the parties within the provider network, shall
+24 limit the liability of the health carrier for any actions of the [physician] health care provider for
+25 whichthehealthcarriermightotherwisebeliable.
+26 6 ProviderContractStandards. AmendRSA420-J:8,XI(a)toreadasfollows:
+27 XI.(a) Every contract entered into after July 1, 2003, between a health carrier and any
+28 [physician] health care provider or facility shall include a provision ensuring that covered persons
+29 have continued access to the provider in the event the contract is terminated for any reason other
+30 thanunprofessionalconduct.
+31 7 ConsumerServicesProgram. AmendRSA400-A:15-e,III(c)toreadasfollows:
+32 (c) Nothing in this section shall be construed to waive the confidential and privileged
+33 natureofalldocuments,materials,orother informationinpossessionofthedepartmentpursuant to
+34 an investigation of a complaint or consumer inquiry, as provided in RSA 400-A:16, nor are
+35 consumersorcomplainantsentitledtoahearingunderRSA400-A:17.
+36 8 InsuranceDepartment;Hearings. AmendRSA400-A:17,IIandIIItoreadasfollows:
+37 II. Thecommissionershallholdahearing:
+
+HB197 -ASINTRODUCED
+-Page5-
+1 (a) Ifrequiredbyanyprovisionofthistitle;or
+2 (b) Upon written application for a hearing [by a person] submitted by an entity or
+3 individualwhoseoriginalapplicationforlicensehasbeendeniedorsubmittedbyanentity
+4 orindividualregulatedbythedepartmentandaggrievedbyanyactorimpendingact,orbyany
+5 report, rule, regulation, or order of the commissioner (other than an order for the holding of a
+6 hearing,ororderonahearing,orpursuanttosuchorder,ofwhichhearingsuchpersonhadnotice)if
+7 theapplicationmeetstherequirementsofparagraphIII.
+8 III. Any such application must be filed with the commissioner within 30 days after such
+9 [person] regulated individual or entity knew or reasonably should have known of such act,
+10 impending act, failure, report, rule, regulation, or order, unless a different period is provided for by
+11 other applicable law, and in which case such other law shall govern. The application shall briefly
+12 state the respects in which the applicant is so aggrieved, together with the ground to be relied upon
+13 for the relief to be demanded at the hearing. If there are exigent circumstances, the applicant shall
+14 request an expedited hearing in accordance with paragraph IV. The commissioner may require that
+15 the application be signed and sworn to by a person competent to be a witness in civil courts. The
+16 application for a hearing shall be scheduled for an initial hearing within a reasonable time not to
+17 exceed 60days from the dateof receipt of the application. An applicant may request additional time
+18 to be heard on the matter by notifying the commissioner of such a request in writing. If the
+19 commissioner finds the application does not comply with this paragraph or is meritless, the
+20 commissioner shall deny the hearing request, in which case the original ruling shall be the final
+21 order,appealableunderRSA400-A:24.
+22 9 Repeal. Thefollowingarerepealed:
+23 I. RSA417-A:5-a,relativetonoticeofnonrenewal.
+24 II. RSA 318:68, relative to notice to the insurance department of certain new prescription
+25 drugs.
+26 III. RSA 420-B:8, VI and VII, relative to submission and approval of certain advertising by
+27 theinsurancedepartment.
+28 10 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

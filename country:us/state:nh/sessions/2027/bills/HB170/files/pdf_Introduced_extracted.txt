@@ -1,0 +1,208 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB170-FN-ASINTRODUCED
+2027SESSION
+27-0385
+09/05
+170-FN
+HOUSEBILL
+ANACT relativetojudicialperformanceevaluations.
+SPONSORS: Rep.Lynn,Rock.17;Rep.Kuttab,Rock.17;Rep.D.Mannion,Rock.25
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrevisestheprocessfortheevaluationofjudicialofficers.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB170-FN-ASINTRODUCED
+27-0385
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetojudicialperformanceevaluations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 FindingsandPurpose. Thegeneralcourtfinds:
+2 I. That the current system for conducting judicial performance evaluations relies in very
+3 large measure on responses to questionnaires sent to individuals who have had dealings with judges
+4 beingevaluated. The problem with this system is twofold. First, therate of response by people sent
+5 questionnaires is very low, and this low response rate affects the usefulness and reliability of the
+6 informationprovided throughthis process. Second, based onexperience, the courts have found that,
+7 to a significant degree, responses received often appear to represent the views of litigants who did
+8 not prevail in or were otherwise unsatisfied with the outcome of a case or cases decided by the judge
+9 being evaluated. Such interest-based views have reduced reliability and validity as evaluative tools
+10 for assessing judicial performance. While recognizing that obtaining input from litigants, witnesses,
+11 attorneys, jurors, and court employees who have interacted with the judge under evaluation during
+12 the evaluation period can provide valuable information regarding the judge’s performance, and that
+13 the questionnaire process should remain a part of the evaluation process, additional factors also
+14 should play a role in the process in order to make the process more complete and provide a more
+15 reliablemeasureofeachjudge’sperformance.
+16 II. That the current evaluation process does not adequately provide for the evaluation of the
+17 justicesofNewHampshire’shighestcourt,theNewHampshiresupremecourt.
+18 III. That the amendments to the judicial performance evaluation process contained in this
+19 billareintendedtoaddressthefindingsmadeabove.
+20 2 JudicialPerformanceEvaluations. AmendRSA490:32toreadasfollows:
+21 490:32 JudicialPerformanceEvaluations.
+22 I. The chief justice [and a majority] of the supreme court, with the concurrence of the
+23 majority of the court, and in consultation with the chief justice of the superior court and the
+24 chief judge of the circuit court [administrativejudges of the superior and circuit courts and other
+25 nonjudicial branch officers as established by court rule], shall design and implement by court rule, a
+26 program for judicial performance evaluation of [judges] judicial officers (the "JPE program").
+27 The [sole] purpose of [this] the JPE program shall be the improvement of the performance of
+28 individual judges and of the judiciary [as a whole], as well as providing public transparency
+29 and accountability so as to afford the citizenry confidence in the justice system in New
+30 Hampshire. [Notwithstanding any law to the contrary, all information compiled through this
+31 program shall be confidential, except as otherwise provided in this section.] For purposes of this
+
+HB170-FN-ASINTRODUCED
+-Page2-
+1 section, "judicial officer" includes any full or part-time judge, whether active or senior
+2 status,orjudicialreferee,ofthesupreme,superior,orcircuitcourts.
+3 II.(a) TheJPEprogram[forperformanceevaluation]shallbeas[inclusive]comprehensive
+4 as practicable and shall include, but shall not belimited to: [, a questionnaire, to bedesigned by the
+5 supreme court, and a self-evaluation form to be completed by the judge. The supreme court shall
+6 strive to achieve uniformity among court evaluation questionnaires, recognizing that the
+7 questionnairesforeachcourtmaydifferduetothejurisdictionofthecourts.]
+8 (1) Questionnaires;
+9 (2) Self-evaluation;
+10 (3) In-court observations of the judicial officer conducted by other judicial
+11 officersorretiredjudicialofficers;
+12 (4) The timely issuance of orders and decisions, taking into account the
+13 court or courts to which the judicial officer is assigned, the caseloads of such courts, and
+14 other factors that may affect the judicial officer’s ability to issue orders and decisions
+15 promptly;
+16 (5) The judicial officer’s involvement in extrajudicial and law-related
+17 activities, such as teaching, legal scholarship and writing, participation in Bar-related or
+18 analogous programs designed to improve the law or the justice system, and mentoring of
+19 otherjudicialofficersorcourtemployees;and
+20 (6) Such other factors as the supreme court determines have a proper
+21 bearingonajudicialofficer’scompetence,capability,andperformanceofjudicialoffice.
+22 (b) Questionnaires shall be available to attorneys, parties, witnesses, jurors, court
+23 personnel, and others who have appeared before a judge during the evaluation period, for the
+24 purposeofevaluatingtheperformanceofthejudge. Thequestionnaireshallinclude,butshallnotbe
+25 limited to, questions [relative] relating to the judge's performance, temperament and demeanor,
+26 judicial management skills, legal knowledge, attentiveness, bias and objectivity, and degree of
+27 preparedness. Completed questionnaires shall be signed and submitted anonymously to the
+28 JPE program [forms shall be returned to the administrative judge, unsigned, within 30 days of
+29 issuance. Allresponsesshallremainconfidential].
+30 (c) For each judicial officer evaluated, the chief justice or chief judge of the
+31 court of which such judicial officer is a member shall prepare a comprehensive report
+32 which shall address the compilation of the questionnaire results, the self-evaluation,
+33 results of in-court observations of the judicial officer, the timely issuance of orders, the
+34 judicial officer’s involvement in extrajudicial and law-related activities, and all other
+35 factors considered in the evaluation. For the chief justice of the superior court and the
+36 chief judge of the circuit court, the evaluation report shall be prepared by the chief justice
+37 ofthesupremecourt. Forthechief justiceofthesupreme court,theevaluationreportshall
+
+HB170-FN-ASINTRODUCED
+-Page3-
+1 bepreparedbytheseniorassociatejusticeofthesupremecourt.
+2 III. The JPE program [for performance evaluation] shall ensure that each [judge] judicial
+3 officer is evaluated a minimum of once every 3 years. If a [judge] judicial officer fails to achieve
+4 an overall satisfactory judicial evaluation, a follow-up evaluation shall be conducted in [18] 12
+5 months.
+6 IV. [The chief justice of the supreme court shall evaluate the administrative judges of the
+7 superiorandcircuitcourts.
+8 V.](a) Thechief justiceof the supreme courtwith the concurrence of [and] amajorityof
+9 the [supreme] court, and in consultation with the chief justice of the superior court and the
+10 chief judge of the circuit court [administrative judges of the superior and circuit courts], shall
+11 establish judicial evaluation standards for determining whether each judicial officer is
+12 competently and professionally performing the duties of the judicial office to which the
+13 officerisappointed. Inestablishingsuchstandards,thesupremecourtshalldeterminethe
+14 weight to be given to each of the component factors of the evaluation process, and shall
+15 have discretion to allow the judicial officer conductingan evaluationto make adjustments
+16 to the weight given such factors in particular circumstances wherein the evaluator finds
+17 good cause for so doing, provided that, in any such instances, the evaluator shall describe
+18 inthe evaluationreport the specificadjustments made andthe specificreasonsfor making
+19 them. In like fashion, the supreme court[, and] shall design or determine appropriate
+20 [programs] interventions for [judges] judicial officers who need improvement in achieving the
+21 judicial evaluation standards;[. The supreme court] and shall establish disciplinary rules and may
+22 initiate disciplinary action when [appropriate] a judicial officer fails to achieve an overall
+23 satisfactory judicial evaluation during 2 consecutive evaluations. If a [judge] judicial
+24 officer fails to achieve an overall satisfactory judicial evaluation in the second of 2 consecutive
+25 evaluations, or purposely fails to complete assigned corrective programs, the [judge's] judicial
+26 officer's right to confidentiality [shall be waived] is waived and his or her full evaluation
+27 report,includingquestionnaireresponsesshallbecomepublic.
+28 (b) Upon consideration of nomination for another judicial appointment, a judge's full
+29 evaluations, including questionnaire comments, shall be made available to the governor upon
+30 request. Upon nomination, such full evaluations shall be made available to the executive council
+31 upon request. To the extent not otherwise public, the contents of such evaluations shall be kept
+32 in strict confidence by the governor and executive council except as otherwise provided in this
+33 section. [(c)] Judicial performance evaluations shall be retained by the judicial branch for the
+34 durationofthe[judge's] judicialofficer'stenure.
+35 [VI. The supreme court shall prepare a report on the implementation of the performance
+36 evaluation program described in this section within one year of the effective date of this section and
+37 submit such report to the governor, the speaker of the house, the president of the senate, and the
+
+HB170-FN-ASINTRODUCED
+-Page4-
+1 chairpersons of the house and senate judiciary committees. Such report shall be made available to
+2 thepublic.]
+3 V. The supreme court shall annually file a report on the evaluation process, including, but
+4 not limited to, the number of evaluations performed by each court, the percentage of questionnaire
+5 responses received, and a summary of the overall evaluation results and all actions taken to correct
+6 inadequacies and deficiencies in the performance of any judicial officers. The annual report
+7 shall be submitted on or before June 30 of each year to the governor, the speaker of the house, the
+8 president of the senate, and the chairpersons of the house and senate judiciary committees. Such
+9 report shall be made available to the public, and for each judicial officer evaluated during the
+10 year the report shall identify the judicial officer by name and shall state, in the case of a
+11 judicial officer whose evaluation was satisfactory, that the judicial officer “meets
+12 expectations”; and in the case of a judicial officer whose evaluation was not satisfactory,
+13 thatthejudicialofficer"doesnotmeetexpectations".
+14 3 EffectiveDate. ThisactshalltakeeffectJuly1,2028.
+
+27-0385
+12/17/2026
+HB 170-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to judicial performance evaluations.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures, but it does not include an appropriation. Any fiscal impact would
+needtobeaddressedeitherthroughthereallocationofexistingresources,amendingthisbilltoaddfunding,or
+throughnewfuturebudgetrequestsaspartoftheoperatingbudgetprocess.Thepotentialimpactsareoutlined
+below.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $40,000-$60,000 $40,000-$60,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill, effective July 1, 2028, revises the process for the evaluation of judges, to include judicial officers,
+including any full or part-time judge, whether active or senior status, or judicial referee of the supreme,
+superior, or circuit courts. It also expands requirements for judicial performance evaluations, including an in-
+courtobservation of the judicial officer. Additionally, the chief justice or chief judge of the court of which the
+judicial officer is a member would generally have to prepare a report which addresses the performance
+evaluationrequirementssetforthinRSA490:32.Thebillalsoshortenstheamountoftimeinwhichafollow-
+up evaluation occurs if a judicial officer fails to achieve an overall satisfactory evaluation, from 18 to 12
+months.
+The Judicial Branch states the bill would increase the number of individuals who would be evaluated as
+currently only active judges are subject to evaluation. The Branch assumes that retired judges would need to
+
+be hired on a per-diem basis to perform the in-court observations and would need a day or more for the in-
+court observation, and another day to complete a report of their observation. The current daily rate for a per-
+diem judge is $764. The Branch states approximately 30 judicial officers per year would be subject to
+evaluation. Assuming two days per evaluation, annual expenditures would be approximately $45,840 (30
+evaluations×2days×$764).
+TheJudicialBranchestimatesannualexpenditurestobebetween$40,000and$60,000beginninginFY2029.
+The exact amount is indeterminable, as the cost for utilization of retired judges to conduct in-court
+observations for the evaluation process would depend on how many days of observation would be involved,
+whichhas notyetbeendetermined.TheBranchstatesthe expenditurescannotbeabsorbedwithinits existing
+budget.
+SOURCE(S)
+JudicialBranch

@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB99 -ASINTRODUCED
+2027SESSION
+27-0456
+07/09
+99
+HOUSEBILL
+ANACT relativetotheapportionmentofdamagesincivilactions.
+SPONSORS: Rep.Nyquist,Hills.42
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Defines“party”forthepurposeofapportionmentofdamagesincivilactions.
+II. Establishes that no fault shall be apportioned to a party unless that party’s fault was a
+substantial factor in bringing about the plaintiff’s harm and the plaintiff’s harm would not have
+occurredbutforthatparty’sfault.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB99-ASINTRODUCED
+27-0456
+07/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheapportionmentofdamagesincivilactions.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Comparative Fault, Apportionment of Damages, and Contribution Among
+2 Tortfeasors; Apportionment of Damages. Amend RSA 507:7-e by inserting after paragraph IV the
+3 followingnewparagraph:
+4 V. For purposes of this section, the term “party” or “parties” shall mean only those
+5 individuals or entities who are plaintiffs or defendants in the lawsuit when the jury or the court is
+6 determining the proper apportionment of fault. Any individual or entity who was a plaintiff or
+7 defendant, but who has settled or been dismissed prior to the apportionment of fault, shall not be
+8 considereda“party.”
+9 2 Comparative Fault, Apportionment of Damages, and Contribution Among Tortfeasors;
+10 ApportionmentofDamages. AmendRSA507:7-e,I(a)toreadasfollows:
+11 (a) Instruct the jury to determine, or if there is no jury shall find, the amount of
+12 damages to be awarded to each claimant and against each defendant in accordance with the
+13 proportionate fault of each of the parties; [and] provided, however, that no fault shall be
+14 apportioned to a party unless that party’s fault was a substantial factor in bringing about
+15 the plaintiff’s harm and the plaintiff’s harm would not have occurred but for that party’s
+16 fault.
+17 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

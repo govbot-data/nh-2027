@@ -1,0 +1,149 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB250-FN-A-ASINTRODUCED
+2027SESSION
+27-1553
+07/05
+250-FN-A
+SENATEBILL
+ANACT establishing the Community College Promise Program to provide tuition
+assistance for eligible New Hampshire residents attending institutions of the
+community college system of New Hampshire (CCSNH) and making an
+appropriationtherefor.
+SPONSORS: Sen.Gannon,Dist23;Rep.M.Pearson,Rock.34
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a program to provide tuition assistance for eligible New Hampshire
+residents attending institutions of the community college system and makes an appropriation
+therefor.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB250-FN-A-ASINTRODUCED
+27-1553
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing the Community College Promise Program to provide tuition
+assistance for eligible New Hampshire residents attending institutions of the
+community college system of New Hampshire (CCSNH) and making an
+appropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewSubdivision; CommunityCollegePromiseProgram. Amend RSA188-Fbyinsertingafter
+2 section72thefollowingnewsubdivision:
+3 CommunityCollegePromiseProgram
+4 188-F:73 Purpose. The purpose of this subdivision is to increase access to affordable
+5 postsecondary education, strengthen the workforce of New Hampshire, and reduce financial barriers
+6 forresidentspursuingpostsecondaryeducationthroughCCSNH.
+7 188-F:74. Definitions. Asusedinthissubdivision:
+8 I. "Community college system" or "CCSNH" means the community college system of New
+9 HampshireestablishedinRSA188-F.
+10 II. "Eligibleinstitution"meansanycommunitycollegewithinthecommunitycollegesystem.
+11 III. "Family income" means student's household and income reported on the Free
+12 Application for Federal Student Aid (FAFSA) or such other documentation as may be required by
+13 CCSNH.
+14 IV. "Promiseaward"meansalast-dollarscholarshipawardedpursuanttothissubdivision.
+15 V. "Typical assets" means assets that do not exceed limits established by CCSNH and that
+16 are consistent with ordinary household savings, retirement accounts, and primary residence
+17 ownership.
+18 188-F:75 ProgramEstablished.
+19 I. ThereisestablishedthecommunitycollegepromiseprogramwithinCCSNH.
+20 II. Subject to available appropriations, the program shall provide a "promise award" to
+21 eligible students to cover the balance of tuition remaining after the application of all federal Pell
+22 Grants,federalSupplementalEducationalOpportunityGrants,andstategrants.
+23 III. CCSNH shall administer the program and may adopt policies and procedures necessary
+24 foritsimplementation.
+25 188-F:76 StudentEligibility. Astudentshallbeeligibleforapromiseawardifthestudent:
+26 I. IsaresidentofNewHampshire,asdeterminedbypoliciesadoptedbyCCSNH;
+27 II. HasbeenadmittedtoaneligibleinstitutionwithinCCSNH;
+28 III. Hasatotalfamilyincome of$100,000orless, pertheFAFSA, andpossessesonlytypical
+29 assetsasdefinedbythissubdivisionandestablishedbyCCSNH;
+
+SB250-FN-A-ASINTRODUCED
+-Page2-
+1 IV. Has submitted a completed FAFSA for the applicable academic year and meets all
+2 federalstudentaideligibilityrequirements;
+3 V. Is enrolled as a matriculated student in a minimum number of credits established by
+4 CCSNH;
+5 VI. MaintainsacumulativegradepointaverageestablishedbyCCSNH;
+6 VII. Meetsfederalsatisfactoryacademicprogressrequirements;and
+7 VIII. Complies with all verification, reporting, and documentation requirements established
+8 byCCSNH.
+9 188-F:77 Family Income Threshold. The amount specified in 188-F:76, III shall be indexed
+10 annuallytoinflation.
+11 188-F:78 Administration. CCSNH shall establish procedures for the administration of the
+12 program. The program shall cover tuition costs for eligible students. The community college system
+13 shall first apply federal and state grants, and fund the remaining tuition costs from the program
+14 funds. CCSNH may establish procedures allowing program funds to be applied toward additional
+15 educationalfeesorcharges.
+16 188-F:79 Reporting. CCSNH shall report annually to the governor, the speaker of the house of
+17 representatives, the president of the senate, the house education policy and administration
+18 committee,andthesenateeducationcommitteedetailing:
+19 I. Programparticipationanddemographicinformation;
+20 II. Awardamountsandexpenditures;
+21 III. PerformancemeasuresdeemedrelevantbyCCSNH;and
+22 IV. Recommendationsforlegislativeoradministrativechanges.
+23 2 Appropriation; Community College System of New Hampshire. There is hereby appropriated
+24 to the community college system of New Hampshire the sum of $5,500,000 for the fiscal year ending
+25 June 30, 2028, and the sum of $5,500,000 for the fiscal year ending June 30, 2029, which shall be
+26 nonlapsing and expended for the purpose of funding the community college promise program
+27 established in RSA 188-F:75. Funds shall be continually appropriated and may be used to
+28 administer the program and provide educational funding assistance as outlined in this act. The
+29 communitycollegesystemofNewHampshireshallestablishproceduresforreceivinganddisbursing
+30 funds. The governor isauthorized todraw awarrantfor said sums out ofanymoneyinthetreasury
+31 nototherwiseappropriated.
+32 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1553
+12/21/2026
+SB 250-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing the Community College Promise Program to provide tuition
+assistance for eligible New Hampshire residents attending institutions of
+the community college system of New Hampshire (CCSNH) and making
+an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures and provides appropriations. The potential impacts are outlined
+below.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $5,500,000 $5,500,000 $0
+FundingSource(s) GeneralFund
+Indeterminableineachyear,
+PotentialCosts $0
+butnottoexceed$11,000,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+The Office is unable to provide a complete fiscal note for this bill as it is awaiting information from the
+CommunityCollegeSystemofNewHampshire. TheSystemwascontactedon12/06/2026forafiscalnote
+worksheet. Whencompleted,arevisedfiscalnotewillbeforwardedtotheSenateClerk'sOffice.
+METHODOLOGY
+ThisbillestablishestheCommunityCollegePromiseProgramwithintheCommunityCollegeSystemofNew
+Hampshire (CCSNH) to cover tuition costs remaining after the application of federal and state grants for
+eligible New Hampshire residents with family incomes of $100,000 or less, adjusted annually for inflation.
+Awardsaresubjecttoavailableappropriations.
+This bill appropriates $5,500,000 from the General Fund to CCSNH in each of FY 2028 and FY 2029 for
+program administration and student financial assistance. These funds are nonlapsing and continually
+appropriated. Actual expenditures in each fiscal year are indeterminable and would depend on student
+participation,eligibility,andfinancialaidreceivedfrom othersources. AsCCSNHhasnotyetprovidedfiscal
+impact information, the estimated amounts to be expended on program administration and student financial
+
+assistance in each fiscal year are indeterminable, but would not exceed the total appropriations provided by
+thisbill.
+SOURCE(S)
+None

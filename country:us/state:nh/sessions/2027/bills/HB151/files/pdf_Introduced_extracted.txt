@@ -1,0 +1,116 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB151-FN-A-ASINTRODUCED
+2027SESSION
+27-0197
+05/07
+151-FN-A
+HOUSEBILL
+ANACT relative to the inclusion of diapers under the state Medicaid plan and making an
+appropriationtherefor.
+SPONSORS: Rep. Sorensen, Rock. 28; Rep. Kluger, Hills. 6; Rep. LaMontagne, Straf. 17; Rep.
+Lloyd, Hills. 8; Rep. Lucas, Graf. 7; Rep. Nagel, Belk. 6; Rep. Tellez, Hills. 40;
+Rep. Wade, Straf. 21; Sen. Fenton, Dist 10; Sen. Perkins Kwoka, Dist 21; Sen.
+Telerski,Dist13
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the department of health and human services to submit a demonstration waiver
+to CMS to provide Medicaid coverage for diapers for the first year of an infant's life. This bill also
+makesanappropriationtothedepartmentofhealthandhumanservicesforthispurpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB151-FN-A-ASINTRODUCED
+27-0197
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the inclusion of diapers under the state Medicaid plan and making an
+appropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Department of Health and Human Services; Medicaid Coverage for Diapers.
+2 AmendRSA126-Abyinsertingaftersection4-ithefollowingnewsection:
+3 126-A:4-j StateMedicaidPlan;Diapers.
+4 I. On or before November 1, 2027, thecommissioner of the department of healthand human
+5 servicesshallsubmitaSection1115demonstrationwaivertotheCentersforMedicareandMedicaid
+6 Services (CMS) for the purpose of providing Medicaid coverage for the cost of 100 diapers a month
+7 for the first 12 months of a child’s life. Eligibility for this waiver program shall be based on the
+8 mother’seligibilityforMedicaid.
+9 II. Beginning November 1, 2027, the department shall submit biennial reports to the
+10 oversight committee on health and human services, established in RSA 126-A:13, regarding the
+11 status of the waiver application. Subject to approval by CMS, the department shall make best
+12 effortstoimplementthebenefitonorbeforeJuly1,2028.
+13 2 Appropriation. The sum of $500,000 for the fiscal year ending June 30, 2028, is hereby
+14 appropriated to the department of health and human services for the purpose of funding section 1 of
+15 this act. The governor is authorized todraw awarrant for said sum from anymoney inthe treasury
+16 nototherwiseappropriated.
+17 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0197
+12/15/2026
+HB 151-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the inclusion of diapers under the state Medicaid plan and
+making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures. Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $500,000 $0 $0
+FundingSource(s) GeneralFund
+$165,000general $919,000general $919,000general
+PotentialCosts $0 funds;$178,000 funds;$1,068,000 funds;$1,068,000
+federalfunds federalfunds federalfunds
+FundingSource(s) Generalfunds,federalfunds
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill requires the Department of Health and Human Services to submit a Section 1115 demonstration
+waiver to the federal Centers for Medicare and Medicaid Services (CMS) to allow the state to provide
+Medicaid coverage for the cost of 100 diapers a month for the first 12 months of a child’s life. The bill
+appropriates$500,000inFY28forthepurposeoffundingthenewcoverage.
+The Department of Health and Human Services states there are approximately 4,000 Medicaid-eligible
+children from birth to 12 months of age. The Department anticipates it will pay a rate of $0.46 per diaper.
+While not every eligible parent will avail themselves of the benefit, the Department anticipates a high uptake
+and assumes a 90 percent utilization rate, or 3,600 children per month. Of these, the Department anticipates
+75 percent (2,700) will qualify under standard Medicaid while the remaining 25 percent (900) will qualify
+through the Children's Health Insurance Program (CHIP). The standard Medicaid federal match is 50
+percent, while the CHIP federal match is 65 percent. The table below outlines the anticipated federal and
+generalfundexpendituresforthetwoeligibilitygroups:
+
+ClientsPer Diaper CostPer FederalFund GeneralFund FederalFund GeneralFund
+Month Entitlement Diaper Expenditures Expenditures Expenditures Expenditures
+PerMonth Permonth Annualized Annualized
+Standard 100 $0.46 $62,100 $62,100 $745,200 $745,200
+(2,700)
+CHIP(900) 100 $0.46 $26,910 $14,490 $322,920 $173,880
+Totalfederal Totalgeneral Totalfederal Totalgeneral
+fundsper fundsper fundsperyear= fundsperyear
+month= month= $1,068,120 =$919,080
+$89,010 $76,590
+Averagefederal Average
+fundrate=54% generalfund
+rate=46%
+DuetotheneedforCMSapproval,theDepartmentassumesthatimplementationwillbedelayeduntillate in
+FY28. FY28costsareestimatedtobe$165,180ingeneralfundsand$178,032infederalfunds.
+The bill contains a general fund appropriation of $500,000 for the purpose of providing coverage. As the bill
+does not make the appropriation nonlapsing, any unspent funds will lapse back to the general fund at the end
+ofthefiscalyear.
+SOURCE(S)
+DepartmentofHealthandHumanServices
+[As this bill is identical to HB 1798, 2026 Session, we used the same information the agency provided at
+thattimetopreparetheabovefiscalnote.]

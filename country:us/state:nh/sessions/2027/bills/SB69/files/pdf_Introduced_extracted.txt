@@ -1,0 +1,152 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB69-FN-ASINTRODUCED
+2027SESSION
+27-0519
+12/09
+69-FN
+SENATEBILL
+ANACT requiring schools to train at least 2 personnel on the recognition of signs and
+symptomsofseizuresandtheappropriatestepsforseizurefirstaid.
+SPONSORS: Sen.Rochefort,Dist1;Sen.Prentiss,Dist5
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires schools to train at least 2 personnel in recognizing the symptoms of seizures
+and the administration of seizure rescue medication in the event a seizure occurs at school. Parent
+or guardian permission is required for the administration of seizure rescue medicine. The bill also
+establishesaseizureeducationprograminpublicschools.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB69-FN-ASINTRODUCED
+27-0519
+12/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring schools to train at least 2 personnel on the recognition of signs and
+symptomsofseizuresandtheappropriatestepsforseizurefirstaid.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Seizure Action Plans. Amend RSA 200 by inserting after section 41 the
+2 followingnewsubdivision:
+3 SeizureActionPlans
+4 200:41-a Title. This subdivision shall be known and may be cited as the "Seizure Safe Schools
+5 Act".
+6 200:41-b Definitions. In this subdivision, "seizure action plan" means a written, individualized
+7 health plan designed to acknowledge and prepare for the health care needs of a student diagnosed
+8 withaseizuredisorder.
+9 200:41-c Training. Every public, charter, and private school shall provide up to 75 minutes of
+10 training, in person or online, every 2 years to principals, guidance counselors, athletic directors,
+11 teachers, and other relevant school personnel with direct contact and supervision of children on the
+12 recognitionofsignsandsymptomsofseizuresandtheappropriatestepsforseizurefirstaid.
+13 I. Bythe2027-28schoolyear,theboardofeachpublicschooldistrictandthegoverningbody
+14 of each private school or charter school shall have at least 2 school employees at each school who
+15 havemetthetrainingrequirementsnecessaryto:
+16 (a) Administerorassistwiththeself-administrationof:
+17 (1) A seizure rescue medication or medication prescribed to treat seizure disorder
+18 symptomsas approved bytheUnited States Food and DrugAdministrationor anysuccessor agency;
+19 and
+20 (2) A manual dose of prescribed electrical stimulation using a vagus nerve
+21 stimulatormagnetasapprovedbytheUnitedStatesFoodandDrugAdministrationoranysuccessor
+22 agency;and
+23 (b) Recognize the signs and symptoms of seizures and the appropriate steps to be taken
+24 torespondtothesesymptoms.
+25 II. The presence of a full-time school nurse shall serve as one of the school employees
+26 requiredunderparagraphIofthissection.
+27 III. The training under this section may count toward the continuing education hours
+28 requiredforschoolpersonnel.
+29 IV. Notwithstanding any state agency requirement or other law to the contrary, for the
+30 purposes of training, a school district may use any adequate and appropriate training programs or
+
+SB69-FN-ASINTRODUCED
+-Page2-
+1 guidelines for training of school personnel in the seizure disorder protocols covered under this
+2 subdivision.
+3 200:41-d Administration. Before a seizure rescue medication can be administered to a student
+4 totreatseizuredisordersymptoms,thestudent’sparentorlegalguardianshall:
+5 I. Providetheschoolwithwrittenorelectronicauthorizationtoadministerthemedicationat
+6 school;
+7 II. Provideawrittenstatementfromthestudent’shealthcareproviderthatshallcontainthe
+8 followinginformation:
+9 (a) Thestudent’sname;
+10 (b) Thenameandpurposeofthemedication;
+11 (c) Theprescribeddosage;
+12 (d) Therouteofadministration;
+13 (e) Thefrequencythatthemedicationshouldbeadministered;and
+14 (f) Thecircumstancesunderwhichthemedicationshouldbeadministered;
+15 III. Providetheprescribedmedicationtotheschoolinitsunopened,sealedpackagewiththe
+16 label affixed by the dispensing pharmacy intact. The school shall store the medication under
+17 paragraph III of this section in a safe and secure location accessible only by school personnel or
+18 volunteerswithtrainingtoadministerseizuremedication;and
+19 IV. Collaboratewithschoolpersonneltocreateaseizureactionplan.
+20 200:41-e AuthorizationtoAdministerSeizureRescueMedication.
+21 I. The written authorization, written statement, and seizure action plan required in RSA
+22 200:41-dshallbe:
+23 (a) Keptonfileintheofficeoftheschoolnurseorschooladministrator;and
+24 (b) Distributed to any school personnel or volunteers responsible for the supervision or
+25 careofthestudent.
+26 II. The written or electronic authorization for the administration of seizure rescue
+27 medications provided for in RSA 200:41-d, I shall be effective for the school year in which it is
+28 granted and may be renewed each following school year upon fulfilling the requirements of RSA
+29 200:41-d.
+30 200:41-f Exclusions. This subdivision shall apply only to a school that has a student enrolled
+31 who has a seizure disorder and has a seizure rescue medication or other medication prescribed by
+32 the student's healthcare provider to treat seizure disorder symptoms approved by the United States
+33 FoodandDrugAdministrationoranysuccessoragency.
+34 200:41-g LimitationonLiability.
+35 I. A school employee may not be subject to any disciplinary proceeding resulting from an
+36 actiontakenincompliancewiththissubdivision.
+37 II. Any employee acting in accordance with the provisions of this act shall be immune from
+
+SB69-FN-ASINTRODUCED
+-Page3-
+1 civilliabilityunlesstheactionsoftheemployeerisetoalevelofrecklessorintentionalmisconduct.
+2 III. A school nurse shall not be responsible for or subject to disciplinary action for actions
+3 performedbyavolunteer.
+4 200:41-h SeizureEducationProgram.
+5 I. Each public school district shall develop an age-appropriate seizure education program
+6 consistent with training programs and guidelines developed by the Epilepsy Foundation of America
+7 andanysuccessororganization.
+8 II. Thestateboardofeducationshalladoptrulesforthedevelopmentandimplementationof
+9 the seizure education program and the procedures for the development and content of seizure action
+10 plans.
+11 2 New Paragraph; Seizure Education Program. Amend RSA 186:11 by inserting after
+12 paragraphXXXIXthefollowingnewparagraph:
+13 XXXX. Seizure Education Program. Adopt rules pursuant to RSA 541-A for the
+14 development and implementation of the seizure education program and the procedures for the
+15 developmentandcontentofseizureactionplansasdescribedinRSA200:41-h,II.
+16 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0519
+12/10/2026
+SB 69-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring schools to train at least 2 personnel on the recognition of signs
+and symptoms of seizures and the appropriate steps for seizure first aid.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+Thisbillrequireseachpublicschoolthatenrollsastudentwhohasaseizuredisorder,andisprescribedseizure
+medication, to train relevant staff in seizure recognition and first aid every two years and to have at least two
+employees trained to administer prescribed seizure treatments by the 2027–28 school year. It also requires
+school districts to develop age-appropriate seizure education programs. Costs, if any, for school districts to
+comply with this bill are indeterminable and could vary based on district size, current practices, and existing
+resources.
+ThisbillwillhavenofiscalimpactontheDepartmentofEducation.
+SOURCE(S)
+DepartmentofEducation

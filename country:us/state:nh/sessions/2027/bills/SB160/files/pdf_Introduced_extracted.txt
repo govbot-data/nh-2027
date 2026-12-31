@@ -1,0 +1,69 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB160 -ASINTRODUCED
+2027SESSION
+27-0618
+11/07
+160
+SENATEBILL
+ANACT relative to the disclosure of residential real property listings on nonpublic
+networks.
+SPONSORS: Sen.Reardon,Dist15;Sen.Pearl,Dist17;Rep.Chirichiello,Rock.13
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires people licensed under the real estate practice act to disclose the effects of
+listingresidentialrealpropertyonprivatelistingnetworksandofficeexclusivelistingsandtoobtain
+sellers' written acknowledgments before listing residential real property on private listing networks,
+officeexclusivelistings,orothernonpubliclistingnetworks.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB160-ASINTRODUCED
+27-0618
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the disclosure of residential real property listings on nonpublic
+networks.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Real Estate Practice Act; Private Listing Disclosure. Amend RSA 331-A by
+2 insertingaftersection35thefollowingnewsection:
+3 331-A:36 PrivateListingDisclosure.
+4 I. Asusedinthissection:
+5 (a) "Office exclusive listing" means a private listing agreement under which the licensee
+6 markets the property solely within their brokerage firm without submission to a multiple listing
+7 service(MLS).
+8 (b) "Private listing agreement" means any listing agreement or instruction, whether
+9 written or oral, by which the seller directs a licensed real estate broker or salesperson to withhold,
+10 delay, or restrict the submission of a property listing to the MLS for any period of time following the
+11 executionofthelistingagreement.
+12 II. Prior to listing or marketing residential real property through a private listing network,
+13 officeexclusivelisting,orotherlistingmethodthatisnotgenerallyavailabletothepublic,alicensee
+14 shall obtain the seller's written acknowledgment of disclosures in a form approved by the real estate
+15 commission. Thedisclosuresshallinclude,ataminimum,that:
+16 (a) Marketing a property through a private listing network or office exclusive listing
+17 maylimitthenumberofprospectivepurchaserswhobecomeawareoftheproperty;
+18 (b) Reduced market exposure may result in fewer offers, less competition among buyers,
+19 and a lower sales price or less favorable terms than might otherwise be obtained through broader
+20 publicmarketing;
+21 (c) Public marketing through an MLS or other widely available advertising platforms
+22 mayincreaseexposuretopotentialpurchasers;and
+23 (d) The seller has discussed the advantages and disadvantages of both the public and
+24 privatemarketingwiththelicenseeandvoluntarilyelectsthechosenmarketingstrategy.
+25 III. Nothing in this section shall prohibit a seller from electing to market property privately
+26 or through an office exclusive listing, provided the required disclosure has been executed prior to
+27 suchmarketing.
+28 IV. Failure to obtain the disclosure required by this section shall constitute grounds for
+29 disciplinaryactionunderRSA331-A.
+30 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

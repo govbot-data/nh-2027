@@ -1,0 +1,148 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB134-FN-ASINTRODUCED
+2027SESSION
+27-1053
+05/09
+134-FN
+SENATEBILL
+ANACT establishing a statewide cardiac arrest surveillance and quality improvement
+system and coordinator position in the department of safety; relative to
+participation in a statewide Cardiac Arrest Registry to Enhance Survival
+(CARES)registry;andmakinganappropriationtherefor.
+SPONSORS: Sen. Prentiss, Dist 5; Rep. Damon, Sull. 8; Rep. Goley, Hills. 21; Rep. Kuttab,
+Rock. 17; Rep. Roy, Rock. 31; Rep. Soucy, Merr. 21; Sen. Altschiller, Dist 24; Sen.
+Birdsell, Dist 19; Sen. Chandley, Dist 11; Sen. Fenton, Dist 10; Sen. Gannon, Dist
+23; Sen. Harned, Dist 7; Sen. Long, Dist 20; Sen. McLaughlin, Dist 9; Sen.
+Watters,Dist4;Sen.Webber,Dist2
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides for state participation in the national CARES registry and establishes the
+position of CARES coordinator in the department of safety, division of fire standards and training
+and emergency medical services. The bill also makes an appropriation to the department for this
+purpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB134-FN-ASINTRODUCED
+27-1053
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a statewide cardiac arrest surveillance and quality improvement
+system and coordinator position in the department of safety; relative to
+participation in a statewide Cardiac Arrest Registry to Enhance Survival
+(CARES)registry;andmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Establishing a Statewide Cardiac Arrest Surveillance and Quality
+2 Improvement System. Amend RSA 153-A by inserting after section 38 the following new
+3 subdivision:
+4 CardiacArrestRegistrytoEnhanceSurvival(CARES)Registry
+5 153-A:39 CardiacArrestRegistrytoEnhanceSurvival(CARES)Registry.
+6 I. The department of safety, division of fire standards and training and emergency medical
+7 services shall establish a statewide cardiac arrest surveillance and quality improvement system. As
+8 part of the system, the department shall subscribe to participation and maintenance of the national
+9 Cardiac Arrest Registry to Enhance Survival (CARES) registry, a secure, web-based database that
+10 tracks and measures out-of-hospital cardiac arrest (OHCA) events, established by the United States
+11 Centers for Disease Control and Prevention and Emory University's Department of Emergency
+12 Medicine.
+13 II. The department of safety shall establish the part-time position of CARES coordinator in
+14 the division of fire standards and training and emergency medical services to oversee registry
+15 operationsandsystemimprovementeffortsincluding:
+16 (a) Coordinationofbenchmarkingeffortsusingstate,local,andnationalCARESdata;
+17 (b) Facilitation of collaboration among EMS agencies, hospitals, public health agencies,
+18 andcommunitystakeholders;
+19 (c) Identification of opportunities toimprove bystander CPR, public access defibrillation,
+20 andsurvivaloutcomes;
+21 (d) Datacollection,integration,andreportinginfrastructure;
+22 (e) EMS,hospital,andemergencycommunicationscenterparticipationsupport;
+23 (f) Utilizing of CARES data to identify system gaps, benchmark performance, support
+24 continuousqualityimprovement,andguideannualreportingoncardiacarrestoutcomes;and
+25 (g) Generating annual statewide cardiac arrest outcome reporting and program
+26 evaluation.
+27 III. The commissioner may adopt rules under RSA 541-A relative to state implementation
+28 and operation of the CARES registry, with the advice and assistance of the emergency medical and
+29 trauma services coordinating board, established in RSA 153-A:3, the emergency medical services
+
+SB134-FN-ASINTRODUCED
+-Page2-
+1 medical control board, established in RSA 153-A:5, and the trauma medical review committee,
+2 establishedinRSA153-A:8.
+3 2 Appropriations; Department of Safety, Division of Fire Standards and Training and
+4 EmergencyMedicalServices;StatewideCARESProgram.
+5 I. The sum of $17,000 for the fiscal year ending June 30, 2028, and the sum of $17,000 for
+6 the fiscal year ending June 30, 2029, is appropriated to the department of safety, division of fire
+7 standards and training and emergency medical services for the purpose of statewide participation in
+8 Cardiac Arrest Registry to Enhance Survival (CARES). The governor is authorized to draw a
+9 warrantforsaidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+10 II. The sumnecessarytofundthepart-timepositionof CAREScoordinatorinthedivisionof
+11 fire standards and training and emergency medical services is hereby appropriated to the
+12 department of safety, division of fire standards and training and emergency medical services, for the
+13 biennium ending June 30, 2029. The governor is authorized to draw a warrant for said sum out of
+14 anymoneyinthetreasurynototherwiseappropriated.
+15 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1053
+12/10/2026
+SB 134-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a statewide cardiac arrest surveillance and quality
+improvement system and coordinator position in the department of safety;
+relative to participation in a statewide Cardiac Arrest Registry to Enhance
+Survival (CARES) registry; and making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures and provides funding to cover most of the estimated costs. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+$17,000PerYearforCARES
+Participation
+Appropriation(s)* $0 $0
+AmountNecessarytoFundPart-Time
+CARESCoordinatorPosition
+FundingSource(s) GeneralFund
+$35,000PerYearforCARESParticipation
+PotentialCosts $0
+$40,000PerYearforPart-Time
+CARESCoordinatorPosition
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill requires the Department of Safety to establish a statewide system to track out-of-hospital cardiac
+arrests and improve survival outcomes through participation in the national Cardiac Arrest Registry to
+EnhanceSurvival(CARES).Italsoestablishesapart-timeCAREScoordinatorpositionwithintheDivisionof
+Fire Standards and Training and Emergency Medical Services to oversee registry operations, support
+participatingagencies,andreportannuallyonstatewidecardiacarrestoutcomes.Thisbillprovides$17,000in
+each FY 2028 and FY 2029 for participation in CARES, as well as the sum necessary to fund the part-time
+position.Belowisasummaryoftheanticipatedcosts:
+CostComponent AnnualCost
+PTPosition-Salary $32,500
+
+PTPosition-Benefits $2,500
+PTPosition-OtherCosts $5,000
+TotalPositionRelatedCosts $40,000
+CARESRegistryParticipation
+(AnnualSubscriptionFee) $15,000
+RecordsManagementSystemIntegration
+(AnnualIntegration/MaintenanceCosts) $20,000
+TotalEstimatedCosts $75,000
+Whilethisbillprovidessufficientfundingforthepositionrelatedcosts,theappropriationof$17,000peryearis
+insufficienttocovertheestimated$35,000peryearforCARESregistryparticipationandrecordsmanagement
+systemintegrationcosts.
+SOURCE(S)
+DepartmentofSafety

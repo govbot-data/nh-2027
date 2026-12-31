@@ -1,0 +1,201 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB188 -ASINTRODUCED
+2027SESSION
+27-0929
+06/09
+188
+SENATEBILL
+ANACT relative to the composition, qualifications, terms, and governance of the board of
+trusteesoftheuniversitysystemofNewHampshire.
+SPONSORS: Sen.Carson,Dist14;Sen.Birdsell,Dist19
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill restructures the board of trustees of the university system of New Hampshire by
+reducing the membership of voting trustees and establishing qualifications and term limits for the
+trustees.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB188-ASINTRODUCED
+27-0929
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the composition, qualifications, terms, and governance of the board of
+trusteesoftheuniversitysystemofNewHampshire.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 University System; Board of Trustees; Composition. RSA 187-A:13 is repealed and reenacted
+2 toreadasfollows:
+3 187-A:13 TrusteesofUniversitySystem.
+4 I. The general government of the university system and its constituent colleges and
+5 universitiesshallbevestedinasingleboardoftrusteesconsistingof16votingmembers,constituted
+6 asfollows:
+7 (a) Ten members of the board shall be appointed trustees. These 10 members shall be
+8 appointed by the governor, with the advice and consent of the executive council. In making
+9 appointments, the governor shall strive to obtain a board of trustees that reflects diverse
+10 professionalexperience,institutionalperspectives,andgeographicregionsofthestate.
+11 (1) The 10 appointed trustees shall be residents of New Hampshire and shall be
+12 selectedbasedupondemonstratedexperienceandachievementinoneormoreofthefollowingfields:
+13 (A) Highereducationadministrationandgovernance;
+14 (B) Businessmanagementandentrepreneurship;
+15 (C) Finance,accounting,investment,andinstitutionalfinancialmanagement;
+16 (D) Lawandpublicpolicy;
+17 (E) Workforcedevelopmentandeconomicdevelopment;
+18 (F) Philanthropy,fundraising,andinstitutionaladvancement;
+19 (G) Agriculture,science,andtechnology;or
+20 (H) Otherfieldsrelevanttothemissionofpublichighereducation.
+21 (2) At least 2 of the 10 appointed trustees shall be actively engaged in agriculture or
+22 havesubstantialexperienceinagriculturaloperationsormanagement.
+23 (3) Bothmajorpoliticalpartiesshallberepresentedamongtheappointedtrustees.
+24 (4) No person employed by the university system or one or more of its constituent
+25 institutionsshallbeeligibletoserveasanappointedtrustee.
+26 (b) Three members of the board shall be alumni trustees. Each of the 3 alumni trustees
+27 shall be elected in accordance with procedures established by the respective institution's recognized
+28 alumniassociation. Nopersoncurrentlyemployed bytheuniversitysystem shallbeeligibletoserve
+29 asanalumnitrustee. The3alumnitrusteesshallconsistof:
+30 (1) OnememberelectedbythealumnioftheuniversityofNewHampshire;
+
+SB188 -ASINTRODUCED
+-Page2-
+1 (2) OnememberelectedbythealumniofKeenestatecollege;and
+2 (3) OnememberelectedbythealumniofPlymouthstatecollege.
+3 (c) One member of the board shall be a student trustee. The student trustee position
+4 shall rotate annually among Keene state college, Plymouth state university, and the university of
+5 NewHampshire,inthatorder. Theonestudenttrusteeshall:
+6 (1) Be a student enrolled in good standing at a constituent institution of the
+7 universitysystem;
+8 (2) Be elected by the student body of the institution holding the rotating seat, in
+9 accordancewithproceduresapprovedbytheboardoftrustees;
+10 (3) Serveforoneyear,commencingJuly1;and
+11 (4) Havethesamevotingrightsandresponsibilitiesasothertrustees.
+12 (d) One member shall be a faculty trustee. The 1 faculty trustee position shall rotate
+13 amongKeenestatecollege,Plymouthstateuniversity,andtheuniversityofNewHampshire,inthat
+14 order. A faculty trustee whose employment with the electing institution terminates during the
+15 trustee's term shall vacate the position. A vacancy shall be filled through a special election at the
+16 same institution for the remainder of the unexpired term. Service as a faculty trustee shall not, by
+17 itself, constitute a prohibited conflict of interest arising from the trustee's employment. The faculty
+18 trusteeshall:
+19 (1) Be a full-time faculty member employed by a constituent institution of the
+20 universitysystem;
+21 (2) Servea2-yearterm,thatcommencesonJuly1;
+22 (3) Be elected by the faculty of the institution holding the rotating seat, through a
+23 process administered by the institution's recognized faculty senate or equivalent elected faculty
+24 governanceorganization;
+25 (4) Have full voting rights and responsibilities equivalent to those other members of
+26 theboard;
+27 (5) Exercise independent fiduciary judgment in the interests of the university
+28 system as a whole and shall not be deemed solely a representative of the faculty of the electing
+29 institution;
+30 (6) Not currently serve as a college or university president, provost, vice president,
+31 dean,orothersenioradministrativeofficeroftheuniversitysystem;and
+32 (7) Remainsubjecttoapplicableconflictofinterestandrecusalrequirements.
+33 (e) The commissioner of education, or a designee appointed by the commissioner, shall
+34 serveasavotingexofficiomemberoftheboard.
+35 II. The chancellor of the university system and the presidents of the constituent institutions
+36 may attend meetings of the board, except executive or nonpublic sessions from which they are
+37 excluded by the board, and may participate in discussions at the invitation of the chairperson. Such
+
+SB188 -ASINTRODUCED
+-Page3-
+1 officersshallnotbemembersoftheboardoftrusteesbyvirtueoftheirofficesandshallhavenovote.
+2 III. The governor, the president of the senate, the speaker of the house of representatives,
+3 and the commissioner of agriculture, markets, and food, shall not serve as ex officio members of the
+4 board.
+5 IV. The board may establish advisory committees or invite additional institutional or public
+6 representativestoparticipateinitsdeliberationswithoutvotingauthority.
+7 2 TermsofTrustees. RSA187-A:14isrepealedandreenactedtoreadasfollows:
+8 187-A:14 TermsofTrustees.
+9 I. Except as provided in this section, appointed trustees and alumni trustees shall serve
+10 termsof6years.
+11 II. Noappointedtrusteeoralumnitrusteeshallservemorethan2consecutivefullterms. A
+12 trustee who has served 2 consecutive terms may become eligible for reappointment or reelection
+13 after an absence of at least 2 years. An appointed or alumni trustee whose term has expired may
+14 continuetoserveuntil asuccessoris dulyselected and qualified,provided thatsuchholdover service
+15 shallnotextendbeyond1year.
+16 III. Terms shall initially be staggered to provide continuity of governance. Following the
+17 expiration of the initial staggered terms, all successors shall serve regular 6-year terms. The initial
+18 staggeredtermsshallbeorganizedasfollows:
+19 (a) Of the first 10 appointed trustees seated under this subdivision, one shall serve an
+20 initial term of 2 years, one an initial term of 4 years, and one an initial term of 6 years. The
+21 allocationshallbedeterminedbylot,administeredbythesecretaryoftheboard.
+22 (b) Of the first 3 alumni trustees seated under this section, one shall serve an initial
+23 termof2years,oneaninitialtermof4years,andoneaninitialtermof6years. Theallocationshall
+24 bedeterminedbylot,administeredbythesecretaryoftheboard.
+25 IV. The student trustee shall serve a one-year term and shall not serve a consecutive term
+26 inthestudenttrusteeposition.
+27 V. The faculty trustee shall serve a 2-year term. A faculty member who has served as a
+28 facultytrustee shall not beeligible toserve another term until the positionhas rotated through all 3
+29 constituentinstitutions.
+30 VI. All vacancies shall be filled in the same manner as the original selection. A person
+31 selectedtofillavacancyshallservetheremainderoftheunexpiredterm.
+32 3 University System; Operation of Board of Trustees. RSA 187-A:15 is repealed and reenacted
+33 toreadasfollows:
+34 187-A:15 OperationofBoardofTrustees.
+35 I. The board shall elect its chairperson and vice chairperson annually among its voting
+36 members. The student trustee, faculty trustee, and the commissioner of education or designee shall
+37 notbeeligibletoserveaschairperson.
+
+SB188 -ASINTRODUCED
+-Page4-
+1 II. Theboardshallappointasecretaryandtreasurerandshallestablishappropriatepolicies
+2 governingfinancialoversight,institutionalaccountability,andfiduciaryresponsibilities.
+3 III. The board shall meet at such times and places as it may determine, but shall hold at
+4 leastoneregularmeetingannuallyateachofthefollowinginstitutions:
+5 (a) TheuniversityofNewHampshire;
+6 (b) Keenestatecollege;and
+7 (c) Plymouthstateuniversity.
+8 IV. Ninevotingmembersshallconstituteaquorumforthetransactionofbusiness.
+9 V. Except as otherwise provided by law, action of the board shall require the affirmative
+10 voteofamajorityofthememberspresentandvoting,providedaquorumispresent.
+11 VI. The appointment or removal of a chancellor or constituent institution president shall
+12 requireatleast10affirmativevotesoftheboard.
+13 VII. The board shall establish a standing committee on governance and nominations
+14 responsible for assessing board effectiveness, identifying required trustee competencies, providing
+15 trusteeorientation,andconductingperiodicgovernancereviews.
+16 VIII. The board shall adopt and publish policies concerning conflicts of interest, fiduciary
+17 obligations,andstandardsoftrusteeconduct.
+18 IX. Members shall receive no compensation for their service as trustees but shall be
+19 reimbursedforreasonableexpensesincurredinperformanceoftheirduties.
+20 4 TransitiontoReconstitutedBoard.
+21 I. Thereconstituted16-memberboardoftrusteesshallassumeitsdutiesonJuly1,2028.
+22 II. Not later than January 1, 2028, the governor shall commence the appointment process
+23 forthe10appointedtrusteepositionsestablishedbythisact.
+24 III. Each constituent institution shall establish procedures for the selection of its alumni
+25 trusteeandforparticipatingintherotatingstudenttrusteeelectionsbeforeJuly1,2028.
+26 IV. Fortheinitialrotatingpositions:
+27 (a) The faculty trustee shall be elected from Keene state college for a term beginning
+28 July 1, 2028, followed by Plymouth state university and then the university of New Hampshire in
+29 successive2-yearterms.
+30 (b) The student trustee shall be elected from Keene state college for a term beginning
+31 July 1, 2028, followed by Plymouth state university and then the university of New Hampshire in
+32 successiveone-yearterms.
+33 V. Notwithstanding RSA 187-A:14 or any other provision of law, the terms of all trustees
+34 servingimmediatelybeforeJuly1,2028,shallterminateonthatdate,unlesssuchpersonshavebeen
+35 selectedtoserveonthereconstitutedboard.
+36 VI. ExistingtrusteesshallremainauthorizedtoexercisetheirdutiesthroughJune30,2028.
+37 The reconstituted board shall assume all powers and obligations of the former board without
+
+SB188 -ASINTRODUCED
+-Page5-
+1 interruption.
+2 VII. The university system shall revise its bylaws, committee structure, and applicable
+3 governancepoliciestoconformtothisactnolaterthanDecember31,2028.
+4 VIII. The trustee board shall submit a report to the governor, senate president, and speaker
+5 of the representatives by December 31, 2029, concerning the implementation of this act, including
+6 the revised governance structure, trustee orientation and training, and the effectiveness of the
+7 institutionalrepresentation.
+8 5 EffectiveDates.
+9 I. Sections1-3ofthisactshalltakeeffectJuly1,2028.
+10 II. TheremainderofthisactshalltakeeffectJuly1,2027.

@@ -1,0 +1,175 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB171-FN-ASINTRODUCED
+2027SESSION
+27-0615
+04/07
+171-FN
+SENATEBILL
+ANACT establishingauniformtaxonsolarenergyandenergystoragesystems.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Rep. Paul, Straf. 19; Rep. McGhee,
+Hills.35;Rep.Cormen,Graf.17
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishes a uniform statewide tax structure for qualifying solar energy systems and energy
+storagesystemsbyexemptingsuchfacilitiesfromlocalpropertytaxationandthestateeducationtax
+andinsteadsubjectingthemtoauniformannualtaxbasedonnameplatecapacity.
+II. Provides for the continued applicability of existing payment in lieu of taxes agreements until
+their expiration and preserves existing statutory exemptions unless and until those exemptions are
+revoked.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB171-FN-ASINTRODUCED
+27-0615
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingauniformtaxonsolarenergyandenergystoragesystems.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Uniform Taxation of Solar and Energy Storage Systems. Amend RSA 72 by
+2 insertingaftersection72:87thefollowingnewsubdivision:
+3 UniformTaxationofSolarandEnergyStorageSystems
+4 72:88 Definitions. Inthissubdivision:
+5 I. “Solarenergysystem”meansafacilitythatproduceselectricenergysolelybytheuse,asa
+6 primaryenergysource,ofphotovoltaicenergy.
+7 II. “Energy storage system” means a facility that stores electrical energy that is otherwise
+8 produced by an electricity generator or uses electricity to concentrate and store thermal energy, by
+9 electrical, chemical, mechanical, or thermal means, for discharge or use at a later time, whether in
+10 theform of thermal energy tomeet space or process heatingor cooling loads or electricity, which can
+11 be used to reduce peak loads, compensate for variability in renewable energy production, or provide
+12 other grid services. An energy storage system shall not include conventional electric resistance or
+13 gasdomestichotwaterheaters.
+14 III. “Qualifying resource” means a solar energy system, an energy storage system, or a co-
+15 locatedcombinationofthetwo.
+16 72:89 UniformTax.
+17 I. Notwithstanding any other provision of law to the contrary, except as otherwise provided
+18 in paragraph II, a qualifying resource shall be exempt from taxation under RSA 72 and the state
+19 education tax under RSA 76:3, beginning with the tax year in which the qualifying resource is first
+20 placed in service, and shall be subject instead to an annual uniform tax of $4 per kilowatt of
+21 nameplate capacity. The equalization, proration, and collection procedures set forth under RSA
+22 72:74,II,III,andIVshallalsoapplytotheadministrationofsuchtax.
+23 II. Every 5 years from the effective date of this act, the department of revenue
+24 administrationmaystudytherateoftheannualuniformtaxsetforthinthissubdivisionandissuea
+25 recommendation to either maintain the rate or alter it. The department may only recommend to
+26 altertherateifthedepartmentshowsthatsuchalteredratewillnotundulyslowthedevelopmentof
+27 qualifyingresources.
+28 III. This subdivision shall not apply to any qualifying resource that is subject to a payment
+29 in lieu of taxes agreement under RSA 72:74 that is in effect on the effective date of this act. This
+30 subdivision shall apply to the qualifying resource upon the expiration of the agreement, provided,
+31 however, that a qualifying resource may not terminate the agreement before its expiration in order
+
+SB171-FN-ASINTRODUCED
+-Page2-
+1 to become subject to the uniform tax established in this subdivision. This subdivision shall also not
+2 apply to any qualifying resource fully exempt from assessed value under RSA 72:62, 72:85, or 72:87,
+3 butshallapplytoanysuchqualifyingresourceiftheexemptionisrevoked.
+4 2 Duties of Commissioner; Equalization of Property Valuations. Amend RSA 21-J:3, XIII to
+5 readasfollows:
+6 XIII. Equalize annually by May 1 the valuation of the property as assessed in the several
+7 towns, cities, and unincorporated places in the state including the value of property exempt
+8 pursuant to RSA 72:37, RSA 72:37-b, RSA 72:39-a, RSA 72:62, RSA 72:66, RSA 72:70, RSA 72:85,
+9 and RSA 72:87, RSA 72:89, property which is subject to tax relief under RSA 79-E:4, and property
+10 which is subject to tax relief under RSA 79-E:4-a or RSA 79-E:4-b, by adding to or deducting from
+11 theaggregatevaluationofthepropertyintowns,cities,andunincorporatedplacessuchsumsas will
+12 bringsuchvaluationstothetrueandmarketvalueoftheproperty,andbymakingsuchadjustments
+13 in the value of other property from which the towns, cities, and unincorporated places receive taxes
+14 orpaymentsinlieuoftaxes,includingrenewablegenerationfacilitypropertysubjecttoapaymentin
+15 lieuoftaxesagreementunderRSA72:74andcombinedheatandpoweragriculturalfacilityproperty
+16 subject to a payment in lieu of taxes agreement under RSA 72:74-a, as may be equitable and just, so
+17 that any public taxes that may be apportioned among them shall be equal and just. In carrying out
+18 thedutytoequalize thevaluationofproperty, thecommissioner shallfollow theprocedures set forth
+19 inRSA21-J:9-a.
+20 3 Appeal From Refusal to Grant Exemption, Deferral, or Tax Credit. Amend RSA 72:34-a to
+21 readasfollows:
+22 72:34-a Appeal From Refusal to Grant Exemption, Deferral, or Tax Credit. Whenever the
+23 selectmenorassessorsrefusetograntanapplicantanexemption,deferral,ortaxcredittowhichthe
+24 applicant may be entitled under the provisions of RSA 72:23, 23-d, 23-e, 23-f, 23-g, 23-h, 23-i, 23-j,
+25 23-k,28, 28-b, 28-c, 29-a,30, 31, 32, 35,36-a, 37, 37-a, 37-b,38-a, 38-b, 39-a, 39-b,41, 42, 62, 66, [or]
+26 70, or 89 the applicant may appeal in writing, on or before September 1 following the date of notice
+27 oftaxunder RSA72:1-d, totheboard of taxand land appeals or thesuperior court, whichmayorder
+28 anexemption,deferral,ortaxcredit,oranabatementifataxhasbeenassessed.
+29 4 Interpretations;Rules. AmendRSA72:36,Itoreadasfollows:
+30 I. The commissioner's interpretation of RSA 72:28, 72:28-b, 72:28-c, 72:29, 72:29-a, 72:30,
+31 72:31, 72:32, 72:33, 72:34, 72:34-a, 72:35, 72:36-a, 72:37, 72:37-a, 72:37-b, 72:38-a, 72:38-b, 72:39-a,
+32 72:39-b,72:41,72:62,72:66,72:70;72:85,[and]72:87,and72:89;and
+33 5 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0615
+12/16/2026
+SB 171-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a uniform tax on solar energy and energy storage systems.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Potential Potential
+Revenue $0 $0 Indeterminable Indeterminable
+Increase Increase
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 Indeterminable Indeterminable
+CountyPotentialCosts $0 $0 $0 $0
+LocalRevenue $0 $0 Indeterminable Indeterminable
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+This bill establishes a uniform statewide tax structure for qualifying solar energy systems and energy storage
+systems by exempting such facilities from local property taxation and the state education tax and would
+insteadsubjectthem"toanannualtaxof$4perkilowattofnameplatecapacity."
+The Department of Revenue Administration notes several questions or areas for clarification regarding this
+bill:
+· does not specify how this tax would be billed and to whom it would be paid, whether the General
+Fund, Education Trust Fund directly or through the Utility Property Tax, to the local taxing
+authorities,ortosomecombinationofthese.
+
+· ifthedefinitionsforqualifyingresource,solarenergysystem,orenergystoragesystemareintendedto
+includeresidentialandnon-residentialfacilitiesorjustnon-residentialfacilities.
+· unclear how the Department would make recommendations to either maintain the rate or to alter it
+withoutspecificobjectivecriteriaincludedinstatute.
+· assumptionthatthisbillwouldbeappliedpropertytaxyear2028.
+Thebillalso:
+· incorporates RSA 80, through the provisions of RS 72:74, making the kilowatt-based tax subject to
+equalization,proration,andcollectioninthesamewayasvoluntaryagreementstomakeapaymentin
+lieuoftaxes(PILOTAgreements)forrenewablegenerationfacilities.
+· allows for payment in lieu of taxes (PILOT agreement) under RSA 72:74 to continue if already in
+place when this bill takes effect and does not allow the qualified resource to terminate the agreement
+prematurelyinordertobecomeasubsettotheuniformkilowatt-basedtaxes.
+· fullyexemptsaqualifiedresourcefromassessedvalueunderRSA72:62,ExemptionforSolarEnergy
+Systems, RSA 72:85, Exemption for Electric Energy Storage Systems, or RSA 72:87, Exemption for
+RenewableGenerationFacilitiesandElectricEnergyStorageSystems,thereforetheuniformkilowatt-
+based tax is not applicable unless and until such time as the exemption(s) is/are revoked. This
+provision of the proposed legislation would potentially have the additional effect of permitting some
+qualified resources to remain under local exemptions while others would have to move to the new
+informkilowatt-basedtax,dependinguponwhetherthelocaljurisdictionhasadoptedtheexemptions
+andhowtheyinterpretthedefinitionsabove. TheDepartmentwouldrecommendclarifyinglanguage
+tobetterexpresstheintentbehindtheseprovisions.
+As qualified resources cease to pay the Statewide Education Property Tax (SWEPT) and move towards the
+uniformstatewide propertytax,thedistributionofthe SWEPTamongtheremainingtaxpayerswouldchange
+asitisstatutorilyfixedtogenerate$363,000,000eachyear.
+ThefiscalimpactofthisbillisindeterminableastheDepartmentdoesnothaveinformationaboutwherethese
+facilitiescurrentlyexist;whereandtowhatextenttheymightbedevelopedinthefuture;orknowhow“$4per
+kilowatt of nameplate capacity” would compare with current assessment methodology for these facilities. To
+the extent revenue from this tax is to be deposited to the General Fund and/or Education Trust Fund, there
+wouldbeanincreaseinthoserevenuesbeginninginFY2029.
+SOURCE(S)
+DepartmentofRevenueAdministration

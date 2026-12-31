@@ -1,0 +1,89 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB228-FN-ASINTRODUCED
+2027SESSION
+27-1355
+09/08
+228-FN
+SENATEBILL
+ANACT relativetoTHCadvertisingandlabeling.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Webber, Dist 2; Sen. Watters, Dist 4; Sen. McConkey,
+Dist3;Rep.Bernardy,Rock.36;Rep.Khan,Rock.30;Rep.Major,Rock.9;Rep.L.
+Miner,Rock.7;Rep.M.Pearson,Rock.34
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides certain advertising and labeling requirements for any THC products not
+otherwiseprohibitedbylaw.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB228-FN-ASINTRODUCED
+27-1355
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoTHCadvertisingandlabeling.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; THC Advertising and Labeling. Amend RSA 439-A by inserting after section 4
+2 thefollowingnewsection:
+3 439-A:5 THCAdvertisingandLabeling. ForanyTHCproductsnotprohibitedbyRSA439-A:4:
+4 I. Advertising or promotion of THC products by the use of billboards, sound trucks, or
+5 outdoorinternallyilluminatedscreendisplaysisprohibited.
+6 II. The listing of THC retail prices is prohibited in newspaper, magazine, periodical, radio,
+7 ortelevisionadvertising.
+8 III. All THC advertising, labeling, and promotional claims shall conform with applicable
+9 federalandstatelawsandregulationsgoverningTHCproducts.
+10 IV. THC advertising shall not be inconsistent with the description of the contents, potency,
+11 ingredients,warnings,orotherinformationrequiredonproductlabels.
+12 V. AdvertisingofTHCproductsshallnotcontain:
+13 (a) Any subject matter, illustrations, branding, mascots, cartoons, symbols, or imagery
+14 that the liquor commission determines is reasonably likely to appeal to or induce use by persons
+15 under21yearsofage.
+16 (b) Any coupon offer without a clear statement that the offer is available only to persons
+17 21yearsofageorolder.
+18 (c) Anystatementthatisfalse,misleading,deceptive,orunsubstantiated.
+19 (d) Any health, therapeutic, medical, curative, or performance claim that is not
+20 specificallyauthorizedbylaw.
+21 VI. Advertising of THC products shall be consistent with the principles of public health and
+22 safety. The liquor commission may suspend any advertising or promotion determined to be
+23 inconsistentwithpublichealthandsafety.
+24 VII. Itshallbetheresponsibilityoftheadvertisertoensurealladvertisingmaterialscomply
+25 withapplicablelaws,regulations,andliquorcommissionrules.
+26 VIII. If a city or town adopts a prohibition on exterior signs promoting THC product sales,
+27 suchsignsshallnotbepermittedwithinthatmunicipality.
+28 IX. No manufacturer, distributor, wholesaler, retailer, or person shall advertise, directly or
+29 indirectly, promoting the use of THC products in any yearbook, publication, website, social media
+30 platform,event,orothermediapredominantlydirectedtopersonsunder21yearsofage.
+31 X. AdvertisementsforTHCproductsshallnot:
+
+SB228-FN-ASINTRODUCED
+-Page2-
+1 (a) Encourageexcessiveconsumption.
+2 (b) Depictimpairedoperationofamotorvehicleorotherunsafeactivities.
+3 (c) Suggest that THC use enhances athletic ability, driving ability, workplace
+4 performance,academicperformance,orsocialsuccess.
+5 (d) Promoteco-usewithalcohol,tobacco,orotherintoxicatingsubstances.
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1355
+12/16/2026
+SB 228-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to THC advertising and labeling.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillhasatotalfiscalimpactoflessthan$10,000ineachofthefiscalyears2027through2030.
+SOURCE(S)
+LiquorCommission

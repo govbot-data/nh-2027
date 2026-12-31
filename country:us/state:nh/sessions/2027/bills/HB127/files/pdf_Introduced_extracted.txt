@@ -1,0 +1,236 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB127 -ASINTRODUCED
+2027SESSION
+27-0461
+05/09
+127
+HOUSEBILL
+ANACT permitting qualifying patients and designated caregivers to cultivate cannabis for
+therapeuticuse.
+SPONSORS: Rep. W. Thomas, Hills. 12; Rep. Burroughs, Carr. 2; Rep. Booras, Hills. 8; Rep.
+Bixby,Straf.13;Rep.O'Rorke,Ches.7;Rep.Darby,Hills.11
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill permits qualifying patients and designated caregivers to cultivate cannabis for
+therapeuticuse.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB127-ASINTRODUCED
+27-0461
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT permitting qualifying patients and designated caregivers to cultivate cannabis for
+therapeuticuse.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Use of Therapeutic Cannabis for Therapeutic Purposes; Definitions. Amend RSA 126-X:1, IV
+2 toreadasfollows:
+3 IV. “Cultivation location” means a locked and enclosed site, under the control of an
+4 alternative treatment center where cannabis is cultivated, secured with one or more locks or other
+5 security devices in accordance with the provisions of this chapter, or under the control of a
+6 qualifying patient or designated caregiver where cannabis is cultivated and which meets
+7 therequirementsofthischapter.
+8 2 UseofTherapeuticCannabis;Definitions. AmendRSA126-X:1,VItoreadasfollows:
+9 VI. "Designatedcaregiver''meansanindividualwho:
+10 (a) Isatleast21yearsofage;
+11 (b)(1) Has agreed to assist with one or more (not to exceed 5) qualifying [patient's]
+12 patients in the therapeutic use of cannabis, except if the qualifying patient and designated
+13 caregiver each live greater than 50 miles from the nearest alternative treatment center, [in which
+14 case] the designated caregiver may assist with the therapeutic use of cannabis for up to 9 qualifying
+15 patients;or
+16 (2) Has agreed to cultivate cannabis for therapeutic use pursuant to this
+17 chapterfornomorethanonequalifyingpatient;
+18 (c) Hasneverbeenconvictedofafelonyoranyfelonydrug-relatedoffense;and
+19 (d) PossessesavalidregistryidentificationcardissuedpursuanttoRSA126-X:4.
+20 3 NewParagraphs;UseofCannabisforTherapeuticPurposes;Definitions. AmendRSA126-X:1
+21 byinsertingafterparagraphVI-athefollowingnewparagraphs:
+22 VI-b. “Immature cannabis plant” means a cannabis plant that has not flowered and which
+23 doesnothavebudsthatmaybeobservedbyvisualexaminationandwhichisatleast12inchestall.
+24 VI-c. “Mature cannabis plant” means a cannabis plant that has flowered and that has buds
+25 thatmaybeobservedbyvisualexamination.
+26 4 UseofTherapeuticCannabis;Definitions. AmendRSA126-X:1,XIII(c)toreadasfollows:
+27 (c) Cultivation by a designated caregiver or qualifying patient, except as provided
+28 underRSA126-X:2,II-aandII-b.
+29 5 NewParagraphs;UseofTherapeuticCannabisPurposes;Protections. AmendRSA126-X:2by
+30 insertingafterparagraphIIthefollowingnewparagraphs:
+
+HB127 -ASINTRODUCED
+-Page2-
+1 II-a. Except as provided in RSA 126-X:3, VII(b), a qualifying patient or designated caregiver
+2 who has reported to the department a cultivation location that meets the requirements of this
+3 chapter, shall not be subject to arrest by state or local law enforcement, prosecution, or penalty
+4 under state or municipal law, or denied any right or privilege for the therapeutic use of cannabis in
+5 accordance with this chapter, if, at the cultivation location, while transporting cannabis and
+6 cannabisplantsandseedlingstoanewcultivationlocationthathasbeenreportedtothedepartment
+7 within the prior 21 days, or while transporting cannabis seedlings from an alternative treatment
+8 center to the cultivation location, the qualifying patient or designated caregiver possesses or
+9 cultivatesanamountofcannabisthatdoesnotexceedthefollowing:
+10 (a) Eightouncesofusablecannabis;
+11 (b) Anyamountofunusablecannabis;and
+12 (c) Threematurecannabisplants,3immaturecannabisplants,and12seedlings.
+13 II-b. A cultivation location under the control of a qualifying patient or designated caregiver
+14 shallmeetthefollowingrequirements:
+15 (a) Itshallbeatthequalifyingpatient’sordesignatedcaregiver’sresidence.
+16 (b) It shall be reported to the department, except that either the qualifying patient or
+17 theirdesignatedcaregiver,butnotboth,shallreportacultivationlocationtothedepartment.
+18 (c) Itshallbelockedandenclosed.
+19 (d) The cannabis plants shall not be subject to public view, including from another
+20 privateproperty,withouttheuseofopticalaids.
+21 (e) It shall have a canopy of no more than 50 square feet, except that if more than one
+22 qualifying patient, designated caregiver, or both, share a cultivation location, the total canopy of all
+23 cannabisplantsshallnotexceed100squarefeet.
+24 6 Use of Therapeutic Cannabis; Purposes; Protections. Amend RSA 126-X:2, III to read as
+25 follows:
+26 III. A designated caregiver may receive compensation for costs, not to exceed $500 per
+27 calendar year, not including labor, associated with assisting a qualifying patient who has
+28 designated the [designated] caregiver to assist him or her with the therapeutic use of cannabis.
+29 Such compensation shall not constitute the sale of [controlled substances] a controlled drug
+30 pursuanttoRSA318-B.
+31 7 UseofTherapeuticCannabis;Protections. AmendRSA126-X:2,XVtoreadasfollows:
+32 XV. Alaboratory,andtheemployeesthereof,whichconductstestingofcannabis[required
+33 under rules for] delivered to it by alternative treatment centers, [adopted under this chapter, and
+34 the employees thereof] qualifying patients, or designated caregivers, shall not be subject to
+35 arrest by state or local law enforcement, prosecution or penalty under state or municipal law, or
+36 search,foractingpursuanttothischapteranddepartmentrulestopossesscannabisonthepremises
+37 of the laboratory for the purposes of testing, and, in the case of a laboratory employee, denied any
+
+HB127 -ASINTRODUCED
+-Page3-
+1 rightorprivilegeforworkingforsuchalaboratory.
+2 8 Use of Therapeutic Cannabis; Prohibitions and Limits. Amend RSA 126-X:3, I to read as
+3 follows:
+4 I. A qualifying patient may use and a qualifying patient or designated caregiver may
+5 cultivate cannabis on privately-owned real property only with written permission of the property
+6 owner or, in the case of leased property, with the permission of the tenant in possession of the
+7 property, except that a tenant shall not allow a qualifying patient to smoke cannabis on rented
+8 property if smoking on the property violates the lease or the lessor's rental policies that apply to all
+9 tenants at the property. A tenant or guest of a tenant shall not cultivate cannabis on rented
+10 property if the lessor has prohibited therapeutic cannabis cultivation. However, a tenant
+11 may permit a qualifying patient to use cannabis on leased property by ingestion or inhalation
+12 through vaporization even if smoking is prohibited by the lease or rental policies. For purposes of
+13 this chapter, vaporization shall mean the inhalation of cannabis without the combustion of the
+14 cannabis.
+15 9 New Subparagraph; Use of Therapeutic Cannabis; Registry Identification Cards. Amend RSA
+16 126-X:4,Ibyinsertingaftersubparagraph(h)thefollowingnewsubparagraph:
+17 (i) Thequalifyingpatient'scultivationlocation,ifany.
+18 10 New Subparagraph; Use of Therapeutic Cannabis; Registry Identification Cards. Amend
+19 RSA126-X:4,IIbyinsertingaftersubparagraph(h)thefollowingnewsubparagraph:
+20 (i) The designated caregiver's cultivation location, where he or she may cultivate
+21 cannabisonbehalfofasinglequalifyingpatientwhohasnotreportedacultivationlocation.
+22 11 Use of Therapeutic Cannabis; Registry Identification Cards. Amend RSA 126-X:4, IX(a) to
+23 readasfollows:
+24 IX.(a) Aqualifyingpatientshallnotifythedepartmentbeforechanginghisorherdesignated
+25 caregiver or cultivation location. A designated caregiver shall notify the department before
+26 changinghisorhercultivationlocation.
+27 12 Use of Therapeutic Cannabis; Registry IdentificationCards. Amend RSA126-X:4, XIto read
+28 asfollows:
+29 XI.(a) The department shall create and maintain a confidential registry of each individual
+30 whohasappliedforandreceivedaregistryidentificationcardasaqualifyingpatientoradesignated
+31 caregiver in accordance with the provisions of this chapter. Each entry in the registry shall contain
+32 the qualifying patient's or designated caregiver's name, mailing address, date of birth, date of
+33 registry identification card issuance, effective date of the registry identification card, date of
+34 registry identification card expiration, [and] random 10-digit identification number, and
+35 cultivation location, if any. The confidential registry and the information contained in it shall be
+36 exemptfromdisclosureunderRSA91-A.
+37 (b)(1) Except as specifically provided in this chapter, no person shall have access to any
+
+HB127 -ASINTRODUCED
+-Page4-
+1 information about qualifying patients or designated caregivers in the department's confidential
+2 registry, or any information otherwise maintained by the department about providers and
+3 alternative treatment centers, except for authorized employees of the department in the course of
+4 their official duties and local and state law enforcement personnel who have detained or arrested an
+5 individualwhoclaimstobeengagedinthetherapeuticuseofcannabis.
+6 (2) If a local or state law enforcement officer submits a sworn affidavit to the
+7 department affirming that he or she has probable cause to believe cannabis is possessed or
+8 cultivated at a specific address, an authorized employee for the department may disclose whether
+9 the location is associated with a qualifying patient, designated caregiver, or cultivation location [of
+10 analternativetreatmentcenter].
+11 (3) If a local or state law enforcement officer submits a sworn affidavit to the
+12 department affirming that he or she has probable cause to believe a specific individual possesses or
+13 cultivates cannabis, anauthorized employeefor thedepartment maydisclose whether the person is
+14 aqualifyingpatientoradesignatedcaregiver,providedthatthelawenforcementofficerprovidesthe
+15 person'snameandaddressornameanddateofbirth.
+16 (4) Requests by law enforcement officials under this section to the department
+17 pursuant to a sworn affidavit, search warrant, or court order, regardless of whether or not the name
+18 or address was found in the registry, shall be confidential under this chapter and exempt from
+19 disclosure under RSA 91-A. Aggregate data relative to such requests may be made public if it does
+20 notcontainanyidentifyinginformationregardingthespecificlawenforcementrequest.
+21 (5) Counsel for the department may notify law enforcement officials about falsified
+22 or fraudulent information submitted to the department where counsel has reason to believe the
+23 informationisfalseorfalsified.
+24 13 New Paragraph; Use of Therapeutic Cannabis; Registry Identification Cards. Amend RSA
+25 126-X:4byinsertingafterparagraphXIIthefollowingnewparagraph:
+26 XIII.(a) No later than December 1, 2027, the department shall allow existing and new
+27 qualifyingpatientsanddesignatedcaregiverstoreportacultivationlocationprovidedthat:
+28 (1) A qualifying patient may report a cultivation location only if he or she does not
+29 haveadesignatedcaregiverwhohasreportedacultivationlocation.
+30 (2) Adesignatedcaregivermayreportacultivationlocationonlyifheorshedoesnot
+31 haveaqualifyingpatientwhohasreportedacultivationlocation.
+32 (b) No individual shall report a cultivation location if such individual's permission to
+33 cultivatehasbeenrevokedpursuanttoRSA126-X:3,VIII(b).
+34 14 UseofTherapeuticCannabis;AffirmativeDefense. AmendRSA126-X:5,Itoreadasfollows:
+35 I. It shall be an affirmative defense for any person charged with manufacturing, possessing,
+36 having under his or her control, selling, purchasing, prescribing, administering, transporting, or
+37 possessing with intent to sell, dispense, or compound cannabis, cannabis analog, or any preparation
+
+HB127 -ASINTRODUCED
+-Page5-
+1 containingcannabis,if:
+2 (a) The actor is a qualifying patient who has been issued a valid registry identification
+3 card, was in possession of cannabis in a quantity and location permitted pursuant to this chapter,
+4 andwasengagedinthetherapeuticuseofcannabis;
+5 (b) The actor is a designated caregiver who has been issued a valid registry
+6 identification card, was in possession of cannabis in a quantity and location permitted pursuant to
+7 thischapter,andwasengagedinthetherapeuticuseofcannabisonbehalfofaqualifyingpatient;or
+8 (c) The actor is an employee of a laboratory conducting testing required for alternative
+9 treatment centers pursuant to rules adopted under this chapter or that tests cannabis provided
+10 toitbyqualifyingpatientsanddesignatedcaregivers.
+11 15 New Subparagraph; Use of Therapeutic Cannabis; Alternative Treatment Centers. Amend
+12 RSA126-X:8,XIIIbyinsertingaftersubparagraph(c)thefollowingnewsubparagraph:
+13 (d) A qualifying patent or designated caregiver shall not obtain from an alternative
+14 treatmentcentermorethan12seedlingsduringa3-monthperiod.
+15 16 Use of Cannabis for Therapeutic Purposes; Prohibitions and Limits. Amend RSA 126-X:3,
+16 VIItoreadasfollows:
+17 VII.(a) Thedepartmentmayrevoketheregistryidentificationcardofaqualifyingpatientor
+18 designated caregiver for violation of rules adopted by the department or for violation of any other
+19 provision of this chapter, including for obtaining more than 2 ounces of cannabis in any 10-day
+20 period in violation of RSA 126-X:8, XIII(b), and the qualifying patient or designated caregiver shall
+21 besubjecttoanyotherpenaltiesestablishedinlawfortheviolation.
+22 (b) The department may revoke a qualifying patient's or designated caregiver’s
+23 permission to cultivate cannabis for a violation of the rules adopted by the department or
+24 foraviolationofanyprovisionofthischapter.
+25 17 UseofCannabisforTherapeuticPurposes;AlternativeTreatmentCenters. AmendRSA126-
+26 X:8,XV(a)toreadasfollows:
+27 XV.(a)(1) An alternative treatment center shall not possess or cultivate cannabis in excess
+28 ofthefollowingquantities:
+29 [(1)] (A) Eighty mature cannabis plants, 160 [seedlings] immature cannabis
+30 plants, and 80 ounces of usable cannabis[, or 6 ounces of usable cannabis per qualifying patient];
+31 and
+32 [(2)] (B) Three maturecannabis plants, 12[seedlings] immature cannabis plants,
+33 and 6 ounces of usable cannabis for each qualifying patient registered [as a qualifying patient]
+34 underthischapter.
+35 (2) An alternative treatment center shall not be limited in the number of
+36 seedlingsitcanpossessorcultivate.
+37 18 Use of Cannabis for Therapeutic Purposes; Departmental Rules. Amend RSA 126-X:6,
+
+HB127 -ASINTRODUCED
+-Page6-
+1 III(a)(15)toreadasfollows:
+2 (15) Procedures for determining and enforcing the daily maximum amount of
+3 therapeutic cannabis which an alternative treatment center may cultivate or possess pursuant to
+4 RSA126-X:8,XV(a)(1).
+5 19 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

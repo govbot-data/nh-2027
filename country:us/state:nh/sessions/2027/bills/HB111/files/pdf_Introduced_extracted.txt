@@ -1,0 +1,112 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB111-FN-ASINTRODUCED
+2027SESSION
+27-0141
+09/08
+111-FN
+HOUSEBILL
+ANACT relative to jury nullification, juror instructions, and the removal of jurors for
+certainmisconduct.
+SPONSORS: Rep.Roy,Rock.31
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishesajurorinstructionincriminalcasesregardingjurordutiesduringdeliberations.
+II. Provides standards and a method for removal of jurors who engage in certain misconduct
+duringdeliberations.
+III. Repeals the right of a defendant in a criminal matter to inform the jury of its right to judge
+thefactsandtheapplicationofthelawinrelationtothefactsincontroversy.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB111-FN-ASINTRODUCED
+27-0141
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to jury nullification, juror instructions, and the removal of jurors for
+certainmisconduct.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Title. This act shall be known as and may be cited to as the "Jury Integrity and Rule of Law
+2 Actof2027."
+3 2 New Section; Proceedings in Criminal Cases; Trial; Instruction to Jurors. Amend RSA 606 by
+4 insertingaftersection2thefollowingnewsection:
+5 606:2-a DeliberativeDutyoftheJury;InstructionsontheLaw.
+6 I. In all criminal proceedings in the superior court, it is the sole and exclusive duty of the
+7 presiding justice to instruct the jury on the law applicable to the case. The jury shall be bound by
+8 oathtoacceptandapplythelawasdeclaredbythecourt.
+9 II. The prosecution, the defendant, and counsel shall not argue or suggest to the jury,
+10 directly or indirectly, that the jurors have the legal authority or right to judge the wisdom, validity,
+11 or constitutionality of any statute, or that they may decline to enforce or apply statutory law due to
+12 personaldisagreement,sympathy,passion,prejudice,orextraneoussocialconsiderations.
+13 III. Prior to the commencement of deliberations, the court shall instruct the jury
+14 substantiallyas follows: "Members of thejury, your oathrequires that youaccept and applythelaw
+15 as I instruct you, regardless of any personal opinion you may have as to what the law is or ought to
+16 be. Under the constitution and statutes of this state, you are the sole judges of the facts and the
+17 credibility of the witnesses; however, you are not the judges of the law. You have no legal authority
+18 to alter the statutory elements, lower or raise the burden of proof, or disregard the law. If the state
+19 has proved every element of the offense beyond a reasonable doubt, your legal and moral duty under
+20 your oath is to return a verdict of guilty. If the state has failed to prove any element beyond a
+21 reasonable doubt, your legal and moral duty is to return a verdict of not guilty. You must not allow
+22 sympathy,prejudice,orpublicsentimenttoinfluenceyourverdict."
+23 3 New Section; Proceedings in Criminal Cases; Trial; Alternate Jurors. Amend RSA 606 by
+24 insertingaftersection5thefollowingnewsection:
+25 606:5-a AlternateJurors.
+26 I. In addition to the provisions set forth in RSA 500-A:13, if, at any time after the final
+27 submission of the case to the jury, and before the jury has agreed on a verdict, a juror engages in
+28 deliberation misconduct, the presiding justice may order him or her to be discharged and direct the
+29 clerk to select at random the name of an alternate, who shall then take the place of the discharged
+30 juror.
+
+HB111-FN-ASINTRODUCED
+-Page2-
+1 II.(a) Forpurposesofthissection,"deliberationmisconduct"means:
+2 (1) An explicit statement or affirmative refusal by a juror to follow the instructions
+3 ofthecourtonthelaw;
+4 (2) Anexpressrefusalbyajurortodeliberateorconsidertheevidence;
+5 (3) Theintroductionofoutsideextraneousinformation,improperelectronicresearch,
+6 ornon-evidentiarymattersintothejuryroom;or
+7 (4) An affirmative statement that the juror will not return a verdict of guilty
+8 regardlessoftheevidenceorproofbeyondareasonabledoubt.
+9 (b) Adisagreementamongjurorsconcerningtheweightorcredibilityoftheevidence,the
+10 assessment of witness testimony, or what constitutes a reasonable doubt does not constitute
+11 deliberationmisconduct.
+12 (c) If an allegation of deliberation misconduct arises during deliberations, the presiding
+13 justice shall conduct a narrow, on-the-record inquiry of the juror or foreperson outside the presence
+14 of the remaining jurors. The court shall take care not to inquire into or invade the legitimate
+15 deliberativethoughtsoropinionsofthejurorsconcerningtheevidence.
+16 III. Before making a substitution, the presiding justice shall make a finding on the record
+17 that deliberation misconduct occurred and that the substitution will not cause prejudice to any
+18 party. The presiding justice shall instruct the jury to recommence deliberations anew and shall give
+19 the jury such other supplemental instructions as may be appropriate. The jury shall then renew its
+20 deliberationswiththealternatejuror.
+21 4 Repeal. RSA 519:23-a, relative to the right of the accused in criminal proceedings to inform
+22 the jury of its right to judge the facts and the application of the law in relation to the facts in
+23 controversy,isrepealed.
+24 5 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0141
+12/01/2026
+HB 111-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to jury nullification, juror instructions, and the removal of jurors
+for certain misconduct.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillhasatotalfiscalimpactoflessthan$10,000infiscalyear2028toreviseandmodifyjurorinstructions,
+forms,manuals,proceduresandthebailcommissionershandbook.
+SOURCE(S)
+JudicialBranch

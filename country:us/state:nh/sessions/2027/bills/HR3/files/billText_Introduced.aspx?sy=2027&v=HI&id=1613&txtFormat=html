@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HR3 &#x2014; Introduced - NH General Court</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0.75rem 0.75rem 2rem;
+            background: #f2f2f2;
+            color: #000;
+        }
+        .doc-header, .doc-note {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 0.75rem;
+            max-width: 52rem;
+            margin: 0 auto 0.75rem;
+        }
+        .doc-header h1 { font-size: 1.05rem; color: #003366; margin: 0 0 0.25rem; }
+        .doc-header a { color: #000080; }
+        .doc-header a:hover { text-decoration: underline; }
+        .doc-note { border-left: 4px solid #c00; padding: 0.5rem 0.75rem; background: #fff; }
+        .bill-text { max-width: 52rem; margin: 0 auto; background: #fff; padding: 1.5rem; overflow-x: auto; }
+        /*
+            The stored text sets pixel widths (a 648px table in places). Overriding them
+            lets the document reflow at narrow widths, which 1.4.10 requires; anything that
+            genuinely cannot shrink scrolls inside .bill-text rather than the whole page.
+        */
+        .bill-text table { max-width: 100% !important; width: auto !important; }
+        .bill-text img { max-width: 100%; height: auto; }
+        .bill-text pre { white-space: pre-wrap; font-family: "Century Schoolbook", Georgia, serif; }
+        .skip-link { position: absolute; left: -9999px; top: 0; background: #fff; padding: 0.5rem 0.75rem; border: 2px solid #000080; }
+        .skip-link:focus { left: 0.5rem; }
+        :focus-visible { outline: 3px solid #000080; outline-offset: 2px; }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .doc-header, .skip-link { display: none; }
+            .bill-text { max-width: none; padding: 0; }
+        }
+    </style>
+        <style>
+			.cs2A4A7CB2{text-align:center;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.cs4306042E{color:#000000;background-color:transparent;font-family:Calibri;font-size:11pt;font-weight:bold;font-style:normal;}
+			.cs2654AE3A{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.csC8F6D76{color:#000000;background-color:transparent;font-family:Calibri;font-size:11pt;font-weight:normal;font-style:normal;}
+			.cs911CECB5{text-align:left;margin:0pt 0pt 0pt 18pt;list-style-type:decimal;color:#000000;background-color:transparent;font-family:Calibri;font-size:11pt;font-weight:normal;font-style:normal}
+		</style>
+</head>
+<body>
+    <a class="skip-link" href="#text">Skip to bill text</a>
+
+    <div class="doc-header">
+        <h1>HR3 &#x2014; Introduced</h1>
+        <p>
+            <a href="/bill_status/legacy/bs2016/default.aspx">New Bill Status Search</a>
+        </p>
+    </div>
+
+        <main id="text" class="bill-text">
+
+		<p class="cs2A4A7CB2"><span class="cs4306042E">&nbsp;</span></p><p class="cs2A4A7CB2"><span class="cs4306042E">HOUSE RESOLUTION NO. 3</span></p><p class="cs2A4A7CB2"><span class="cs4306042E">&nbsp;</span></p><p class="cs2654AE3A"><span class="csC8F6D76">RESOLVED, that the following policy be established for the distribution of House calendars and journals, bills and resolutions to members of the General Court and state departments:</span></p><ol start="1" style="margin-top:0;margin-bottom:0;">
+			<li class="cs911CECB5"><span class="csC8F6D76">Every citizen is entitled, free of charge, to one copy of any publication at the legislative counter or to have the publication mailed to that person upon individual request for one such copy.</span></li><li class="cs911CECB5"><span class="csC8F6D76">Persons requesting copies for the entire session will be charged a fee sufficient to cover postage, envelopes and handling.&nbsp; Such fees may be prorated when service is received for portions of the session only.&nbsp; All fees are payable in advance.&nbsp; The subscriber list may be submitted for legislative accounting and auditing purposes, but is not for publication or sale.</span></li><li class="cs911CECB5"><span class="csC8F6D76">All fees charged for publications in accordance with this resolution shall be fixed with the approval of the Speaker, paid into the state treasury and credited to the legislative appropriation.</span></li></ol>
+		<p class="cs2654AE3A"><span class="csC8F6D76">&nbsp;</span></p><p class="cs2654AE3A"><span class="csC8F6D76">&nbsp;</span></p>        </main>
+</body>
+</html>

@@ -1,0 +1,105 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB135-FN-ASINTRODUCED
+2027SESSION
+27-1065
+07/05
+135-FN
+SENATEBILL
+ANACT directing the department of health and human services to establish a pilot
+program and commission a study on before-school, afterschool, and summer
+programsforchildreningradesK–5andmakinganappropriationtherefor.
+SPONSORS: Sen. Webber, Dist 2; Sen. Altschiller, Dist 24; Sen. Fenton, Dist 10; Sen. Harned,
+Dist 7; Sen. Long, Dist 20; Sen. McLaughlin, Dist 9; Sen. Telerski, Dist 13; Sen.
+Watters,Dist4;Rep.Paul,Straf.19
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Directs the department of health and human services to establish a primary school pilot
+programtosupporthigh-qualityafterschoolandsummerprogramming.
+II. Directs the department of health and human services to commission a study on access to
+before-school,afterschool,andsummerprogramsforchildreningradesK–5.
+III. Makes an appropriation to the department of health and human services to fund the
+primaryschoolpilotprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB135-FN-ASINTRODUCED
+27-1065
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT directing the department of health and human services to establish a pilot
+program and commission a study on before-school, afterschool, and summer
+programsforchildreningradesK–5andmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Department of Health and Human Services; Primary School Pilot Program.
+2 AmendRSA126-Abyinsertingaftersection4-ithefollowingnewsection:
+3 126-A:4-j PrimarySchoolPilotProgram.
+4 I. There is hereby established a primary school pilot program to support selected rural
+5 communities in delivering high-quality afterschool and summer programming. The program shall
+6 addressbothaccessandlocalcapacityforprimaryschoolprograms.
+7 II. Thepilotprogramshall:
+8 (a) Provide training and technical assistance to improve safety, inclusion, supportive
+9 relationships, engaging activities, family engagement, and programming quality for participating
+10 communities.
+11 (b) Provide funding for professional development technical assistance and evaluations.
+12 Professional development for staff shall be aligned with the department's administered out-of-school
+13 timecredentialsystem.
+14 (c) Be informed by the National AfterSchool Association's 10 core knowledge, skills, and
+15 competencycontentareas.
+16 III. The commissioner shall adopt rules, pursuant to RSA 541-A, to design and administer
+17 thepilotprograminaccordancewiththissection.
+18 IV. Notwithstanding any provision of law to the contrary, the department may receive
+19 monetary gifts, donations, grants, and bequests for the purpose of supporting the primary school
+20 pilotprogramestablishedunderthissection.
+21 V. Moneys distributed pursuant to this pilot program shall reflect program size, community
+22 needs, and barriers to entry such as transportation, affordability, and inclusion. The department
+23 shall assess participating communities' readiness, including potential providers, facilities, staffing,
+24 transportation,andpartnerships,priortoawardinganyfunding.
+25 2 Study Directive; Department of Health and Human Services. The department of health and
+26 human services shall commission a statewide study on access to before-school, afterschool, and
+27 summer programs for children in grades K–5. The department shall seek input from the child care
+28 advisory council, established pursuant to RSA 126-A:17, and solicit data and expertise from the
+29 department of education. The study shall look across program types, assess where families face
+
+SB135-FN-ASINTRODUCED
+-Page2-
+1 barriers, including cost, transportation, or limited availability, and recommend ways to close gaps to
+2 such barriers. The study shall give specific attention to rural communities. The department shall
+3 send acopyof its findings tothepresident of thesenate, thespeaker of thehouse of representatives,
+4 thesenateclerk,thehouseclerk,thegovernor,andthestatelibraryonorbeforeNovember1,2027.
+5 3 Appropriation; Department of Health and Human Services. There is hereby appropriated to
+6 the department of health and human services the sum of $1,500,000 for the fiscal year ending June
+7 30, 2028, and the sum of $1,500,000 for the fiscal year ending June 30, 2029, for the purpose of
+8 funding the department's primary school pilot program established in RSA 126-A:4-j. The governor
+9 is authorized to draw a warrant for said sums out of any money in the treasury not otherwise
+10 appropriated.
+11 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1065
+12/21/2026
+SB 135-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT directing the department of health and human services to establish a pilot
+program and commission a study on before-school, afterschool, and
+summer programs for children in grades K–5 and making an appropriation
+therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 12/02/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

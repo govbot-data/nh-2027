@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB106-ASINTRODUCED
+2027SESSION
+27-0980
+04/05
+106
+SENATEBILL
+ANACT relativetonetenergymeteringrateclassificationsforcommunityhosts.
+SPONSORS: Sen.McLaughlin,Dist9;Sen.Watters,Dist4;Sen.Webber,Dist2
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines a community host as an eligible customer-generator with no on-site
+consumption other than station service and requires electric distribution utilities to provide eligible
+community hosts access to qualifying rate classes without disqualification based on character of
+service.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB106-ASINTRODUCED
+27-0980
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetonetenergymeteringrateclassificationsforcommunityhosts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Limited Electrical Energy Producers Act Definitions; Community Host.
+2 AmendRSA362-A:1-abyinsertingafterparagraphII-fthefollowingnewparagraph:
+3 II-g. "Community host" means an eligible customer-generator with no on-site consumption
+4 exceptforstationservice.
+5 2 New Paragraph; Net Energy Metering; Rate Class Placement for Community Hosts. Amend
+6 RSA362-A:9byinsertingafterparagraphV-athefollowingnewparagraph:
+7 V-b. Each electric distribution utility shall offer a community host placement on a rate class
+8 where the electricity service charge is adjusted no more frequently than once every 6 months and
+9 shall not disqualify a community host from a particular rate class on the basis of character of
+10 service. A community host may select the rate class on which it is placed provided it is eligible for
+11 suchrateclass.
+12 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

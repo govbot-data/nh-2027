@@ -1,0 +1,87 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB16-FN-ASINTRODUCED
+2027SESSION
+27-0267
+07/05
+16-FN
+SENATEBILL
+ANACT appropriating funds to the law enforcement officers, professional firefighters, and
+emergency medical technicians career development, recruitment, and retention
+program.
+SPONSORS: Sen. Watters, Dist 4; Sen. Abbas, Dist 22; Sen. Chandley, Dist 11; Sen. Fenton,
+Dist 10; Sen. Gannon, Dist 23; Sen. Harned, Dist 7; Sen. Long, Dist 20; Sen.
+Perkins Kwoka, Dist 21; Sen. Prentiss, Dist 5; Sen. Rochefort, Dist 1; Rep.
+Burton,Straf.10
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill makes an appropriation to the law enforcement officers, professional firefighters, public
+safety telecommunicators and dispatchers, and emergency medical technicians career development,
+recruitment,andretentionprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB16-FN-ASINTRODUCED
+27-0267
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT appropriating funds to the law enforcement officers, professional firefighters, and
+emergency medical technicians career development, recruitment, and retention
+program.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation; Law Enforcement Officers, Professional Firefighters, Public Safety
+2 Telecommunicators and Dispatchers, and Emergency Medical Technicians Career Development,
+3 Recruitment, and Retention Program Fund. The sum of $1,200,000 for the biennium ending June
+4 30, 2029, is hereby appropriated to the law enforcement officers, professional firefighters, public
+5 safety telecommunicators and dispatchers, and emergency medical technicians career development,
+6 recruitment, and retention program fund established in RSA 188-F:72. The governor is authorized
+7 todrawawarrantforsaidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+8 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0267
+Revised12/22/2026
+SB 16-FN- Fiscal Note
+Bill As Introduced
+AN ACT appropriating funds to the law enforcement officers, professional
+firefighters, and emergency medical technicians career development,
+recruitment, and retention program.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillincludesageneralfundappropriationandwillincreasestateexpenditures.Theestimatedimpactsare
+outlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $1,200,000 $0
+FundingSource(s) GeneralFund
+GeneralFundFY2028-FY2029
+$1,200,000
+PotentialCosts $0
+DedicatedFundFY2028-FY3030
+Upto$1,200,000
+FundingSource(s) GeneralFund,RSA188-F:72Fund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill makes a general fund appropriation of $1,200,000 for the biennium ending June 30, 2029, to the law
+enforcement officers, professional firefighters, public safety telecommunicators and dispatchers, and
+emergency medical technicians career development, recruitment, and retention program fund ("fund"),
+establishedinRSA188-F:72.Thefundreceiveda$1,000,000appropriationinthe2023legislativesession(HB
+2). Approximately $750,000 was expended by the close of FY 2026 and the remainder is expected to be
+expended by the end of calendar year 2027. It is unknown how much of the $1,200,000 appropriation will be
+expendedineachfiscalyearfromthededicatedfundforprogrampurposes.
+SOURCE(S)
+CommunityCollegeSystemofNewHampshire

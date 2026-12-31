@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB119-FN-ASINTRODUCED
+2027SESSION
+27-0679
+05/08
+119-FN
+SENATEBILL
+ANACT making appropriations to the department of health and human services to
+supportcommunityhousingoptionsforindividualssufferingfrommentalillness.
+SPONSORS: Sen. Fenton, Dist 10; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Rep. N.
+Murphy,Hills.12
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill makes appropriations to the department of health and human services to support
+community mental health center housing grants and community mental health center supported
+housing programs. This bill also increases Medicaid reimbursement rates for community mental
+healthsupportivehousingprogramsforhighacuitypatients.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB119-FN-ASINTRODUCED
+27-0679
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT making appropriations to the department of health and human services to
+supportcommunityhousingoptionsforindividualssufferingfrommentalillness.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation;DepartmentofHealthandHumanServices;CommunityMentalHealthCenter
+2 Housing Grants. The sum of $2,000,000 for the fiscal year ending June 30, 2028, is appropriated to
+3 the department of health and human services to support existing mental health housing stocks.
+4 Said sum shall benonlapsing. The governor is authorized todraw awarrant for said sum out of any
+5 money in the treasury not otherwise appropriated. The department of health and human services
+6 shallissuearequestforgrantapplicationsforthepurposeofawardinghousinggrantstocommunity
+7 mental health centers. The department shall initiate the request for grant applications and grant
+8 disbursementbyDecember1,2027.
+9 2 Appropriation;DepartmentofHealthandHumanServices;CommunityMentalHealthCenter
+10 Supported Housing Programs. The sum of $2,000,000 for the fiscal year ending June 30, 2028, and
+11 thesumof$2,000,000forthefiscalyearendingJune30,2029,areappropriatedtothedepartmentof
+12 health and human services for community mental health center supported housing programs
+13 including community residences operated by community mental health centers designated under
+14 administrative rule He-M 425.03. Said sums shall be nonlapsing and used for the purpose of
+15 coveringnon-billableservices for supported communityhousing. The governor is authorized todraw
+16 awarrantforsaidsumsoutofanymoneyinthetreasurynototherwiseappropriated.
+17 3 Department of Health and Human Services; Rates for Community Mental Health Supportive
+18 Housing Programs for High Acuity Patients. The department of health and human services is
+19 directed to adjust the Medicaid reimbursement rates for community mental health center housing
+20 programs for high acuity individuals needing 24/7 support who otherwise might not be able to be
+21 discharged from New Hampshire hospital. The current rate of approximately $278 a day shall be
+22 increasedto$350adayandshallbeeligiblefora50percentfederalmatch.
+23 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0679
+12/21/2026
+SB 119-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT making appropriations to the department of health and human services to
+support community housing options for individuals suffering from mental
+illness.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/18/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

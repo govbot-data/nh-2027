@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB203 -ASINTRODUCED
+2027SESSION
+27-1087
+08/05
+203
+SENATEBILL
+ANACT requiring the New Hampshire state fire code to allow small multi-family
+dwellingstobeconstructedundertheresidentialbuildingcode.
+SPONSORS: Sen. Webber, Dist 2; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Watters,Dist4
+COMMITTEE: HousingandChildcare
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the state board of fire control to adopt fire and life-safety standards allowing
+certain small multifamily dwellings of up to 8 units to be newly constructed or created through
+conversionofexistingbuildingsundertheresidentialcode.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB203-ASINTRODUCED
+27-1087
+08/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring the New Hampshire state fire code to allow small multi-family
+dwellingstobeconstructedundertheresidentialbuildingcode.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Small Multifamily Dwelling Requirements. Amend RSA 153 by inserting after
+2 section10-dthefollowingnewsection:
+3 153:10-e SmallMultifamilyDwellings.
+4 I. Inthissection:
+5 (a) "Residential code" means the residential code adopted as part of the state building
+6 codeunderRSA155-A.
+7 (b) "Smallmultifamilydwelling"meansaresidentialbuildingthat:
+8 (1) Containsnotfewerthan3andnotmorethan8dwellingunits;
+9 (2) Containsnotmorethan3storiesabovegradeplane;
+10 (3) Containsnotmorethan8,000squarefeetofhabitablespace;and
+11 (4) Isnotatownhouse.
+12 II. The state board of fire control shall adopt rules under RSA 541-A establishing minimum
+13 fireandlife-safetyrequirementsforsmallmultifamilydwellingsandpermittingsuchdwellingstobe
+14 designedandconstructedinaccordancewiththeresidentialcode.
+15 III. Rules adopted under this section shall not impose requirements greater than those
+16 applicable to a one-family or two-family dwelling of comparable height and habitable area, except
+17 withrespectto:
+18 (a) Fire-resistance-ratedseparationsbetweendwellingunitsandcommonareas;
+19 (b) Smokealarms,carbonmonoxidealarms,occupantnotification,andrelatedlife-safety
+20 systems;and
+21 (c) Meansofegress.
+22 IV. Therulesunderthissectionshall:
+23 (a) Permitnewconstructionofsmallmultifamilydwellings.
+24 (b) Permittheconversionofexistingbuildingsintosmallmultifamilydwellings.
+25 (c) Provide that a small multifamily dwelling of not more than 2 stories may be
+26 constructed without an automatic sprinkler system if each dwelling unit is separated from every
+27 other dwelling unit and from common areas by not less than a one-hour fire-resistance-rated
+28 assembly.
+29 (d) Provide that a small multifamily dwelling of not more than 3 stories may be
+30 constructed if protected throughout by an automatic sprinkler system designed and installed in
+
+SB203 -ASINTRODUCED
+-Page2-
+1 accordance with NFPA 13D and each dwelling unit is separated from every other dwelling unit and
+2 fromcommonareasbynotlessthanaone-hourfire-resistance-ratedassembly.
+3 VI. A small multifamily dwelling constructed pursuant to this section shall not be required
+4 to comply with provisions applicable to larger multifamily occupancies except as expressly provided
+5 byrulesadoptedunderthissection.
+6 VII. Nothing in this section shall be construed to prohibit an owner from electing to
+7 construct a building in accordance with otherwise applicable provisions of the state building code or
+8 statefirecode.
+9 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

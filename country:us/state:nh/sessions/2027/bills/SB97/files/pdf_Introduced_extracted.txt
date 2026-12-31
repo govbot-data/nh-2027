@@ -1,0 +1,83 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB97-FN-ASINTRODUCED
+2027SESSION
+27-0625
+04/05
+97-FN
+SENATEBILL
+ANACT relative to the Peverly Hill Road Complete Streets Project and the release of
+certainconservationlandinthecityofPortsmouth.
+SPONSORS: Sen. Perkins Kwoka, Dist 21; Sen. McLaughlin, Dist 9; Sen. Watters, Dist 4; Rep.
+Sorensen,Rock.28;Rep.Cook,Rock.37
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Authorizes the release of certain conservation restrictions on land acquired by the city of
+Portsmouthunder theland conservationinvestment program for theconstructionof thePeverly Hill
+RoadCompleteStreetsProject.
+II. Authorizes additional transfers necessary to complete the project, subject to agreement
+between the city and the department of natural and cultural resources, and requires compensation
+tothestatefortransferredinterests.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB97-FN-ASINTRODUCED
+27-0625
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the Peverly Hill Road Complete Streets Project and the release of
+certainconservationlandinthecityofPortsmouth.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ReleaseofConservationRestrictions;PeverlyHillRoadCompleteStreetsProject.
+2 I. Notwithstanding any other provision of law to the contrary, and in the interest of public
+3 safety and welfare, the following interests in land acquired by the city of Portsmouth under the land
+4 conservation investment program, recorded at Rockingham County Registry of Deeds Book 2794,
+5 Page 683, are authorized to be released from conservation restriction for the purpose of the city of
+6 PortsmouthconstructingthePeverlyHillRoadCompleteStreetsProject:
+7 (a) Apermanentsidewalk easementof approximately1,527squarefeet andatemporary
+8 construction easement of approximately 4,922 square feet on the parcel identified on the City of
+9 PortsmouthTaxMapasMap255,Lot5.
+10 (b) A permanent sidewalk easement of approximately 987 square feet and a temporary
+11 construction easement of approximately 1,854 square feet on the parcel identified on the City of
+12 PortsmouthTaxMapasMap255,Lot3.
+13 II. The department of natural and cultural resources and the city of Portsmouth may agree
+14 to additional transfers under a signed memorandum of agreement that are necessary to ensure the
+15 completion of the Peverly Hill Road Complete Streets Project. The council on resources and
+16 development, established under RSA 162-C, shall be notified of any additional transfers within 60
+17 daysofexecution.
+18 III. Compensation due to the state shall be the full fair market value of the interests
+19 transferred under paragraphs I and II, as determined by an appraisal completed by an appraiser
+20 licensed in the state of New Hampshire and approved by the department of natural and cultural
+21 resources. Theappraisalshallalsobereviewedbythedepartmentindeterminingjustcompensation
+22 for such acquisitions. Alternative compensation in the form of replacement land may be accepted
+23 provided all parties owning an interest in the property agree to such terms. Any monetary
+24 compensation shall be deposited in the land conservation endowment fund administered by the
+25 council on resources and development pursuant to RSA 162-C:7 and used for the purposes of the
+26 landconservationinvestmentprogram.
+27 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0625
+12/18/2026
+SB 97-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the Peverly Hill Road Complete Streets Project and the release
+of certain conservation land in the city of Portsmouth.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill as it is awaiting information from the Department of
+Natural and Cultural Resources. The Department was contacted on 12/02/2026 for a fiscal note worksheet.
+Whencompleted,thefiscalnotewillbeforwardedtotheSenateClerk'sOffice.
