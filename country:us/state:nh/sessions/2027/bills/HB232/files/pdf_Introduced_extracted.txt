@@ -1,0 +1,100 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB232 -ASINTRODUCED
+2027SESSION
+27-0667
+07/05
+232
+HOUSEBILL
+ANACT enablingmunicipalitiestoadoptaresidentialmicro-farmpropertytaxcredit.
+SPONSORS: Rep.Mitchell,Carr.8;Rep.Norris,Coos1;Rep.Paul,Straf.19
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillenablesmunicipalitiestoadoptaresidentialmicro-farmpropertytaxcredit.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB232-ASINTRODUCED
+27-0667
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT enablingmunicipalitiestoadoptaresidentialmicro-farmpropertytaxcredit.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Residential Micro-Farm Tax Credit. Amend RSA 72 by inserting after
+2 section87thefollowingnewsubdivision:
+3 ResidentialMicro-FarmTaxCredit
+4 72:88 ResidentialMicro-FarmTaxCredit.
+5 I. Inthissection:
+6 (a) "Food production value" means the value, at prevailing retail prices, of food for
+7 human consumption, including fruits, vegetables, herbs, eggs, honey, maple syrup, meat, and milk,
+8 grown, raised, or produced on the micro-farm residence during the 12 months preceding April 1 of
+9 the tax year, whether sold, consumed by the household, donated to food pantries or through other
+10 charitableavenues,bartered,orgivenaway.
+11 (b) "Micro-farm residence" means the real estate which the owner claiming the credit
+12 occupies as the owner's principal place of abode, together with any land and buildings appurtenant
+13 thereto, including manufactured housing if used as such abode, consisting of less than 10 acres, no
+14 partofwhichislandclassifiedunderRSA79-A.
+15 II. AtownorcitymayadoptorrescindthecreditunderthissectionbytheprocedureinRSA
+16 72:27-a.
+17 III. The credit shall be $2 for each $1 of food production value of the micro-farm residence,
+18 butshallnotexceed$500.
+19 IV. The credit shall be subtracted each year from the property tax on the micro-farm
+20 residence. No more than one credit shall be granted on the same micro-farm residence in any tax
+21 year.
+22 V. No person shall be entitled to the credit under this section for any tax year unless the
+23 person has filed with the selectmen or assessors, on or before April 15 of that year, an annual
+24 worksheet signed under penalty of perjury, on a form approved and provided by the commissioner of
+25 revenue administration, demonstrating qualification for the credit. The annual worksheet shall be
+26 treated as an application for purposes of investigation, decision, and notice by the selectmen or
+27 assessors under RSA 72:34, and appeals shall be governed by RSA 72:34-a. An annual worksheet
+28 filedafterApril15maybereceivedinthemannerprovidedinRSA72:33,I-a.
+29 2 Resident Taxes; Procedure for Adoption, Modification, or Rescission. Amend the introductory
+30 paragraphofRSA72:27-a,Itoreadasfollows:
+31 I. Any town or city may adopt the provisions of RSA 72:28, RSA 72:28-b, RSA 72:29-a, RSA
+
+HB232 -ASINTRODUCED
+-Page2-
+1 72:35, RSA 72:37, RSA 72:37-b, RSA 72:38-b, RSA 72:39-a, RSA 72:62, RSA 72:66, RSA 72:70, RSA
+2 72:76,RSA72:82,RSA72:85,[or]RSA72:87,orRSA72:88inthefollowingmanner:
+3 3 ResidentTaxes;Definitions. AmendRSA72:29,VItoreadasfollows:
+4 VI. For purposes of RSA 72:28, 28-b, 28-c, 29-a, 30, 31, 32, 33, 35, 36-a, 37, 37-a, 37-b, 38-a,
+5 39-a, 62, 66, [and] 70, and 88, the ownership of real estate, as expressed by such words as "owner,"
+6 "owned" or "own," shall include those who have placed their property in a grantor/revocable trust or
+7 whohaveequitabletitleorthebeneficialinterestforlifeinthesubjectproperty.
+8 4 Resident Taxes; Application for Exemption or Tax Credit. Amend the introductory paragraph
+9 ofRSA72:33,Itoreadasfollows:
+10 I. No person shall be entitled to the exemptions or tax credits provided by RSA 72:28, 28-b,
+11 28-c, 29-a, 30, 31, 32, 35, 36-a, 37, 37-a, 37-b, 38-b, 39-b, 62, 66, [and] 70, and 88 unless the person
+12 has filed with the selectmen or assessors, by April 15 preceding the setting of the tax rate, a
+13 permanent application therefor, signed under penalty of perjury, on a form approved and provided
+14 by the commissioner of revenue administration, showing that the applicant is the true and lawful
+15 owner of the property on which the exemption or tax credit is claimed and that the applicant was
+16 dulyqualifieduponApril1oftheyearinwhichtheexemptionortaxcreditisfirstclaimed,or,inthe
+17 case of financial qualifications, that the applicant is duly qualified at the time of application. The
+18 formshallincludethefollowingandsuchotherinformationdeemednecessarybythecommissioner:
+19 5 Resident Taxes; Appeal From Refusal to Grant Exemption, Deferral, or Tax Credit. Amend
+20 RSA72:34-atoreadasfollows:
+21 72:34-a Appeal From Refusal to Grant Exemption, Deferral, or Tax Credit. Whenever the
+22 selectmenorassessorsrefusetograntanapplicantanexemption,deferral,ortaxcredittowhichthe
+23 applicant may be entitled under the provisions of RSA 72:23, 23-d, 23-e, 23-f, 23-g, 23-h, 23-i, 23-j,
+24 23-k,28, 28-b, 28-c, 29-a,30, 31, 32, 35,36-a, 37, 37-a, 37-b,38-a, 38-b, 39-a, 39-b,41, 42, 62, 66, [or]
+25 70, or 88 the applicant may appeal in writing, on or before September 1 following the date of notice
+26 oftaxunder RSA72:1-d, totheboard of taxand land appeals or thesuperior court, whichmayorder
+27 anexemption,deferral,ortaxcredit,oranabatementifataxhasbeenassessed.
+28 6 ResidentTaxes;Interpretations;Rules. AmendRSA72:36,Itoreadasfollows:
+29 I. The commissioner's interpretation of RSA 72:28, 72:28-b, 72:28-c, 72:29, 72:29-a, 72:30,
+30 72:31, 72:32, 72:33, 72:34, 72:34-a, 72:35, 72:36-a, 72:37, 72:37-a, 72:37-b, 72:38-a, 72:38-b, 72:39-a,
+31 72:39-b,72:41,72:62,72:66,72:70;72:85,[and]72:87,and72:88;and
+32 7 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

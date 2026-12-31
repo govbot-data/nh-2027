@@ -1,0 +1,126 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB205-FN-A-ASINTRODUCED
+2027SESSION
+27-0005
+07/05
+205-FN-A
+HOUSEBILL
+ANACT requiring all revenue raised under the statewide education property tax to be
+depositedintheeducationtrustfundandsettinganequalizedstatewidetaxrate.
+SPONSORS: Rep.J.Wheeler,Hills.33;Rep.Maggiore,Rock.23;Rep.L.Parshall,Ches.16
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires all revenue raised from the statewideeducationpropertytax tobedeposited in
+theeducationtrustfundandsetsanequalizedstatewidetaxrate.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB205-FN-A-ASINTRODUCED
+27-0005
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring all revenue raised under the statewide education property tax to be
+depositedintheeducationtrustfundandsettinganequalizedstatewidetaxrate.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Assessment of Education Tax; Commissioner's Warrant. Amend RSA 76:8, II to read as
+2 follows:
+3 II. The commissioner shall issue a warrant under the commissioner's hand and official seal
+4 for the amount computed in paragraph I to the selectmen or assessors of each municipality by
+5 December 15 directing them to assess such sum and [pay it to the municipality for the use of the
+6 school district or districts] transmit the amount collected to the state treasurer for deposit in
+7 the educationtrust fundcreated pursuantto RSA198:39. Suchsums shallbeassessedat such
+8 times as may be prescribed for other taxes assessed by such selectmen or assessors of the
+9 municipality.
+10 2 EducationTax. AmendRSA76:3toreadasfollows:
+11 76:3 Education Tax. Beginning July 1, [2005,] 2027, and every fiscal year thereafter, the
+12 commissionerofthedepartmentofrevenueadministrationshallsettheeducationtaxrateat[alevel
+13 sufficient to generate revenue of $363,000,000] a rate of $5.00 per $1,000 of property valuation
+14 when imposed on all persons and property taxable pursuant to RSA 76:8, except property subject to
+15 taxunder RSA 82and RSA 83-F. The educationproperty taxrate shall beeffective for the following
+16 fiscal year. [The rate shall be set to the nearest 1/2 cent necessary to generate the revenue required
+17 inthissection.]
+18 3 Repeal. RSA198:41,I(b),relativetodeterminationofeducationgrants,isrepealed.
+19 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0005
+12/22/2026
+HB 205-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring all revenue raised under the statewide education property tax to
+be deposited in the education trust fund and setting an equalized statewide
+tax rate.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable
+$1.51Billion Increase-Similar
+Revenue $0 $0
+Increase Magnitude
+toFY2029
+RevenueFund(s) EducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+Indeterminable
+Decrease-
+$28.3Million
+PotentialCosts $0 $0 Similar
+Decrease
+Magnitude
+toFY2029
+FundingSource(s) EducationTrustFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable
+Decrease-
+$28.3Million
+LocalRevenue $0 $0 Similar
+Decrease
+Magnitude
+toFY2029
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+ThisbillmodifieshowtheStatewideEducationPropertyTax(SWEPT)iscalculated,collected,andaccounted
+forinthedeterminationofstateeducationgrantsasfollows:
+ Requires all SWEPT revenue be remittedto the state for depositin the Education Trust Fund (ETF).
+Under current law, SWEPT revenue is raised and retained locally as part of the state education
+fundingformula.
+
+ Sets the SWEPT rate at $5.00 per $1,000 of property valuation (assumed to be equalized property
+valuationforthepurposeofthisfiscalnote).
+ Repeals RSA 198:41, I(b), relative to the SWEPT component of the determination of state adequacy
+grants.
+ Effectively eliminates the ability for municipalities to retain “excess SWEPT”. The term “excess
+SWEPT”isassumedtobetheamountofamunicipality’sSWEPTcollectionthatexceedstheamount
+ofitscalculatedcostofanopportunityforanadequateeducation.
+The Department of Revenue Administration issued the tax year 2027 SWEPT warrants on September 15,
+2026.Forpurposesofthisfiscalnote,itisassumedthechangeswillfirstapplytotaxyear2028(FY2029).
+Based on the Department of Education’s FY 2029 adequacy estimates and the April 1, 2025, equalized
+property valuation of approximately $374.4 billion used to set the tax year 2027 SWEPT rate, this bill would
+havethefollowingimpactonstaterevenueandexpenditures,andlocalschooldistrictrevenue:
+ StateETFexpendituresandlocalschooldistrictrevenue,relativetoadequateeducationgrants,would
+decrease by approximately $28.3 million per year. This is entirely due to municipalities no longer
+retaining“excessSWEPT”.
+ State revenue, relative to SWEPT, would increase by approximately $1.51 billion dollars per year.
+Under current law, approximately $363 million is raised per year and this bill would generate
+approximately$1.872billionperyear.
+Under this bill, SWEPT revenue would be deposited into the ETF and available to fund any statutorily
+authorized purpose of the ETF, with no requirement that such revenue be used to provide additional aid to
+schooldistrictsorreducelocalpropertytaxes.
+SOURCE(S)
+DepartmentofEducationandDepartmentofRevenueAdministration

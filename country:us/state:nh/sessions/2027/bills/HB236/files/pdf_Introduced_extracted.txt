@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB236 -ASINTRODUCED
+2027SESSION
+27-0710
+02/09
+236
+HOUSEBILL
+ANACT relative to the registered voter threshold required to request a secret ballot at a
+townmeeting.
+SPONSORS: Rep.Balboni,Rock.38;Rep. Moody,Rock.24;Rep. Colby,Merr.9;Rep. Maggiore,
+Rock.23
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the present registered voter threshold to request a secret ballot at a town
+meeting.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB236-ASINTRODUCED
+27-0710
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the registered voter threshold required to request a secret ballot at a
+townmeeting.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ConductofVoting;SecretBallot. AmendRSA40:4-atoreadasfollows:
+2 40:4-a SecretBallot.
+3 I.(a) At any meeting of a town with a population of more than 500, [5] 25 voters who are
+4 present may make a request in writing prior to a vote by voice vote or division vote that the vote be
+5 taken by secret written ballot. Upon receiving such a request, the moderator shall conduct the vote
+6 bysecret"yes-no"ballot.
+7 (b) Notwithstanding any other provision of law, on the request of [5] 10 voters who are
+8 present, the moderator shall conduct a recount on any vote taken by secret written ballot under
+9 subparagraph (a). The recount shall take place immediately following public announcement of the
+10 vote taken providing that the vote margin is not more than 10 percent of the total vote cast. There
+11 shallbenofeerequiredforarecountunderthissection.
+12 II. At any meeting of a town of a population 500 or less, [3] 5 voters who are present may
+13 requestsecretballotingorrecountingasprovidedinparagraphI.
+14 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

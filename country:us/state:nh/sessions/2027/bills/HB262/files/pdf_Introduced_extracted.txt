@@ -1,0 +1,230 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB262-FN-ASINTRODUCED
+2027SESSION
+27-1195
+09/05
+262-FN
+HOUSEBILL
+ANACT legalizingcannabisforpersons21yearsofageorolder.
+SPONSORS: Rep.A.Murray,Hills.20
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilllegalizesthepossessionanduseofcannabisforpersons21yearsofageandolder.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB262-FN-ASINTRODUCED
+27-1195
+09/
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT legalizingcannabisforpersons21yearsofageorolder.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Use of Cannabis for Therapeutic Purposes; Prohibitions and Limitations. Amend RSA 126-
+2 X:3,VItoreadasfollows:
+3 VI. Anyqualifyingpatientordesignatedcaregiverwhosellscannabistoanotherpersonwho
+4 is not a qualifying patient or designated caregiver under this chapter shall [be subject to the
+5 penaltiesspecifiedinRSA318-B:26,IX-a,shall]havehisorherregistryidentificationcardrevoked[,
+6 andshallbesubjecttootherpenaltiesasprovidedinRSA318-B:26].
+7 2 Purity Branding of Food; Drugs, Devices, and Misbranding. Amend RSA 146:6, IV to read as
+8 follows:
+9 IV. If it is for use by man and contains any quantity of the narcotic or hypnotic substance
+10 alpha-eucaine, barbituric acid, beta-eucaine, bromal, [cannabis,] carbromal, chloral, coca, cocaine,
+11 codeine, heroin, [marihuana,] morphine, opium, paraldehyde, peyote, or sulphonmethane, or any
+12 chemical derivative of such substance, which derivative has been by the commissioner after
+13 investigation found to be, and by regulation designated as, habit-forming, unless its label bears the
+14 name and quantity or proportion of such substance or derivative and in juxtaposition therewith the
+15 statement"Warning-MayBeHabitForming."
+16 3 DelinquentChildren;Definitions. AmendRSA169-B:2,IVtoreadasfollows:
+17 IV. "Delinquent" means a person who has committed an offense before reaching the age of
+18 18 years which would be a felony or misdemeanor under the criminal code of this state if committed
+19 by an adult, [or which is a violation of RSA 318-B:2-c, II or III,] or is a violation of RSA 318-B:26,
+20 IX-b, and is expressly found to be in need of counseling, supervision, treatment, or rehabilitation as
+21 a consequence thereof. No person under 13 years of age shall be subject to proceedings under this
+22 chapter unless such person has committed a violent crime as defined in RSA 169-B:35-a, I(c). This
+23 provisionshallnotbeconstruedtolimitthefilingofapetitionforanyminorchildunderRSA169-D.
+24 4 AlcoholorDrugImpairment;PossessionofDrugs. AmendRSA265-A:43toreadasfollows:
+25 265-A:43 Possession of Drugs. Any person who drives on any way a vehicle while knowingly
+26 having in his or her possession or in any part of the vehicle a controlled drug or controlled drug
+27 analog in violation of the provisions of RSA 318-B shall be guilty of a misdemeanor, and his or her
+28 license shall be revoked or his or her right to drive denied for a period of 60 days and at the
+29 discretion of the court for a period not to exceed 2 years. [This section shall not apply to the
+30 possession of marijuana or hashish as provided in RSA 318-B:2-c, or a personal-use amount of a
+31 regulatedmarijuana-infusedproductasdefinedinRSA318-B:2-c,I(b).]
+
+HB262-FN-ASINTRODUCED
+-Page2-
+1 5 ControlledDrugAct;Definitions. AmendRSA318-B:1,XVIItoreadasfollows:
+2 XVII. "Narcotic drugs" means cocaine-type and morphine-type drugs, and other drugs
+3 [other than cannabis-type] regulated under the Comprehensive Drug Abuse Prevention and Control
+4 Actof1970.
+5 6 ControlledDrugAct;Definitions. AmendRSA318-B:1,XXtoreadasfollows:
+6 XX. "Other stimulant and depressant drugs" means controlled drugs other than
+7 amphetamine-type, barbiturate-type, [cannabis-type,] cocaine-type, hallucinogenics, and morphine-
+8 type which are found to exert a stimulant and depressant effect upon the higher functions of the
+9 centralnervoussystemandwhicharefoundtohaveapotentialforabuse.
+10 7 ControlledDrugAct;Penalties. AmendRSA318-B:26,I(b)(6)-(7)toreadasfollows:
+11 (6) [Marijuana in a quantity of 5 pounds or more including any adulterants or
+12 dilutants,orhashishinaquantityofonepoundormoreincludinganyadulterantsanddilutants;
+13 (7)] Flunitrazepaminaquantityof500milligramsormore.
+14 8 ControlledDrugAct;Penalties. AmendRSA318-B:26,I(c)(5)-(6)toreadasfollows:
+15 (5) [Marijuana in a quantity of one ounce or more including any adulterants or
+16 dilutants,orhashishinaquantityof5gramsormoreincludinganyadulterantsordilutants;
+17 (6)] Flunitrazepaminaquantityoflessthan500milligrams;
+18 9 ControlledDrugAct;Penalties. AmendRSA318-B:26,III(a)toreadasfollows:
+19 (a) [Except as provided in RSA 318-B:2-c,] Controls any premises or vehicle where he or
+20 sheknowsacontrolleddrugoritsanalogisillegallykeptordeposited;
+21 10 ControlledDrugAct;Penalties. AmendRSA318-B:26,XIIItoreadasfollows:
+22 XIII. Any person who violates any provision of this chapter shall be fined a minimum of
+23 $350 for a first offense and $500 for a second or subsequent offense, except that any person who
+24 violates the provisions of RSA 318-B:26, II(c) or RSA 318-B:26, II(d) shall be fined $350. [This
+25 paragraphshallnotapplytoviolationsofRSA318-B:2-c.]
+26 11 NewParagraphs;ControlledDrugAct;PenaltyforJuvenilePossessionofMarijuana. Amend
+27 RSA318-B:26byinsertingafterparagraphIX-bthefollowingnewparagraphs:
+28 IX-c. Any person under 18 years of age who is in possession of marijuana shall be referred
+29 for a substance misuse assessment pursuant to RSA 169-B:21 and the case shall be processed as a
+30 juvenilecaseunderRSA169-B.
+31 IX-d. Except as provided in paragraph IX-c, any person under 21 years of age who possesses
+32 orusesmarijuanashallbeguiltyofaviolation.
+33 IX-e. Anypersonwhousesmarijuanainapublicplaceshallbeguiltyofaviolation.
+34 12 ControlledDrugAct;Penalties. AmendRSA318-B:26,XItoreadasfollows:
+35 XI. Anypersonwhoviolatesanyprovisionofthischapterforwhichapenaltyisnotprovided
+36 byparagraphsIthrough[IX]IX-e shallbeguiltyofaclassBfelonyifanaturalperson,orguiltyof a
+37 felonyifanyotherperson.
+
+HB262-FN-ASINTRODUCED
+-Page3-
+1 13 ControlledDrugAct;PriorOffenses. AmendRSA318-B:27toreadasfollows:
+2 318-B:27 Prior Offenses. In the case of any person charged with a violation of any provision of
+3 this chapter or RSA 318-D, who has previously been convicted of a misdemeanor or felony level
+4 violation of the laws of the United States or any state, territory or the District of Columbia relating
+5 to controlled drugs as defined in this chapter, such previous conviction shall be deemed a prior
+6 offense. Apriorconvictionforaviolationleveloffenseshallnotbedeemedaprioroffense[,except as
+7 providedinRSA318-B:2-c,V(a)].
+8 14 ModelDrugDealerLiabilityAct;DefinitionofIllegalDrug. AmendRSA318-C:4,Itoreadas
+9 follows:
+10 I. "Illegal drug" means any drug which is a schedule I-IV drug under RSA 318-B, the
+11 possession, use, manufacture, sale, or transportation of which is not otherwise authorized
+12 bylaw.
+13 15 Model Drug Dealer Liability Act; Marijuana References Deleted. Amend RSA 318-C:4, V-
+14 VIIItoreadasfollows:
+15 V. "Level 1 offense" means possession of 1/4 ounce or more, but less than 4 ounces, or
+16 distribution of less than one ounce of an illegal drug [other than marijuana, or possession of one
+17 poundormoreor25plantsormore,butlessthan4poundsor50plants,ordistributionofmorethan
+18 1/2poundbutlessthanonepoundofmarijuana].
+19 VI. "Level 2 offense" means possession of 4 ounces or more, but less than 8 ounces, or
+20 distributionofoneounceormore,butlessthan2ounces,ofanillegaldrug[otherthanmarijuana,or
+21 possession of 4 pounds or more or 50 plants or more but less than 8 pounds or 75 plants or
+22 distributionofonepoundormorebutlessthan5poundsofmarijuana].
+23 VII. "Level 3 offense" means possession of 8 ounces or more, but less than 16 ounces, or
+24 distribution of 2 ounces or more, but less than 4 ounces, of an illegal drug [other than marijuana, or
+25 possession of 8 pounds or more or 75 plants or more, but less than 16 pounds or 100 plants, or
+26 distributionof5poundsormorebutlessthan10poundsofmarijuana].
+27 VIII. "Level 4 offense" means possession of 16 ounces or more or distribution of 4 ounces or
+28 more of an illegal drug [other than marijuana, or possession of 16 pounds or more or 100 plants or
+29 moreordistributionof10poundsormoreofmarijuana].
+30 16 WiretappingandEavesdropping;Definitions. AmendRSA570-A:1,XItoreadasfollows:
+31 XI. "Organized crime" means the unlawful activities of the members of a highly organized,
+32 disciplined association engaged in supplying illegal goods and services, including but not limited to
+33 homicide,gambling,prostitution,narcotics,[marijuana]orotherdangerousdrugs,bribery,extortion,
+34 blackmailandotherunlawfulactivitiesofmembersofsuchorganizations.
+35 17 Wiretapping and Eavesdropping; Authorization for Interception of Telecommunication.
+36 AmendRSA570-A:7toreadasfollows:
+37 570-A:7 Authorization for Interception of Telecommunications or Oral Communications. The
+
+HB262-FN-ASINTRODUCED
+-Page4-
+1 attorney general, deputy attorney general, or a county attorney, upon the written approval of the
+2 attorney general or deputy attorney general, may apply to a judge of competent jurisdiction for an
+3 order authorizing or approving the interception of telecommunications or oral communications, and
+4 such judge may grant, in conformity with RSA 570-A:9, an order authorizing or approving the
+5 interception of telecommunications or oral communications by investigative or law enforcement
+6 officershavingresponsibilityfortheinvestigationoftheoffensesastowhichtheapplicationismade,
+7 whensuchinterceptionmayprovide,orhasprovided,evidenceofthecommissionoforganizedcrime,
+8 asdefinedinRSA570-A:1,XI,orevidenceofthecommissionoftheoffensesofhomicide,kidnapping,
+9 gambling, theft as defined in RSA 637, corrupt practices as defined in RSA 640, child sexual abuse
+10 images under RSA 649-A, computer pornography and child exploitation under RSA 649-B, criminal
+11 conductinviolationofthesecuritieslaw,asdefinedinRSA421-B:5-501,RSA421-B:5-502,RSA421-
+12 B:5-502-A, RSA 421-B:5-505, RSA 421-B:5-506, and RSA 421-B:5-508, criminal conduct in violation
+13 of the security takeover disclosure laws, as defined in RSA 421-A:3, 421-A:7, 421-A:8, 421-A:11, and
+14 421-A:13, robbery as defined in RSA 636:1, arson as defined in RSA 634:1, hindering apprehension
+15 or prosecution as defined in RSA 642:3, tampering with witnesses and informants as defined in RSA
+16 641:5, aggravated felonious sexual assault as defined in RSA 632-A:2, felonious sexual assault as
+17 defined in RSA 632-A:3, escape as defined in RSA 642:6, bail jumping as defined in RSA 642:8,
+18 insurancefraudasdefinedinRSA638:20,dealinginnarcoticdrugs,[marijuana,]orotherdangerous
+19 drugs, hazardous waste violations under RSA 147-A:4, I, or any conspiracy to commit any of the
+20 foregoingoffenses.
+21 18 Deletion of Cannabis from Controlled Drug Schedule. Notwithstanding RSA 318-B:1-a, and
+22 not more than 30 days after the effective date of this act, the commissioner of the department of
+23 health and human services shall delete cannabis from the schedule of controlled drugs which are
+24 subjecttoRSA318-B.
+25 19 Annulment of Existing Cannabis-Related Criminal Convictions and Sentences.
+26 Notwithstanding RSA 651:5, or any other provision of law to the contrary, any person convicted or
+27 sentenced to imprisonment for a cannabis-related offense, or who is serving a sentence for a
+28 cannabis-related offense as of the effective date of this act shall have his or her conviction or
+29 sentence of imprisonment annulled by the sentencing court on the effective date of this act. Any
+30 person who has been arrested for a cannabis-related offense as of the effective date of this act shall
+31 havethecriminalchargesdismissedontheeffectivedateofthisact.
+32 20 State Enforcement of Federal Cannabis Laws Prohibited. As of the effective date of this act,
+33 no state, county, or local law enforcement agency shall enforce any federal law prohibiting the
+34 manufacture,processing,possession,sale,transfer,oruseofcannabis.
+35 21 Repeal. Thefollowingarerepealed:
+36 I. RSA 167:7-b, II(g), relative to prohibiting the use of electronic benefits cards at a
+37 marijuanadispensary.
+
+HB262-FN-ASINTRODUCED
+-Page5-
+1 II. RSA318-B:1,IV,relativetothedefinitionofcannabis-typedrug.
+2 III. RSA 318-B:1, X-a(g), relative to separation gins and sifters for cleaning and refining
+3 marijuana.
+4 IV. RSA318-B:2-c,relativetopersonalpossessionofmarijuana.
+5 V. RSA318-B:2-d,relativetopleabymailforviolationsofpersonalpossessionofmarijuana.
+6 VI. RSA318-B:2-e,relativetonegligentstorageofmarijuana-infusedproducts.
+7 VII. RSA 318-B:9, VI, relative to a pharmacist's authority to dispense cannabis-type drugs
+8 pursuanttoaphysician'sprescription.
+9 VIII. RSA318-B:26,II(c)-(d),relativetothepenaltiesforpossessionoruseofmarijuana.
+10 22 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1195
+12/14/2026
+HB 262-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT legalizing cannabis for persons 21 years of age or older.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

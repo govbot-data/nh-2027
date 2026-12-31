@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB221 -ASINTRODUCED
+2027SESSION
+27-0441
+11/07
+221
+HOUSEBILL
+ANACT directingcertainlandlordstoreporttimelyrentalpaymentstocreditbureaus.
+SPONSORS: Rep. Selig, Straf. 10; Rep. Howland, Straf. 20; Rep. Rung, Hills. 12; Rep. Newell,
+Ches.4;Rep.Schultz,Merr.29;Rep.Butler,Straf.12;Rep.Wyman,Straf.8;Rep.
+Margeson,Hills.24
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires landlords who own or manage a certain number of units to report on-time
+rentalpaymentstoatleastonenationwideconsumerreportingagency.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB221-ASINTRODUCED
+27-0441
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT directingcertainlandlordstoreporttimelyrentalpaymentstocreditbureaus.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Consumer Credit Reporting; Reporting Rental Payments. Amend RSA 359-B by
+2 insertingaftersection4-athefollowingnewsection:
+3 359-B:4-b ReportingRentalPayments.
+4 I. Inthissection:
+5 (a) "Landlord” means a person and their employees, property managers, officers, or
+6 agents who rent or lease a rental unit to another person, including space in a manufactured housing
+7 park regulated by RSA 205-A or in manufactured housing, but not including units rented or leased
+8 forvacationorrecreationalpurposes.
+9 (b) "Tenant"shallhavethesamemeaningasRSA540-A:5,III.
+10 (c) "Rentalunit"shallhavethesamemeaningasRSA540-A:5,IV.
+11 (d) "Consumer reporting agency" shall have the same meaning as 15 U.S.C.A. Section
+12 1681a(f).
+13 (e) "Nationwide consumer reporting agency" shall have the same meaning as 15
+14 U.S.C.A.Section1681a(p).
+15 II. Landlords who own or manage 10 or more rental units shall report the tenant’s on-time
+16 rental payment information to at least one nationwide consumer reporting agency, or any other
+17 consumer reporting agency so long as that agency resells or otherwise furnishes rental payment
+18 informationtoanationwideconsumerreportingagency.
+19 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

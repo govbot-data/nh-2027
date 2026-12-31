@@ -1,0 +1,71 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB247 -ASINTRODUCED
+2027SESSION
+27-0772
+11/05
+247
+HOUSEBILL
+ANACT relativetoanemployee'sunusedearnedtime.
+SPONSORS: Rep. Cahill, Rock. 10; Rep. Fitzgerald, Hills. 2; Rep. M. Pearson, Rock. 34; Rep.
+Rung,Hills.12
+COMMITTEE: Labor,IndustrialandRehabilitativeServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrequiresemployerstopayemployeesforunusedearnedtime.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB247-ASINTRODUCED
+27-0772
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoanemployee'sunusedearnedtime.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Day's Work; Days of Rest; Unused Earned Time. Amend RSA 275 by inserting
+2 aftersection35thefollowingnewsection:
+3 275:35-a UnusedEarnedTime. Anemployerthatemploys15ormoreemployeesandofferspaid
+4 earnedtimetosuchemployeesshall:
+5 I. Inform employees in writing of any policy regarding accrual or use of unused earned time
+6 andanylimitsonaccrualoruse. Intheabsenceofanaccrualsystem,earnedtimeshallbepaidona
+7 proratedbasis.
+8 II. Provideameansthroughwhichearnedtimerequestsandapprovalsareprocessed.
+9 III. Provide employees with an accounting of earned time used and unused earned time
+10 remaining.
+11 IV. Whereapplicable,awardunusedearnedtimepursuanttoRSA275:43,V-a.
+12 2 ProtectiveLegislation;UnusedTime. AmendRSA275:43,Vtoreadasfollows:
+13 V. Vacation pay, severance pay, personal days, holiday pay, sick pay, and payment of
+14 employee expenses, when such benefits are a matter of employment practice or policy, or both, shall
+15 beconsidered wagespursuant toRSA275:42,III, whendue. Inthe event the employer's policy is
+16 changed,the employee shall be providedsufficientopportunityto use the time or be paidat
+17 theircurrentrate.
+18 3 New Paragraph; Protective Legislation; Unused Time Upon Employment Separation. Amend
+19 RSA275:43byinsertingafterparagraphVthefollowingnewparagraph:
+20 V-a. Notwithstanding RSA 275:43, V, if an employee is separated from an employer solely
+21 because the employer's business closed, changed ownership, or due to reduction in force preventing
+22 the employee's use of said earned time, up to 30 days of unused time other than sick days, whether
+23 earned by accrual or awarded in some other manner shall be considered wages pursuant to RSA
+24 275:42,IIIanddueuponseparationfromemploymentpursuanttoRSA275:44.
+25 (a) When an employer does not delineate the types of paid time off awarded to an
+26 employee, as described in RSA 275:35-a, I, the entire balance of unused paid time off shall be
+27 prorateduponseparationfromemployment.
+28 (b) When an employer frontloads the time, they shall prorate the annual amount as a
+29 basisfordeterminingthebalanceremainingatseparation.
+30 (c) In lieu of payment for unused paid time off, an employee described in this paragraph
+31 may agree in writing that their unused paid time off can be carried forward and transferred to their
+
+HB247 -ASINTRODUCED
+-Page2-
+1 subsequentemployerfollowingachangeinownership.
+2 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

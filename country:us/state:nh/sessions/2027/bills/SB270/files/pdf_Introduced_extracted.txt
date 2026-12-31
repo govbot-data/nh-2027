@@ -1,0 +1,104 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB270 -ASINTRODUCED
+2027SESSION
+27-0845
+04/07
+270
+SENATEBILL
+ANACT establishing a one year moratorium on hyperscale data centers and establishing
+thedatacenterdevelopmenttaskforce.
+SPONSORS: Sen.Roy,Dist12;Sen.Harned,Dist7;Sen.Altschiller,Dist24
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a one year moratorium on the development of, and the submission of plans
+forhyperscaledatacentersandestablishesthedatacenterdevelopmenttaskforce.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB270-ASINTRODUCED
+27-0845
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a one year moratorium on hyperscale data centers and establishing
+thedatacenterdevelopmenttaskforce.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Moratorium on Data Centers. Amend RSA 674 by inserting after section 84
+2 thefollowingnewsubdivision:
+3 MoratoriumonDataCenters
+4 674:85 TemporaryMoratoriumonDataCenters.
+5 I. Inthissubdivision:
+6 (a) “Data center” means a facility that houses computing infrastructure, including
+7 graphics and central processing units, servers, storage devices, networking equipment, and
+8 associated power and cooling systems, for the primary purpose of processing, storing, or distributing
+9 electronicdata. Typesofdatacentersincludethefollowing:
+10 (1) “Type I data center,” also known as hyperscale data center, means a data center
+11 withmorethan10,000serversorapowerconsumptionofmorethan25megawatts.
+12 (2) “TypeIIdatacenter”means adatacenter withapower consumptionof at least 2
+13 megawattsandnomorethan25megawatts.
+14 (3) “TypeIIIdatacenter”meansadatacenterwithapowerconsumptionoflessthan
+15 twomegawatts.
+16 II. Notwithstandinganyprovisionof lawtothecontrary,thereshallbeamoratoriumonthe
+17 development of type I data centers and the submission of plans for the development of type I data
+18 centersforaperiodofoneyearfromtheeffectivedateofthissection.
+19 III. This section shall not apply to anytype I data centers in operation, or toany type I data
+20 center project that has received all required permits and approvals before the effective date of this
+21 section.
+22 674:86 DataCenterDevelopmentTaskForce.
+23 I. There is established a task force to study and make recommendations regarding criteria
+24 for the siting of data centers in New Hampshire and the regulation of such facilities, including the
+25 roleofmunicipalitiesinapproving,restricting,orregulatingtheirdevelopment.
+26 II. NotwithstandingRSA14:49,themembersofthetaskforceshallbeasfollows:
+27 (a) Onememberofthesenate,appointedbythepresidentofthesenate.
+28 (b) Two members of the house of representatives, appointed by the speaker of the house
+29 ofrepresentatives.
+30 (c) Thecommissionerofthedepartmentofenvironmentalservices,ordesignee.
+
+SB270 -ASINTRODUCED
+-Page2-
+1 (d) Thecommissionerofthedepartmentofenergy,ordesignee.
+2 (e) Thecommissionerofthedepartmentofbusinessandeconomicaffairs,ordesignee.
+3 (f) Onememberofthepublicutilitiescommission,appointedbythecommission.
+4 (g) Theconsumeradvocate,ordesignee.
+5 (h) One representative each of the NH AFL-CIO, and the NH Tech Alliance, appointed
+6 bythoseorganizations.
+7 (i) A member of the New Hampshire Municipal Association, appointed by the
+8 association.
+9 III. Legislative members of the task force shall receive mileage at the legislative rate when
+10 attendingdutiesofthetaskforce.
+11 IV. Thetaskforceshall:
+12 (a) Studytheenvironmentalimpactsofdatacenterdevelopment.
+13 (b) Studynoisegeneratedbydatacenteroperationsandpotentialmitigationmeasures.
+14 (c) Evaluate consumption of water, electricity, and other resources by data centers and
+15 NewHampshire'sabilitytoaccommodatesuchconsumption.
+16 (d) Study methods for replenishing resources consumed by data centers while
+17 minimizingadverseimpactsontheenvironmentandecosystem.
+18 (e) Evaluatepotentialtaxationmodelsapplicabletodatacenters.
+19 (f) Study the authority of municipalities to regulate or determine whether data centers
+20 maybesitedwithintheirjurisdiction.
+21 V. The members of the task force shall elect a chairperson from among the members. The
+22 firstmeetingofthetaskforceshallbecalledbythefirst-namedsenatemember. Thefirstmeetingof
+23 the task force shall be held within 45 days of the effective date of this section. Six members of the
+24 taskforceshallconstituteaquorum.
+25 VI. The task force shall submit an interim report of its findings and any recommendations
+26 for proposed legislation to the president of the senate, the speaker of the house of representatives,
+27 the governor, the senate energy and natural resources committee, and the house committee on
+28 science, technology and energy on or before November 1, 2027, and a final report on or before
+29 November1,2028.
+30 2 Repeal. RSA674:86,relativetothedatacenterdevelopmenttaskforce,isrepealed.
+31 3 EffectiveDate.
+32 I. RSA674:85,asinsertedbysection1ofthisact,shalltakeeffect60daysafteritspassage.
+33 II. Section2ofthisactshalltakeeffectNovember1,2028.
+34 III. Theremainderofthisactshalltakeeffectuponitspassage

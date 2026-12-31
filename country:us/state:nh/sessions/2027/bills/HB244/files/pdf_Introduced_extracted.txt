@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB244 -ASINTRODUCED
+2027SESSION
+27-0737
+04/05
+244
+HOUSEBILL
+ANACT relative to notification and public notice requirements for zoning board of
+adjustmenthearings.
+SPONSORS: Rep.Sanderson,Rock.1;Rep.Rafter,Rock.1;Rep.Danis,Rock.1
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillincreasestherequiredpublicnoticeperiodforzoningboardofadjustmenthearingsfrom
+5 to 10 days, authorizes municipalities to post online the public hearing notices required for zoning
+and land-use hearings, and requires municipalities without an Internet website to post such notices
+in2publicplaces.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB244-ASINTRODUCED
+27-0737
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to notification and public notice requirements for zoning board of
+adjustmenthearings.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Zoning Board of Adjustment; Public Hearing; Public Notice. Amend RSA 676:7, I to read as
+2 follows:
+3 I. Priortoexercisingitsappealspowers,theboardofadjustmentshallholdapublichearing.
+4 Noticeofthepublichearingshallbegivenasfollows:
+5 (a) The appellant and every abutter and holder of conservation, preservation, or
+6 agricultural preservation restrictions shall be notified of the hearing by verified mail, as defined in
+7 RSA21:53, statingthetimeand placeof thehearing, and suchnoticeshall begivennot less than [5]
+8 10 days before the date fixed for the hearing of the appeal. The board shall hear all abutters and
+9 holders of conservation, preservation, or agricultural preservation restrictions desiring to submit
+10 testimony and all nonabutters who can demonstrate that they are affected directly by the proposal
+11 underconsideration. Theboardmayhearsuchotherpersonsasitdeemsappropriate.
+12 (b) Apublicnoticeof thehearingshall beplacedinanewspaperof generalcirculationin
+13 theareanotlessthan[5]10daysbeforethedatefixedforthehearingoftheappeal.
+14 (c) In lieu of publication in a paper of general circulation pursuant to
+15 subparagraph (b), notice may be posted on the municipality's Internet website, if such
+16 exists. If a municipality does not maintain an Internet website, public notice shall be
+17 posted in at least 2 public places within the municipality for the required notice period
+18 stated in subparagraph (a). If notice is posted on the municipality's website in lieu of
+19 publicationinapaperofgeneralcirculation,thenoticeshall:
+20 (1) Appear prominently on the website's home page, or a direct link to the
+21 noticeshallappearprominentlyonthehomepage;
+22 (2) Bepostedatthetimestatedinsubparagraph(a)andshallremainonthe
+23 websiteuntiltheconclusionofthehearing;and
+24 (3) Bepostedin2otherpublicplaces.
+25 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

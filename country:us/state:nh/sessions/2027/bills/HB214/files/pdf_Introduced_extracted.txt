@@ -1,0 +1,111 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB214-FN-ASINTRODUCED
+2027SESSION
+27-0744
+04/09
+214-FN
+HOUSEBILL
+ANACT increasing certain mooring fees and directing such funds to the cyanobacteria
+mitigationloanandgrantfundandthenavigationsafetyfund.
+SPONSORS: Rep. J. MacDonald, Carr. 6; Rep. Rung, Hills. 12; Rep. McEachern, Carr. 6; Rep.
+Crawford,Carr.3;Rep.Fincher,Carr.7;Sen.McConkey,Dist3
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases annual mooring fees and revises the allocation of mooring fee revenue
+betweenthenavigationsafetyfundandthecyanobacteriamitigationloanandgrantfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB214-FN-ASINTRODUCED
+27-0744
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT increasing certain mooring fees and directing such funds to the cyanobacteria
+mitigationloanandgrantfundandthenavigationsafetyfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 DecalIssuance;MooringFee;CyanobacteriaFund. AmendRSA270:62,Vtoreadasfollows:
+2 V. A fee of $125 shall be charged for each initial decal issued pursuant to this subdivision
+3 which shall be deposited in the navigation safety fund established under RSA 270-E:6-a. An annual
+4 mooringfeeof[$50]$75foreachmooringinacongregatemooringfield,$75 for eachmooringina
+5 public mooring field, and [$25] $50 for each mooring not in a congregate or public mooring field
+6 shallbechargedfor eachdecal renewedor replacedpursuant tothis subdivision. [which]$50 of the
+7 annual fee for each mooring in a public or congregate mooring fieldshall bedeposited in the
+8 navigation safety fund established under RSA 270-E:6-a, and $25 shall be deposited into the
+9 cyanobacteria mitigation loan and grant fund established under RSA 485-A:61. $25 of the
+10 annual fee for each mooring not in a public or congregate mooring field shall be deposited
+11 in the navigation safety fund established under RSA 270-E:6-a and $25 shall be deposited
+12 intothecyanobacteriamitigationloanandgrantfundestablishedunderRSA485-A:61.
+13 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0744
+12/28/2026
+HB 214-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT increasing certain mooring fees and directing such funds to the
+cyanobacteria mitigation loan and grant fund and the navigation safety
+fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillwillincreasestate revenuesandexpenditures andmay increaselocalrevenues andexpenditures.The
+estimatedimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $123,500 $123,500 $123,500
+CyanobacteriaMitigationLoanandGrantFundandNavigationSafety
+RevenueFund(s)
+Fund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 Upto$123,500 Upto$123,500 Upto$123,500
+FundingSource(s) CyanobactyeriaMitigationLoanandGrantFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 IndeterminableIncrease
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+Thisbill,effectiveJuly1,2027,increasescertainannualmooringfeesunderRSA270:62anddirectsaportion
+of the fees collected to the Cyanobacteria Mitigation Loan and Grant Fund established under RSA 485-A:61.
+Thebilldoesnotchangethe$125feefortheissuanceofaninitialmooringdecal.
+The Department of Environmental Services states there are approximately 1,700 congregate moorings, 20
+public moorings, and 3,200 individual moorings on inland water bodies subject to RSA 270:61-62. Assuming
+thenumberofmooringsremainsconsistent,theestimatedannualincreaseinstaterevenuesisasfollows:
+
+Numberof CurrentAnnual ProposedAnnual AnnualRevenue
+MooringType
+Moorings Fee Fee Increase
+Congregate 1,700 $50 $75 $42,500
+Public 20 $25 $75 $1,000
+Individual 3,200 $25 $50 $80,000
+Total 4,920 $123,500
+Of the additional annual revenues collected, $123,000 (4,920 moorings x $25) would be deposited into the
+CyanobacteriaMitigationLoanandGrantFundand$500(20publicmooringsx$25)wouldbedepositedinto
+the Navigation Safety Fund. As both funds are nonlapsing and continually appropriated, annual state
+expendituresmayincreasebyuptotheadditionalrevenuesreceivedbyeachfund.
+The Department of Environmental Services states cyanobacteria mitigation projects typically cost between
+$250,000 and $500,000 per project. Of the initial $1,000,000 General Fund appropriation provided in 2023,
+lessthan$200,000remainsavailable,withafundingrequestof$100,000pending.TheDepartmentanticipates
+the additional revenues generated by this bill would be available to support cyanobacteria mitigation projects
+beginninginFY2028.
+The Department of Safety anticipates no additional expenditures associated with the implementation of this
+bill.
+Local revenues and expenditures may increase to the extent municipalities apply for and receive funding for
+eligible cyanobacteria mitigation projects. The fiscal impact is indeterminable as funding is awarded on a
+competitivebasisandthecostofindividualprojectsisunknown.Additionally,totheextentmunicipalitiespay
+annualmooringfees,localexpendituresmayincrease.
+SOURCE(S)
+DepartmentofEnvironmentalServicesandDepartmentofSafety

@@ -1,0 +1,41 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB246 -ASINTRODUCED
+2027SESSION
+27-0764
+06/09
+246
+HOUSEBILL
+ANACT relativetotheannualverificationofregisteredvoterchecklists.
+SPONSORS: Rep.Dargie,Hills. 43;Rep.Aho, Hills.43; Rep.Veilleux,Hills. 34;Sen. Chandley,
+Dist11
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows individuals registered to vote to remain on the registered voter checklist if the
+individualwasaddedwithinthe5yearsimmediatelyprecedingtheannualverification.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB246-ASINTRODUCED
+27-0764
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheannualverificationofregisteredvoterchecklists.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Voters and Checklists; Periodic Maintenance and Verification of Checklists. RSA 654:39,
+2 IV(b)isrepealedandreenactedtoreadasfollows:
+3 (b) Thepersonhasbeenaddedtothechecklistwithinthe5yearsimmediatelypreceding
+4 theannualverification.
+5 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

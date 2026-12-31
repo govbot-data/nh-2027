@@ -1,0 +1,160 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB295-FN-A-ASINTRODUCED
+2027SESSION
+27-1567
+07/08
+295-FN-A
+SENATEBILL
+ANACT requiring local school boards and the governing body of nonpublic schools to
+establish an emergency action plan for responding to potentially life-threatening
+cardiac events and appropriating funds to the department of safety: division of
+firestandardsandtrainingandemergencymedicalservice.
+SPONSORS: Sen. Chandley, Dist 11; Sen. Birdsell, Dist 19; Sen. Watters, Dist 4; Sen. Webber,
+Dist 2; Rep. Grund, Hills. 34; Rep. M. Brown, Hills. 12; Rep. Robitaille, Hills. 12;
+Rep.M.Murray,Hills.37
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires local school boards and the governing body of nonpublic schools to establish an
+emergencyactionplanforrespondingtopotentiallylife-threateningcardiacevents.
+II. Appropriates funds to the department of safety: division of fire standards and training and
+emergency medical service for the purpose of funding activities and equipment that promote cardiac
+emergencyresponsepreparednessforschools.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB295-FN-A-ASINTRODUCED
+27-1567
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring local school boards and the governing body of nonpublic schools to
+establish an emergency action plan for responding to potentially life-threatening
+cardiac events and appropriating funds to the department of safety: division of
+firestandardsandtrainingandemergencymedicalservice.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; School Health Services; Emergency Plans for Sudden Cardiac Arrest. Amend
+2 RSA200byinsertingaftersection40-ethefollowingnewsection:
+3 200:40-f Emergency Plans for Sudden Cardiac Arrest. The local board of each school district, or
+4 thegoverningbodyofeachnonpublicschool,shallestablishanemergencyactionplanforresponding
+5 topotentiallylife-threateningcardiacevents. Eachcardiacemergencyplanshall:
+6 I. Be developed in accordance with guidelines set forth by either the American Heart
+7 Association or other nationally recognized organization or association focused on emergency
+8 cardiovascularcare.
+9 II. Document the proper procedures to be followed when a student, school personnel, or
+10 visitoronschoolpropertysustainsacardiacevent.
+11 III. List the school personnel in each school who are trained in first aid, cardiopulmonary
+12 resuscitation, and AED use that follow evidence-based guidelines set forth by the American Heart
+13 Association or other nationally recognized organization or association focused on emergency
+14 cardiovascularcare.
+15 IV. Identify and activate the school personnel responsible for carrying out the cardiac
+16 emergencyactionplanineachschool.
+17 V. Identify the cardiac event location, address, or venue for the purpose of directing
+18 emergencypersonnel.
+19 VI. Be shared widely through the school site by posting in key locations and integrated with
+20 localemergencymedicalservices.
+21 VII. Bepracticedusingroutinedrills.
+22 VIII. Identify the location of all automated external defibrillators on school property
+23 availableforuseinrespondingtocardiacemergencies.
+24 (a) Schools shall regularly check and maintain the AED according to the manufacturer's
+25 instructions.
+26 (b) AEDs shall be located in a well-marked and safe place and shall not be locked in an
+27 officeorbestoredinalocationthatisnoteasilyandquicklyaccessible.
+28 (c) AEDs shall be readily accessible in accordance with guidelines set by the American
+29 Heart Association or other nationally recognized guidelines focused on emergency cardiovascular
+
+SB295-FN-A-ASINTRODUCED
+-Page2-
+1 care.
+2 IX. Document the debrief by staff immediately post-event to identify opportunities for
+3 improvement.
+4 X. Include the review and evaluation of the cardiac emergency plan on a consistent annual
+5 basis.
+6 2 New Section; Department of Safety; Emergency Sudden Cardiac Arrest Plan Fund. Amend
+7 RSA21-Pbyinsertingaftersection15-dthefollowingnewsection:
+8 21-P:15-e EmergencySuddenCardiacArrestPlanFund.
+9 I. There is hereby established the emergency sudden cardiac arrest plan fund. Public and
+10 non-public schools may apply for funding in order to implement cardiac emergency response
+11 preparednessplansforschools.
+12 II. Funding shall be used for activities and equipment that promote cardiac emergency
+13 response preparedness for schools, including, but not limited to, the purchase of AEDs which meet
+14 the standards established by the United States Food and Drug administration, AED maintenance,
+15 the purchase of CPR training kits or CPR/AED training for faculty and staff, basic first aid training,
+16 andeducationalmaterials.
+17 III. Funding priority shall be given to schools in high need school districts according to
+18 NCLB Title 11-D guidelines or other schools where at least 50 percent of students are eligible for
+19 freeand reduced-priceschool meals. Toreceivefunding,schools shallprovideacopyoftheir written
+20 cardiacemergencyactionplaninamannerdetermined bythedivisionof firestandardsand training
+21 andemergencymedicalservices:bureauofemergencymedicalservices.
+22 3 New Subparagraph; State Treasurer; Application of Receipts. Amend RSA 6:12, I(b) by
+23 insertingaftersubparagraph(419)thefollowingnewsubparagraph:
+24 (420) Moneys deposited in the emergency sudden cardiac arrest plan fund as
+25 establishedinRSA21-P:15-e.
+26 4 Appropriation; Department of Safety: Division of Fire Standards and Training and
+27 Emergency Medical Services. There is hereby appropriated to the department of safety: division of
+28 fire standards and training and emergency medical services the sum of $80,000 for the fiscal year
+29 ending June 30, 2029 for the purpose of funding the emergency sudden cardiac arrest plan fund
+30 established in RSA 21-P:15-e. The governor is authorized to draw a warrant for said sum out of any
+31 moneyinthetreasurynototherwiseappropriated.
+32 5 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1567
+12/18/2026
+SB 295-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring local school boards and the governing body of nonpublic schools
+to establish an emergency action plan for responding to potentially life-
+threatening cardiac events and appropriating funds to the department of
+safety: division of fire standards and training and emergency medical
+service.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures, and while it does include an appropriation, it is unclear if the
+funding is intended be used to support administrative personnel. If not, any fiscal impact would need to be
+addressed either through the reallocation of existing resources, amending this bill to add funding, or through
+newfuturebudgetrequestsaspartoftheoperatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $80,000 $0
+FundingSource(s) GeneralFund
+GrantstoSchools
+NottoExceed$80,000inFY2029andFY2030
+PotentialCosts $0
+DepartmentofSafetyPart-TimePosition
+$8,750inFY2028and
+$17,500inFY2029andEachYearThereafter
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 Indeterminable
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+
+This bill requires both public and nonpublic schools to establish emergency action plans for responding to
+potentiallylife-threateningcardiacevents.ThisbillalsoestablishestheEmergencySuddenCardiacArrestPlan
+Fundandappropriates$80,000fromtheGeneralFundinFY2029tosupportcardiacemergencypreparedness
+activitiesandequipmentacquisitioninpublicandnonpublicschools.
+The Department of Safety estimates it would require a part-time program coordinator to establish and
+administer the grant program at a cost of $8,750 in FY 2028 and $17,500 in FY 2029. It is unclear if
+administrativecostsfortheDepartmentwouldbeanallowableuseoffundsappropriatedinthisbill.
+Costs, if any, for school districts to comply with the requirements of this bill are indeterminable and would
+varybydistrict.Schooldistrictsreceivinggrantswouldexperienceanindeterminableincreaseinlocalrevenues
+inFY2029.
+SOURCE(S)
+DepartmentofSafety

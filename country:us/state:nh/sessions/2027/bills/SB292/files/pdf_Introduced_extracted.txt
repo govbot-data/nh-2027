@@ -1,0 +1,77 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB292 -ASINTRODUCED
+2027SESSION
+27-1478
+11/09
+292
+SENATEBILL
+ANACT authorizingtheattorneygeneraltoenforcethelawagainstdiscrimination.
+SPONSORS: Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Rep. Gilman, Rock. 11; Rep. M. Paige,
+Rock.11;Rep.Malloy,Rock.24
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes the attorney general to file civil complaints alleging unlawful discriminatory
+practicesonbehalfofthestateinsuperiorcourtwithin3yearsofthediscriminatoryconduct.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB292-ASINTRODUCED
+27-1478
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT authorizingtheattorneygeneraltoenforcethelawagainstdiscrimination.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 State Commission for Human Rights; Procedure on Complaints. Amend RSA 354-A:21, I to
+2 readasfollows:
+3 I.(a) Any person claimingto be aggrieved by anunlawful discriminatory practice may make,
+4 sign and file with the commission a verified complaint in writing which shall state the name and
+5 address of the person, employer, labor organization, employment agency or public accommodation
+6 alleged to have committed the unlawful discriminatory practice complained of and which shall set
+7 forth the particulars thereof and contain such other information as may be required by the
+8 commission. [The attorney general or] One of the commissioners may, in like manner, make, sign,
+9 andfilesuchcomplaint.
+10 (b) Inconnection withthefilingof suchcomplaint, the commission for human rights,
+11 with the assistance of the attorney general is authorized to take proof, issue subpoenas and
+12 administer oaths in the manner provided in the civil practice law and rules. Any employer whose
+13 employees, or some of them, refuse or threaten to refuse to cooperate with the provisions of this
+14 chapter, may file with the commission a verified complaint asking for assistance by conciliation or
+15 otherremedialaction.
+16 (c) Theattorneygeneralmay,onhisorherowninitiativeorattherequestofthe
+17 commission for human rights, enforce the law against discrimination by filing a civil
+18 complaint on behalf of the state in either the Merrimack county superior court or in the
+19 superior court where the unlawful discriminatory practice has occurred. In all such
+20 actions, the attorney general shall have 3 years from the date of the alleged discriminatory
+21 practice to file the civil complaint. In connection with filing such complaints, the attorney
+22 generalmayseekthefollowingremedies:
+23 (1) Monetarydamages;
+24 (2) Declaratoryrelief;
+25 (3) Such appropriate injunctive relief that the court may deem necessary to
+26 prevent continued violation of this chapter and to protect the rights secured by this
+27 chapter;
+28 (4) Civil penalties consistent with the administrative fines described in RSA
+29 354-A:21,II(d);and
+30 (5) Attorneys fees and costs for the investigation and prosecution of the civil
+31 enforcementaction.
+
+SB292 -ASINTRODUCED
+-Page2-
+1 2 CommissiononHumanRights;ProcedureonComplaints;StatuteofLimitations. AmendRSA
+2 354-A:21,IIItoreadasfollows:
+3 III. Anycomplaintfiledpursuant tothissectionbyanaggrievedpersonmustbefiled within
+4 180days after the alleged act of discrimination. Any complaint filed pursuant to this section by [the
+5 attorney general or] one of the commissioners must be so filed within 180 days after the alleged
+6 unlawfuldiscriminatorypractice.
+7 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

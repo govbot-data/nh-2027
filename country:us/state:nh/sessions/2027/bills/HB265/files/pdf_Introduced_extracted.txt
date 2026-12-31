@@ -1,0 +1,72 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB265 -ASINTRODUCED
+2027SESSION
+27-1395
+04/09
+265
+HOUSEBILL
+ANACT creating an exception to the restricted uses of artificial intelligence by state
+agencies.
+SPONSORS: Rep.Cormen,Graf.17;Rep.Sargent,Merr.7
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a process for state agencies to obtain exceptions to certain artificial
+intelligence human-review requirements, including emergency exceptions, and authorizes executive
+counciloversightandapprovalofsuchexceptions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB265-ASINTRODUCED
+27-1395
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT creating an exception to the restricted uses of artificial intelligence by state
+agencies.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Exemptions and Exceptions. Amend RSA 5-D by inserting after section 6 the
+2 followingnewsection:
+3 5-D:7 Exceptions.
+4 I. The commissioner or head of any state agency may request an exception to the
+5 applicability of RSA 5-D:4, I. Such requests shall include the state agency’s purpose for needing the
+6 exception and any other information required by the department of information technology,
+7 pursuanttoRSA21-R:4,XXII. Uponapproval oftherequest bythecommissioner ofthedepartment
+8 of information technology, the request shall then be submitted to the executive council for a final
+9 decisiononapproval.
+10 II. In an emergency situation that requires immediate action, the commissioner of the
+11 department of information technology may declare an emergency and allow exceptions to RSA 5-D:4,
+12 I as needed, pursuant to RSA 21-R:4, XXIII. In such a case, a review of these exceptions shall be
+13 placed onto the next agenda of the executive council. The executive council shall have the ability to
+14 countermandthecommissioner’sdecisiontoallowexceptions.
+15 2 Procedure. Within 30 days of this act taking effect, the department of information technology
+16 shall establish a procedure for commissioners or heads of state agencies to submit requests for an
+17 exception to the applicability of RSA 5-D:4, I. Such procedure shall require the request to specify a
+18 purposeforneedingtheexception.
+19 3 New Paragraph; Procedure. Amend RSA 21-R:4 by inserting after paragraph XXI the
+20 followingnewparagraphs:
+21 XXII. Establish a procedure for the commissioners or heads of state agencies to submit
+22 requests for an exception to the applicability of RSA 5-D:4, I. Such procedure shall require the
+23 requesttospecifyapurposeforneedingtheexception.
+24 XXIII. Declare an emergency that allows for exceptions to RSA 5-D:4, I, subject to review by
+25 theexecutivecouncil,asspecifiedbyRSA5-D:7,II.
+26 4 New Section; Artificial Intelligence Exceptions; Decision Making Authority. Amend RSA 4 by
+27 insertingaftersection49thefollowingnewsection:
+28 4:50 Artificial Intelligence Exceptions; Decision Making Authority. The executive council shall
+29 review requests for an exception to the applicability of RSA 5-D:4, I and determine whether an
+30 exceptionshallbeacceptedordenied.
+
+HB265 -ASINTRODUCED
+-Page2-
+1 5 EffectiveDate. Thisactshalltakeeffectuponitspassage.

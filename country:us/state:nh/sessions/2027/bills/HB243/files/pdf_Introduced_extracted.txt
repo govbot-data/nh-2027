@@ -1,0 +1,148 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB243-FN-ASINTRODUCED
+2027SESSION
+27-0722
+07/05
+243-FN
+HOUSEBILL
+ANACT relative to the amount of meals and rooms tax revenue that is distributed to
+municipalities.
+SPONSORS: Rep.Bordes,Belk.5;Rep.Coker,Belk.2;Rep.York,Merr.4;Rep.Cook,Rock.37;
+Sen.Birdsell,Dist19
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the percentage of meals and rooms tax revenue deposited into the meals and
+roomsmunicipalrevenuefundeachyearfora4-yearperiod.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB243-FN-ASINTRODUCED
+27-0722
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the amount of meals and rooms tax revenue that is distributed to
+municipalities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+2 III. On or before December 1, 2021 and each December 1 thereafter, [30] 32.5 percent of the
+3 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+4 year, after deductions for the cost of administration and revenues deposited in the education trust
+5 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+6 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+7 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+8 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+9 town, unorganized place, town, or city and the denominator of which shall be the population of the
+10 state. The population figures shall be based on the latest resident population figures furnished by
+11 theofficeofplanninganddevelopment.
+12 2 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+13 III. On or before December 1, 2021 and each December 1 thereafter, [32.5] 35 percent of the
+14 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+15 year, after deductions for the cost of administration and revenues deposited in the education trust
+16 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+17 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+18 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+19 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+20 town, unorganized place, town, or city and the denominator of which shall be the population of the
+21 state. The population figures shall be based on the latest resident population figures furnished by
+22 theofficeofplanninganddevelopment.
+23 3 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+24 III. On or before December 1, 2021 and each December 1 thereafter, [35] 37.5 percent of the
+25 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+26 year, after deductions for the cost of administration and revenues deposited in the education trust
+27 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+28 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+29 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+30 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+
+HB243-FN-ASINTRODUCED
+-Page2-
+1 town, unorganized place, town, or city and the denominator of which shall be the population of the
+2 state. The population figures shall be based on the latest resident population figures furnished by
+3 theofficeofplanninganddevelopment.
+4 4 TaxonMealsandRooms;DispositionofRevenue. AmendRSA78-A:26,IIItoreadasfollows:
+5 III. On or before December 1, 2021 and each December 1 thereafter, [37.5] 40 percent of the
+6 net income determined under the introductory paragraph of paragraph I of the most recent fiscal
+7 year, after deductions for the cost of administration and revenues deposited in the education trust
+8 fund pursuant to paragraph II, shall be deposited into the meals and rooms municipal revenue fund
+9 for distribution to the unincorporated towns, unorganized places, towns, and cities. The amount to
+10 be distributed to each such town, place, or city shall be determined by multiplying the total amount
+11 to be distributed by a fraction, the numerator of which shall be the population of the unincorporated
+12 town, unorganized place, town, or city and the denominator of which shall be the population of the
+13 state. The population figures shall be based on the latest resident population figures furnished by
+14 theofficeofplanninganddevelopment.
+15 5 EffectiveDate.
+16 I. Section2ofthisactshalltakeeffectJuly1,2028.
+17 II. Section3ofthisactshalltakeeffectJuly1,2029.
+18 III. Section4ofthisactshalltakeeffectJuly1,2030.
+19 IV. TheremainderofthisactshalltakeeffectJuly1,2027.
+
+27-0722
+12/22/2026
+HB 243-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the amount of meals and rooms tax revenue that is distributed to
+municipalities.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Itisunknownyeartoyearifthemealsandroomstaxrevenuecollectionwillincreaseordecreasethereforethe
+estimatedimpactofthisbillbelowmaybeoverstatedorunderstatedforfutureyears.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+GeneralFund GeneralFund GeneralFund
+Decrease: Decrease: Decrease:
+$11,700,000 $23,400,000 $35,000,000
+Revenue $0 M&RMunicipal M&RMunicipal M&RMunicipal
+RevenueFund RevenueFund RevenueFund
+Increase: Increase: Increase:
+$11,700,000 $23,400,000 $35,000,000
+RevenueFund(s) GeneralFund,M&RMunicipalRevenueFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $11,700,000 $23,400,0000 $35,000,000
+FundingSource(s) M&RMunicipalRevenueFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 $0 $0 $0
+LocalRevenue $0 $11,700,000 $23,400,000 $35,000,000
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+
+This bill increases the Meals and Rooms (M&R) revenue distribution to the M&R Municipal Revenue Fund
+from a distribution of 30 percent to a distribution of 40 percent by increasing the distribution by 2.5 percent
+fromFY2028untilFY2031,whenthedistributionreaches40percent. Theresultoftheseincreaseswouldbe
+adecreasetoGeneralFundrevenue,anincreaseinM&RMunicipalRevenueFundrevenueandexpenditures
+and increase in revenue to municipalities. The exact fiscal impact on revenue and expenditures cannot be
+predicted as it is not known if M&R revenue will increase, remain the same, or decrease in future years.
+However, the Department of Revenue Administration is able to provide a potential impact assuming M&R
+revenueandthetransfertotheM&RMunicipalRevenueFundremainstaticattheFY2026level. TheM&R
+MunicipalRevenueFundtransferwas$140,200,000inFY2026.
+Impact
+(MuniFundIncrease/GF
+CurrentLaw ProposedLaw Decrease)
+FiscalYear Transfer Transfer% Transfer Transfer% EachYear
+FY2028 $140,200,000 30% $151,900,000 32.5% $11,700,000
+FY2029 $140,200,000 30% $163,600,000 35.0% $23,400,000
+FY2030 $140,200,000 30% $175,200,000 37.5% $35,000,000
+FY2031
+and
+Forward $140,200,000 30% $186,900,000 40% $46,700,000
+The Department of Revenue Administration states this bill would not result in any additional administrative
+coststhatcouldnotbeabsorbedinitsoperatingbudget.
+SOURCE(S)
+DepartmentofRevenueAdministration

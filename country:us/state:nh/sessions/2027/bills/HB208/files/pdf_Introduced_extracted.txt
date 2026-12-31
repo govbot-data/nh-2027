@@ -1,0 +1,158 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB208-FN-A-ASINTRODUCED
+2027SESSION
+27-0183
+06/09
+208-FN-A
+HOUSEBILL
+ANACT relative to the recording of custodial interrogations and making an appropriation
+therefor.
+SPONSORS: Rep.Roy,Rock.31;Rep.Scherr,Rock.26
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrequirespolicedepartmentstoelectronicallyrecordcustodialinterrogations,establishes
+thepolicevideoandaudiodevelopmentfund,andappropriatesfundsthereto.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB208-FN-A-ASINTRODUCED
+27-0183
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the recording of custodial interrogations and making an appropriation
+therefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Recording of Custodial Interrogations. Amend RSA by inserting after chapter
+2 594thefollowingnewchapter:
+3 CHAPTER594-A
+4 RECORDINGOFCUSTODIALINTERROGATIONS.
+5 594-A:1 Electronic Recording of Interrogations. Except as otherwise provided in RSA 594-A:2,
+6 all custodial interrogations shall be recorded electronically in their entirety. Except as provided in
+7 RSA 594-A:2, all statements made by a person during a custodial interrogation that are not
+8 electronically recorded shall be inadmissible as evidence against the person in any criminal or
+9 juveniledelinquencyproceedingbroughtagainsttheperson.
+10 594-A:2 Overcoming the Presumption of Inadmissibility. The presumption of inadmissibility of
+11 statements provided in 594-A:1 may be overcome, and statements that were not electronically
+12 recorded may be admitted into evidence in a criminal or juvenile delinquency proceeding brought
+13 against the person, if the court finds that the statements are otherwise admissible under applicable
+14 rules of evidence and law enforcement personnel provide a reasonable justification, including a
+15 summary and documentation of the surrounding facts and circumstances, explaining the lack of
+16 recording.
+17 594-A:3 Police Video and Audio Development Fund. There is hereby established a police video
+18 and audio development fund for the purpose of funding police departments that do not have video or
+19 audio recording equipment. The department of justice shall administer the fund. The fund shall
+20 includeanysumsappropriatedforsuchpurpose.
+21 2 New Subparagraph; Police Video and Audio Development Fund. Amend RSA 6:12, I(b) by
+22 insertingaftersubparagraph(419)thefollowingnewsubparagraph:
+23 (420) Moneysdepositedinpolicevideoandaudiodevelopmentfundasestablishedin
+24 RSA594-A:3.
+25 3 Appropriation; Police Video and Audio Development Fund. There is hereby appropriated to
+26 thedepartmentofjusticethesumof$50,000forthefiscalyearendingJune30,2028,fordepositinto
+27 the police video and audio development fund. The governor is authorized to draw a warrant for said
+28 sumsoutofanymoneyinthetreasurynototherwiseappropriated.
+29 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0183
+12/23/2026
+HB 208-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the recording of custodial interrogations and making an
+appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateandlocalexpenditures,butitdoesnotauthorizenewpositions.Anyfiscalimpact
+would need to be addressed either through the reallocation of existing resources, amending this bill to add
+funding, or through new future budget requests as part of the operating budget process. The potential impacts
+areoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $50,000 $0 $0
+FundingSource(s) GeneralFund
+$368,000+
+(GeneralFund) $378,000+ $390,000+
+PotentialCosts $0
+$50,000 (GeneralFund) (GeneralFund)
+(PoliceFund)
+FundingSource(s) GeneralFundandPoliceVideoandAudioDevelopmentFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 $0 $0 $0
+LocalRevenue $0 $50,000 $0 $0
+Indeterminable,
+LocalPotentialCosts $0 $500,000to $0 $0
+$1,000,000
+METHODOLOGY
+This bill, effective July 1, 2027, requires custodial interrogations to be electronically recorded in their entirety
+
+andprovidesthatunrecordedstatementsareinadmissibleasevidenceexceptasprovidedinRSA594-A:2.The
+bill also establishes the Police Video and Audio Development Fund, administered by the Department of
+Justice, to provide funding to police departments that do not have video or audio recording equipment. The
+billappropriates $50,000 in FY 2028 from the General Fund to the Departmentof Justice for deposit into the
+newlyestablishedfund.
+DepartmentofJusticeImpact
+The Department of Justice states this bill creates new administrative responsibilities for it, including
+establishing and administering the Fund, reviewing funding applications, distributing awards, monitoring
+expenditures, and coordinating statewide training and implementation. Despite the one-time appropriation,
+theDepartmentanticipatesanongoinglegalworkload,includingrespondingtocivillegalquestionsfromstate
+agencies, providing guidance on implementation and compliance, coordinating legal matters, and potentially
+assisting with litigation involving state law enforcement agencies. The Department estimates it would need at
+least one additional Assistant Attorney General (unclassified), one Program Administrator/Grants
+Coordinator (SOC 23-05, Step 3), and one Training/Law Enforcement Liaison (SOC 23-05, Step 3), all
+starting on 07/01/27, to implement the provisions of this bill. The estimated costs associated with these
+positionsareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+Attorney(Unclassified)
+Salary $105,000 $105,000 $105,000
+Benefits $51,000 $53,000 $55,000
+MiscellaneousCosts $8,000 $8,000 $8,000
+TotalAttorneyCosts $164,000 $166,000 $168,000
+ProgramAdmin/GrantsCoordinator(SOC23-05,Step3)
+Salary $54,000 $56,000 $59,000
+Benefits $42,000 $44,000 $46,000
+MiscellaneousCosts $6,000 $6,000 $6,000
+TotalProgramAdmin/GrantsCoordinatorCosts $102,000 $106,000 $111,000
+TotalProgramAdmin/GrantsCoordinatorCostsX2 $204,000 $212,000 $222,000
+Positions
+TotalEstimatedCostsforThreePositions $368,000 $378,000 $390,000
+Note:thisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+TheDepartmentanticipatestheseexpenditureswouldbepaidfromtheGeneralFund.TheDepartmentstates
+it may also incur additional technology, equipment, and infrastructure expenditures to implement the
+provisions of this bill. These expenditures are indeterminable. The Department states the expenditures cannot
+beabsorbedwithinitsexistingbudget.
+TheOfficeofLegislativeBudgetAssistant(LBA)notesthebillprovidesaone-timeappropriationof$50,000to
+the Police Video and Audio Development Fund, with no additional funding provided in subsequent fiscal
+years. Once these funds have been distributed and grant monitoring activities have been completed, positions
+
+associated with administering the fund would no longer be necessary for that purpose unless additional
+fundingisappropriated.Therefore,theongoingneedforallthreepositionsisindeterminable.
+LocalImpact
+TheDepartmentestimatesapproximately$500,000to$750,000,ataminimum,maybeneededtoequippolice
+departments that currently lack the necessary recording equipment. The Department estimates local
+expendituresof$500,000to$1,000,000inFY2028,aportionofwhichwouldbeoffsetbythe$50,000ingrant
+fundingprovidedbythisbill.
+JudicialBranchandDepartmentofCorrectionsImpact
+Both the Judicial Branch and Department of Corrections report this bill would not result in additional
+expenses to their respective agencies. The Department of Corrections states it would not need additional
+equipment,asitalreadypossessesbodycamerasforuse.
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

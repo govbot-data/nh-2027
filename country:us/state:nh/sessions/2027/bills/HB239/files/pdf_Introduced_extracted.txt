@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB239 -ASINTRODUCED
+2027SESSION
+27-0711
+12/05
+239
+HOUSEBILL
+ANACT relativetomotorvehicledealerlicensingrequirements.
+SPONSORS: Rep.Miller,Straf.21;Rep.Johnson,Straf.11
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillmodifiesthetimeperiodwhichdealersmustnotifythedepartmentofsafetyofachange
+ofinformationrelativetolicensureof dealers. Thisbillalsoremovestheterm,"blanks"and replaces
+suchtermwiththeterm,"forms"relativetolicensureofdealers.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB239-ASINTRODUCED
+27-0711
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetomotorvehicledealerlicensingrequirements.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Registration by Motor Vehicle Manufacturers or Dealers; Dealer License Required; Notice for
+2 DealersChangeInformationModified. AmendRSA261:103-a,V-VIItoreadasfollows:
+3 V. Any change of address, ownership, employment, trade name, or line make of motor
+4 vehicleadealerisfranchisedtohandleshallbereportedtothedepartmentpriorto[within]30days
+5 fromthedateofthechange.
+6 VI. No dealer license shall be transferable, and a separate license shall be required for each
+7 separateplaceofbusinessinaseparatetownorcity,andshallbeprominentlydisplayedintheplace
+8 ofbusinessoperatedbythepersontowhomsuchlicenseisissued.
+9 VII. A retail vehicle dealer may include with its application for a dealer license or renewal a
+10 request, upon [blanks] forms furnished by the department for that purpose, for a general
+11 distinguishingnumberforvehiclesownedbysuchdealer.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

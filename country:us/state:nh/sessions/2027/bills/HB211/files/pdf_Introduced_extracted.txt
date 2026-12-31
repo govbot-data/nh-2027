@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB211-FN-ASINTRODUCED
+2027SESSION
+27-0472
+04/09
+211-FN
+HOUSEBILL
+ANACT relativetoapplicationsforlargegroundwaterwithdrawals.
+SPONSORS: Rep.Porcelli,Rock.19;Rep.Bernardy,Rock.36
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the New Hampshire department of environmental services to include a review
+ofessentialneedandproximateneedfordecisionsonlargegroundwaterwithdrawalapplications.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB211-FN-ASINTRODUCED
+27-0472
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoapplicationsforlargegroundwaterwithdrawals.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Definition; Essential Need. Amend RSA 485-C:2 by inserting after
+2 paragraphVIIthefollowingnewparagraph:
+3 VII-a. "Essential need" means an empirically demonstrable need to provide for the current
+4 health and welfare of the applicant and the citizens of a municipality, or if the need is for future
+5 development of a municipality, a description of the projected development identifying the projected
+6 timeperiod,andreasonableneedsandusageassumptionsforsuchperiod.
+7 2 New Paragraph; Definition; Proximate Need. Amend RSA 485-C:2 by inserting after
+8 paragraphXIthefollowingnewparagraph:
+9 XI-a. "Proximate need" means an empirically demonstrable need for the location of any
+10 proposed large groundwater withdrawals. If the wellhead protection area for any proposed
+11 groundwater withdrawal extends beyond the territorial boundaries of the applicant into the
+12 territorial area of one or more other municipalities, the applicant shall empirically demonstrate that
+13 there is no other viable location for such groundwater withdrawal such that the wellhead protection
+14 area remains within the territorial limits of the applicant, and shall provide with its application an
+15 executed agreement or memorandum of understanding with each such other municipality related to
+16 regulations and overlay districts applicable to the proposed wellhead protection area. If the
+17 applicant is not a municipality, it shall provide in its application documentary evidence satisfactory
+18 tothedepartmentthatitownsorhascontroloftheproposedwellheadprotectionarea.
+19 3 Approval for Large Groundwater Withdrawals. Amend RSA 485-C:21, V-b(a) to read as
+20 follows:
+21 (a) Adescriptionoftheessentialneedandproximateneed.
+22 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0472
+12/28/2026
+HB 211-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to applications for large groundwater withdrawals.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $62,500+ $65,250+ $65,250+
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 IndeterminableIncrease
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+Thisbill,effective60daysafteritspassage,requiresapplicationsforlargegroundwaterwithdrawalstoinclude
+adescriptionoftheessentialneedforthewithdrawalandtheneedfortheproposedlocation.Whenaproposed
+wellhead protection area extends beyond municipal boundaries, the bill requires certain applicants to
+demonstratethereisnootherviablelocationwithintheirmunicipalboundariesandtoobtainagreementswith
+eachaffectedmunicipality.
+
+The Department ofEnvironmental Services states this billwould increase the workload ofits Drinking Water
+and Groundwater Bureau associated with reviewing water demand projections, alternative site analyses,
+intermunicipalagreements,anddocumentationofpropertyownershiporcontrol.
+The Department states from 2022 through 2026 it received between one and four new or preliminary large
+groundwaterwithdrawalapplicationsannually.Althoughthenumberofapplicationsreceivedisrelativelylow,
+the Department states a single contested application may require approximately 25% of the annual workload
+ofbothahydrogeologistandanattorney.Additionally,theDepartmentstatesthewellheadprotectionareafor
+nearlyeverylargegroundwaterwithdrawalextendsacrosstwotofourmunicipalities.
+TheDepartmentanticipatestheadditionalworkloadwouldbeaccomplishedthroughovertimebyexistingstaff
+andwouldnotrequireadditionalpositions.Basedontheestimatedadditionalworkloadequivalentto25%ofa
+full-timehydrogeologistand25%ofafull-timeattorney,theDepartmentestimatesGeneralFundexpenditures
+forovertimewouldbeinexcessof$62,500inbothFY2028andFY2029and$65,250inFY2030.Theactual
+fiscalimpactwilldependonthenumberandcomplexityofapplicationsreceived.
+The Department states the positions currently administering the large groundwater withdrawal program are
+federallyfunded.Duetoreductionsinfederalfunding,theDepartmentanticipatestheadditionalexpenditures
+cannotbeabsorbedwithinitsexistingbudget.
+To the extent counties and municipalities apply for large groundwater withdrawal permits, they may incur
+additional expenditures associated with engineering and hydrogeological studies, legal services, and the
+negotiation of intermunicipal agreements. The fiscal impact cannot be quantified as the costs would vary by
+project.
+ItisassumedanyfiscalimpactwouldbegininFY2028.
+SOURCE(S)
+DepartmentofEnvironmentalServices

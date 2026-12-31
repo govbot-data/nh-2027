@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB220 -ASINTRODUCED
+2027SESSION
+27-0434
+11/09
+220
+HOUSEBILL
+ANACT renamingColumbusDayasIndigenousPeople'sDay.
+SPONSORS: Rep. Horrigan, Straf. 10; Rep. Burton, Straf. 10; Rep. Butler, Straf. 12; Rep.
+Howland,Straf.20;Rep.Nagel,Belk.6;Rep.Read,Rock.10
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbillrenamesColumbusDayasIndigenousPeople'sDayforthepurposeofstateholidays.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB220-ASINTRODUCED
+27-0434
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT renamingColumbusDayasIndigenousPeople'sDay.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Findings and Intent. It is the intent of the general court that Indigenous People's Day serve
+2 as a time for New Hampshire residents to reflect on the continuing struggles of the indigenous
+3 peoples of the Americas, including the Abenaki (also known as People of the Dawnland), who
+4 inhabited what is now known as New Hampshire for thousands of years before English settlers
+5 arrivedinthe1620s.
+6 2 Holidays. AmendRSA288:1toreadasfollows:
+7 288:1 Holidays. January 1; the third Monday in January, known as Martin Luther King, Jr.
+8 Civil Rights Day; the third Monday in February, known as Washington's Birthday; the last Monday
+9 in May, known as Memorial Day or, on a date to coincide with the federal observance if it is held on
+10 adifferentday;July4,knownasIndependenceDay;thefirstMondayinSeptember,knownasLabor
+11 Day; the second Monday in October, known as [Columbus Day] Indigenous People's Day; the day
+12 on which the biennial election is held; November 11, known as Veterans Day; Thanksgiving Day,
+13 wheneverappointed;andChristmasDayarelegalholidays.
+14 3 Fish and Game; Off Highway Recreational Vehicles and Trails; Connecticut Lakes
+15 HeadwatersWorkingForest. AmendRSA215-A:3-ctoreadasfollows:
+16 215-A:3-c Connecticut Lakes Headwaters Working Forest; OHRV Trail Annual Closure Date.
+17 Notwithstanding any conservation easement provisions or other contracts, laws, or rules to the
+18 contrary, all existing OHRV trails on the Connecticut Lakes headwaters working forest property
+19 shall remain open through the second Monday in October, which is [Columbus Day] Indigenous
+20 People'sDay.
+21 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

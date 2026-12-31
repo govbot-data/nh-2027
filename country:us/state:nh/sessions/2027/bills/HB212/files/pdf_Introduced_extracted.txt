@@ -1,0 +1,171 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB212-FN-ASINTRODUCED
+2027SESSION
+27-0700
+05/07
+212-FN
+HOUSEBILL
+ANACT requiringMedicaresupplementalpoliciestocoverpre-existingconditions.
+SPONSORS: Rep. LaMontagne, Straf. 17; Rep. Beaudoin, Merr. 18; Rep. Lucas, Graf. 7; Rep.
+Booras, Hills. 8; Rep. Caplan, Merr. 8; Rep. Tellez, Hills. 40; Rep. S. Jones, Rock.
+11;Rep.Massimilla,Graf.1
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbillrequiresMedicaresupplementalpoliciestocoverpre-existingconditions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB212-FN-ASINTRODUCED
+27-0700
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiringMedicaresupplementalpoliciestocoverpre-existingconditions.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Standards for Accident and Health Insurance; Definition of Preexisting
+2 ConditionAdded. AmendRSA415-A:1byinsertingafterparagraphVthefollowingnewparagraph:
+3 VI. “Preexisting condition” means a condition for which medical advice was given or
+4 treatment was recommended by or received from a physician within 6 months before the effective
+5 dateofcoverage.
+6 2 Standards for Accident and Health Insurance; Preexisting Conditions. Amend RSA 415-A:5, I
+7 toreadasfollows:
+8 I. If an insurer or a nonprofit hospital or medical service association elects to use a
+9 simplified application form for a policy [other than a Medicare supplement policy], with or without a
+10 questionastotheapplicant'shealthatthetimeofapplication,butwithoutanyquestionsconcerning
+11 the insured's health history or medical treatment history, the policy, [9] 6 months after the date of
+12 enrollment, must cover any loss occurring from any preexisting condition not specifically excluded
+13 from coverage by terms of the policy and, except as so provided, the policy shall not include wording
+14 thatwouldpermitadefensebaseduponpreexistingconditions.
+15 3 New Paragraph; Medicare Supplemental Insurance; Definition of Medicare Advantage Plan
+16 Added. AmendRSA451-F:1byinsertingafterparagraphVthefollowingnewparagraph:
+17 V-a. “Medicare Advantage Plan” means a Medicare-approved plan from a private company
+18 that offers an alternative to original Medicare pursuant to the Balanced Budget Act of 1997 and the
+19 MedicarePrescriptionDrug,Improvement,andModernizationActof2003.
+20 4 New Paragraph; Medicare Supplemental Insurance; Definition of Preexisting Condition.
+21 AmendRSA451-F:1byinsertingafterparagraphVIIthefollowingnewparagraph:
+22 VIII. “Preexisting condition” means a condition for which medical advice was given or
+23 treatment was recommended by or received from a physician within 6 months before the effective
+24 dateofcoverage.
+25 5 Medicare Supplemental Insurance; Standards for Policy Provisions and Authority to Adopt
+26 Rules. AmendRSA451-F:3,IIandIIItoreadasfollows:
+27 II. Notwithstandinganyotherprovisionoflawofthisstate,aMedicaresupplementpolicyor
+28 certificateshallnotexcludeorlimit benefits[forlossincurredmorethan6monthsfromtheeffective
+29 date of coverage] before the effective date of coverage because it involved a preexisting condition.
+30 [The policy or certificate shall not define a preexisting condition more restrictively than a condition
+31 for which medical advice was given or treatment was recommended by or received from a physician
+
+HB212-FN-ASINTRODUCED
+-Page2-
+1 within6monthsbeforetheeffectivedateofcoverage.]
+2 III. The commissioner shall adopt reasonable rules under RSA 541-A to establish specific
+3 standards for policy provisions of Medicare supplement policies and certificates. Such standards
+4 shall be in addition to and in accordance with applicable laws of this state. No requirement of the
+5 insurance code relating to minimum required policy benefits, other than the minimum standards
+6 contained in this chapter, shall apply to Medicare supplement policies and certificates. The
+7 standardsmaycover,butnotbelimitedto:
+8 (a) Termsofrenewabilityandenrollment.
+9 (b) Initialandsubsequentconditionsofeligibility.
+10 (c) Nonduplicationofcoverage.
+11 (d) Probationaryperiods.
+12 (e) Benefitlimitations,exceptions,andreductions.
+13 (f) Eliminationperiods.
+14 (g) Requirementsforreplacement.
+15 (h) Recurrentconditions.
+16 (i) Definitionsofterms.
+17 (j) Preexistingconditions.
+18 6 DisclosureStandards. AmendRSA415-F:5,Itoreadasfollows:
+19 I. In order to provide for full and fair disclosure in the sale of Medicare supplement policies
+20 and Medicare Advantage Plans, no Medicare supplement policy or certificate or Medicare
+21 Advantage Plan shall be delivered in this state unless an outline of coverage is delivered to the
+22 applicantatthetimeapplicationismade.
+23 7 New Paragraph; Disclosure Standards. Amend RSA 415-F:5, IV by inserting after
+24 subparagraph(b)thefollowingnewsubparagraph:
+25 (c) MedicareAdvantagePlans.
+26 8 DisclosureStandards. AmendRSA415-F:5,Vtoreadasfollows:
+27 V. ThecommissionermayadoptrulesunderRSA541-Atogovernthefullandfairdisclosure
+28 of the information in connection with the replacement of accident and sickness policies, subscriber
+29 contractsorcertificates,andbrokercompensationbypersonseligibleforMedicare.
+30 9 NoticeofFreeExaminationandEnrollment. AmendRSA415-F:6toreadasfollows:
+31 415-F:6 NoticeofFreeExamination.
+32 I. Medicare supplement policies and certificates or Medicare Advantage Plans shall have
+33 a notice prominently printed on the first page of the policy or certificate or attached thereto stating
+34 in substance that the applicant shall have the right to return the policy or certificate within 30 days
+35 ofits deliveryand tohave thepremium refundedif, afterexaminationofthepolicyor certificate, the
+36 applicant is not satisfied for any reason. Any refund made pursuant to this section shall be paid
+37 directlytotheapplicantbytheissuerinatimelymanner.
+
+HB212-FN-ASINTRODUCED
+-Page3-
+1 II. Every issuer of Medicare supplement insurance policies or certificates in this
+2 state shall allow any beneficiary eligible for Medicare, including those disenrolling from
+3 current coverage by supplement insurance or a Medicare Advantage plan, to be offered a
+4 supplementary plan based on community rating for the age of the recipient during the
+5 MedicareOpenEnrollmentPeriod. Pricingofpremiumsbasedonmedicalunderwritingor
+6 denial of a supplemental policy due to medical underwriting to cover preexisting
+7 conditionsisprohibitedforMedicaresupplementplans.
+8 III. Every insurer that offers Medicare Advantage Plans in the state of New
+9 HampshireshallalsoofferMedicareSupplementorMedigapPlans.
+10 10 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0700
+12/22/2026
+HB 212-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring Medicare supplemental policies to cover pre-existing conditions.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state revenues, and increase county and local expenditures. The potential impacts are
+outlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable Indeterminable
+(Rangenot (Rangenot (Rangenot
+Revenue $0
+providedby providedby providedby
+agency) agency) agency)
+RevenueFund(s) GeneralFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotential
+$0 Indeterminable Indeterminable Indeterminable
+Costs
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+METHODOLOGY
+This bill, effective 60 days after its passage, expands access to Medicare supplement insurance, modifies
+coveragerequirementsforpreexistingconditions,prohibitsmedicalunderwritingindeterminingeligibilityand
+premiums,andestablishescertainrequirementsforinsurersofferingMedicareAdvantageplans.
+TheInsuranceDepartmentanticipatestheproposedchangeswouldincreaseMedicaresupplementenrollment,
+particularlyamongindividualswhopreviouslycouldnotobtaincoverageduetomedicalunderwritingorthose
+
+transitioning from Medicare Advantage plans. The Department states changes in the health status of the
+insured population may also result in higher claims costs and subsequently higher premiums. Medicare
+supplementpremiumsaresubjecttoa2%insurancepremiumtaxpursuanttoRSA400-A:32,I(a)(4),whereas
+Medicare Advantage premiums are exempt from state premium taxation. Therefore, the bill may increase
+General Fund revenues by an indeterminable amount due to uncertainty regarding future enrollment,
+premium adjustments, and implementation timing. The Department states any additional regulatory
+expenditurescanbeabsorbedwithinitsexistingbudget.
+To the extent counties and municipalities purchase insurance policies affected by this bill, county and local
+expendituresmayincrease.Theextentofanyincreaseisindeterminable.
+ItisassumedanyfiscalimpactwilloccurafterFY2027.
+SOURCE(S)
+InsuranceDepartment

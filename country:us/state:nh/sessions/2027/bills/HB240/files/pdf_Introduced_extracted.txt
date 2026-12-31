@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB240 -ASINTRODUCED
+2027SESSION
+27-0718
+12/05
+240
+HOUSEBILL
+ANACT removingtheinspectionstickerrequirementforamixed-useschoolbus.
+SPONSORS: Rep.Miller,Straf.21;Rep.Johnson,Straf.11;Rep.Coker,Belk.2
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill modifies the definition of mixed-use school bus by removing the requirement that a
+state inspection sticker be displayed on the vehicle and replacing such requirement with a provision
+requiringcompliancewithequipmentstandardsformotorvehicles.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB240-ASINTRODUCED
+27-0718
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT removingtheinspectionstickerrequirementforamixed-useschoolbus.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Motor Vehicles; Words and Phrases Defined; Mixed Use School Bus. Amend RSA 259:96-a to
+2 readasfollows:
+3 259:96-a Mixed Use School Bus. "Mixed use school bus" shall mean a station wagon, suburban,
+4 sport utility vehicle, passenger van, panel body vehicle, or vehicle converted to a school bus, owned
+5 or leased by a public school or private school and driven by a school employee, [which bears a valid
+6 state inspection sticker and is] employed principally in transporting schoolchildren to and from
+7 school activities, and which has been determined to be in compliance with equipment
+8 requirementspursuanttoRSA266.
+9 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

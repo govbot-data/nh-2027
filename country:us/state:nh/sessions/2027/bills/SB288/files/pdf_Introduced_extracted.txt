@@ -1,0 +1,100 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB288-FN-ASINTRODUCED
+2027SESSION
+27-1424
+09/07
+288-FN
+SENATEBILL
+ANACT relativetotheregulationofkratom.
+SPONSORS: Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen. Prentiss, Dist 5; Sen.
+Reardon,Dist15;Rep.N.Murphy,Hills.12;Rep.Packard,Rock.40
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill makes it illegal for liquor commission licensees to sell, distribute, furnish, offer for sale,
+advertise, manufacture, possess, or allow the ingestion, inhalation, smoking, or vaping of certain
+kratomproducts.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB288-FN-ASINTRODUCED
+27-1424
+09/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheregulationofkratom.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Alcoholic Beverages; Definitions and General Provisions. Amend RSA 175:1
+2 byinsertingafterparagraphLXIV-gthefollowingnewparagraph:
+3 LXIV-h. "Unauthorized Kratom Products" means any consumable kratom product,
+4 including,butnotlimitedto,edibles,liquids,powders,capsules,tablets,extracts,inhalants,orvapor
+5 productsthatfallintooneormoreofthefollowingcategories:
+6 (a) An alkaloid or alkaloid derivative contained in a kratom leaf extract that has been
+7 exposed to chemicals or processes that confer a structural change in the alkaloids, including, but not
+8 limited to, oxidation, reduction, and ring opening or closing, resulting in material that has been
+9 chemicallyaltered.
+10 (b) An alkaloid or alkaloid derivative of the kratom leaf that has been created by
+11 chemical synthesis or biosynthetic means, including fermentation, recombinant techniques, yeast-
+12 driven techniques, and enzymatic techniques, rather than by traditional food preparation
+13 techniques,suchasheatingorextracting.
+14 (c) Purified mitragynine with enhanced levels of 7-hydroxymitragynine that are not
+15 foundinthenaturalkratomleaf.
+16 2 Enforcement, Requirements and Penalties; Premises Restrictions; Unlawful Purpose. Amend
+17 RSA179:50,III-IVtoreadasfollows:
+18 III. A licensee shall not sell, distribute, furnish, or offer for sale any nitrous oxide device,
+19 canister,cartridge,orreceptaclecontainingnitrousoxide. Thisparagraphshallnotapplytothesale
+20 ofnitrousoxidecontainedinfoodproductsforuseasapropellant.
+21 III-a. No licensee shall permit or allow the on-premises ingestion, inhalation,
+22 smoking, or vaping of any unauthorized kratom products, as defined by RSA 175:1, LXIV-h,
+23 onanylicensedpremises.
+24 III-b. No licensee shall sell, distribute, furnish, offer for sale, advertise,
+25 manufacture, or possess any unauthorized kratom products as defined by RSA 175:1, LXIV-
+26 h.
+27 IV. WhetheraviolationofparagraphII,[or]III,III-a,or III-boccurred,andthepenaltyfor
+28 such violation, shall be determined by the commission in accordance with rules adopted under RSA
+29 541-A. However,asecondoffenseunderparagraphII,III-a,orIII-bshallresultinrevocationofthe
+30 license.
+31 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1424
+12/04/2026
+SB 288-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relativetotheregulationofkratom.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

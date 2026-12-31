@@ -1,0 +1,91 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB234 -ASINTRODUCED
+2027SESSION
+27-0683
+11/07
+234
+HOUSEBILL
+ANACT relativetonoticeofrentincreasesinresidentialrentalproperty.
+SPONSORS: Rep. Kerwin, Hills. 40; Rep. Newell, Ches. 4; Rep. Booras, Hills. 8; Rep. Lucas,
+Graf. 7; Rep. Chourasia, Hills. 11; Rep. R. Nugent, Hills. 2; Rep. Stewart, Hills.
+41;Rep.DiLorenzo,Rock.10;Rep.Margeson,Hills.24
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires landlords to give notice of rent increase a certain amount of time in advance of
+the increase going into effect, with longer time periods for notice required for higher rent increase
+percentages.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB234-ASINTRODUCED
+27-0683
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetonoticeofrentincreasesinresidentialrentalproperty.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ActionsAgainstTenants;TerminationofTenancy. AmendRSA540:2,IVtoreadasfollows:
+2 IV. A tenant's refusal to agree to a change in the existing rental agreement calling for an
+3 increase in the amount of rent shall constitute good cause for eviction under paragraph II(e) of this
+4 section, provided that the landlord provided the tenant with written notice of the amount and
+5 effective date of the rent increase at least 30 days prior to the effective date of the increase and as
+6 requiredbyRSA540:2-a.
+7 2 New Section; Actions Against Tenants; Notice of Rent Increase. Amend RSA 540 by inserting
+8 aftersection2thefollowingnewsection:
+9 540:2-a NoticeofRentIncrease.
+10 I. Thissectionshallapplytoallresidentialrentalpropertyexcept:
+11 (a) NonrestrictedpropertyasdefinedinRSA540:1-a,I;
+12 (b) OccupanciesdescribedinRSA540:1-a,IV;
+13 (c) SharedfacilitiesasdefinedinRSA540-B:1;
+14 (d) Dwelling units in which, due to a federal or state rent subsidy based on the tenant’s
+15 household income, the increase in the contract rent does not affect the amount paid by the tenant as
+16 hisorhershareoftherent;and
+17 (e) ManufacturedhousinginamanufacturedhousingparkgovernedbyRSA205-A.
+18 II. NotwithstandingtheprovisionsofRSA540:2,IV,oranyotherprovisionoflaw:
+19 (a) No increase in a tenant’s rent which exceeds 5 percent of the tenant’s current rent
+20 shall be effective and enforceable unless the tenant has been served with no less than 60 days prior
+21 written notice of the amount and effective date of the rent increase. Such notice shall be served in
+22 accordance with the provisions of RSA 540:5. If a landlord issues more than one notice of rent
+23 increase within a 60-day period, the combined total of which exceeds 5 percent of the rent that was
+24 ineffectwhenthefirstnoticewasserved,theamountoftherentincreasewhichexceeds5percentof
+25 the rent that was in effect at the time of the first notice of rent increase shall not become effective
+26 until60daysfromthedateofthemostrecentnoticeofrentincrease.
+27 (b) No increase in a tenant’s rent which exceeds 10 percent of the tenant’s current rent
+28 shall be effective and enforceable unless the tenant has been served with no less than 90 days prior
+29 written notice of the amount and effective date of the rent increase. Such notice shall be served in
+30 accordance with the provisions of RSA 540:5. If a landlord issues more than one notice of rent
+31 increase within a 90-day period, the combined total of which exceeds 8 percent of the rent that was
+
+HB234 -ASINTRODUCED
+-Page2-
+1 in effect when the first notice was served, the amount of the rent increase which exceeds 10 percent
+2 oftherentthatwasineffectatthetimeofthefirstnoticeofrentincrease,shallnotbecomeeffective
+3 until90daysfromthedateofthemostrecentnoticeofrentincrease.
+4 (c) No increase in a tenant’s rent which exceeds 15 percent of the tenant’s current rent
+5 shall be effectiveand enforceable unless thetenant has beenserved withno less than180days prior
+6 written notice of the amount and effective date of the rent increase. Such notice shall be served in
+7 accordance with the provisions of RSA 540:5. If a landlord issues more than one notice of rent
+8 increase within a 90-day period, the combined total of which exceeds 15 percent of the rent that was
+9 in effect when the first notice was served, the amount of the rent increase which exceeds 15 percent
+10 oftherentthatwasineffectatthetimeofthefirstnoticeofrentincrease,shallnotbecomeeffective
+11 until180daysfromthedateofthemostrecentnoticeofrentincrease.
+12 (d) Nothing in this paragraph shall be construed to permit a landlord to increase a
+13 tenant’s rent during the term of a lease for a fixed term, unless the lease expressly authorizes such
+14 an increase, or to limit the amount of a rent increase that is implemented in accordance with the
+15 noticerequirementssetforthinthisparagraph.
+16 (e) This paragraph shall apply to any rent increase that becomes effective upon or after
+17 the expiration of the lease, provided, however, that the landlord may provide the notice of rent
+18 increaserequiredbythisparagraphduringthetermofthelease.
+19 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

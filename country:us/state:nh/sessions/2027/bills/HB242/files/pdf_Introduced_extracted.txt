@@ -1,0 +1,149 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB242 -ASINTRODUCED
+2027SESSION
+27-0716
+12/07
+242
+HOUSEBILL
+ANACT establishing a liquor license where beverages, wine, and liquor can be sold
+withoutfood.
+SPONSORS: Rep. Grill, Hills. 18; Rep. Colby, Merr. 9; Rep. Damon, Sull. 8; Rep. S. King, Coos
+4;Rep.TomMannion,Hills.1;Rep.Popovici-Muller,Rock.17;Rep.Salvi,Hills.9;
+Rep.A.Thompson,Hills.6;Rep.Trow,Rock.13;Rep.Erskine,Hills.22
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a tavern license allowing thesale of beverages, wine, and liquor without the
+saleoffood.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB242-ASINTRODUCED
+27-0716
+12/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a liquor license where beverages, wine, and liquor can be sold
+withoutfood.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Definitions; Tavern License. Amend RSA 175:1 by inserting after paragraph
+2 LXIV-ccthefollowingnewparagraph:
+3 LXIV-ccc. “Tavern license” means an on-premise license in an enclosed place of business
+4 kept, used, maintained, advertised, and held out to the public as a place operated for the purpose of
+5 servingliquorandbeverageswithoutthebenefitoffood.
+6 2 New Sections; Tavern License. Amend RSA 178 by inserting after section 22-a the following
+7 newsections:
+8 178:22-b TavernLicense.
+9 I. The commission may issue a tavern license in any town which has voted to accept the
+10 provisionsofRSA663:5,I(b),(c),and(d).
+11 II. The license issued shall entitle the licensee to serve beverages or specialty beverages by
+12 the glass, by the bottle with cap removed, or in any other suitable container, wines by the glass, by
+13 the bottle with the cork or cap removed or in any other suitable container, or liquor by the glass or
+14 othersuitablecontainer,asdefinedinrulesadoptedbythecommissionunderRSA541-A.
+15 III. Nopersonundertheageof21shallbeallowedinthetavernlicensepremises.
+16 IV. Except as provided in this paragraph, no beverages, specialty beverages, or liquor shall
+17 beconsumedinthelicensedareasexceptthosethataresoldbythelicensee.
+18 V. No beverages, specialty beverages, or liquor shall be removed from the licensed premises
+19 bypatrons,exceptasprovidedbyRSA179:27-a.
+20 178:22-c LocalOption.
+21 I. Anytownorcitymayallow theoperationoftavernlicensesunderRSA178:22-baccording
+22 totheprovisionsofthissubdivision,inthefollowingmanner:
+23 (a) In a town, the question shall be placed on the warrant of an annual town meeting
+24 under the procedures set out in RSA 39:3, and shall be voted on a ballot. In a city, the legislative
+25 bodymayvotetoplacethequestionontheofficialballotforanyregularmunicipalelection,or,inthe
+26 alternative, shall place the question on the official ballot for any regular municipal election upon
+27 submissiontothelegislativebodyofapetitionsignedby5percentoftheregisteredvoters.
+28 (b) The selectmen, aldermen, or city council shall hold a public hearing on the question
+29 at least 15 days but not more than 30 days before the question is to be voted on. Notice of the
+30 hearing shall be posted in at least 2 public places in the municipality and published in a newspaper
+
+HB242 -ASINTRODUCED
+-Page2-
+1 ofgeneralcirculationatleast7daysbeforethehearing.
+2 (c) The wording of the question shall be substantially as follows: "Shall we allow the
+3 operationofTavernLicensesasdefinedinRSA178:22-bwithinthetownorcity?"
+4 II. If a majority of those voting on the question vote "Yes," tavern licenses may be operated
+5 withinthetownorcity.
+6 III. If the question is not approved, the question may later be voted upon according to the
+7 provisionsofparagraphIatthenextannualtownmeetingorregularmunicipalelection.
+8 IV. A municipality that has voted to allow the operation of tavern licenses may consider
+9 rescindingitsactioninthemannerdescribedinparagraphIofthissection.
+10 V. An unincorporated place may allow the operation of tavern licenses by majority vote of
+11 thecountydelegation,afterapublichearingisheld.
+12 3 Fees; Expiration Dates; Transfers; Tavern License Included. Amend RSA 178:29, I to read as
+13 follows:
+14 I. On-premiseslicenseesshallpaythefollowingapplicablefeesannually:
+15 Supplemental Beverages Beverages Cocktail
+16 Only andWine andLiquor Lounge
+17 Airport $1,200
+18 Ballroom $45 $1,200
+19 BedandBreakfast $480 $840
+20 BeerandSpecialtyBeverage
+21 Festival
+22 One-day $250
+23 Two-day $300
+24 Three-day $350
+25 Catering(all) $1,200
+26 Catering(off-siteonly) $840
+27 Catering(on-siteonly)
+28 18events $5
+29 36events $5
+30 52events $5
+31 ClubMilitary $100
+32 ClubSocial
+33 9events $250
+34 18events $450
+35 36events $750
+36 52events $1,200
+37 ClubPrivate $1,200
+
+HB242 -ASINTRODUCED
+-Page3-
+1 ClubVeterans
+2 9events $250
+3 18events $450
+4 36events $750
+5 52events $1,200
+6 CollegeClub $1,200
+7 ConventionCenter $2,400
+8 DiningCar $480 $840
+9 Fairs $112
+10 Hotel $840 $1,200
+11 LiquorFestival
+12 One-day $250
+13 Two-day $300
+14 Three-day $350
+15 OnedayLicense $100
+16 PerformingArts $360
+17 Racetrack/MotorVehicle $1,800
+18 Racetrack/Pari-Mutuel $3,000
+19 RailCars $1,200
+20 Restaurant $480 $840 $1,200
+21 SpecialLicense $25
+22 Sports/Entertainment $1,800
+23 Complex
+24 9events $250
+25 18events $450
+26 36events $750
+27 52events $1,200
+28 SportsRecreation
+29 Facility $1,200
+30 TavernLicense $6,480
+31 TobaccoRetailer $840
+32 Vessel $480 $840 $1,200
+33 WineFestival
+34 One-day $250
+35 Two-day $300
+36 Three-day $350
+37 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

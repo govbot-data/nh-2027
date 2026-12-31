@@ -1,0 +1,42 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB248 -ASINTRODUCED
+2027SESSION
+27-0770
+11/09
+248
+HOUSEBILL
+ANACT relativetoevictionnoticeforms.
+SPONSORS: Rep.Stringham,Graf.3
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill removes the requirement that a landlord must include the same information on a
+demandforrentoranevictionnoticeasformsprovidedbythecircuitcourt.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB248-ASINTRODUCED
+27-0770
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoevictionnoticeforms.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Actions Against Tenants; Service of Demand and Eviction Notice. Amend RSA 540:5, II to
+2 readasfollows:
+3 II. The [district] circuit court shall provide forms for a demand for rent and eviction notice
+4 in the [district] circuit court clerks' offices and on the New Hampshire judicial branch website.
+5 [Although a landlord shall not be required to use the forms, a valid demand for rent or eviction
+6 noticeshallincludethesameinformationasisrequestedandprovidedonsuchforms.]
+7 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

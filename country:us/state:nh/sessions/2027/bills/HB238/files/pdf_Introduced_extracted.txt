@@ -1,0 +1,40 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB238 -ASINTRODUCED
+2027SESSION
+27-0715
+12/05
+238
+HOUSEBILL
+ANACT defininganauthorizedagentofthedirectorofthedivisionofmotorvehicles.
+SPONSORS: Rep.Miller,Straf.21;Rep.Johnson,Straf.11
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilldefinestheterm,"authorizedagent"asusedwithinthetitlerelatingtomotorvehicles.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB238-ASINTRODUCED
+27-0715
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT defininganauthorizedagentofthedirectorofthedivisionofmotorvehicles.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Authorized Agent. Amend RSA 259 by inserting after section 4-d the following
+2 newsection:
+3 259:4-e Authorized Agent. "Authorized agent" means individuals or entities authorized by the
+4 director to act on behalf of the division of motor vehicles in an official capacity for specified duties or
+5 responsibilities.
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

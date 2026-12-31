@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB291 -ASINTRODUCED
+2027SESSION
+27-1435
+05/07
+291
+SENATEBILL
+ANACT allowing patient choice for assignment of insurance benefits for dental care to the
+renderingdentalprovider.
+SPONSORS: Sen. Chandley, Dist 11; Sen. Altschiller, Dist 24; Sen. Birdsell, Dist 19; Sen.
+Fenton, Dist 10; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist 17; Sen. Reardon, Dist
+15; Sen. Rochefort, Dist 1; Sen. Watters, Dist 4; Rep. Nagel, Belk. 6; Rep.
+Stringham,Graf.3;Rep.J.Sullivan,Graf.2
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill enables a patient to assign insurance benefits for dental care to the rendering dental
+provider. This bill also provides that an assignment of benefits shall not affect the payment of
+benefits under the patient's insurance plan and allows the patient to terminate the assignment of
+benefitsatanytime.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB291-ASINTRODUCED
+27-1435
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT allowing patient choice for assignment of insurance benefits for dental care to the
+renderingdentalprovider.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Delta Dental Plan of New Hampshire; Definitions; Scope of Chapter. Amend RSA 420-F:1, III
+2 toreadasfollows:
+3 III. Delta shall be governed by this chapter and shall be exempt from this title, except for
+4 the provisions of RSA 400-A:16, RSA 400-A:37, RSA 400-A:39, RSA 402-C, RSA 404-F, RSA 415:18,
+5 XVI, relative to continuation of coverage, RSA 420-G:11, II, II-a and III, RSA 420-J:8-f, and 1961,
+6 345; provided, however, if any of the provisions of 1961, 345 are inconsistent with this chapter the
+7 provisionsofthischaptershallprevail.Deltaanditsagentsshallbesubjecttothefeesprescribedfor
+8 healthservicecorporationsunderRSA400-A:29,VII.
+9 2 New Paragraph; Delta Dental Plan of New Hampshire; Contracts with Contract Holders.
+10 AmendRSA420-F:5byinsertingafterparagraphVIIthefollowingnewparagraph:
+11 VIII. A statement permitting the contract holder to assign any benefits provided for dental
+12 care to the rendering dental provider. An assignment of benefits under this paragraph shall not
+13 increase,limit,oraffectthepaymentofbenefitsotherwisepayableunderthecontract. Thepayment
+14 of benefits by Delta directly to the provider shall not exceed the amount billed by the rendering
+15 dental provider for services rendered, and any remaining benefit related to the service shall be paid
+16 tothecontract holder. When aprovider receives anassignment of benefits from acontract holder, it
+17 shall be the responsibility of the provider to file necessary claim forms with Delta and notify Delta
+18 that the rendering dental provider holds an assignment of benefits on file executed by the contract
+19 holder. UponarequestfromDelta,theprovidershallprovideacopyoftheassignmentofbenefitsto
+20 Delta.Acontractholdershallbepermittedtoterminateanassignmentofbenefitsatanytime.
+21 3 New Paragraph; Managed Care Law; Non-covered Dental Services. Amend RSA 420-J:8-f by
+22 insertingafterparagraphIVthefollowingnewparagraph:
+23 V. Where services are covered for out of network benefits, the insurer, health care service
+24 contractor, health maintenance organization, dental insurer, or any other similar entity, including
+25 Delta Dental Plan of New Hampshire Inc., subject to regulation by the insurance department shall
+26 permit each certificate holder to assign any benefits provided for dental care to the rendering dental
+27 provider. An assignment of benefits under this paragraph shall not increase, limit, or affect the
+28 payment of benefits otherwise payable under the enrollee's plan. When a provider receives an
+29 assignmentofbenefitsfrom anenrollee,itshall betheresponsibilityof theprovidertofilenecessary
+30 claim forms with the insurer and notify the insurer that the rendering dental provider holds an
+
+SB291 -ASINTRODUCED
+-Page2-
+1 assignment of benefits on file executed by the enrollee. Upon a request from the insurer, the
+2 provider shall provide a copy of the assignment of benefits to the insurer. An enrollee shall be
+3 permittedtoterminateanassignmentofbenefitsatanytime.
+4 4 NewParagraph;AccidentandHealthInsurance;OutlineofCoverage. AmendRSA415-A:4by
+5 insertingafterparagraphIIIthefollowingnewparagraph:
+6 IV. Assignmentofbenefitprovisionspermittingeachcertificateholdertoassignanybenefits
+7 provided for dental care totherenderingdental provider shall beallowed for dental plans, subject to
+8 regulation by the insurance department. An assignment of benefits under this paragraph shall not
+9 increase, limit, or affect the payment of benefits otherwise payable under the enrollee's plan. The
+10 payment of benefits by the insurer directly to the provider shall not exceed the amount billed by the
+11 rendering dental provider for services rendered, and any remaining benefit related to the service
+12 shallbepaidtotheenrollee. Whenaproviderreceivesanassignmentofbenefitsfromanenrollee,it
+13 shall be the responsibility of the provider to file necessary claim forms with the insurer and notify
+14 the insurer that the rendering dental provider holds an assignment of benefits on file executed by
+15 theenrollee. Uponarequestfromtheinsurer,theprovidershallprovideacopyoftheassignmentof
+16 benefitstotheinsurer. Anenrolleeshallbepermittedtoterminateanassignmentofbenefitsat any
+17 time.
+18 5 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

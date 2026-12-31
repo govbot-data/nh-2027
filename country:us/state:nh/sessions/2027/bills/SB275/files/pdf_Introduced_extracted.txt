@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB275 -ASINTRODUCED
+2027SESSION
+27-1079
+07/05
+275
+SENATEBILL
+ANACT requiring that at least one of the institutions of the university system of New
+Hampshirehaveaninterpretertrainingprogram.
+SPONSORS: Sen. Chandley, Dist 11; Sen. Altschiller, Dist 24; Sen. Long, Dist 20; Sen.
+McLaughlin, Dist 9; Sen. Reardon, Dist 15; Rep. Beaudoin, Merr. 18; Rep. M.
+Murray,Hills.37;Rep.Grund,Hills.34
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrequires thatat leastone oftheinstitutions oftheuniversitysystem ofNew Hampshire
+haveaninterpretertrainingprogram.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB275-ASINTRODUCED
+27-1079
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring that at least one of the institutions of the university system of New
+Hampshirehaveaninterpretertrainingprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; University System; Interpreter Training Program. Amend RSA 187-A by
+2 insertingaftersection2-cthefollowingnewsection:
+3 187-A:2-d InterpreterTrainingProgram.
+4 I. There shall be an interpreter training program at one or more institutions of the
+5 university system of New Hampshire to ensure that interpreters licensed under RSA 326-I are
+6 available to meet the needs of deaf, deafblind, and hard of hearing children, youth, and adults
+7 throughoutthestate.
+8 II. Theprogramshallleadtoaminimumofabachelor’sdegreeininterpreting.
+9 III. The program shall meet or exceed the standards established by the Commission on
+10 CollegiateInterpreterEducation,oritssuccessororganization.
+11 IV. The program shall be exempt from any minimum enrollment, student load, or program
+12 productivity requirements for a period of 10 years from the effective date of this section, or until it
+13 can be clearly demonstrated that an adequate supply of interpreters is available in all parts of the
+14 state,whicheverislater.
+15 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

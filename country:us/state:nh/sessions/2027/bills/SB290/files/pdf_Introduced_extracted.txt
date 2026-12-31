@@ -1,0 +1,315 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB290-FN-A-ASINTRODUCED
+2027SESSION
+27-1432
+09/05
+290-FN-A
+SENATEBILL
+ANACT authorizing the state to report mental health data for firearms background check
+purposes and providing for processes for confiscation of firearms following certain
+mental health-related court proceedings and for relief from mental health-related
+firearmsdisabilities,andmakinganappropriationtherefor.
+SPONSORS: Sen.Altschiller,Dist24
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes the state to report mental health data for firearms background check
+purposes and provides processes for the confiscation of firearms following certain mental health-
+related court proceedings and for relief from mental health-related firearms disabilities. This bill
+also makes an appropriation to the judicial branch for funding independent psychiatrist evaluations
+required.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB290-FN-A-ASINTRODUCED
+27-1432
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT authorizing the state to report mental health data for firearms background check
+purposes and providing for processes for confiscation of firearms following certain
+mental health-related court proceedings and for relief from mental health-related
+firearmsdisabilities,andmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This bill shall be known as "The Chief Bradley Haas Mental Health Firearms
+2 ReportingAct".
+3 2 Sale of Firearms; Criminal History Record Check, Mental Health Record Check, and
+4 ProtectiveOrderCheck. AmendthesectionheadingofRSA159-D:1toreadasfollows:
+5 159-D:1 SaleofFirearms;CriminalHistoryRecordCheck,MentalHealthRecordCheck,and
+6 ProtectiveOrderCheck.
+7 3 New Chapter; Mental Health Reporting for Firearm Background Checks. Amend RSA by
+8 insertingafterchapter159-Fthefollowingnewchapter:
+9 CHAPTER159-G
+10 MENTALHEALTHREPORTINGFORFIREARMBACKGROUNDCHECKS
+11 159-G:1 Short Title. This chapter shall be known as “Bradley’s Law” in honor of retired Police
+12 Chief Bradley Haas who was shot and killed while defending the lives and safety of the patients and
+13 staffoftheNewHampshireHospital.
+14 159-G:2 Mental Health Reporting Authorized. In compliance with the federal NICS
+15 Improvement Amendments Act of 2007, Public Law 110-180 and the Brady Handgun Violence
+16 Prevention Act of 1993, Public Law 103-159, the New Hampshire judicial branch and the
+17 department of safety are authorized to report to the National Instant Criminal Background Check
+18 System(NICS)recordsconcerningpersonswhohavebeendisqualifiedfrompossessingorreceivinga
+19 firearmunder18U.S.C.section922(g)(4)becausetheyhavebeen:
+20 I. Adjudicatedasnotguiltyofacrimebyreasonofinsanity;
+21 II. Adjudicated as incompetent to stand trial and found by the court to be a danger to
+22 themselvesorotherspursuanttoRSA171-B:2,135-E:5or135:17-a;or
+23 III. InvoluntarilycommittedtoamentalhealthfacilitypursuanttoRSA135-C:34-54.
+24 159-G:3 EntryIntotheNationalInstantCriminalBackgroundCheckSystem.
+25 I. Notwithstandinganyotherprovisionof law,includingtherequirementofaclosed hearing
+26 and file under RSA 135-C:43, when a judge orders a nonemergency involuntary admission pursuant
+27 to RSA 135-C:34-54 or a commitment pursuant to RSA 171-B:2, and the order is one that qualifies
+28 under 18 U.S.C. section 922(g)(4), the court shall retain a record of the court order and promptly
+29 causethedispositiontobeenteredintheNICSIndices. Whenapersonisfoundnotguiltybyreason
+
+SB290-FN-A-ASINTRODUCED
+-Page2-
+1 of insanity, or incompetent to stand trial and found by the court to be a danger to himself or herself
+2 or others pursuant to RSA 135-E or 135:17-a, as provided in this section, the department of safety
+3 shall promptly cause that disposition to be entered in the NICS Indices, in accordance with
+4 paragraphII.
+5 II. The court or the department of safety shall report only the person's name, an identifier
+6 signifying the applicable prohibition under 18 U.S.C. section 922(g), the person's social security
+7 number,anddateofbirth.
+8 III. If a court determines that a person is not competent to stand trial and finds that the
+9 person is also a danger to themselves or others, but, after 90 days, the person is not committed
+10 pursuant to RSA 171-B:2, 135-C:34-54, or 135-E:5, upon the motion of any party or sua sponte, the
+11 courtmaytransmitthatfindingtothedepartmentofsafetyforentryintotheNICSIndices.
+12 159-G:4 Notifications;ConfiscationofFirearms.
+13 I. Before the close of the hearing conducted pursuant to RSA 135:17-a, RSA 135-C:34-54,
+14 RSA135-E:5,orRSA171-B:2,thecourtshallinquireofthepersonifheorshecurrentlyownsor has
+15 access to any firearms, and if so, where they are located. If the person answers affirmatively, the
+16 court shall inform the person that the court may order law enforcement to confiscate those firearms
+17 or ammunition. In addition, the court shall offer the opportunity for the person to make voluntary
+18 arrangementstorelinquishpossessionofhisorherfirearmsorammunitiontolawenforcementorto
+19 anotherindividualinaccordancewithparagraphIII.
+20 II. On the conclusion of a proceeding under RSA 135:17-a establishing dangerousness under
+21 RSA159-G:3,oronanorderofcommitmentunderRSA135-C:34-54,135-E:5,or171-B:2,oruponthe
+22 entry of a judgment of not guilty by reason of insanity, the court shall notify the person that such
+23 person is prohibited under federal law from purchasing, possessing, carrying, or transporting a
+24 firearmunlessapetitionforrelieffromdisabilityissubsequentlygrantedpursuanttoRSA159-H.
+25 III. Thecourtmaysimultaneouslywithanyorderofcommitmentissueanorder:
+26 (a) Directing the person to make arrangements to voluntarily relinquish possession of
+27 anyfirearmsorammunitionheorsheownstolawenforcement;
+28 (b) Directing the person to transfer any firearms to another person with whom the
+29 person committed does not cohabitate, who is not himself or herself a prohibited person, and to
+30 whomthecourtdeterminessuchtransfershouldbepermitted;or
+31 (c) Directing law enforcement to confiscate any firearms or ammunition owned by the
+32 personnolaterthan48hoursaftertheorderisissued.
+33 IV. Firearms voluntarily relinquished or confiscated by law enforcement may be transferred
+34 to a federally licensed firearms dealer, at the person's own expense, for further disposition at the
+35 request of the owner and upon order of the court. Retrieval and disposal of any firearms not
+36 transferred to an individual or federally licensed firearms dealer shall be through the process as set
+37 forthinRSA595-A:6.
+
+SB290-FN-A-ASINTRODUCED
+-Page3-
+1 159-G:5 Notifications;ConfiscationofFirearms.
+2 I. On the conclusion of a proceeding under RSA 135:17-a establishing dangerousness under
+3 RSA159-G:3,oronanorderofcommitmentunderRSA135-C:34-54,135-E:5,or171-B:2,oruponthe
+4 entry of a judgment of not guilty by reason of insanity, the court shall notify the person that such
+5 person is prohibited under federal law from purchasing, possessing, carrying, or transporting a
+6 firearm unless a petition for relief from disability is subsequently granted pursuant to RSA 159-H.
+7 The court shall inquire of the person if they currently own or have access to any firearms, and if so,
+8 wheretheyarelocated.
+9 II. The court may simultaneously with any order of commitment issue an order to law
+10 enforcement to confiscate any firearms or ammunition owned by the person. Law enforcement shall
+11 carryouttheorderof thecourt assoonaspossible, butinnocaselaterthan48hours aftertheorder
+12 isissued. Thepersonmaytransferanyfirearmstoanotherpersonwithwhomthepersoncommitted
+13 does not cohabitate and who is not themselves a prohibited person, and upon an order of the court
+14 permitting such transfer. The department of safety shall provide the court with the information
+15 necessary to make this notification. Alternatively, the firearms may be transferred to a federally
+16 licensed firearms dealer, at the person's own expense, for further disposition at the request of the
+17 owner and upon order of the court. Retrieval and disposal of any firearms not transferred to an
+18 individual or federally licensed firearms dealer shall be through the process as set forth in RSA 595-
+19 A:6.
+20 159-G:6 Exclusions.
+21 I. Neither the court nor the department of safety shall transmit information on persons
+22 seekingvoluntarytreatmentoronpersonsinvoluntarilyhospitalizedforassessmentorevaluation.
+23 II. Information the court or the department of safety causes to be transmitted to NICS
+24 pursuanttothischaptershallnotbeconsideredaspublicrecordspursuanttoRSA91-A.
+25 III. The records entered into the NICS Indices pursuant to this chapter shall only be used
+26 for purposes of determining eligibility to purchase, possess, carry, or transfer a firearm or
+27 ammunition. Information furnished shall not include confidential medical or treatment records,
+28 confidentialtaxorfinancialdata,orlibraryrecords.
+29 IV. Neither the court nor the department of safety shall submit the name of any person to
+30 NICS signifying a prohibition under 18 U.S.C. section 922(g) except pursuant to the processes
+31 outlinedinthischapter.
+32 159-G:7 Appointment of Attorney. Unless otherwise provided in statute, a person may be
+33 appointedanattorneybythecourtforthepurposesofanyhearingreferredtointhischapter.
+34 4 NewParagraph;AccesstoGovernmentalRecordsandMeetings;Exemptions. AmendRSA91-
+35 A:5byinsertingafterparagraphI-athefollowingnewparagraph:
+36 I-b. Information caused to be transmitted by the court to the National Instant Criminal
+37 BackgroundCheckSystempursuanttoRSA159-G:3,II.
+
+SB290-FN-A-ASINTRODUCED
+-Page4-
+1 5 New Chapter; Relief from Disabilities. Amend RSA by inserting after chapter 159-G the
+2 followingnewchapter:
+3 CHAPTER159-H
+4 RELIEFFROMDISABILITIES
+5 159-H:1 Relief from Disabilities Petition. Any person who has a non-emergency involuntary
+6 commitment under RSA 135-C:34-54 or has been found not guilty by reason of insanity or
+7 incompetent to stand trial and found by the court to be a danger to himself or herself or others
+8 pursuant to RSA 171-B:2, 135-E:5 or 135:17-a, as outlined in RSA 159-G, and who is subject to the
+9 firearm disabilities of 18 U.S.C. section 922(g)(4), may petition for a review of the person's mental
+10 capacity to possess or purchase a firearm no sooner than the following time frames. Individuals
+11 found not guilty by reason of insanity may file for relief with the court 6 months after the finding of
+12 not guilty by reason of insanity status, unless the person was committed to an institution pursuant
+13 to RSA 651:8-b, in which case the person may file for relief 15 days after absolute discharge.
+14 Individuals found incompetent to stand trial and found by the court to be a danger to themselves or
+15 others under RSA 135:17-a, as outlined in RSA 159-G, may file for relief with the court 6 months
+16 after the finding of incompetency, unless the person was committed to an institution pursuant to
+17 RSA 171-B:2 or RSA 135-C:34-54, in which case the person may file for relief 15 days from when an
+18 absolutedischarge order has beenfiled with the probatecourt. A personcommitted under RSA 135-
+19 E:5maypetitionforrelief15daysafterabsolutedischarge.
+20 159-H:2 PsychiatricExamination. Uponreceiptofapetitionforrelief,thecourtshallschedulea
+21 hearing no later than 60 days after the date the petition was filed. Simultaneously, the court shall
+22 order an independent psychiatric examination be completed no more than 45 days from the date of
+23 the court's order. The independent psychiatrist shall provide the court with an opinion as to
+24 whether the person is disabled by a mental illness and is likely to act in a manner dangerous to
+25 publicsafety.
+26 159-H:3 Hearing;Order;Appeals.
+27 I. The petitioner may present evidence and call witnesses at the hearing on the petition.
+28 The court shall make written findings of fact and conclusions of law on the issues before it and issue
+29 a final order. The court may only consider applications for relief due to mental health adjudications
+30 or commitments that occurred in New Hampshire. The court shall review the circumstances
+31 regarding the firearms disabilities imposed by 18 U.S.C. section 922(g)(4), and records consisting of
+32 at minimum mental health and any criminal record, if applicable, and the person’s reputation
+33 developedthroughcharacterwitnesstestimony,witnessstatements,orothercharacterevidence.
+34 II. The court shall grant the relief requested in the petition if the judge finds by clear and
+35 convincing evidence that the petitioner will not be likely to act in a manner that is dangerous to
+36 public safety and that granting the relief would not be contrary to the public interest. If the final
+37 order grants relief, the court shall, as soon as possible, request that the NICS entry be redacted and
+
+SB290-FN-A-ASINTRODUCED
+-Page5-
+1 shallnotifytheUnitedStatesAttorneyGeneralthatthebasisfortherecordbeingmadeavailableno
+2 longer applies. The petitioner may appeal a final order denying relief within 30 days of the order to
+3 the New Hampshire supreme court. The supreme court shall review the case de novo and has
+4 discretiontoreviewadditionalevidence.
+5 III. If the motion for relief is denied, unless a court finds good cause for considering a
+6 petition for relief sooner, the person may petition the court for relief again after 2 years have
+7 elapsed.
+8 6 ApplicationRequired. The attorneygeneralshallmakeapplicationforapprovalofsection5of
+9 this act to the United States Bureau of Alcohol, Tobacco, Firearms, and Explosives, or other such
+10 agency as may be required by federal law in order to ensure New Hampshire citizens are provided
+11 with the ability to have their rights restored. RSA 159-G shall not take effect until the attorney
+12 generalreceivesfederalapprovaloftherestorationofrightsprocess.
+13 7 Contingency. Sections2-5ofthisactshalltakeeffectonthedatetheattorneygeneralcertifies
+14 to the secretary of state and director of the office of legislative services that the state has received
+15 approval from the United States Bureau of Alcohol, Tobacco, Firearms, and Explosives, pursuant to
+16 section 6 of this act. If the attorney general does not receive such approval, sections 2 - 5 of this act
+17 shallnottakeeffect.
+18 8 Appropriation; New Hampshire Judicial Branch. The sum of $1 for the fiscal year ending
+19 June 30, 2028, is hereby appropriated to the New Hampshire judicial branch for the cost of
+20 independent psychiatrist evaluations. The governor is authorized to draw a warrant for said sum
+21 outofanymoneyinthetreasurynototherwiseappropriated.
+22 9 Repeal. RSA126-AA:2,VI,relativetosubmissionofinformationtoNICS,isrepealed.
+23 10 EffectiveDate.
+24 I. Sections2-5ofthisactshalltakeeffectasprovidedinsection7ofthisact.
+25 II. Theremainderofthisactshalltakeeffect60daysafterpassage.
+
+27-1432
+12/18/2026
+SB 290-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT authorizing the state to report mental health data for firearms background
+check purposes and providing for processes for confiscation of firearms
+following certain mental health-related court proceedings and for relief
+from mental health-related firearms disabilities, and making an
+appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeasignificantappropriationorauthorizenew
+positions. Any fiscal impact would need to be addressed either through the reallocation of existing resources,
+amending this bill to add funding, or through new future budget requests as part of the operating budget
+process.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s)
+Appropriation(s)* $0 $1 $0 $0
+FundingSource(s) GeneralFund
+$200,000to $200,000to $200,000to
+PotentialCosts $0
+$610,000+ $610,000+ $610,000+
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable Indeterminable Indeterminable
+METHODOLOGY
+This bill authorizes the Department of Safety and Judicial Branch to report to the National Instant Criminal
+BackgroundCheckSystem(NICS)recordsconcerningindividualswhohavebeendisqualifiedfrompossessing
+
+orreceivingafirearmduetocertainmentalhealth-relatedcourtproceedings.Thebillalsoestablishesprocesses
+for the confiscation of firearms and for relief from mental health-related firearms disabilities. This bill also
+appropriates$1fromtheGeneralFundtothe JudicialBranchforindependentpsychiatristevaluationsfor FY
+2028. Sections 2 through 5 of this bill will be effective on the date the Attorney General certifies to the
+Secretary of State and Director of the Office of Legislative Services that the state has received approval from
+theUnitedStatesBureauofAlcohol,Tobacco,Firearms,andExplosivesforitsapplicationtoapprovesection
+5oftheact.Theremainderofthebilliseffective60daysafterpassage.
+ThisbillmayincreaseStateGeneralFundexpendituresbyanindeterminableamount,estimatedtorangefrom
+$200,000to$610,000ormoreannuallybeginninginFY2028.Theestimatedfiscalimpactsaredetailedbelow.
+JudicialBranchImpact
+ThisbillcreatesanewcasetypepursuanttoRSA159-H,whichallowsanindividualwho,underRSA159-G,
+had their ability to possess or purchase a firearm restricted due to certain mental health-related court
+proceedings, to petition the court for relief from such restrictions. As part of the petition, the court is directed
+to schedule a hearing no later than 60 days after the petition is filed and order an independent psychiatric
+examination to be completed no more than 45 days from the date of the court's order. A single psychiatric
+examination costs approximately $1,650, and the Branch states it is not able to absorb this cost. The Judicial
+Branchstatesitwouldhavetocontractforpsychiatricevaluations,asitdoesnothavestaffqualifiedtoperform
+these.Thefiscalimpactisindeterminableasitisunknownhowmanypetitionswouldbefiledandpsychiatric
+evaluationswouldberequiredeachyear.AdditionalhearingsmayalsoincreaseJudicialBranchexpenditures.
+Additionally,theBranchanticipatestheadditionalreportingresponsibilitiesunderRSA159-Gwouldrequirea
+dedicated DV Registry Assistant (LG 19, Step 1), with an assumed start date of July 1, 2027. The actual start
+dateisdependentuponfederalapproval.TheBranchreportsthereisthepotentialforgreaterfiscalimpactand
+thatthispositionrepresentsthe minimumstaffingnecessary.Theestimatedcostsassociatedwiththis position
+areasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+DVRegistryAssistant
+Salary $41,000 $43,000 $45,000
+Benefits $57,000 $61,000 $62,000
+MiscellaneousCosts $4,000 $1,000 $1,000
+TotalDVRegistryAssistantCosts $102,000 $105,000 $108,000
+Note:thisbilldoesnot provideauthorizationnorfundingfornewpersonnel.
+JudicialCouncilImpact
+The Judicial Council states the bill allows for the appointment of attorneys by the court for certain hearings.
+TheCouncilassumesitwouldberesponsibleforthepaymentofassignedcounselbutstatesitisunclearunder
+the bill who would be responsible for such payments and whether attorneys would be appointed regardless of
+anindividual'sabilitytoaffordcounsel.
+
+TheCouncilassumestherewouldbe100orfewerhearingsperyear,withassignedcounselexpendituresofup
+to$3,000percase.Assuming100hearingsperyearrequiringassignedcounselat$3,000percase,theCouncil
+estimates annual expenditures of $300,000. The actual fiscal impact is indeterminable as there is no existing
+dataonthenumberofsuchhearingsthatmayoccureachyear.TheCouncilstatestheexpenditurescannotbe
+absorbedwithinitsexistingbudget.
+DepartmentofSafetyImpact
+TheDepartmentofSafetywillberesponsibleforcreatingNICSentriesuponthefindingofnotguiltybyreason
+ofinsanity,orthefindingofincompetenttostandtrialandfoundbythecourttobeadangertothemselvesor
+others. Due to the anticipated number of entries and removals into the system, the staff in the Department's
+PermitsandLicensingUnitanticipatesbeingabletomanagetheadditionalworkloadwithexistingstaff.
+DepartmentofJusticeImpact
+TheDepartmentofJusticestatesitcanabsorbtheadditionalrequirementsintoitsexistingbudget.
+LocalandCountyImpact
+The bill authorizes the court to order law enforcement to confiscate firearms under certain circumstances. To
+the extent county and municipal law enforcement agencies are required to carry out such orders, county and
+localexpendituresmayincreasebyanindeterminableamount.
+SOURCE(S)
+JudicialBranch,JudicialCouncil,DepartmentofSafety,andDepartmentofJustice

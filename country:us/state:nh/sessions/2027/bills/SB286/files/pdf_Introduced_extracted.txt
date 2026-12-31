@@ -1,0 +1,609 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB286-FN-ASINTRODUCED
+2027SESSION
+27-1399
+09/05
+286-FN
+SENATEBILL
+ANACT relativetoextremeriskprotectionorders.
+SPONSORS: Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Fenton, Dist 10; Sen. McCarthy,
+Dist 16; Sen. Perkins Kwoka, Dist 21; Sen. Reardon, Dist 15; Sen. Telerski, Dist
+13;Sen.Webber,Dist2;Rep.Selig,Straf.10;Rep.Gilman,Rock.11
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a procedure for issuing extreme risk protection orders to protect against
+personswhoposeanimmediateriskofharmtothemselvesorothers.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB286-FN-ASINTRODUCED
+27-1399
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoextremeriskprotectionorders.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Statement of Purpose. The general court finds that allowing family or household members or
+2 law enforcement officers to petition for a court order to temporarily restrict access to firearms by
+3 individuals who are found to pose an immediate risk to themselves or others would advance public
+4 safety. Thisactshallnotapplyincasesofdomesticabuseorstalkingwherethepetitioneriseligible
+5 topetitionforreliefunderRSA173-BorRSA633:3-a.
+6 2 New Chapter; Extreme Risk Protection Orders. Amend RSA by inserting after chapter 159-F
+7 thefollowingnewchapter:
+8 CHAPTER159-G
+9 EXTREMERISKPROTECTIONORDERS
+10 159-G:1 Definitions. Inthischapter:
+11 I. “Extreme risk protection order” means a temporary, ex parte, or final order issued
+12 pursuant to this chapter to temporarily restrict access to firearms by individuals who are found to
+13 poseanimmediateorsignificantrisktothemselvesorothers.
+14 II. “Familyorhouseholdmember”means:
+15 (a) A spouse, ex-spouse, person cohabiting with another person, and a person who
+16 cohabited with another person in the preceding 24 months but who no longer shares the same
+17 residence.
+18 (b) A parent or other person related by consanguinity or affinity, other than a minor
+19 childwhoresideswiththerespondent.
+20 III. “Firearm”means anyweapon, includingastarter gun,whichwill,is designedto, or may
+21 bereadilyconvertedtoexpelaprojectilebytheactionofanexplosive.
+22 IV. “Intimate partner” means a person who is currently or who, in the preceding 24 months,
+23 has been involved in a romantic relationship with another, whether or not such relationship was
+24 eversexuallyconsummated.
+25 V. “Law enforcement officer” means a sheriff or deputy sheriff of any county, a state police
+26 officer,aconstableorpoliceofficerofanycityortown,oraconservationofficer.
+27 VI. “Petitioner” means a law enforcement officer, family or household member, or intimate
+28 partner of the respondent who files a petition for an extreme risk protection order under this
+29 chapter.
+30 VII. “Respondent”meansanindividualwhoisidentifiedastherespondentinapetitionfiled
+31 underthischapter.
+
+SB286-FN-ASINTRODUCED
+-Page2-
+1 159-G:2 JurisdictionandVenue.
+2 I. The district division of the circuit court shall have jurisdiction over all proceedings under
+3 thischapter.
+4 II. The petitioner may commence proceedings pursuant to RSA 159-G:3 in the county or
+5 districtwhereeitherthepetitionerortherespondentresides.
+6 III. Proceedings under this chapter may be transferred to another court upon the motion of
+7 anypartyorofthecourtastheinterestsofjusticeortheconvenienceofthepartiesmayrequire.
+8 159-G:3 CommencementofProceedings;Petition;Hearing.
+9 I. A petitioner may seek relief under this chapter by filing a petition, in the county or
+10 district where the petitioner or respondent resides, alleging that the respondent poses a significant
+11 riskofcausingbodilyinjurytohimselforherselforothersbyhavingafirearmoranyammunitionin
+12 hisorhercustodyorcontrolorbypurchasing,possessing,orreceivingafirearmoranyammunition.
+13 II. Apetitionforanextremeriskprotectionordershall:
+14 (a) Be accompanied by a written affidavit, signed by the petitioner under oath. The
+15 affidavit shall contain specific factual allegations regarding the factors that give rise to petitioner’s
+16 belief that respondent poses a significant risk of causing bodily injury to himself or herself or others
+17 byhavingafirearm oranyammunitioninhisorher custodyorcontrol orbypurchasing, possessing,
+18 orreceivingafirearmoranyammunition.
+19 (b) Identify the quantities, types, and locations of all firearms and ammunition the
+20 petitionerbelievestobeintherespondent’scurrentownership,possession,custody,orcontrol.
+21 (c) Identify if there is a known existing protection order in effect against the respondent
+22 underRSA173-Boranyotherapplicablestatute.
+23 (d) Identify what steps if any have been taken to voluntarily remove firearms from the
+24 respondent.
+25 III. Any person who files a petition under this chapter containing allegations the petitioner
+26 knows to be false, or who files a petition with intent to harass the respondent, shall be subject to
+27 criminalpenalties,assetforthinRSA159-G:11.
+28 IV. Noticeof thependencyof theactionand of thefactsalleged against therespondent shall
+29 be given to the respondent, either personally or as provided in paragraph V. The petitioner shall be
+30 permitted to supplement or amend the petition only if the respondent is provided an opportunity
+31 prior to the hearing to respond to the supplemental or amended petition. All petitions filed under
+32 this chapter shall include the home and work telephone numbers of the respondent, if known.
+33 Notice of the whereabouts of the petitioner may be kept confidential by order of the court for good
+34 cause shown. Any answer by the respondent shall be filed with the court and a copy shall be
+35 providedtothepetitionerbythecourt.
+36 V. No filing fee or fee for service of process shall be charged for a petition or response under
+37 thissection, andthepetitioneror respondentmayproceedwithout legalcounsel. Alaw enforcement
+
+SB286-FN-ASINTRODUCED
+-Page3-
+1 officer shall serve process under this section. Any proceeding under this chapter shall not preclude
+2 anyotheravailablecivilorcriminalremedy.
+3 VI. The clerk of the circuit court shall supply forms for petitions and for relief under this
+4 chapter designed to facilitate pro se proceedings. All such petitions shall contain the following
+5 statement: “I swear that the foregoing information is true and correct to the best of my knowledge.
+6 Iunderstandthatmakingafalsestatementonthispetitionwillsubjectmetocriminalpenalties.”
+7 VII. The findings of facts shall be final, but questions of law may be transferred from the
+8 circuitcourttothesuperiorcourt.
+9 VIII.(a) The court shall hold a hearing within 7 days of the filing of a petition under this
+10 sectionorwithin4daysofserviceofprocessupontherespondent,whicheveroccurslater.
+11 (b) The time frame established in this paragraph may be extended for an additional 7
+12 days upon motion by the respondent for good cause shown. A recusal by the judge or any act of God
+13 or closingof the court that interferes withtheoriginallyscheduled hearingshall not because for the
+14 dismissal of the petition. The court shall reschedule any hearing under this section in an
+15 expeditiousmanner.
+16 IX. Inanyproceedingunder this chapter, the court shall not bebound bythetechnical rules
+17 ofevidenceandmayadmitevidencewhichitconsidersrelevant,reliable,andmaterial.
+18 159-G:4 TemporaryRelief.
+19 I. A petitioner may request, and the court may enter, a temporary extreme risk protection
+20 order with or without actual notice to respondent. The court shall issue a temporary extreme risk
+21 protection order if it finds, by a preponderance of the evidence, that the respondent poses an
+22 immediate and significant risk of causing bodily injury to himself or herself or others by having a
+23 firearmoranyammunitioninhisorhercustodyorcontrolorbypurchasing,possessing,orreceiving
+24 afirearmorammunition.
+25 II. If a temporary extreme risk protection order is requested, the court shall hold a
+26 temporary ex parte risk protection order hearing in person or by telephone on the day the petition is
+27 filedoronthebusinessdayimmediatelyfollowingthedaythepetitionisfiled.
+28 III. The court shall determine, by a preponderance of the evidence, whether there is reason
+29 to believe that the respondent poses an immediate risk of causing bodily injury to himself or herself
+30 or others by having a firearm or any ammunition in his or her custody or control or by purchasing,
+31 possessing, or receiving a firearm or ammunition. The court shall consider any relevant, reliable,
+32 andmaterialevidence.
+33 IV. Temporary orders issued under this section shall prohibit the respondent from
+34 purchasing, possessing, or receiving any firearms and ammunition for the duration of the order and
+35 shall further direct the respondent to relinquish to a law enforcement officer all firearms and
+36 ammunition in the control, ownership, or possession of the respondent or any other person on behalf
+37 oftherespondent,andanylicensetocarryaloadedpistolorrevolverissuedtotherespondent under
+
+SB286-FN-ASINTRODUCED
+-Page4-
+1 RSA 159:6, for the duration of the protective order. The court shall require proof, which may be in
+2 the form of a verbal attestation under oath or sworn affidavit, that the respondent has surrendered
+3 anyfirearmsorammunitionownedbytherespondentorinhisorhercustody,control,orpossession.
+4 V. The court may issue such temporary orders by telephone or facsimile. Such
+5 telephonically issued orders shall be made by a circuit court judge to a law enforcement officer and
+6 shall be valid in any jurisdiction in the state. Such orders shall be returnable to the circuit court
+7 where the petitioner resides, unless otherwise ordered by the issuing judge. If non-telephonic
+8 temporary orders are made ex parte, the party against whom such relief is issued may file a written
+9 request with the clerk of the court and request an expedited hearing on such orders. Such hearing
+10 shall be held no less than 3 business days and no more than 5 business days after the request is
+11 receivedbytheclerk. SuchhearingmayconstitutethefinalhearingunderRSA159-G:3,VIII.
+12 VI. A temporary extreme risk protection order shall expire upon the hearing on a final
+13 extremeriskprotectionorderunderRSA159-G:3,VIII.
+14 VII. The court may subsequently issue a search warrant authorizing a law enforcement
+15 officer to search for and seize any and all firearms and ammunition in the respondent’s possession,
+16 custody, or control, if there is probable cause to believe respondent has firearms or ammunition and
+17 if the court has reason to believe that such firearms or ammunition have not been relinquished by
+18 therespondent.
+19 VIII. The court shall state the particular reasons for denying or granting the petitioner’s
+20 requestforatemporaryextremeriskprotectionorder.
+21 159-G:5 Relief.
+22 I. After notice to respondent and a hearing, and upon a showing by the petitioner that there
+23 is clear and convincing evidence that the respondent poses a significant and ongoing risk of causing
+24 bodily injury to himself or herself or others by having a firearm or any ammunition in his or her
+25 custodyorcontrolorbypurchasing,possessing,orreceivingafirearmorammunition,thecourtshall
+26 issueanextremeriskprotectionorderforaperiodnottoexceed12months.
+27 II. An extreme risk protection order issued under this section shall prohibit the respondent
+28 from purchasing, possessing, or receivinganyfirearms and ammunitionfor thedurationof the order
+29 and shall further direct the respondent to relinquish to a law enforcement officer all firearms and
+30 ammunition in the control, ownership, or possession of the respondent, and any license to carry a
+31 loadedpistolorrevolverissuedtotherespondentunderRSA159:6forthedurationoftheorder.
+32 III. In determining whether there is clear and convincing evidence to believe that the
+33 respondentposesanimmediateriskofcausingbodilyinjurytohimselforherselforothersbyhaving
+34 a firearm or any ammunition in his or her custody or control or by purchasing, possessing, or
+35 receiving a firearm or ammunition, the court shall consider any relevant, reliable, and material
+36 evidence.
+37 IV. A person, including an officer of the court, who offers evidence or recommendations
+
+SB286-FN-ASINTRODUCED
+-Page5-
+1 relating to a petition filed under this chapter either shall present the evidence or recommendations
+2 intothecourtinaswornwrittenaffidavit,withcopiestoeachpartyandhisorherattorney,ifoneis
+3 retained,orshallpresenttheevidenceunderoathatahearingatwhichallpartiesarepresent.
+4 V. During the hearing, the court shall determine if a mental health evaluation or chemical
+5 dependency evaluation is appropriate and may order such evaluation if the court finds there is clear
+6 and convincing evidence that the respondent has a serious mental illness or recurring mental health
+7 condition that is likely to lead to the respondent being a danger to themselves or others. A mental
+8 health evaluation ordered pursuant to this paragraph shall comply with the requirements of RSA
+9 135-C.
+10 VI. The court may subsequently issue a search warrant authorizing a law enforcement
+11 officer to search for and seize all firearms and ammunition in the respondent’s possession, custody,
+12 or control, if there is probable cause to believe respondent has firearms or ammunition and if the
+13 court has probable cause to believe that such firearms or ammunition have not been relinquished by
+14 the respondent. The court shall require proof, which may be in the form of a verbal attestation
+15 under oath or sworn affidavit, that the respondent has surrendered any firearms or ammunition
+16 ownedbytherespondentorinhisorhercustody,control,orpossession.
+17 159-G:6 ContentsofExtremeRiskProtectionOrders.
+18 I. An extreme risk protection order issued under this chapter shall include all of the
+19 following:
+20 (a) Astatementofthegroundssupportingtheissuanceoftheorder.
+21 (b) Thedatetheorderwasissued.
+22 (c) Thedatetheorderexpires.
+23 (d) Whether a mental health evaluation or chemical dependency evaluation of the
+24 respondentisrequiredand,ifso,whentheresultsofsaidevaluationmustbeprovidedtothecourt.
+25 (e) Theaddressofthecourtinwhichanyresponsivepleadingshouldbefiled.
+26 (f) Adescriptionoftherequirementsforthesurrenderofallfirearmsandammunitionin
+27 thecontrol,ownership,orpossessionoftherespondentunderRSA159-G:8.
+28 (g) Thefollowingstatement:
+29 “To the subject of this extreme risk protection order: This order will remain in effect until the date
+30 notedabove. Ifyouhavenotdonesoalready,youshallsurrenderimmediatelytothe(insertnameof
+31 locallawenforcementagency)allfirearmsandammunitionthatyouownorthatareinyourcustody,
+32 control, or possession and any license to carry a loaded pistol or revolver issued to you under RSA
+33 159:6. Youmayseektheadviceofanattorneyastoanymatterconnectedwiththisorder."
+34 II. If the court issues a temporary extreme risk protection order under RSA 159-G:4, the
+35 court shall inform the respondent, in writing, that he or she is entitled to request an expedited
+36 hearing as provided in RSA 159-G:4, V. The court shall provide the respondent with a form to
+37 requestsuchahearing.
+
+SB286-FN-ASINTRODUCED
+-Page6-
+1 III. If the court issues an extreme risk protection order under RSA 159-G:5, the court shall
+2 inform the respondent, in writing, that he or she is entitled to request a hearing to vacate the order
+3 in the manner provided in RSA 159-G:10. The court shall provide the respondent with a form to
+4 requestahearingtovacate.
+5 IV. The court shall state the particular reasons for granting or denying the petitioner’s
+6 requestforanextremeriskprotectionorder.
+7 159-G:7 Notification;ReportingofOrders.
+8 I. A copy of any order made under this chapter shall be promptly transmitted to the local
+9 lawenforcementagencyhavingjurisdictiontoenforcesuchorderand,ifsuchpersonhasbeenissued
+10 a license to carry a loaded pistol or revolver under RSA 159:6, notice shall also be promptly made to
+11 theissuingauthorityofthelicense.
+12 II. Extremeriskprotectionorders,includingtemporaryextremeriskprotectionorders, shall
+13 be served on the respondent by the law enforcement officer as soon as practicable, but no later than
+14 24 hours after the issuance of the order. Modifications, extensions, and any order vacating an
+15 extreme risk protection order shall be sent to the respondent’s last address of record. The
+16 respondent shall be responsible for informing the court of any changes of address. Law enforcement
+17 agencies shall establish procedures whereby a law enforcement officer at the scene of an alleged
+18 violationofsuchanordermaybeinformedoftheexistenceandtermsofsuchorder.
+19 III. The clerk of the court shall enter any order issued under this chapter into a statewide
+20 judicial information system on the same day such order is issued. The order shall remain in the
+21 informationsystemaslongastheorderremainsineffect.
+22 IV. The clerk of the court shall forward a copy of any order issued under this section the
+23 same day such order is issued to the department of safety, which in turn shall forward a copy to the
+24 Federal Bureau of Investigation, or its successor agency, for inclusion in the National Instant
+25 CriminalBackgroundCheckdatabase.
+26 V. Any court-ordered changes, extensions, or modifications to the order shall be effective
+27 upon issuance of such changes, extensions, or modifications and shall be mailed or otherwise
+28 provided to the appropriate law enforcement agency, issuing authority, and transmitted to the
+29 departmentofsafetywithin24hoursoftheentryofsuchchanges,extensions,ormodifications.
+30 159-G:8 SurrenderofFirearmsandAmmunition.
+31 I. Upon issuance of any extreme risk protection under this chapter, including a temporary
+32 ex parte extreme risk protection order, the court shall order the respondent to surrender to the local
+33 law enforcement agency all firearms and ammunition owned by the respondent or in his or her
+34 custody, control, or possession and any license to carry a loaded pistol or revolver issued to the
+35 respondentunderRSA159:6.
+36 II. The law enforcement officer serving an extreme risk protection order under this chapter,
+37 including a temporary extreme risk protection order, shall request that the respondent immediately
+
+SB286-FN-ASINTRODUCED
+-Page7-
+1 surrender all firearms and ammunition owned by the respondent or in his or her custody, control, or
+2 possession and any license to carry a loaded pistol or revolver issued to the respondent under RSA
+3 159:6. The law enforcement officer shall take possession of all firearms and ammunition and any
+4 license to carry a loaded pistol or revolver issued to them under RSA 159:6, which are surrendered.
+5 Alternatively, if personal service by a law enforcement officer is not possible or is not required
+6 because the respondent was present at the extreme risk protection order hearing, the respondent
+7 shall surrender any firearms and ammunition owned by the respondent or in his or her custody,
+8 control, or possession and any license to carry a loaded pistol or revolver issued to them under RSA
+9 159:6, held by the respondent, in a safe manner to the control of the local law enforcement agency
+10 immediately after being served with the order by service or immediately after the hearing at which
+11 therespondentwaspresent.
+12 III. A law enforcement officer may, pursuant to RSA 159-G:4 and 159-G:5, seek a search
+13 warrant from a court of competent jurisdiction to search for and seize any and all firearms and
+14 ammunitionownedbytherespondentorinhisorherpossession,custody,orcontroliftheofficerhas
+15 probablecausetobelievethatsaidfirearmsorammunitionhavenotbeensurrendered.
+16 IV. At the time of surrender, a law enforcement officer taking possession of any firearm or
+17 ammunition owned by the respondent or in his or her custody, control, or possession, or any license
+18 to carry a loaded pistol or revolver issued to respondent under RSA 159:6, shall issue a receipt
+19 identifying all firearms and the quantity and type of ammunition that have been surrendered, and
+20 any license surrendered and shall provide a copy of the receipt to the respondent. Within 72 hours
+21 after service of the order, the law enforcement officer serving the order shall file the original receipt
+22 withthecourtandshallensurethathisorherlawenforcementagencyretainsacopyofthereceipt.
+23 V. Notwithstanding RSA 595-A, upon the sworn statement or testimony of any person
+24 alleging that the respondent has failed to comply with the surrender required by any order issued
+25 under this chapter, the court shall determine whether probable cause exists to believe that the
+26 respondent has failed to surrender any firearms or ammunition owned by the respondent in his or
+27 hercustody,control,orpossession. Ifthecourtfindsthatprobablecauseexists,thecourtshallissue
+28 a warrant describing the firearms or ammunition owned by the respondent or in his or her custody,
+29 control or possession and authorizing a search of the locations where any such firearms or
+30 ammunitionarereasonablybelievedtobefoundandtheseizureofanysuchfirearmsorammunition
+31 discoveredpursuanttosuchsearch.
+32 VI. If a person other than the respondent claims title to any firearms or ammunition
+33 surrendered or seized pursuant to this section and he or she is determined by the law enforcement
+34 agency to be the lawful owner of the firearm or ammunition, the firearm or ammunition shall be
+35 returnedtohimorher,if:
+36 (a) The lawful owner agrees to store the firearm or ammunition in a manner such that
+37 therespondentdoesnothaveaccesstoorcontrolofthefirearmorammunition;and
+
+SB286-FN-ASINTRODUCED
+-Page8-
+1 (b) The law enforcement agency conducts a background check to determine that the
+2 lawful owner is not prohibited under state or federal law from possessing the firearm or
+3 ammunition.
+4 VII. Upon the issuance of any extreme risk protection order, the court shall order a new
+5 hearing date and require the respondent to appear no later than 3 business days after the issuance
+6 of the order. The court shall require proof that the respondent has surrendered any firearms or
+7 ammunitionowned bytherespondent or inhis or her custody, control, or possession. The court may
+8 cancel the hearing upon a satisfactory showing that the respondent is in compliance with the
+9 surrenderorder.
+10 VIII. All law enforcement agencies shall develop policies and procedures regarding the
+11 acceptance, storage, and return of firearms, ammunition, or licenses required to be surrendered
+12 underthissection.
+13 159-G:9 ReturnandDisposalofFirearmsandAmmunition.
+14 I. If an extreme risk protection order is vacated or ends without extension, a respondent
+15 may request, by motion to the court, the return of any and all firearms and ammunition that has
+16 beensurrenderedtoorseizedbythelawenforcementpursuanttothischapter. Uponreceiptofsuch
+17 a motion, the court shall schedule a hearing no later than 15 days after the expiration of the order.
+18 The court shall provide written notice to the petitioner who shall have the right to appear and be
+19 heard, and to the law enforcement agency which has control of the firearms and ammunition. The
+20 scopeofthehearingshallbelimitedto:
+21 (a) Establishing whether the respondent is subject to any state or federal law or court
+22 orderthatprohibitstherespondentfromowningorpossessingafirearmorammunition;and
+23 (b) Under circumstances where thepetitioner has requested an extensionof the extreme
+24 riskprotectionorder,pursuanttoRSA159-G:10,whetherthepetitionerhasestablishedbyclearand
+25 convincing evidence that the respondent continues to pose a significant risk of causing bodily injury
+26 tohimselforherselforothersbyhavingafirearmoranyammunitioninhisorhercustodyorcontrol
+27 orbypurchasing,possessing,orreceivingafirearmorammunition.
+28 II. If the court finds that the respondent is not subject to any state or federal law or court
+29 order prohibiting the ownership or possession of firearms, and, if applicable, the court denies the
+30 petitioner’s request to extend the extreme risk protection order, the court shall issue a written order
+31 directing the law enforcement agency to return the requested firearms and ammunition to the
+32 respondent.
+33 III. Law enforcement agencies shall not release firearms and ammunition without a court
+34 order granting such release. The law enforcement agency may charge the respondent a reasonable
+35 fee for the storage of any firearms and ammunition taken, surrendered, or seized pursuant to an
+36 extreme risk protection order. The fee shall not exceed the actual cost incurred by the law
+37 enforcement agency for the storage of the firearms and ammunition. The respondent may make
+
+SB286-FN-ASINTRODUCED
+-Page9-
+1 alternativearrangements withafederally-licensedfirearms dealer for thestorageof firearms, at the
+2 respondent’s own expense, upon approval of the court. Such firearms shall be turned over to the
+3 appropriate law enforcement agency for transfer to the storage facility. Retrieval of such firearms
+4 shall be through the law enforcement agency responsible for their transfer to the storage facility
+5 pursuanttoacourtorderasprescribedinthisparagraph.
+6 IV. No law enforcement agency shall be held liable for alleged damage or deterioration due
+7 tostorageortransportationtoanyfirearmsandammunitionandspecifieddeadlyweaponsheldbya
+8 lawenforcementagency,solongasduecareisused.
+9 V. If an extreme risk protection order is vacated or ends without extension, the licensing
+10 authority, if it has suspended a license to carry a loaded pistol or revolver issued to respondent
+11 under RSA 159:6 pursuant to this section, shall reinstate such license only after confirming that the
+12 respondentiscurrentlyeligibletohavesuchlicense.
+13 VI. The court shall provide written notice, sent via the United States Postal Service to the
+14 last known address of the petitioner, before the return of any firearm and ammunition surrendered
+15 orseizedpursuanttothischapter.
+16 159-G:10 TerminationandExtensionofOrders.
+17 I. The respondent may submit one written request for a hearing to vacate an extreme risk
+18 protection order issued under RSA 159-G:5, starting after the date of the issuance of the order, and
+19 mayrequestoneadditionalhearingaftereveryextensionoftheorder,ifany.
+20 (a) Upon receipt of the request for a hearing to vacate an extreme risk protection order,
+21 the court shall set a date for a hearing. Notice of the request shall be served on the petitioner as
+22 provided in RSA 159-G:7. The hearing shall occur no sooner than 14 days and no later than 30 days
+23 afterthedateofserviceoftherequestuponthepetitioner.
+24 (b) The respondent shall have the burden of proving by clear and convincing evidence
+25 thattherespondent nolongerposes asignificantrisk ofcausingbodilyinjurytohimself orherself or
+26 others by having a firearm or any ammunition in his or her custody or control or by purchasing,
+27 possessing, or receiving a firearm or ammunition. The court shall consider any relevant, reliable,
+28 andmaterialevidence.
+29 (c) If the court finds after the hearing that the respondent has met his or her burden of
+30 proof,thecourtshallvacatetheorder.
+31 (d) The law enforcement agency holding any firearm or ammunition or license to carry a
+32 loaded pistol or revolver that has been surrendered or seized pursuant to this section shall be
+33 notified of the court order to vacate the extreme risk protection order. The court shall also provide
+34 noticeasrequiredbyRSA159-G:7,V.
+35 II. The court shall notify the petitioner of the impending expiration of an extreme risk
+36 protectionorder. Noticeshall be received bythe petitioner at least 30days before thedatethe order
+37 issettoexpire.
+
+SB286-FN-ASINTRODUCED
+-Page10-
+1 III. The petitioner may, by motion, request an extension of an extreme risk protection order
+2 atanytimewithin30daysbeforetheendoftheorder.
+3 (a) Uponreceipt ofthemotiontoextend,thecourt shallscheduleahearingtobeheld no
+4 later than 14 days after the date the motion to extend is filed. The respondent shall be personally
+5 servedwithnoticeofthemotiontoextendasprovidedinRSA159-G:7.
+6 (b) In determining whether to extend an extreme risk protection order issued under this
+7 chapter,thecourtshallconsideranyrelevant,reliable,andmaterialevidence.
+8 (c) If thecourtfinds byclearand convincingevidencethat therequirementsfor issuance
+9 of an extreme risk protection order as provided in RSA 159-G:5 continue to be met, the court shall
+10 extendtheorder.
+11 (d) The court may extend an extreme risk protection order for a period that it deems
+12 appropriate, up to and including but not exceeding 12 months, subject to an order to vacate as
+13 providedinparagraphIortoanotherextensionorderbythecourt.
+14 (e) The court shall also provide notice of the extension of the order as required in RSA
+15 159-G:7,V.
+16 159-G:11 ViolationofExtremeRiskProtectionOrder;Penalties.
+17 I. In addition to other applicable charges and penalties, a person shall be guilty of a class A
+18 misdemeanor if such person knowingly files a petition under this chapter containing false
+19 allegations,orifsuchpersonfilesapetitionwithintenttoharasstherespondent.
+20 II. Inadditiontoother applicablecharges and penalties, apersonshall beguiltyof aclass B
+21 felony if he or she knowingly violates an extreme risk protection order issued under this chapter by
+22 having in his or her possession, custody, or control any firearm or ammunition while the order is in
+23 effect.
+24 III. A person who completes and signs an application for purchase of a firearm and who
+25 knows that such purchase is illegal because he or she is subject to an extreme risk protection order
+26 shall be guilty of a class A misdemeanor for a first offense and a class B felony for a second or
+27 subsequentoffense.
+28 159-G:12 OrdersEnforceable.
+29 I. Any extreme risk protection order issued under this chapter shall be effective throughout
+30 thestate.
+31 II. Any comparable extreme risk protection order issued by any other state, tribal, or
+32 territorial court, including an ex parte order, shall be deemed valid if the issuing court had
+33 jurisdictionover theparties and matterunder thelawof thestate,tribe, or territory,and theperson
+34 against whom the order was made was given reasonable notice and opportunity to be heard. There
+35 shallbeapresumptionofvaliditywhereanorderappearsfaciallyvalid.
+36 III. Any valid extreme risk protection order, as defined in paragraph II, shall be accorded
+37 fullfaithandcreditthroughoutthestate.
+
+SB286-FN-ASINTRODUCED
+-Page11-
+1 159-G:13 StandardForms.
+2 I. The administrative office of the courts shall develop instructions and informational
+3 brochures, standard petition forms, and extreme risk protection order forms. The standard petition
+4 and order forms shall be developed after September 20, 2027 for use by January 1, 2028, for all
+5 petitions filed and orders issued under this chapter. The instructions, brochures, forms, and
+6 handbook shall be prepared in consultation with interested persons, judges, and law enforcement
+7 personnel. Materials shall be based on best practices and available electronically online to the
+8 public.
+9 (a) Theinstructionsshallbedesignedtoassistpetitionersincompletingthepetitionand
+10 shallincludeasampleofastandardpetitionandorderforprotectionforms.
+11 (b) The instructions and standard petition shall include a means for the petitioner to
+12 identify, with only lay knowledge, the firearms the respondent may own, possess, receive, or have in
+13 his or her custody or control. The instructions shall provide pictures of types of firearms that the
+14 petitioner may choose from to identify the relevant firearms, or an equivalent means to allow
+15 petitioners to identify firearms without requiring specific or technical knowledge regarding the
+16 firearms.
+17 (c) The informational brochure shall describe the use of and the process for obtaining,
+18 modifying, and terminating an extreme risk protection order under this chapter, and provide
+19 relevant forms. The brochure shall provide plain language explanations of these processes for both
+20 petitioners and respondents. The brochure shall also clearly explain the legal requirements and
+21 processes for the relinquishment and return of firearms pursuant to an extreme risk protection
+22 order.
+23 (d) The extreme risk protection order form shall include, in a conspicuous location,
+24 notice of criminal penalties resulting from violation of the order, and the following statement: "You
+25 have the sole responsibility to avoid or refrain from violating this order's provisions. Only the court
+26 canchangetheorderandonlyuponwrittenapplication."
+27 (e) The court staff handbook shall allow for the addition of a community resource list by
+28 thecourtclerk.
+29 II. The clerk of the circuit court may create a community resource list of crisis intervention,
+30 mental health, substance abuse, interpreter, counseling, and other relevant resources serving the
+31 county in which the court is located. The court may make the community resource list available as
+32 partoforinadditiontotheinformationalbrochuresdescribedinparagraphI.
+33 III. The administrative office of the courts shall distribute a master copy of the petition and
+34 order forms, instructions, and informational brochures to all court clerks and shall distribute a
+35 master copy of the petition and order forms to all clerks of the circuit courts. Distribution of all
+36 documents shall, at a minimum, be in an electronic format or formats accessible to all courts and
+37 courtclerksinthestate.
+
+SB286-FN-ASINTRODUCED
+-Page12-
+1 IV. The administrative office of the courts shall determine the significant non-English-
+2 speakingorlimited-English-speakingpopulationsinthestate. Theadministratorshallthenarrange
+3 for translation of the instructions and informational brochures required by this section to be
+4 developed after September 20, 2027, whichshall contain asampleof the standard petitionand order
+5 for protection forms, into the languages spoken by those significant non-English-speaking
+6 populations and shall distribute a master copy of the translated instructions and informational
+7 brochurestoallclerksofthecircuitcourtbyJanuary1,2028.
+8 V. The administrative office of the courts shall update the instructions, brochures, standard
+9 petition, and extreme risk protection order forms, and court staff handbook as necessary, including
+10 whenchangesinthelawmakeanupdatenecessary.
+11 159-G:14 Reporting.
+12 I. No later than January 31 of each year, clerks of the circuit courts shall report to the
+13 administrativeofficeofthecourtsthefollowinginformation:
+14 (a) The total number of petitions for an extreme risk protection order, and the total
+15 numberofthosepetitionsthatrequestedtheorderbeissuedexparteduringthepreviousyear.
+16 (b) The total number of temporary extreme risk protection orders issued and the total
+17 numberdeniedduringthepreviousyear.
+18 (c) The total number of extreme risk protection orders issued and the total number
+19 deniedduringthepreviousyear.
+20 (d) The total number of extreme risk protection orders vacated upon petition by the
+21 respondentduringthepreviousyear.
+22 (e) The total number of extreme risk protection orders extended during the previous
+23 year.
+24 II. No later than April 1 of each year the administrative office of the courts shall compile
+25 and publish on its website a report which aggregates the information received pursuant to
+26 paragraphIandlistseachcategorybycountyandtypeofcourt.
+27 3 EffectiveDate.
+28 I. RSA159-G:13,asinsertedbysection2ofthisactshalltakeeffectSeptember20,2027.
+29 II. TheremainderofthisactshalltakeeffectJanuary1,2028.
+
+27-1399
+12/16/2026
+SB 286-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to extreme risk protection orders.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, local, and county expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+JudicialBrachImpact
+Indeterminable, Indeterminable, Indeterminable,
+between$525,000 between$684,000 between$693,000
+PotentialCosts $0 and$750,000 and$750,000 and$750,000
+JudicialandCorrectionalSystemImpact
+Indeterminable
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 Indeterminable
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 Indeterminable
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+This bill creates a process allowing a petitioner to request that the Circuit Court, District Division issue an
+
+extreme risk protection order requiring a respondent who poses an immediate danger to self or others to
+surrender firearms. The bill outlines procedures for search warrants, multiple hearings on short time lines,
+review hearings, and data reporting requirements, and mandates the use of specialized forms and translated
+materials. The bill takes effect January 1, 2028, except for the provisions related to court forms and
+informationalmaterials,whichtakeeffectSeptember20,2027.
+JudicialBranchImpact
+The Judicial Branch states the bill will create a new and complex case type for the District Division that is
+expected to generate an indeterminable but likely significant number of new filings each year. The Branch
+assumes these petitions would represent a new caseload rather than replace existing domestic violence or
+stalkingpetitions.Becausethebillrequiresrapidschedulingofhearings,shortdecisiontimelines,andmultiple
+review hearings, the Branch anticipates substantial additional workload impacts. These accelerated time lines
+will displace existing scheduled matters and contribute to scheduling delays across other case types. The bill
+also requires development and distribution of specialized forms, the creation of handbooks, guidelines, and
+informational brochures, translation of required documents, new data entry requirements into a statewide
+database, and preparation of an annual report. The Branch notes that these responsibilities will require
+ongoingtrainingforjudgesandstaff.
+To manage these obligations, the Judicial Branch anticipates the need for at least three additional full-time
+employeestoadministertheprogram,coordinatetraining,andsupportincreasedcaseflow.Thisincludestwo
+CircuitCourtOperations Specialists (Grade 14,Step3) andone DV Registry Assistant(Grade 19,Step3),all
+startingonOctober1,2027,toprepareforimplementationofthebill..TheBranchalsoanticipatesneedingan
+additionalCircuitCourtJudge,startingonthesamedate.
+Theestimatedcostsassociatedwiththesepositionsareasfollows:
+EstimatedPositionCosts FY2028 FY2029 FY2030
+StartDateOctober1,2027
+CircuitCourtJudge
+Salary $144,000 $189,000 $189,000
+Benefits $131,000 $178,000 $178,000
+MiscellaneousCosts $11,000 $1,000 $1,000
+TotalCircuitCourtJudgeCosts $286,000 $368,000 $368,000
+EstimatedPositionCosts FY2028 FY2029 FY2030
+StartDateOctober1,2027
+CourtOperationsSpecialist(Grade14,Step3)
+Salary $30,000 $42,000 $43,000
+Benefits $43,000 $60,000 $62,000
+
+MiscellaneousCosts $5,000 $1,000 $1,000
+TotalCourtOperationsSpecialistCostsforOnePosition $78,000 $103,000 $106,000
+TotalCourtOperationsSpecialistCostsforTwoPositions $156,000 $206,000 $212,000
+EstimatedPositionCosts FY2028 FY2029 FY2030
+StartDateOctober1,2027
+DVRegistryAssistant(Grade19,Step3)
+Salary $34,000 $47,000 $49,000
+Benefits $44,000 $62,000 $63,000
+MiscellaneousCosts $5,000 $1,000 $1,000
+TotalDVRegistryAssistantCosts $83,000 $110,000 $113,000
+TotalEstimatedCostsforFourPositions $525,000 $684,000 $693,000
+Note:thisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+The Judicial Branch states the actual fiscal impact of this bill is indeterminable, as it is unknown how many
+petitions will be filed each year. However, the Branch estimates expenditures could be up to $750,000
+annually. Expenditures in FY 2028 are anticipated to be lower due to the October 1, 2027 start date of the
+positions.TheBranchstatestheseexpenditurescannotbeabsorbedwithinitsexistingbudget.
+DepartmentofSafetyImpact
+The Department of Safety states the extreme risk protection order file has already been established in New
+Hampshire. Assuming these orders are handled in the same manner as existing protection orders, the court
+systemwouldberesponsiblefor enteringandmaintainingtheinformationinthestateandnationaldatabases.
+The Department would need to incorporate extreme risk protection orders into its existing National Crime
+InformationCenter(NCIC)trainingprogram.TheDepartmentanticipatesanyadditionalexpenditureswould
+benegligibleandcanbeabsorbedwithinitsexistingbudget.
+PoliticalSubdivisionImpact
+Countyandlocallawenforcementagenciesmayincuradditionalexpendituresassociatedwithservingextreme
+risk protection orders, executing search warrants, and accepting, storing, and returning firearms and
+ammunition.Thebillallowslawenforcementagenciestochargeareasonablefeeforstorage,nottoexceedthe
+actual cost incurred. Therefore, this bill may increase county and local revenues and expenditures by
+indeterminableamounts.
+JudicialandCorrectionsSystemImpact
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionCosts.pdf
+
+SOURCE(S)
+Judaical Branch, Department of Safety, Judicial Council, Department of Justice, Department of Corrections,
+NewHampshireAssociationofCounties,andNewHampshireMunicipalAssociation

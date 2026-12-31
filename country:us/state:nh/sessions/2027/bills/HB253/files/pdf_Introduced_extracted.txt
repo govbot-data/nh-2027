@@ -1,0 +1,130 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB253-FN-ASINTRODUCED
+2027SESSION
+27-0864
+12/09
+253-FN
+HOUSEBILL
+ANACT requiringtheuseofseatbeltsduringtheoperationofmotorvehicles.
+SPONSORS: Rep.Quinno,Merr.30
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrequirestheuseofseatbeltrestraintsforalloccupantswhenoperatingmotorvehicles.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB253-FN-ASINTRODUCED
+27-0864
+12/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiringtheuseofseatbeltsduringtheoperationofmotorvehicles.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Motor Vehicles; Original and Youth Operators' Licenses; Cross-Reference Modified. Amend
+2 RSA263:14,IVtoreadasfollows:
+3 IV. Adriverwhoisunder18yearsofageshallnotbesubjecttolicensesuspensionforafirst
+4 violationofRSA265:107-a,[I-a]I.
+5 2 Rules of the Road; Restraints Required. RSA 265:107-a is repealed and reenacted to read as
+6 follows:
+7 265:107-a RestraintsRequired.
+8 I. Any person operating a motor vehicle on a public way, and any passenger therein, shall
+9 wear a properly fastened safety belt that meets all applicable federal standards unless exempted in
+10 thissection.
+11 II. No person shall drive any motor vehicle on any way while carrying as a passenger a
+12 person less than 8 years of age unless such passenger is properly fastened and secured by a child
+13 restraint system which is in accordance with the safety standards approved by the United States
+14 Department of Transportation in 49 C.F.R. section 571.213. If the passenger is 57 inches or more in
+15 height,theprovisionsofthisparagraphshallnotapply.
+16 III. Apersonshallnotbeguiltyofaviolationofthissectionifthemotorvehiclethepersonis
+17 drivingisamotorcycleasdefinedinRSA259:63.
+18 IV. Apersonshallnotbeguiltyofaviolationofthissectionif:
+19 (a) The person is a passenger in a motor vehicle for hire, such as a taxi or livery, that is
+20 regularlyusedforsuchpurpose;
+21 (b) The personis arural mail carrier of the United States Postal Service or a newspaper
+22 deliverypersonwhileintheperformanceofduties;
+23 (c) Thepersonisapassengerofanauthorizedemergencyvehicle;
+24 (d) Thevehicleisbeingdriveninaparadeauthorized bylaworordinance,provided that
+25 theparadevehicleistravelingataspeedofnomorethan15milesperhour;
+26 (e) The person is driving or riding in a pickup truck while engaged in normal farming
+27 workoractivity;
+28 (f) Thepersonisdrivingapassengervehicleinreverse;
+29 (g) The person is actually engaged in work that requires the person to alight from and
+30 reenter a motor vehicle at frequent intervals and who, while engaged in that work, does not drive or
+31 travelinthatvehicleataspeedexceeding25milesperhour;
+
+HB253-FN-ASINTRODUCED
+-Page2-
+1 (h) The person is driving or riding in a passenger vehicle manufactured before January
+2 1,1968unlessinfactthevehicleisequippedwithsafetybelts;
+3 (i) The person has removed their safety belt in order to retrieve documentation required
+4 tobeproducedduringasafetystopordetention;or
+5 (j) The person has a mental or physical disability which prevents the use of approved
+6 restraints,providedthatsuchdisabilityiscertifiedbyalicensedphysicianornursepractitioner.
+7 V. Failure to wear or use a passenger safety belt shall not be considered as evidence of
+8 either comparative or contributory negligence in any civil suit or insurance claim adjudication
+9 arising out of any motor vehicle accident, nor shall failure to wear or use an occupant protection
+10 systembeadmissibleasevidenceinthetrialofanycivilactionorinsuranceclaimadjudication.
+11 VI. Any driver who violates the provisions of this section shall be guilty of a violation and
+12 shallbesubjecttothefollowingfines:
+13 (a) $50peroffense.
+14 (b) $25 per offense for each passenger not properly restrained in accordance with this
+15 section.
+16 VII. The provisions of this section shall be enforceable only as a secondary offense when the
+17 police officer detains the driver for a suspected violation of another provision of title XXI. A
+18 conviction for violating the provisions of this section shall not preclude any other offense for which
+19 violationofthissectionmightconstituteanelement.
+20 3 New Section; Passenger Restraints. Amend RSA 266 by inserting after section 57 the
+21 followingnewsection:
+22 266:57-a PassengerRestraints.
+23 I. Any motor vehicle operating on a public way shall be equipped with passenger restraints
+24 and shall be able to accommodate child safety restraint systems meeting all federal motor vehicle
+25 safetystandardsunlesssuchvehiclewasmanufacturedpriortoJanuary1,1968.
+26 II. The director shall establish a procedure for the examination of passenger restraints on
+27 motor vehicles. The procedure shall confirm that passenger restraints meeting applicable federal
+28 motorvehiclesafetystandardsareproperlyinstalledforthedriverandeachpassengerofthevehicle
+29 beinginspected.
+30 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0864
+12/15/2026
+HB 253-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring the use of seat belts during the operation of motor vehicles.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts $0 Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf.
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

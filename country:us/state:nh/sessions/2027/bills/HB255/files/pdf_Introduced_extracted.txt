@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB255 -ASINTRODUCED
+2027SESSION
+27-1068
+07/05
+255
+HOUSEBILL
+ANACT establishing a committee to study methods for increasing revenues to enable
+additionalspendingoneducation.
+SPONSORS: Rep. Fellows, Graf. 8; Rep. Bolton, Graf. 8; Rep. Schamberg, Merr. 6; Rep.
+Spilsbury, Sull. 3; Rep. Turer, Rock. 6; Rep. Mathieson, Graf. 5; Sen. Altschiller,
+Dist24;Sen.Webber,Dist2
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillestablishesacommitteetostudyrevenuesourcesforschooldistrictaidandpropertytax
+relief.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB255-ASINTRODUCED
+27-1068
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a committee to study methods for increasing revenues to enable
+additionalspendingoneducation.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Committee Established. There is established a committee to study revenue sources for school
+2 districtaidandpropertytaxrelief.
+3 2 MembershipandCompensation.
+4 I. Themembersofthecommitteeshallbeasfollows:
+5 (a) Four members of the majority party of the house of representatives who currently
+6 serve, or have previously served, on the ways and means committee, or who have revenue or
+7 propertyvalueexpertise,appointedbythespeakerofthehouseofrepresentatives.
+8 (b) Four members of the minority party of the house of representatives who currently
+9 serve, or have previously served, on the ways and means committee, or who have revenue or
+10 property value expertise, nominated by the minority leader of the house of representatives and
+11 appointedbythespeaker.
+12 (c) Onememberofthesenate,appointedbythesenatepresident.
+13 (d) One member of the senate, nominated by the senate minority leader and appointed
+14 bythesenatepresident.
+15 II. Legislative members of the committee shall receive mileage at the legislative rate when
+16 attendingtothedutiesofthecommittee.
+17 3 Duties. The committee shall, with support from the department of revenue administration,
+18 BusinessandIndustryAssociationofNewHampshire,andNewHampshireFiscalPolicyInstitute:
+19 I.(a) Analyze viable revenue options, including new state revenue sources and modifications
+20 toexistingsources,toincreaseeducationaidandlowerpropertytaxes.
+21 (b) Identify sources of revenue that could be used to fund education and reduce property
+22 taxes.
+23 (c) Study the reliability and predictability of the revenue sources identified in
+24 subparagraph(b).
+25 (d) Study the cost of implementation and administration of the revenue sources
+26 identifiedinsubparagraph(b).
+27 (e) Study how quickly the revenue sources identified in subparagraph (b) can be
+28 implemented.
+29 (f) Study the maximum increased revenue potential of the revenue sources identified in
+30 subparagraph(b).
+
+HB255 -ASINTRODUCED
+-Page2-
+1 (g) Studyanynegativesideeffectsoftherevenuesourcesidentifiedinsubparagraph(b).
+2 (h) Studytheimpactonthestateeconomybybusinesssector, anditssizeandlocationif
+3 applicable,oftherevenuesourcesidentifiedinsubparagraph(b).
+4 (i) Studytheimpactonindividuals,categorizedbyincome,age,location,typeofhousing,
+5 and whether such individuals are state residents or non-residents, of the revenue sources identified
+6 insubparagraph(b).
+7 (j) Studyotherfactorsdeemedrelevant.
+8 II.(a) Solicitinputfromrelevantstateagenciesandexperts.
+9 (b)(1) Publishareportofitsfindingoneachrevenueoptionitstudied.
+10 (2) Should there be substantial difference of opinion on any finding, the difference
+11 shallbeidentifiedinthecommittee'sreport.
+12 (c) Notmakearecommendationfororagainstanyoptionconsidered.
+13 4 Chairperson; Quorum. The members of the study committee shall elect a chair from the
+14 majority party members and vice chair from the minority party members. The first meeting of the
+15 committee shall be called by the chair of the committee. The first meeting of the committee shall be
+16 heldnolaterthanAugust7,2027. Fourmembersofthecommitteeshallconstituteaquorum.
+17 5 Report. The committee shall report its findings and any recommendations for proposed
+18 legislation to the speaker of the house of representatives, the president of the senate, the house
+19 clerk, the senate clerk, the governor, the executive council, legislative members of the general court,
+20 thestatelibraryonorbeforeNovember1,2027.
+21 6 EffectiveDate. Thisactshalltakeeffectuponitspassage.

@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB256 -ASINTRODUCED
+2027SESSION
+27-1070
+02/05
+256
+HOUSEBILL
+ANACT relativetothetransferofsurplusfundsfromacityortownforest.
+SPONSORS: Rep. Arnold. Davis, Coos 2; Rep. Evans, Coos 5; Rep. Hoehn, Coos 1; Rep. Ouellet,
+Coos3;Rep.Norris,Coos1;Sen.Rochefort,Dist1
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill modifies the authority that determines if the special forest maintenance fund has a
+surplus.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB256-ASINTRODUCED
+27-1070
+02/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothetransferofsurplusfundsfromacityortownforest.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 SurplusForestFunds. AmendRSA31:113toreadasfollows:
+2 31:113 Appropriations Authorized. For the purposes of establishing or maintaining a city or
+3 town forest, a city or town may raise and appropriate such funds as it deems necessary. The
+4 proceedsfromsaidforestshallbeplacedinaspecialforestmaintenancefundandshallbeallowedto
+5 accumulate from year to year, unless otherwise voted by the legislative body of such city or town.
+6 Notwithstanding RSA 31:95-b, if the [fund expending authority] forestry committee or
+7 conservationcommission determinesthat thespecial forestmaintenance fundhas asurplus, such
+8 committeeorcommissionmay,afteramajorityvotetodoso,offerthesurplustothemunicipalityfor
+9 deposit in the unreserved fund balance. The legislative body of the municipality shall vote to accept
+10 thesurplusfordeposit.
+11 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

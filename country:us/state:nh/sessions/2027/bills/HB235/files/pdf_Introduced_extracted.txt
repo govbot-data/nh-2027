@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB235 -ASINTRODUCED
+2027SESSION
+27-0693
+02/07
+235
+HOUSEBILL
+ANACT relativetothesecretaryofstate'sproceduresforenrolledbills.
+SPONSORS: Rep.Weber,Ches.5
+COMMITTEE: LegislativeAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrequiresthesecretaryofstatetopublishthelocationofenrolledbillsandresolutionson
+itspublicwebsite.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB235-ASINTRODUCED
+27-0693
+02/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothesecretaryofstate'sproceduresforenrolledbills.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 PresentationforApproval;Tracking. AmendRSA14:8toreadasfollows:
+2 14:8 EnrollmentofLaws.
+3 I. All bills and resolutions which have passed both branches of the legislature shall be
+4 forwarded to the office of legislative services to be there enrolled and prepared for submission to the
+5 governor. After such enrollment the bill or resolution shall be forwarded by the secretary of state to
+6 the committee on enrolled bills for final approval. The secretary of state shall keep such bills and
+7 resolutionsaspublicrecordsofthestate.
+8 II. The secretary of state shall publish the location of any bill or joint resolution
+9 that has been enrolled and approved as provided in this section on its public website, or on
+10 a public website linked to its public website, until such bill or joint resolution is signed or
+11 vetoedbythegovernororbecomeslawwithoutthegovernor'ssignature.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

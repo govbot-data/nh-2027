@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB231 -ASINTRODUCED
+2027SESSION
+27-0660
+11/05
+231
+HOUSEBILL
+ANACT relativetothedefinitionofhomelessyouth.
+SPONSORS: Rep.Wallner,Merr.19;Rep.Kerwin,Hills.40;Rep.Raymond,Hills.5;Sen.Long,
+Dist20;Sen.Telerski,Dist13
+COMMITTEE: ChildrenandFamilyLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines "youth experiencing homelessness," "youth at risk of homelessness," and
+"unaccompaniedyouth"withintheofficeofthechildadvocate.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB231-ASINTRODUCED
+27-0660
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothedefinitionofhomelessyouth.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 StatementofFindings. Thegeneralcourtfindsthat:
+2 I. Youthand youngadult homelessnessinNew Hampshireis significant, undercounted, and
+3 concentrated among young people who are unaccompanied by a parent or guardian. Most youth
+4 homelessness goes uncounted as young people often remain hidden as they stay temporarily with
+5 others or move between unstable living arrangements, and many avoid shelters and service to avoid
+6 involvementwithchildwelfareorlawenforcement.
+7 II. In the 2024 Point-In-Time Count, more than one in 4 people, 26.5 percent, who
+8 experienced homelessness in New Hampshire were under age 25, and 21.9 percent of those young
+9 people were unsheltered. An estimated 15,000 young people experience homelessness in New
+10 Hampshireeachyear.
+11 III. In the 2024-2025 school year, the department of education identified 3,332 public school
+12 studentsasexperiencinghomelessnessundertheMcKinney-VentoHomelessAssistanceAct.
+13 IV. The 2022 New Hampshire Youth Count found that of 1,476 youth and young adult
+14 respondents, 46 percent indicated they were unstably housed, and 8 percent reported being
+15 unsheltered. Fortypercentofthoserespondentsindicatedengaginginsurvivalsex. The2022Youth
+16 Count further found that of 495 college student respondents, 42 percent reported being unstably
+17 housed,and26percentindicatedengaginginsurvivalsex.
+18 V. According to the federal Administration for Children and Families, nearly one-third of
+19 youth experiencing homelessness have been in foster care, and 22 percent of youth leaving foster
+20 careexperiencehomelessnesswithintheirfirstyear.
+21 VI. Chronic homelessness creates a significant economic impact on our communities. An
+22 individualexperiencingchronichomelessnesscostsataxpayeranaverageof$35,578peryear.
+23 2 New Paragraphs; Office of the Child Advocate; Definitions. Amend RSA 21-V:1 by inserting
+24 afterparagraphXthefollowingnewparagraphs:
+25 XI.(a) "Youth experiencing homelessness" means a person who is 22 years of age or younger
+26 who lacks a fixed, regular, and adequate residence during the night, or who cannot live safely in the
+27 home of a parent, guardian, or relative, and lacks a safe and stable alternative living arrangement,
+28 includingthosewho:
+29 (1) Aresharingthehouseofother personsduetolossofhousing,economic hardship,
+30 orasimilarreason;
+31 (2) Are living in motels, hotels, or camping grounds due to the lack of adequate
+
+HB231 -ASINTRODUCED
+-Page2-
+1 alternativeaccommodations;
+2 (3) Arelivinginemergencyortransitionalshelters;
+3 (4) Areabandonedinhospitals;
+4 (5) Arestayingtemporarilywithotherswithnofixedplaceofresidence;or
+5 (6) Haveaprimarynighttimeresidencethatisapublicorprivateplacenotdesigned
+6 for or ordinarily used as a regular sleeping accommodation for human beings, including cars, parks,
+7 publicspaces,abandonedbuildings,substandardhousing,busortrainstations,orsimilarsettings.
+8 (b) "Youth experiencing homelessness" does not include any individual imprisoned or
+9 otherwisedetainedpursuanttoanactofCongressorstatelaw.
+10 XII. "Youthatriskofhomelessness"meansaperson22yearsofageoryoungerwhosestatus
+11 or circumstance indicates a significant danger of experiencing homelessness in the near future.
+12 Statusorcircumstancesthatindicateasignificantdangermayincludethosewho:
+13 (a) Have recently exited an out-of-home placement, foster care, hospital, inpatient or
+14 behavioralhealthfacility,juveniledetention,orotherinstitutionalsetting;
+15 (b) Have previously experienced homelessness, or whose parent or primary caregiver is
+16 orwaspreviouslyhomeless;or
+17 (c) Aremissing,beingtrafficked,orbothmissingandbeingtrafficked.
+18 XIII. "Unaccompanied youth" means a person under 18 years of age who is not living in the
+19 physical care or custody of a parent, legal guardian, or other lawful custodian. This includes a
+20 person who has run away, been kicked out, been abandoned, left home due to unsafe conditions, or,
+21 without the consent of a parent, guardian, or other lawful custodian, is otherwise absent from a
+22 lawfulresidenceorplacement.
+23 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

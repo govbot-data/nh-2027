@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB261 -ASINTRODUCED
+2027SESSION
+27-1138
+08/09
+261
+HOUSEBILL
+ANACT requiring veterinarians to inform municipalities of the death of a dog registered
+withinthemunicipality.
+SPONSORS: Rep.J.Carreau,Rock.13;Rep.Trow,Rock.13
+COMMITTEE: EnvironmentandAgriculture
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires veterinarians to inform municipalities of the death of a dog registered within
+thatmunicipality.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB261-ASINTRODUCED
+27-1138
+08/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring veterinarians to inform municipalities of the death of a dog registered
+withinthemunicipality.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Records;DogDeath. AmendRSA466:11,IItoreadasfollows:
+2 II. [With the owner's consent,] A veterinarian [may] shall report the euthanizing or death
+3 during treatment of a licensed dog to the town or city clerk in order to have the record reflect that
+4 thedogwaseuthanized or died. Aveterinarianprovidingsuchareport [may] shall alsoprovidethe
+5 town or city clerk with the mailing and street addresses of the owner of the dog. Written reports, if
+6 any, shall bedestroyed after receipt bythetown or cityclerk, and anyresultingrecord reflecting the
+7 dog'sdeathshallnotspecifythemannerorcauseofdeath.
+8 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,136 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB213-FN-ASINTRODUCED
+2027SESSION
+27-0376
+05/09
+213-FN
+HOUSEBILL
+ANACT relative to the cost of living adjustments for certain group II retirees in the New
+Hampshireretirementsystem.
+SPONSORS: Rep.Baroody,Hills.16
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a cost of living adjustment (COLA) in 2027 to be paid by the retirement
+system on the first $50,000 of a retired group II member's or beneficiary's allowance. The bill
+increases the percentage of the COLA based on the length of the member's retirement and provides
+forpaymentofthesupplementalallowancefromthestateannuityaccumulationfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB213-FN-ASINTRODUCED
+27-0376
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the cost of living adjustments for certain group II retirees in the New
+Hampshireretirementsystem.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Retirement System; Cost of Living Adjustment; Supplemental Allowance;
+2 Certain Group II Members. Amend RSA 100-A by inserting after section 41-e the following new
+3 section:
+4 100-A:41-f CostofLivingAdjustment;SupplementalAllowance;GroupII.
+5 I.(a) Any retired group II member of the New Hampshire retirement system or any of its
+6 predecessor systems, who has been retired for at least 120 months but not more than 180 months
+7 priortooronJuly1,2027,oranybeneficiaryofsuchmemberwhoisreceivinganallowance,shallbe
+8 entitled to receive a cost of living adjustment (COLA) as a supplemental allowance. The amount of
+9 such supplemental allowance shall be 2.5 percent of a member's or beneficiary's annual retirement
+10 allowancewhichis$50,000orless,orotherwise2.5percentofthefirst$50,000ofaretiredmember's
+11 orbeneficiary'sallowance.
+12 (b) Any retired group II member of the New Hampshire retirement system or any of its
+13 predecessor systems, who has been retired for at least 180 months, but not more than 240 months
+14 prior to or on July 1, 2027 or any beneficiary of such member who is receiving an allowance, shall be
+15 entitled to receive a cost of living adjustment (COLA) as a supplemental allowance. The amount of
+16 such supplemental allowance shall be 5 percent of a member's or beneficiary's annual retirement
+17 allowance which is $50,000 or less, or otherwise 5 percent of the first $50,000 of a retired member's
+18 orbeneficiary'sallowance.
+19 (c) Any retired group II member of the New Hampshire retirement system or any of its
+20 predecessor systems, who has been retired for at least 240 months, but not more than 300 months
+21 prior to or on July 1, 2027 or any beneficiary of such member who is receiving an allowance, shall be
+22 entitled to receive a cost of living adjustment (COLA) as a supplemental allowance. The amount of
+23 such supplemental allowance shall be 7.5 percent of a member's or beneficiary's annual retirement
+24 allowancewhichis$50,000orless,orotherwise7.5percentofthefirst$50,000ofaretiredmember's
+25 orbeneficiary'sallowance.
+26 (d) Any retired group II member of the New Hampshire retirement system or any of its
+27 predecessor systems, who has been retired for at least 300 months, prior toor on July1, 2027or any
+28 beneficiary of such member who is receiving an allowance, shall be entitled to receive a cost of living
+29 adjustment(COLA)asasupplementalallowance. Theamountofsuchsupplementalallowanceshall
+30 be10percentofamember'sorbeneficiary'sannualretirementallowancewhichis$50,000orless, or
+
+HB213-FN-ASINTRODUCED
+-Page2-
+1 otherwise10percentofthefirst$50,000ofaretiredmember'sorbeneficiary'sallowance.
+2 II. The total actuarial cost of the supplemental allowance under paragraph I, as determined
+3 by the actuary and certified by the board of trustees of the retirement system, shall be terminally
+4 fundedfromthestateannuityaccumulationfund.
+5 III. Thesupplementalallowanceshallbecomeapermanentadditiontothebeneficiary'sbase
+6 retirement allowance and shall be included in the monthly annuity paid to the retired member, or to
+7 themember's beneficiary if the member is deceased and the beneficiary is receiving an allowance for
+8 group II under RSA 100-A:8, 100-A:9, 100-A:12, 100-A:13, or similar provisions of predecessor
+9 systems.
+10 IV. The payment of the supplemental allowance under this section shall be made by the
+11 retirement system as soon as administratively practicable after the effective date of this section, but
+12 notlaterthanNovember1,2027.
+13 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0376
+12/17/2026
+HB 213-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the cost of living adjustments for certain group II retirees in the
+New Hampshire retirement system.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill would increase state and political subdivision expenditures, but it does not include an appropriation.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $1,780,000+
+FundingSource(s) VariousFunds(EmployerContributions)
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+PotentialCosts $0 $0 $0 $6,720,000
+*The New Hampshire Retirement System states it is not able to separate the fiscal impact of this
+legislationbetweencountyandlocalgovernment,thereforethefiscalimpactisshowntogetheraspolitical
+subdivisions.
+METHODOLOGY
+Thisbillestablishesapermanentcost-of-livingadjustment(COLA)forcertainretiredGroupIImembersofthe
+New Hampshire Retirement System (NHRS) and eligible beneficiaries. The COLA would be calculated on a
+member's or beneficiary's annual retirement allowance which is $50,000 or less, or otherwise on the first
+$50,000 of the annual retirement allowance. Eligible retirees who have been retired between 120 months and
+180monthswouldreceivea2.5percent adjustment,thoseretiredbetween180and240monthswouldreceive
+a 5.0 percent adjustment, those retired between 240 and 300 months would receive a 7.5 percent adjustment,
+
+andthoseretired300months orlongerwouldreceivea10.0percentadjustment.Thesupplementalallowance
+wouldbecomeapermanentpartoftheretiree'sbaseretirementbenefit.
+The NHRS actuary estimates the bill would increase the unfunded actuarial accrued liability (UAAL) by
+approximately $97.3 million. Because the bill requires the benefit to be funded through employer
+contributions,ratherthanthroughadirectGeneralFundappropriation,theactuarialcostwouldbereflectedin
+future employer contribution rates. NHRS estimates employer contribution rates for Group II police and fire
+employerswouldincreaseby1.25percentwhenthenewratescomeoutbeginninginFY2030.
+As a result, there is an estimated increase in expenditures beginning in FY 2030 of approximately $1.78
+millionannuallyforstateemployersand$6.72millionannuallyforpoliticalsubdivisionemployers.
+NHRS further states the bill would involve currently indeterminable administrative costs associated with
+reprogrammingthepensionadministrationsystem.
+SOURCE(S)
+NewHampshireRetirementSystem

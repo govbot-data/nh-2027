@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB225 -ASINTRODUCED
+2027SESSION
+27-0562
+11/05
+225
+HOUSEBILL
+ANACT relativetoelectricalsafetystandardsforpublicsectoremployees.
+SPONSORS: Rep. B. Sullivan, Sull. 1; Rep. Avellani, Carr. 4; Rep. LeClerc, Hills. 34; Rep.
+MacKenzie,Hills.40;Rep.Schultz,Merr.29;Rep.Soucy,Merr.21
+COMMITTEE: Labor,IndustrialandRehabilitativeServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes and directs the commissioner of the department of labor to adopt rules
+implementing electrical safety standards for public sector employees that are at least as effective as
+certainOSHAsafetystandards.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB225-ASINTRODUCED
+27-0562
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoelectricalsafetystandardsforpublicsectoremployees.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Rulemaking; OSHA Standards. Amend RSA 277:16 by inserting after
+2 paragraphIIthefollowingnewparagraph:
+3 III.(a) The commissioner shall adopt such rules, under RSA 541-A, as the commissioner
+4 deemsreasonableandnecessaryinordertoimplementstandardsthatareatleastaseffectiveasthe
+5 level of protection provided under the federal Occupation Safety and Health Administration
+6 standardsfoundin29C.F.R.part1910subpartS.
+7 (b) The commissioner shall have authority to determine if standards are inapplicable to
+8 employers and are unnecessary to implement. The commissioner shall also have authority to
+9 determine the timing and priority of implementation of standards through rulemaking. However,
+10 the standards implemented shall be at least as effective as those applicable standards contained
+11 within29C.F.R.part1910subpartS,within1yearfromtheeffectivedateofthisparagraph.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,59 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB227 -ASINTRODUCED
+2027SESSION
+27-0510
+09/08
+227
+HOUSEBILL
+ANACT relativetotheuseoffundsrelatedtoimmigrationdetentioncenters.
+SPONSORS: Rep. Scherr, Rock. 26; Rep. N. Germana, Ches. 15; Rep. Manos, Rock. 12; Rep. A.
+Murray, Hills. 20; Rep. Knab, Rock. 12; Rep. Lane, Merr. 16; Rep. Cook, Rock. 37;
+Rep.Lynch,Merr.10
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits the use of funds or certain property for certain purposes related to
+immigrationdetentioncenters.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB227-ASINTRODUCED
+27-0510
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheuseoffundsrelatedtoimmigrationdetentioncenters.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Participation in Federal Immigration Programs; Use of Funds for Immigration
+2 DetentionFacilities. AmendRSA106-Pbyinsertingaftersection1thefollowingnewsection:
+3 106-P:2 UseofFundsForImmigrationDetentionFacilities.
+4 I. ThestateofNewHampshireanditspoliticalsubdivisionsshallnot:
+5 (a) Expend state, county, or municipal funds for the purposeof constructing, renovating,
+6 or repurposing any state, county, or municipally-owned property for use as an immigrant detention
+7 facility.
+8 (b) Sell or donate any state, county, or municipally-owned property toa private entity or
+9 toanothergovernmentalentityforuseasanimmigrantdetentionfacility.
+10 (c) Pay, reimburse, subsidize, or defray in any way costs related to the sale, purchase,
+11 construction, development, ownership, management, or operation of an immigrant detention facility
+12 thatisowned,managed,oroperatedbyaprivateentity.
+13 (d) Provide payment related to the detention of individuals in an immigration detention
+14 facilitythatisorwillbeowned,inwholeorinpart,byaprivateentity.
+15 II. Nothinginthissectionshallbeconstruedto:
+16 (a) Prevent a law enforcement entity or county corrections facility that has entered into
+17 an agreement with the Department of Homeland Security to participate in a federal 287(g) program
+18 pursuant to 8 U.S.C. section 1357(g) from cooperating with federal immigration authorities as
+19 specifiedinRSA106-P:1.
+20 (b) Prohibit any local government entityor stateentity from providing healthand safety
+21 resourcestoindividualswhoarebeingdetainedforimmigrationpurposes.
+22 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.

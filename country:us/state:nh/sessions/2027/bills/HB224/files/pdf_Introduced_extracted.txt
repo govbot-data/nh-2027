@@ -1,0 +1,153 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB224 -ASINTRODUCED
+2027SESSION
+27-0543
+05/09
+224
+HOUSEBILL
+ANACT relative to the therapeutic use of cannabis by qualifying patients in hospitals,
+nursinghomes,andlong-termcarefacilities.
+SPONSORS: Rep. Thomas, Hills. 12; Rep. Burroughs, Carr. 2; Rep. Booras, Hills. 8; Rep.
+O'Rorke,Ches.7
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill regulates the use of therapeutic cannabis by qualified patients while receiving
+treatment in hospitals, nursing homes, residential care facilities, hospice house, and long-term care
+facilities.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB224-ASINTRODUCED
+27-0543
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the therapeutic use of cannabis by qualifying patients in hospitals,
+nursinghomes,andlong-termcarefacilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 TherapeuticUseofCannabis;AccommodationinHealthCareFacilities. AmendRSA126-X:3,
+2 III(c)toreadasfollows:
+3 (c) Any accommodationof the therapeutic use of cannabis on the propertyor premises of
+4 any place of employment or on the property or premises of any residential care facility, nursing
+5 home, hospital or hospice house, jail, correctional facility, or other type of penal institution where
+6 prisoners reside or persons under arrest are detained, except as provided in RSA 126-X:3-a. [This
+7 chapter shall in no way limit an employer's ability to discipline an employee for ingesting cannabis
+8 intheworkplaceorforworkingwhileundertheinfluenceofcannabis.]
+9 2 New Section; Therapeutic Cannabis Use in Health Care Facilities. Amend RSA 126-X by
+10 insertingaftersection3thefollowingnewsection:
+11 126-X:3-a TherapeuticCannabisUseinHospitalsandLong-TermCareFacilities.
+12 I. Thefollowingprovisionsshallapplytopatientaccesstotherapeuticcannabis:
+13 (a) A qualifying patient who possesses a valid registry identification card issued
+14 pursuant to RSA 126-X:4 shall be permitted to possess and use therapeutic cannabis while receiving
+15 care or residing in a hospital, nursing home, residential care facility, hospice house, or other long-
+16 termcarefacilitylicensedunderRSA151,subjecttotheprovisionsofthissection.
+17 (b) A facility shall not deny a qualifying patient access to therapeutic cannabis solely
+18 because the patient is admitted to or resides in the facility, provided that the patient complies with
+19 thefacility'sreasonablepoliciesforthesafepossession,storage,anduseoftherapeuticcannabis.
+20 (c) A facility shall not require a qualifying patient to discontinue the therapeutic use of
+21 cannabissolelybecausethepatienthasbeenadmittedtothefacility.
+22 II. Thefollowingprovisionsshallbefacilityresponsibilities:
+23 (a) A facility subject to this section shall establish written policies and procedures
+24 governingthetherapeuticuseofcannabisbyqualifyingpatients.Suchpoliciesshalladdress:
+25 (1) Verificationofapatient'svalidregistryidentificationcard.
+26 (2) Documentation of the patient's therapeutic cannabis use and applicable dosing
+27 schedule.
+28 (3) Securestorageandprotectionagainstunauthorizedaccessordiversion.
+29 (4) Procedures for a patient to possess and self-administer therapeutic cannabis
+30 whenmedicallyandphysicallycapable.
+
+HB224 -ASINTRODUCED
+-Page2-
+1 (5) Procedures for assisting patients who are unable to independently administer
+2 theirtherapeuticcannabis.
+3 (6) Designation of authorized facility employees or caregivers responsible for
+4 assistingpatients.
+5 (7) Documentation of administration or assistance in accordance with the facility's
+6 medicationdocumentationprocedures.
+7 (8) Procedures for addressing potential interactions with other medications and
+8 treatments.
+9 (b) A facility may designate itself as a facility caregiver pursuant to RSA 126-X:1, VI-a,
+10 and may designate appropriate employees to assist qualifying patients with the therapeutic use of
+11 cannabis.
+12 (c) A facility that designates itself as a facility caregiver shall establish an individual
+13 patient care plan identifying how the patient's therapeutic cannabis will be obtained, stored,
+14 secured,andadministeredorotherwisemadeavailabletothepatient.
+15 (d) A facility shall make reasonable efforts to ensure that a patient who is unable to
+16 independently administer therapeutic cannabis is able to receive assistance from an authorized
+17 caregiverordesignatedfacilityemployee,consistentwiththepatient'scareplanandapplicablelaw.
+18 III. Thefollowingprovisionsshallapplytopatient-suppliedtherapeuticcannabis:
+19 (a) A qualifying patient or the patient's designated caregiver may bring therapeutic
+20 cannabisobtainedfromaregisteredalternativetreatmentcenterintoafacilityforthepatient'suse.
+21 (b) A facility may require that therapeutic cannabis be delivered directly to the facility
+22 by the patient or designated caregiver and transferred to secure storage in accordance with the
+23 facility'spolicies.
+24 (c) A facility shall not be required to purchase, dispense, or reimburse a patient for
+25 therapeuticcannabis.
+26 (d) A facility shall not permit the transfer, distribution, or use of a patient's therapeutic
+27 cannabisbyanyotherindividual.
+28 IV.(a) Therapeutic cannabis may be administered through lawful noncombustible methods,
+29 including oral ingestion, capsules, tinctures, oils, topical preparations, and vaporization, subject to
+30 reasonablefacilitysafetypoliciesandapplicablelaw.
+31 (b) Smoking or combustion of cannabis shall not be permitted inside a health care
+32 facility.
+33 (c) A facility may establish designated areas for permitted methods of administration,
+34 provided that such policies do not unnecessarily interfere with a qualifying patient's access to
+35 therapeuticcannabis.
+36 V.(a) Nothinginthissectionshallrequireafacilitytopermittherapeuticcannabisusewhen
+37 alicensedhealthcareproviderresponsibleforthepatient'scaredeterminesthatsuchusepresentsa
+
+HB224 -ASINTRODUCED
+-Page3-
+1 specificanddocumentedmedicalcontraindicationorimmediatesafetyrisktothepatientorothers.
+2 (b) A temporary restriction may be imposed when clinically necessary due to surgery,
+3 anesthesia, diagnostic procedures, medication interactions, impaired consciousness, or other acute
+4 medicalcircumstances.
+5 (c) Any restriction imposed under this paragraph shall be limited to the period and
+6 extentmedicallynecessaryandshallbedocumentedinthepatient'smedicalrecord.
+7 (d) A facility shall make reasonable efforts to resume the patient's therapeutic cannabis
+8 regimenwhenthemedicalcontraindicationorsafetyconcernnolongerexists.
+9 VI.(a) A qualifying patient shall not be denied admission to, discharged from, or denied
+10 continued residence in a facility solely because the patient is a registered therapeutic cannabis
+11 patientorexercisesrightsprovidedunderthissection.
+12 (b) A qualifying patient shall not be denied access to otherwise available medical
+13 treatment, rehabilitation services, hospice care, pain management, or other health care services
+14 solelybecauseofthepatient'sauthorizedtherapeuticuseofcannabis.
+15 (c) A patient's authorized therapeutic use of cannabis shall not, by itself, be considered
+16 evidenceofsubstanceabuse,medicationnoncompliance,orimpairment.
+17 (d) Nothing in this section shall prevent a facility from addressing actual impairment,
+18 unsafebehavior,oradocumentedviolationofanotherwiseapplicablepatientsafetypolicy.
+19 VII. Nothing in this section shall require a facility or health care provider to violate a
+20 binding provision of federal law or a specific federal funding condition applicable to the facility. A
+21 facility relying on this paragraph to deny or restrict access shall identify the applicable federal
+22 requirement in writing and shall make reasonable efforts to identify an alternative means of
+23 preservingthepatient'saccesstotherapeuticcannabisconsistentwithapplicablelaw.
+24 VIII. The commissioner of the department of health and human services shall adopt rules
+25 pursuant to RSA 541-A to implement this section, including requirements for facility policies,
+26 patientdocumentation,securestorage,authorizedassistance,andproceduresforaddressingmedical
+27 contraindications.
+28 3 Protection for Facility Caregivers and Employees. Amend RSA 126-X:2, XVI to read as
+29 follows:
+30 XVI. A facility caregiver and those employees designated by the facility to assist qualifying
+31 patients, shall not be subject to arrest by state or local law enforcement, prosecution or penalty
+32 under state or municipal law, or search, for acting pursuant to this chapter and department rules to
+33 possesscannabisonthepremises ofthefacility[forthepurposeof assistingaqualifyingpatient who
+34 isaresidentorpatientofthefacilityinthetherapeuticuseofthequalifyingpatient'scannabis].
+35 4 Applicability. Theprovisionsofthisactshallapplytoallhospitals,nursinghomes,residential
+36 care facilities, hospice houses, and other long-term care facilities licensed under RSA 151, subject to
+37 applicablefederallaw.
+
+HB224 -ASINTRODUCED
+-Page4-
+1 5 EffectiveDate. Thisactshalltakeeffect180daysafteritspassage.

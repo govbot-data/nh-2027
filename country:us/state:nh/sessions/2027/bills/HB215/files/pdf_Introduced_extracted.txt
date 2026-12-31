@@ -1,0 +1,220 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB215-FN-ASINTRODUCED
+2027SESSION
+27-0833
+05/09
+215-FN
+HOUSEBILL
+ANACT reducing the vesting requirement for members of the New Hampshire retirement
+system.
+SPONSORS: Rep.Martins,Merr.10;Rep.Schultz,Merr.29
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillreducesthevestingperiodforthestateretirementsystemfrom10yearsto5years.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB215-FN-ASINTRODUCED
+27-0833
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT reducing the vesting requirement for members of the New Hampshire retirement
+system.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 VestingPeriodReduced; DisabilityRetirementBenefits; Group I. Amend RSA100-A:6, I(a) to
+2 readasfollows:
+3 (a) Upon the application of a group I member in service or of [his] the member's
+4 employer, any such member who has [10] 5 or more years of creditable service may be retired by the
+5 board of trustees on an ordinary disability retirement allowance, not less than 30 nor more than 90
+6 days subsequent to the filing of such application; provided that a physician or physicians designated
+7 by the board of trustees, after a medical examination of such member, shall certify, and the board
+8 shall find, that [he] the member is mentally or physically incapacitated for the further performance
+9 ofduty,thatsuchincapacityislikelytobepermanentandthat[he]themembershouldberetired.
+10 2 Vesting Period Reduced; Disability Retirement Benefits; Group II. Amend RSA 100-A:6, II(a)
+11 toreadasfollows:
+12 (a) Upon the application of a group II member in service or of his employer, any such
+13 memberwhohas[10]5 ormoreyearsofcreditableservicemayberetiredbytheboardoftrusteeson
+14 an ordinary disability retirement allowance, not less than 30 nor more than 90 days subsequent to
+15 the filing of such application; provided that a physician or physicians designated by the board of
+16 trustees,after amedicalexaminationof suchmember, shall certify,and theboardshall find, that he
+17 is mentally or physically incapacitated for the further performance of duty, that such incapacity is
+18 likelytobepermanentandthatheshouldberetired.
+19 3 VestingPeriod Reduced; Vested Deferred Retirement Benefit; Group I. Amend RSA 100-A:10,
+20 I(a)toreadasfollows:
+21 (a) A group I member who has completed [10] 5 years of creditable service and who, for
+22 reasons other than retirement or death, ceases to be an employee or teacher shall be deemed in
+23 vestedstatusanduponmeetingtheeligibilityrequirementsofsubparagraph(b)maycollectavested
+24 deferred retirement allowance. In lieu of a vested deferred retirement allowance, the member may
+25 make application on a form prescribed by the board of trustees and receive a return of the member's
+26 accumulated contributions under RSA 100-A:11. Provided, however, that a group I member who
+27 commenced service on or after July 1, 2011 shall not receive a vested deferred retirement allowance
+28 until attaining the age of 65; but may receive a reduced allowance after age 60 if the member has at
+29 least 30 years of creditable service where the allowance shall be reduced, for each month by which
+30 the date on which benefits commence precedes the month after which the member attains 65 years
+
+HB215-FN-ASINTRODUCED
+-Page2-
+1 ofage,by1/4ofonepercent.
+2 4 Vesting Period Reduced; Vested Deferred Retirement Benefit; Group II. Amend RSA 100-
+3 A:10,II(a)toreadasfollows:
+4 (a) A group II member who has completed [10] 5 years of creditable service and who, for
+5 reasons other than retirement or death, ceases to be a permanent policeman or permanent fireman
+6 shall be deemed in vested status and upon meeting the eligibility requirements of subparagraph (b)
+7 may collect a vested deferred retirement allowance. In lieu of a vested deferred retirement
+8 allowance, the member may make application on a form prescribed by the board of trustees and
+9 receive a return of the member's accumulated contributions under RSA 100-A:11. Provided,
+10 however, that a group II member who commenced service on or after July 1, 2011 shall not receive a
+11 vested deferred retirement allowance until attaining the age of 52.5; but may receive a reduced
+12 allowance after age 50 if the member has at least 25 years of creditable service where the allowance
+13 shall be reduced, for each month by which the date on which benefits commence precedes the month
+14 afterwhichthememberattains52.5yearsofage,by1/4ofonepercent.
+15 5 Vesting Period Reduced; Reduced Early Retirement; Version Effective Through 2034. Amend
+16 RSA100-A:19-dtoreadasfollows:
+17 100-A:19-d Reduced Early Retirement. Notwithstanding any other provision of law, any
+18 retirement system member who has creditable servicein both group Iand group IIwith at least [10]
+19 5 years combined creditable service, and who has attained an age which is at least 45 for members
+20 who commenced service before July 1, 2011, or at least 50 for members who commenced group II
+21 service on or after July 1, 2011, and group II members who have not attained vested status prior to
+22 January1,2012,shallbeasprovidedinthetransitionprovisionsinRSA100-A:5,II(d),andiswithin
+23 10 years of the minimum age set forth in RSA 100-A:19-b, may elect to retire and have benefits
+24 commence immediately as a reduced split-benefit service retirement allowance. Application shall be
+25 as provided in RSA 100-A:5, I(c). The allowance shall be determined as a split-benefit service
+26 retirement allowance in accordance with RSA 100-A:19-c, and the total combined split-benefit
+27 service allowance shall be reduced by the percentages shown in RSA 100-A:5, I(c), based on the total
+28 combinedlengthof creditableservice, foreachmonthbywhichthedateonwhichbenefits commence
+29 precedesthemonthafterwhichthememberattainstheminimumagesetforthinRSA100-A:19-b.
+30 6 Vesting Period Reduced; Reduced Early Retirement. Amend RSA 100-A:19-d to read as
+31 follows:
+32 100-A:19-d Reduced Early Retirement. Notwithstanding any other provision of law, any
+33 retirement system member who has creditable servicein both group Iand group IIwith at least [10]
+34 5 years combined creditable service, and who has attained an age which is at least 45 for members
+35 whoareinvestedstatuswithgroupIIservicebeforeJanuary1,2013oratleast50formemberswho
+36 commenced group II service on or after July 1, 2011, and group II members who have not attained
+37 vested status prior to January 1, 2013 shall be as provided in the transition provisions in RSA 100-
+
+HB215-FN-ASINTRODUCED
+-Page3-
+1 A:5,II(d),andiswithin10yearsoftheminimumagesetforthinRSA100-A:19-b,mayelecttoretire
+2 and have benefits commence immediately as a reduced split-benefit service retirement allowance.
+3 Application shall be as provided in RSA 100-A:5, I(c). The allowance shall be determined as a split-
+4 benefit service retirement allowance in accordance with RSA 100-A:19-c, and the total combined
+5 split-benefitserviceallowanceshallbereducedbythepercentagesshowninRSA100-A:5,I(c),based
+6 on the total combined length of creditable service, for each month by which the date on which
+7 benefits commence precedes the month after which the member attains the minimum age set forth
+8 inRSA100-A:19-b.
+9 7 Vesting Period; Reduced Early Retirement. Section 6 of this act shall apply to RSA 100-A:19-
+10 d,effectiveJuly1,2027throughJuly1,2033,asamendedby2025,142:10-17.
+11 8 VestingPeriod. AmendRSA100-A:19-eand100-A:19-ftoreadasfollows:
+12 100-A:19-e VestedDeferredRetirement. NotwithstandingthevestingrequirementsofRSA100-
+13 A:10, any member who has creditable service in both group I and group II with at least [10] 5 years
+14 combined creditable service and who, for reasons other than retirement or death, ceases to be a
+15 member of the retirement system may elect, as provided in RSA 100-A:10, to receive a vested
+16 deferred retirement allowance. A member who has made such election shall receive a split-benefit
+17 vested deferred retirement allowance commencing upon attainment of the minimum age as set forth
+18 in RSA 100-A:19-b in an amount equal to the service retirement allowance as provided in RSA 100-
+19 A:19-c based on average final compensation and creditable service at the time service is terminated,
+20 oratanearlierageinareducedamountasprovidedinRSA100-A:19-d.
+21 100-A:19-f Ordinary Disability Retirement. Notwithstanding the creditable service
+22 requirements set forth in RSA 100-A:6, any member in service who has creditable service in both
+23 group I and group II with at least [10] 5 years combined creditable service may be retired on an
+24 ordinary disability retirement allowance as provided in RSA 100-A:6, I(a) or II(a), subject to all
+25 applicable provisions of RSA 100-A:6. If the member has attained the minimum age as set forth in
+26 RSA 100-A:19-b, the split-benefit ordinary disability retirement allowance shall be equivalent to a
+27 split-benefit service retirement allowance as provided in RSA 100-A:19-c; otherwise, the allowance
+28 shall be determined as the sum of the ordinary disability retirement allowance with respect to
+29 service in each group classification computed as follows; provided, however, that the total combined
+30 ordinary disability retirement allowance payable before the reduction provided in RSA 100-A:5, I(b)
+31 for the group I portion shall not be less than the minimum provided in RSA 100-A:6, I(b) or II(b)
+32 dependingonthemember'sgroupclassificationatthetimeofretirement:
+33 I. The average final compensation shall be as defined in RSA 100-A:1, XVIII, computed on
+34 thebasisoftheentireperiodofserviceinbothclassifications.
+35 II. The group I portion of the ordinary disability retirement allowance shall be equal to 90
+36 percentoftheserviceretirementallowance asprovided inRSA100-A:5, I(b),basedonthenumber of
+37 yearsofcreditableserviceingroupI.
+
+HB215-FN-ASINTRODUCED
+-Page4-
+1 III. ThegroupIIportionoftheordinarydisabilityretirementallowanceshallbeequaltothe
+2 service retirement allowance as provided in RSA 100-A:5, II(b), based on the number of years of
+3 creditableserviceingroupII.
+4 9 Applicability. The reduction in the vesting requirement under this act shall apply to all
+5 members of the New Hampshire retirement system, including members who began employment
+6 before the effective date of this act. All creditable service earned before the effective date of this act
+7 shallcounttowardthe5-yearvestingrequirement.
+8 10 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0833
+12/28/2026
+HB 215-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT reducing the vesting requirement for members of the New Hampshire
+retirement system.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincrease stateandpoliticalsubdivisionexpenditures,butitdoesnotincludeanappropriationor
+authorize new positions. It is anticipated that an increase in employer contributions will be what provides the
+fundingfortheseexpenses.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $1,660,000
+FundingSource(s) GeneralFund,HighwayFund,andVariousAgencyFunds
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+PotentialCosts $0 $0 $0 $3,270,000
+*The New Hampshire Retirement System states it is not able to separate the fiscal impact of this
+legislationbetweencountyandlocalgovernment,thereforethefiscalimpactisshowntogetheraspolitical
+subdivisions.
+METHODOLOGY
+This bill changes the vesting period for retirement system benefits from 10 years to 5 years for all members,
+including members who began employment before the effective date of the bill. The New Hampshire
+Retirement System (NHRS) Actuary states the unfunded actuarial accrued liability (UAAL) would decrease
+by $18.5 million, but proposed changes would increase the present value of future benefits (PVFB) by
+approximately$15millionbasedondataandassumptionsusedfortheJune30,2025actuarial.Theincreasein
+PVFB usually leads to higher normal costs as reflected in the rate increases. Because of how costs are spread
+out over a person's career and the specific makeup of the active group, the overall rise in future costs is more
+
+than the increase in total future benefits. So, there's a decrease in the amount of future costs calculated from
+theentryage.
+The actuary provided valuations based upon data used in the annual actuarial valuation as of June 30, 2027.
+Thevaluationassumesanannualrateofinterestof6.75percent,wageinflationof3percentperyearanduses
+the entry-age actuarial cost valuation method. Actual FY 2030-2031 employer rates will be based on the June
+30,2027actuarialvaluationandcoulddiffer.Theallocationofthisbenefitisestimatedasfollows:
+Estimated State Impact
+ExpectedEmployerDollarIncrease(Decrease)DuetoProposal($inMillions)
+FY2027 FY2028 FY2029 FY2030
+Employees - - - $1.35
+Police - - - $0.31
+Fire - - - $0
+TOTAL $0 $0 $0 $1.66
+Estimated Political Subdivision Impact
+ExpectedEmployerDollarIncrease(Decrease)DuetoProposal($inMillions)
+FY2027 FY2028 FY2029 FY2030
+Employees - - - $1.65
+Teachers - - - $0.75
+Police - - - $0.73
+Fire - - - $0.14
+TOTAL $0 $0 $0 $3.27
+NHRS states there will be an indeterminable increase in expenditures due to administrative costs relating to
+thereprogrammingofthepensionadministrativesystem.
+SOURCE(S)
+NewHampshireRetirementSystem

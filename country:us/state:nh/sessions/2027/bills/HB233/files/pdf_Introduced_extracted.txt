@@ -1,0 +1,62 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB233 -ASINTRODUCED
+2027SESSION
+27-0686
+09/05
+233
+HOUSEBILL
+ANACT prohibitingdeceptionbylawenforcementduringinterviews.
+SPONSORS: Rep.Scherr,Rock.26;Rep.Berch,Ches.6;Rep.Riley,Belk.5
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill prohibits the introduction in criminal proceedings of statements or resulting evidence
+that were elicited by police deception, unless the prosecution can prove that the statement was
+voluntary,reliable,andnotabyproductofthedeception.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB233-ASINTRODUCED
+27-0686
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibitingdeceptionbylawenforcementduringinterviews.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Police Interviews in Criminal Matters. Amend RSA by inserting after chapter
+2 595-Cthefollowingnewchapter:
+3 CHAPTER595-D
+4 POLICEINTERVIEWSINCRIMINALMATTERS
+5 595-D:1 Definitions. Inthischapter:
+6 I. ”Deception” means communicating, or relaying in any way, false or misleading facts, false
+7 or misleading information, false or misleading evidence, unauthorized implicit or explicit offers of
+8 leniency,oranyothercircumstancefoundbyacourttomisleadthepersonbeingquestioned.
+9 II. “Interview” means any questioning by law enforcement officers, or persons acting on
+10 behalf of a law enforcement officer, in relation to an investigation of a misdemeanor or felony,
+11 includinginterrogationsofasuspect.
+12 III. “Statement” means an oral assertion, written assertion, or nonverbal conduct if an
+13 assertion.
+14 595-D:2 DeceptioninInterviewsProhibited.
+15 I. Any statement made during an interview conducted by police shall be inadmissible as
+16 evidence in a criminal proceeding if during the interview a law enforcement officer, or person acting
+17 on behalf of a law enforcement officer, engages in deception. Any such statement and any evidence
+18 thatflowsfromthatstatementshallbepresumedinadmissible.
+19 II. The presumption that such statement or evidence, as described in paragraph I, is
+20 inadmissible, may be overcome if the prosecution proves, beyond a reasonable doubt, that the
+21 statement was voluntary, reliable, and not a byproduct of any deception. A failure to electronically
+22 record a statement shall be a factor for the court to consider in determining whether the state can
+23 meetitsburden.
+24 III. Nothing in this section shall abrogate the state’s burden to prove a statement is
+25 voluntaryandreliablepriortointroducingthatstatementintoevidence.
+26 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

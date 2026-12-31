@@ -1,0 +1,181 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB218-FN-ASINTRODUCED
+2027SESSION
+27-1345
+02/07
+218-FN
+HOUSEBILL
+ANACT requiring applicants for games of chance facilities licensees and game operator
+employerlicensestoenterintohostcommunityagreementswithmunicipalities.
+SPONSORS: Rep.Juris,Hills.7
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires applicants for games of chance facilities licenses and game operator employer
+licenses to enter into host community agreements with the municipalities in which they will operate
+gamesofchance.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB218-FN-ASINTRODUCED
+27-1345
+02/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring applicants for games of chance facilities licensees and game operator
+employerlicensestoenterintohostcommunityagreementswithmunicipalities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Statement of Purpose. The general court recognizes that charitable gaming establishments
+2 have a disproportionate impact on the municipalities in which they are located, and that it is in the
+3 public interest for the operators of these establishments to mitigate strain on municipal resources
+4 and infrastructure. Therefore, charitable gaming establishments should be required to enter into
+5 hostcommunityagreementswithhostmunicipalitiestoaddresstheseimpacts.
+6 2 New Section; Host Community Agreement Required. Amend RSA 287-D by inserting after
+7 section4-athefollowingnewsection:
+8 287-D:4-b HostCommunityAgreementRequired.
+9 I. Inthissection:
+10 (a) “Applicant” means an applicant for a facilities license or a game operator employer
+11 licenseunderthischapter,whetherforinitiallicensureoranylicenserenewal.
+12 (b) “Host community” means a municipality, including a city, town, or unincorporated
+13 place, where an applicant for a game operator employer license or a facilities license is located or
+14 proposes to locate to conduct any game of chance. If an applicant for a game operator employer
+15 license or a facilities license is situated or proposes to be situated in 2 or more municipalities, each
+16 shallbeahostcommunityforpurposesofthissection.
+17 II. Before applying to the commission for licensure for initial licensure or any license
+18 renewal, an applicant shall negotiate a host community agreement with the selectboard, aldermen,
+19 city council, or county delegation of a host community. A host community agreement shall be
+20 negotiated in good faith and shall address the reasonably foreseeableimpacts of a charitable gaming
+21 operation on the host community, providing terms by which the applicant will avoid, minimize, and
+22 mitigate such impacts. At a minimum, the host community agreement shall accommodate any and
+23 all needs of the host community that may foreseeably arise or increase because of a charitable
+24 gamingoperation,suchasincludedinthefollowingnon-exhaustivelist:
+25 (a) Inquiries or complaints from the public and the host community’s ability and
+26 capacitytorespondpromptly;
+27 (b) Thehostcommunity’semergencyresponsecapacity;
+28 (c) Thehostcommunity’sinfrastructure,includingbutnotlimitedto,roadsandutilities;
+29 (d) Theprovisionofsecuritytosupportlocallawenforcement;
+30 (e) Theexchangeofinformationbetweentheapplicantandthehostcommunity;
+
+HB218-FN-ASINTRODUCED
+-Page2-
+1 (f) Promoting the hiring of residents, suppliers, and vendors from the host community;
+2 and
+3 (g) Anyothermattersatthediscretionofthehostcommunity.
+4 III. Prior to execution, the selectboard, aldermen, city council, or county delegation, as
+5 applicable, shall provide notice of the host community agreement in at least 2 public places in the
+6 hostcommunity,onthewebsiteofthehostcommunity,andbypublicationinanewspaperofgeneral
+7 circulation. The notice shall include a fair, concise summary of the host community agreement,
+8 identify where the full host community agreement will be available for inspection, and explain the
+9 method and deadline by which the public may submit comments related to the host community
+10 agreement. Contemporaneously with the publication of such notice, a copy of the host community
+11 agreement shall be made available for public inspection on the host community’s website and at
+12 least 2 public places within the host community. The public shall have 14 days following the date
+13 notice is published to submit comments. In its discretion, the selectboard, aldermen, city council, or
+14 county delegation, as applicable, may hold a public hearing on the host community agreement to
+15 receive public comment. Notice of the hearing shall be posted in at least 2 public places in the host
+16 community, on the website of the host community, and by publication in a newspaper of general
+17 circulation at least 14 days before the hearing. Upon conclusion of the public comment period, the
+18 selectboard, aldermen, city council, or county delegation, as applicable, may renegotiate the host
+19 communityagreementwiththeapplicantbasedoncommentsreceivedfromthepublicorexecutethe
+20 host community agreement, in its discretion. If renegotiated, the host community agreement shall
+21 besubjecttothenoticeandcommentperiodunderthisparagraph.
+22 IV. A copy of the executed host community agreement shall be submitted to the commission
+23 with the applicant’s initial license and renewal applications. No applicant shall be eligible for any
+24 licenseunlessithasexecutedahostcommunityagreementandprovided acopyofsaidagreement to
+25 thecommission.
+26 V. A game operator employer licensee or facilities licensee with an active, unexpired license
+27 ingood standingas of theeffectivedate of this section shall beexempt from therequirements of this
+28 sectionuntilsuchtimeasthelicenseexpiresandthelicenseeseeksrenewal.
+29 VI. The provisions of this section in no way abrogate an applicant’s obligation to secure any
+30 and all necessary local approvals from the host community. An applicant and a host community
+31 shall not eliminate, lessen, or otherwise modify any local approval requirements via a host
+32 communityagreement.
+33 VII. The requirements of this section are in addition to the licensing requirements for a
+34 game operator employer or facility under this chapter. This section in no way abrogates any
+35 licensing requirements contained in this chapter, and no host community agreement may eliminate,
+36 lessen,orotherwisemodifyanapplicant’slicensingrequirementsunderthischapter.
+37 VIII. If an applicant fails to comply with the terms of an executed host community
+
+HB218-FN-ASINTRODUCED
+-Page3-
+1 agreement, the host community shall notify the commission, which shall investigate the host
+2 community’s claims of breach. If the commission determines that an applicant has breached a host
+3 community agreement, it may pursue the penalties provided for in RSA 287-D:23, including
+4 suspensionorrevocationoftheapplicant’slicense.
+5 IX. The lottery commission shall adopt rules under RSA 541-A to implement this section
+6 withinoneyearofitseffectivedate.
+7 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-1345
+12/23/2026
+HB 218-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring applicants for games of chance facilities licensees and game
+operator employer licenses to enter into host community agreements with
+municipalities.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This billmay increase state expenditures, butitdoes notinclude anappropriationor authorize new positions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable
+LotteryFund/EducationTrustFund-Lotteryrevenueiscreditedtothe
+RevenueFund(s) lotteryfund,withnetrevenuesafterexpendituresbeingcreditedtothe
+stateeducationtrustfund.
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $111,000 $116,000 $122,000
+LotteryFund/EducationTrustFund-Lotteryrevenueiscreditedtothe
+FundingSource(s) lotteryfund,withnetrevenuesafterexpendituresbeingcreditedtothe
+stateeducationtrustfund.
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 Indeterminable
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+This bill requires applicants for games of chance facilities licenses and game operator employer licenses to
+enter into host community agreements with the municipalities in which they operate as a condition of initial
+licensure and license renewal. Such agreements must address the anticipated impacts of charitable gaming
+operations on municipal resources and infrastructure, including emergency response, public safety, and roads
+
+and utilities. The bill establishes public notice and comment requirements for proposed agreements and
+requirestheLotteryandGamingCommissiontoinvestigateallegedviolationsandauthorizestheCommission
+toimposepenalties,includinglicensesuspensionorrevocation.Existinglicenseesingoodstandingareexempt
+fromtheserequirementsuntillicenserenewal.
+The Commission states the negotiation and public comment process could delay the issuance or renewal of
+licenses. To the extent an existing gaming facility is unable to execute an agreement prior to the expiration of
+its license, it may be required to suspend operations until an agreement is reached and its license is renewed.
+Similarly, these requirements could delay the opening of new gaming facilities. Any resulting decrease in
+revenue is indeterminable and would depend on the number of facilities affected and the duration of any
+delays.
+The Commission anticipates requiring one full-time Attorney I position (SOC 23-06, step 5, start date
+07/01/27)toinvestigateallegedbreachesofhostcommunityagreementsandaddressassociatedlegalmatters.
+Estimatedcostsforthispositionasfollows:
+EstimatedPositionCosts* FY2028 FY2029 FY2030
+Salary $67,000 $70,000 $73,000
+Benefits $44,000 $46,000 $49,000
+Total $111,000 $116,000 $122,000
+*Thisbilldoesnotprovideauthorizationorfundingforanewposition.
+Local expenditures may increase due to costs associated with negotiating and administering host community
+agreementsandcomplyingwithpublicnoticeandcommentrequirements.Localrevenuesmayalsoincreaseto
+the extent such agreements provide payments to municipalities to mitigate the impacts of charitable gaming
+operations. Any such fiscal impact is indeterminable and would vary by municipality and the terms of each
+agreement.
+SOURCE(S)
+LotteryandGamingCommission

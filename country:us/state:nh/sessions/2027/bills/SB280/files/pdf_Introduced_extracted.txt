@@ -1,0 +1,190 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB280-FN-ASINTRODUCED
+2027SESSION
+27-1328
+11/05
+280-FN
+SENATEBILL
+ANACT relativetotheofficeofthechildadvocate.
+SPONSORS: Sen. Chandley, Dist 11; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Long,
+Dist 20; Sen. McCarthy, Dist 16; Sen. Perkins Kwoka, Dist 21; Sen. Reardon, Dist
+15; Sen. Telerski, Dist 13; Sen. Watters, Dist 4; Sen. Webber, Dist 2; Rep.
+Wallner, Merr. 19; Rep. Raymond, Hills. 5; Rep. Selig, Straf. 10; Rep. N. Murphy,
+Hills.12
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Clarifies the child advocate appointment process, directs the office of the child advocate to
+employanattorneyfortheoffice.
+II. Allows members of the oversight commission on children's services to appoint designees to
+attend meetings and act in their stead, modifies theduties of the commission toinclude advising the
+child advocate on the direction of the office and meeting annually with them, and requires the
+chairpersonforthecommissiontobeelectedeverycalendaryear.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB280-FN-ASINTRODUCED
+27-1328
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheofficeofthechildadvocate.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 OfficeoftheChildAdvocate;ChildAdvocate. AmendRSA21-V:3toreadasfollows:
+2 21-V:3 ChildAdvocate;Appointment;Term;Vacancy;Removal.
+3 I. The office of the child advocate shall be under the supervision of the child advocate. The
+4 child advocate shall be the administrative head of the office and shall be a full-time, unclassified
+5 position,responsibleforthedutiesoftheoffice,asassignedbythischapter.
+6 II. Thechildadvocateshallbenominatedbythegovernorfromalistofrecommendations
+7 provided by the oversight commission on children's services pursuant to RSA 21-V:10,
+8 III(a). The governor shall submit the nomination for approval [and approved] by the
+9 executive council no later than 8 weeks after receiving the recommendations from the
+10 oversight commission. Where a candidate withdraws from nomination prior to approval
+11 by the executive council, the governor shall nominate another candidate from those
+12 recommended by the oversight commission. Where the governor fails to nominate a child
+13 advocate within 8 weeks after receiving the recommendations, the candidate ranked first
+14 bytheoversightcommissionshallbesubmittedforapprovaltotheexecutivecouncil.
+15 III. The child advocate shall serve a term of 4 years and until a successor is appointed and
+16 qualified. Any vacancy in the position shall be filled in the same manner as the original
+17 appointmentfortheremainderoftheunexpiredterm.
+18 IV. Upon any vacancy in the position of the child advocate, and until such time as a
+19 candidate has been appointed by the governor and council, [an assistant child advocate] the
+20 attorney appointed pursuant to paragraph VIII or an otherwise qualified staff member
+21 shall serve as the acting child advocate and be entitled to the compensation, privileges, and powers
+22 ofthechildadvocate.
+23 V. Any person appointed to the position of child advocate shall be selected without regard to
+24 political affiliation and on the basis of integrity and demonstrated ability, and shall possess a
+25 professional graduate degree in law, social work, public health, or a related field and be qualified by
+26 reasonofeducation,experience,andexpertisetoperformthedutiesoftheoffice.
+27 VI. ThechildadvocatemayberemovedfromofficeforcausepursuanttoRSA4:1.
+28 VII. The child advocate may, subject to appropriation, appoint such other personnel as the
+29 child advocate deems necessary for the efficient management of the office. The duties of these
+30 personnel shall be performed under and by the advice and direction of the child advocate. Out-of-
+31 state travel expenditures, except travel ensuring children are receiving appropriate services to meet
+
+SB280-FN-ASINTRODUCED
+-Page2-
+1 theirneeds,shallbesubjecttoapprovalbythejointlegislativefiscalcommittee.
+2 VIII. The child advocate shall employ an attorney licensed to practice law in New
+3 Hampshire. The attorney shall provide legal counsel and assistance to the office,
+4 including advising on matters related to child welfare, children's rights, administrative
+5 and judicial proceedings, confidentiality and access to records, statutory and regulatory
+6 compliance, investigations conducted by the office, and development of recommendations
+7 forsystemicimprovements.
+8 2 New Paragraph; Office of the Child Advocate; Appointing Designees. Amend RSA 21-V:10 by
+9 insertingafterparagraphIIthefollowingnewparagraph:
+10 II-a. Subject to the following requirements, a member of the commission who is unable to
+11 attend a meeting of the commission may appoint a designee to represent the member and act on
+12 theirbehalfatthemeeting:
+13 (a) A designee shall represent the same organization, agency, governmental entity, or
+14 constituency that formed the basis for the member's appointment to the commission. If a member
+15 serves by virtue of representing a specified organization, the designee shall be affiliated with that
+16 sameorganization.
+17 (b) Amember of thehouse of representatives maydesignateonly another member of the
+18 houseofrepresentatives.
+19 (c) Amemberofthesenatemaydesignateonlyanothermemberofthesenate.
+20 (d) Amemberappointedbythegovernormaydesignateanotherindividualonlywiththe
+21 approvalofthegovernororthegovernor'sdesignee.
+22 (e) A member designating another individual to serve on the member's behalf shall
+23 provide written notice to the chair of the commission prior to the meeting at which the designee will
+24 serve. The noticeshall identify thedesigneeand certifythat the designeesatisfies the requirements
+25 ofthissection.
+26 (f) Aproperlydesignateddesigneemayparticipateindiscussionsandvoteonanymatter
+27 beforethecommissiontothesameextentasthememberforwhomthedesigneeisserving.
+28 (g) Nothinginthissectionshallprohibitaregisteredlobbyistfromservingasadesignee,
+29 providedthatthedesigneeotherwisemeetstherequirementsofthissectionandanyapplicablestate
+30 ethics,lobbying,orconflict-of-interestlaws.
+31 (h) No designee shall serve for more than 3 consecutive meetings or more than 6
+32 meetingsinanycalendaryearunlessotherwiseapprovedbythecommission.
+33 3 Office of the Child Advocate; Oversight Commission on Children's Services. Amend RSA 21-
+34 V:10,III(b)-(e)toreadasfollows:
+35 (b) [Provide oversight to] Monitor and evaluate the [office] office's implementation
+36 of RSA 21-V:2, II and [in] its effort to support an effective, comprehensive, and coordinated system
+37 ofservicesandprogramsforchildren,youth,andfamilies.
+
+SB280-FN-ASINTRODUCED
+-Page3-
+1 (c) Review with the office the efficacy of selected programs and services of executive
+2 agencies, including the characteristics of target populations, trends affecting program costs and
+3 participation, and alternative approaches to programmatic and administrative concerns in
+4 alignmentwitharticulatedstrategicgoals.
+5 (d) Collaborate with the office to identify and [implement] promote best practices on
+6 behalfofchildrenandfamilies.
+7 (e) Monitor and review implementation of the memorandum of understanding entered
+8 into by the department of health and human services and the department of justice for their
+9 adequacy in promoting effective [regarding the] collaboration between the agencies in the
+10 investigationandprosecutionofabuseandneglectcases.
+11 4 New Subparagraphs; Office of the Child Advocate; Oversight Commission; Duties. Amend
+12 RSA21-V:10,IIIbyinsertingaftersubparagraph(f)thefollowingnewsubparagraphs:
+13 (g) Advise the child advocate on the strategic direction of the office and its mission and
+14 helppromotetheuseof,engagementin,andaccesstotheoffice.
+15 (h) Provide consultation to the office in its effort to promote an effective, comprehensive
+16 andcoordinatedsystemofservicesandprogramsforchildrenandfamilies.
+17 (i) Meetannuallywiththechildadvocatetoreviewtheoffice'sannualreport,discussthe
+18 office's activities, findings, recommendations, challenges, and resource needs, and identify
+19 opportunitiesforthecommissiontosupporttheofficeinfulfillingitsstatutoryresponsibilities.
+20 5 Office of the Child Advocate; Oversight Commission Chairperson. Amend RSA 21-V:10, IV to
+21 readasfollows:
+22 IV. The oversight commission shall elect a chairperson from among the members at the
+23 beginningofeachcalendaryear. Thechairpersonmaybereelectedbythecommission. The
+24 first meeting of the commission shall be called by the first-named senate member. The first meeting
+25 of the commission shall be held within 45 days of the effective date of this section. Eleven members
+26 ofthecommissionshallconstituteaquorum.
+27 6 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1328
+12/16/2026
+SB 280-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the office of the child advocate.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $120,000 $125,000 $131,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill clarifies the child advocate appointment process, directs the Office of the Child Advocate to employ
+an attorney for the office. This bill also allows members of the oversight commission on children's services to
+appoint designees to attend meetings in their stead, modifies the duties of the commission to include advising
+thechildadvocateonthedirectionoftheofficeandmeetwiththeofficeannually,andrequiresthechairperson
+ofthecommissiontobeelectedeachcalendaryear.
+The Office of the Child Advocate stated that there is currently no attorney position within the office.
+Additionally, in order to execute the provisions of this bill, an attorney (SOC 23-08, Step 3) is needed. The
+estimatedcostsassociatedwiththispositionisasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+
+Attorney(classified)
+Salary $73,000 $76,000 $80,000
+Benefits $45,000 $48,000 $50,000
+MiscellaneousCosts $2,000 $1,000 $1,000
+TotalAttorneyCosts $120,000 $125,000 $131,000
+TotalEstimatedCostforOnePosition $120,000 $125,000 $131,000
+Note:thebilldoesnotprovideauthorizationnorfundingfornewpersonnel.
+ItshouldbenotedtheOfficerequestedthispositioninitsFY2028-2029agencybudget.
+ItisassumedthatanyfiscalimpactwouldoccurafterFY2027.
+SOURCE(S)
+OfficeoftheChildAdvocate

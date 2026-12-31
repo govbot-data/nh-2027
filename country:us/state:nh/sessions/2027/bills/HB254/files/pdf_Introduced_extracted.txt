@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB254-LOCAL-ASINTRODUCED
+2027SESSION
+27-1064
+02/07
+254-LOCAL
+HOUSEBILL
+ANACT relativetotaximpactnotationonwarrantarticleswithmulti-yeartaximpacts.
+SPONSORS: Rep.Maggiore,Rock.23;Rep.Balboni,Rock.38;Rep.Colby,Merr.9;Rep.Fracht,
+Graf. 16; Rep. Gilman, Rock. 11; Rep. S. Jones, Rock. 11; Rep. O'Rorke, Ches. 7;
+Rep.Pellerito,Hills.36
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill removes the required inclusion of tax impact statements on multi-year warrant articles
+incertaincircumstances.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB254-LOCAL-ASINTRODUCED
+27-1064
+02/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotaximpactnotationonwarrantarticleswithmulti-yeartaximpacts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Budget Preparation. AmendRSA32:5,V-btoreadasfollows:
+2 V-b. Any town may vote to require that the annual budget and all special warrant articles
+3 having a tax impact, as determined by the governing body, shall contain a notation stating the
+4 estimated tax impact of the article. The determination of the estimated tax impact shall be subject
+5 to approval by the governing body. [Any special warrant articles voted on pursuant to this
+6 paragraph with multi-year tax impacts, or containing lease agreements with or without non-
+7 appropriation clauses, shall contain a notation stating the estimated tax impact each year for the
+8 first5years,oreachyearifthetaximpactislessthan5years.]
+9 2 Applicability. RSA 32:5, V-b, as amended by section 1 of this act, shall apply in any town or
+10 district that has adopted the requirement to include a notation stating the estimated tax impact of
+11 the annual budget and special warrant articles, and shall not require local amendment or re-
+12 adoptionbythetownordistrict.
+13 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

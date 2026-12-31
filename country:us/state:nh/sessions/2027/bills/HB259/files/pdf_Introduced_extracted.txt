@@ -1,0 +1,61 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB259 -ASINTRODUCED
+2027SESSION
+27-1132
+04/05
+259
+HOUSEBILL
+ANACT relative to parking requirements for residential units and accessory dwelling
+units.
+SPONSORS: Rep.Fracht,Graf.16
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes maximum parking ratios for certain dwelling units and requires parking to
+belocatedon-siteoratamunicipality-approvedoff-sitelocation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB259-ASINTRODUCED
+27-1132
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to parking requirements for residential units and accessory dwelling
+units.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Local Land Use Planningand RegulatoryPowers; Zoning; Grant of Power. RSA674:16, VII is
+2 repealedandreenactedtoreadasfollows:
+3 VII. In its exerciseof the powers granted under this subdivision, thelocal legislative body of
+4 a city, town, or county in which there are located unincorporated towns or unorganized places may
+5 regulateaccessoryparkingforvehicles,butshallnotrequire:
+6 (a) More than one residential parking space per unit for one-bedroom units under 1,000
+7 squarefeetoranaccessorydwellingunitasdefinedinRSA674:72.
+8 (b) More than 1.5 residential parking spaces per unit for 2-bedroom units under 1,200
+9 squarefeet.
+10 (c) Morethan2residentialparkingspacesperunitforallotherresidentialuses.
+11 (d) Residentialparkingspacestobegaraged.
+12 2 On-site Parking Requirements for Accessory Dwelling Units. Amend RSA 674:72, IV to read
+13 asfollows:
+14 IV. Any municipal regulation applicable to single-family dwellings shall also apply to the
+15 combination of a principal dwelling unit and an accessory dwelling unit, including but not limited to
+16 lot coverage standards and standards for maximum occupancy per bedroom consistent with policy
+17 adopted by the United States Department of Housing and Urban Development, provided that such
+18 municipal regulations shall not be more restrictive for accessory dwelling units than for any single-
+19 family use in the same zoning district. If a municipality has established regulations requiring
+20 parking for the principal dwelling unit, it may require up to one additional parking space for each
+21 accessory dwelling unit. Required parking spaces [may] shall be provided either on-site or at a
+22 legally dedicated off-site location[, at the property owner's discretion] as approved by the
+23 municipality.
+24 3 EffectiveDate. ThisactshalltakeeffectJuly1,2028.

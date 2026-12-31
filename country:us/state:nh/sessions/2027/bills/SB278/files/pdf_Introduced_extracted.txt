@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB278-FN-ASINTRODUCED
+2027SESSION
+27-1219
+04/09
+278-FN
+SENATEBILL
+ANACT relativetodesignatedsmokingareaswithinHamptonBeachStatePark.
+SPONSORS: Sen.Altschiller,Dist24
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the department of natural and cultural resources to establish designated
+smokingareaswithinHamptonBeachStatePark.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB278-FN-ASINTRODUCED
+27-1219
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetodesignatedsmokingareaswithinHamptonBeachStatePark.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Smoking in Hampton Beach State Park. Amend RSA 216-A by inserting after
+2 section6-athefollowingnewsection:
+3 216-A:6-b SmokinginHamptonBeachStatePark.
+4 I. It is the policy of the state of New Hampshire to discourage smoking at Hampton Beach
+5 State Park and promote the use of designated smoking areas to protect public health, enhance the
+6 visitorexperience,andreducetheenvironmentalimpactsofsmoking.
+7 II. The department of natural and cultural resources shall establish designated smoking
+8 areaswithinHamptonBeachStatePark. Thedepartmentshallactivelydiscouragesmokingoutside
+9 ofthesedesignatedareas.
+10 III. The department shall develop and post signage directing visitors to designated smoking
+11 areas and encouraging visitors to refrain from smoking elsewhere within Hampton Beach State
+12 Park.
+13 IV. The department shall promote adherence to this policy through public education,
+14 awareness,andvisitoroutreach.
+15 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-1219
+12/21/2026
+SB 278-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to designated smoking areas within Hampton Beach State Park.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/16/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

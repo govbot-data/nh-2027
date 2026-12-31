@@ -1,0 +1,77 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB273 -ASINTRODUCED
+2027SESSION
+27-0962
+09/05
+273
+SENATEBILL
+ANACT relative to the requirements for participating in federal 287(g) immigration
+programs.
+SPONSORS: Sen.Altschiller,Dist24
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires any new agreement between a New Hampshire law enforcement agency and
+Immigration and Customs Enforcement to participate in a federal 287(g) program to contain a
+provisionstatingthatthecomplaintreportingandresolutionprocedureforallegationsofmisconduct
+by participating law enforcement agency personnel arising out of the agreement are exclusively
+governedunderthestate'slawenforcementconductreviewcommitteeprocess.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB273-ASINTRODUCED
+27-0962
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the requirements for participating in federal 287(g) immigration
+programs.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ParticipationinFederalImmigrationPrograms. AmendRSA106-P:1toreadasfollows:
+2 106-P:1 ParticipationinFederalImmigrationPrograms.
+3 I. Neither the state nor any county, municipality, or other political subdivision of this state
+4 shall prohibit or impede any state, county, or local law enforcement agency from applying for entry
+5 or entering into an agreement with the United States Immigration and Customs Enforcement to
+6 participateinafederal287(g)programpursuantto8U.S.C.section1357(g).
+7 II. For any state, county, or local law enforcement agency that enters into an
+8 agreement with the United States Immigration and Customs Enforcement to participate in
+9 a federal 287(g) program pursuant to 8 U.S.C. section 1357(g) on or after the effective date
+10 of this paragraph, that agreement shall include a provision stating that the complaint
+11 reporting and resolution procedure for allegations of misconduct by participating law
+12 enforcement agency personnel arising out of the agreement are exclusively governed under
+13 the law enforcement conduct review committee process set forth in RSA 106-L:17 through
+14 RSA 106-L:23 administered by the New Hampshire police standards and training council.
+15 The law enforcement agency is barred from entering into the agreement in the absence of
+16 theinclusionofthisprovision.
+17 III. The provisions of paragraph II shall not apply to any agreement with the
+18 United States Immigration and Customs Enforcement to participate in a federal 287(g)
+19 program pursuant to 8 U.S.C. section 1357(g) existing before the effective date of
+20 paragraphII.
+21 IV. Nothing in this section is intended to limit any state, county, or local law
+22 enforcement agency from enforcing any valid court-issued warrants or orders. Further,
+23 nothing in this section shall be construed to prohibit a state, county, or local law
+24 enforcement agency from investigating, or assisting in the investigation of, a state or
+25 federal crime, including operations conducted with, or as part of, a joint state-federal law
+26 enforcementtaskforce.
+27 2 Anti-SanctuaryAct;Definitions. AmendRSA106-R:1,VI(d)toreadasfollows:
+28 (d) Participating in any program or agreement authorized under section 287 of the
+29 Immigration and Nationality Act, 8 U.S.C. section 1357, though subject to the provisions of RSA
+30 106-P;or
+
+SB273 -ASINTRODUCED
+-Page2-
+1 3 Severability. Ifanyprovisionofsections1and2ofthisact,ortheapplicationofanyprovision
+2 to any person or circumstance is held to be invalid, the remainder of such sections, and their
+3 applicationtoanyotherpersonsorcircumstancesshallnotbeaffectedthereby.
+4 4 EffectiveDate. Thisactshalltakeeffectuponitspassage.

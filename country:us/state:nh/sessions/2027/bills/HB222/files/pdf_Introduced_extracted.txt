@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB222 -ASINTRODUCED
+2027SESSION
+27-0445
+11/09
+222
+HOUSEBILL
+ANACT relative to the minimum qualifications for the commissioner and deputy
+commissionerofthedepartmentofeducation.
+SPONSORS: Rep. Selig, Straf. 10; Rep. N. Germana, Ches. 15; Rep. Balboni, Rock. 38; Sen.
+Altschiller,Dist24
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes minimum qualifications for the commissioner and deputy commissioner of
+thedepartmentofeducationtoincludeanadvanceddegreefromanaccreditedschool,certificationas
+aschooladministrator,andatleast5yearsofadministrativeexperienceinpublicschools.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB222-ASINTRODUCED
+27-0445
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the minimum qualifications for the commissioner and deputy
+commissionerofthedepartmentofeducation.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Commissioner;DeputyCommissioner. AmendRSA21-N:3,Itoreadasfollows:
+2 21-N:3 Commissioner;DeputyCommissioner;Directors;Compensation.
+3 I. The governor, after consultation with the board of education, shall appoint the
+4 commissioner and the deputy commissioner of the department of education with the consent of
+5 council. Eachshallserveforatermof4years. Thecommissionerandthedeputycommissionermay
+6 succeed himself or herself, if reappointed. The commissioner and deputy commissioner shall: [be
+7 qualifiedtoholdtheirpositionsbyreasonofeducationandexperience]
+8 (a) Holdanadvanceddegreefromanaccreditedcollegeoruniversity;
+9 (b) Becertifiedasaschooladministrator;and
+10 (c) Haveatleast5yearsexperienceinadministrationinapublicschool.
+11 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

@@ -1,0 +1,151 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB294-FN-ASINTRODUCED
+2027SESSION
+27-1507
+05/08
+294-FN
+SENATEBILL
+ANACT relativetothesuicidepreventioncouncil.
+SPONSORS: Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Fenton, Dist 10; Sen. Harned,
+Dist 7; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen. Telerski, Dist 13;
+Sen.Webber,Dist2
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrevisesthemembershipanddutiesofthesuicidepreventioncouncil.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB294-FN-ASINTRODUCED
+27-1507
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothesuicidepreventioncouncil.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraphs; New Hampshire Council on Suicide Prevention; Definitions. Amend RSA
+2 126-R:1byinsertingafterparagraphIIthefollowingnewparagraphs:
+3 III. "Survivor of suicide loss" means a family member or friend of a person who died by
+4 suicide.
+5 IV. "Attemptsurvivor"meansapersonwhoattemptedtodiebysuicideandsurvived.
+6 2 CouncilEstablished;Duties. RSA126-R:2isrepealedandreenactedtoreadasfollows:
+7 126-R:2 CouncilEstablished;Duties.
+8 I. ThereisherebyestablishedtheNewHampshirecouncilonsuicideprevention.
+9 II. Thedutiesofthecouncilshallbeto:
+10 (a) BeaproponentforsuicidepreventioninNewHampshire.
+11 (b) Engage in activities that raise public and professional awareness of suicide
+12 preventiontoreducetheincidenceofsuicideinthestate.
+13 (c) Lead implementation of the New Hampshire suicide prevention plan and ensure the
+14 continued effectiveness of the suicide prevention plan by evaluating its implementation, producing
+15 progress reports, and recommending program changes, initiatives, funding opportunities, and new
+16 prioritiestoupdatetheplan.
+17 (d) Providerecommendations to thegovernor and the general court regarding policy and
+18 planningrelatedtosuicideprevention.
+19 3 New Subparagraphs; Membership. Amend RSA 126-R:3, I by inserting after subparagraph
+20 (w)thefollowingnewsubparagraphs:
+21 (x) A representative of the American Foundation for Suicide Prevention, appointed by
+22 thefoundation.
+23 (y) Apersonrepresentingsuicideattemptsurvivors,appointedbythegovernor.
+24 (z) Apersonrepresentingtheveterancommunity,appointedbythegovernor.
+25 (aa) Apersonelectedbythecounciltoserveasvice-chairpersonoftheCouncil,whoshall
+26 becomeastatutorymemberofthecounciluponelectionifnototherwiseamember.
+27 (bb) A person elected by the council to serve as treasurer of the council, who shall
+28 becomeastatutorymemberofthecounciluponelectionifnototherwiseamember.
+29 (cc) One person representing each established committee, appointed by the chair of the
+30 respective committee. If the person appointed is not otherwise a statutory member of the council,
+31 thepersonshallbecomeastatutorymemberofthecouncilforthedurationoftheappointment.
+
+SB294-FN-ASINTRODUCED
+-Page2-
+1 (dd) Twoatlargememberschosenbythecouncilandapprovedbythegovernor.
+2 4 MembershipoftheCouncil. AmendRSA126-R;3,II-Vtoreadasfollows:
+3 II.(a) ThetermofofficeforeachmemberappointedundersubparagraphsI(i)-[(w)](dd)shall
+4 be2years,oruntilasuccessorisappointedandqualifiedinthecaseofavacancy. Thetermofoffice
+5 for all other members shall be coterminous with the term of office for the position that qualifies that
+6 member to serve on the advisory council. A vacancy shall be filled in the same manner, but only for
+7 the unexpired term. If any member is absent without previously being excused by the
+8 chairperson for 3 or more regular meetings, the member may be removed upon a majority
+9 voteofthecouncil.
+10 (b) [The council shall, at its organizational meeting, elect a voting member to serve as
+11 chairperson for a 2-year term, or until a successor is elected and qualified. The council shall also
+12 elect a vice-chairperson and a clerk at the organizational meeting.] Members may designate a
+13 proxy to participate in the meeting and vote on their behalf when they are not available to
+14 attend. Designation of a proxy shall be communicated to the chair or clerk before the
+15 meeting. Designated proxies shall count toward the quorum. Every statutory member
+16 shallhaveonevoteregardlessofhowmanyrolestheyserveatanygiventime.
+17 (c) [No member shall receive any compensation for serving on the council, provided that
+18 the legislative members shall receive legislative mileage when in performance of their duties.] The
+19 council shall elect a chairperson, vice-chairperson, and treasurer for a 2-year term, or
+20 until a successor is elected and qualified. Candidates eligible for the chairperson office
+21 shall be current statutory members. The chairperson shall retain the rights and
+22 responsibilitiesofacouncilmemberthroughouttheirtermaschairperson.
+23 (d) The legislative members shall receive mileage at the legislative rate when in
+24 performanceoftheirdutiesonthecouncil.
+25 (e) The council may elect, or may select and contract for the services of, a clerk
+26 byamajorityvoteofthecouncilmembers.
+27 III.(a) To assist the council in the performance of its duties, the council chairperson shall
+28 create committees to address relevant issues as deemed appropriate by the chairperson from
+29 timetotime. [Thechairpersonshallinitiallycreatecommitteestoaddressthefollowingissues:
+30 (1) Educationandtraining.
+31 (2) Publicpolicy.
+32 (3) Communicationandmedia.
+33 (4) Professionalpractice.
+34 (5) Datacommittee.
+35 (6) GarrettLeeSmithadvisorycommittee.
+36 (7) Otherspecialprojectsandprograms.]
+37 (b) Thechairpersonshall[appointatleast2councilmemberstoserveoneachcommittee
+
+SB294-FN-ASINTRODUCED
+-Page3-
+1 andshall]designateachairpersonforeachcommittee.
+2 (c) [Based upon recommendations from each committee, the council chairperson may
+3 appointasmanyindividualsasnecessarytoserveasadjunctmembersofeachforatermofoneyear.
+4 (d)]Eachcommitteeshall:
+5 (1) Developitsgoalsandobjectivesbasedontheplan.
+6 (2) Identifyprogramareaswhereimprovedcoordinationisneeded.
+7 (3) Ensure expenses are tied to the goals in the suicide prevention plan and
+8 are approved through the established process before being incurred when funds are
+9 available.
+10 IV. The council shall be administratively attached to the department of health and human
+11 services and shall receive support and guidance from the suicide prevention coordinator
+12 employedbythe department. Thecouncilshall adoptguidelinesregardingthe operational
+13 proceduresofthecouncil.
+14 V. [The first meeting of the council shall be called by the senate member. The first meeting
+15 of the council shall be held within 45 days of the effective date of this chapter. Fourteen members of
+16 the council shall constitute a quorum.] One third of the filled positions of the council, rounded
+17 up to the nearest whole number, shall constitute a quorum. The council shall meet at least 4
+18 times each year and may convene public hearings as necessary to promote the goals of the council.
+19 The council shall submit an annual report to the governor, the speaker of the house of
+20 representatives, and the president of the senate by November 1 of each year regarding the activities
+21 of the council. [The first annual report shall be due November 1, 2008.] The annual report shall
+22 identify and prioritize unmet needs for prevention, intervention, and activities to prevent contagion
+23 and promote healing following a suicide death (postvention); indicate the progress, or lack thereof in
+24 addressing the plan; recommend initiatives to address the unmet needs in the plan; and specify the
+25 resources and any legislation necessary to support existing programs for prevention, intervention,
+26 and postvention and to develop, implement, support, and evaluate the initiatives recommended by
+27 thecouncil.
+28 5 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-1507
+12/21/2026
+SB 294-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the suicide prevention council.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 12/07/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

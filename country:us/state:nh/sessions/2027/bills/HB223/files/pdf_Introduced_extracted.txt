@@ -1,0 +1,326 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB223-FN-ASINTRODUCED
+2027SESSION
+27-0473
+02/09
+223-FN
+HOUSEBILL
+ANACT relativetothesaleandleaseofcounty-ownedrealproperty.
+SPONSORS: Rep. Burroughs, Carr. 2; Rep. Crawford, Carr. 3; Rep. Heard, Carr. 2; Rep. J.
+MacDonald,Carr.6;Rep.Maggiore,Rock.23
+COMMITTEE: MunicipalandCountyGovernment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillestablishesproceduresforcountycommissionerswhencertaincounty-ownedpropertyis
+sold or leased which includes public notice requirements, independent appraisal, and market
+analysis.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB223-FN-ASINTRODUCED
+27-0473
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothesaleandleaseofcounty-ownedrealproperty.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Competitive Bidding on Sales and Leases of Real Property. Amend RSA 28
+2 byinsertingaftersection28-ethefollowingnewsubdivision:
+3 CompetitiveBiddingonSalesandLeasesofRealProperty
+4 28:29 Purpose.
+5 I. The purpose of this subdivision is to protect the financial and public interests of county
+6 taxpayers while preserving the ability of counties to manage, lease, develop, and dispose of real
+7 propertyefficientlyandinfurtheranceoflegitimatepublicpurposes.
+8 II. Except as otherwise provided in this subdivision, a sale or covered lease of county-owned
+9 real property shall be made by the county commissioners through competitive bidding or through
+10 professionalrealestateservicesprocuredpursuant toRSA28:6-a, andshallberatifiedbyamajority
+11 voteofboththecountyconventionandtheexecutivecommitteeofthecountyconvention.
+12 III. Nothing in this subdivision shall require the county to accept any bid, proposal, or offer
+13 or to complete any transaction. The commissioners may reject any or all bids or proposals upon a
+14 writtendeterminationthatrejectionisinthefinancialorpublicinterestofthecounty.
+15 28:30 Definitions.
+16 Forpurposeofthissubdivision:
+17 I. "Aggregateleaseconsideration"means allrent,fees,payments,in-kindconsideration, and
+18 other reasonably ascertainable financial consideration payable during the initial term and all
+19 renewalorextensionoptionsexercisablebythelessee.
+20 II. "Coveredlease"meansaleasethat:
+21 (a) Has a term exceeding 10 years when all renewal or extension options exercisable by
+22 thelesseeareincluded;
+23 (b) Providesaggregateleaseconsiderationof$250,000ormore;
+24 (c) Grantsexclusivecontrolformorethan5yearsoverpropertyhavinganestimatedfair
+25 marketvalueof$1,000,000ormore;or
+26 (d) Includes a purchase option, right of first refusal, or substantially similar right that
+27 mayleadtoatransferofownership.
+28 III. "Fairmarketvalue"meansthepriceorrentalvaluethatawillingandinformedbuyeror
+29 lessee would pay and a willing and informed seller or lessor would accept in an arm's length
+30 transaction, that considers the property's lawful uses, restrictions, condition, and market
+31 circumstancesasofthevaluationdate.
+
+HB223-FN-ASINTRODUCED
+-Page2-
+1 IV. "Independent" means having no material financial interest in the property, purchaser,
+2 lessee, or transaction; no family, employment, agency, or material business relationship with a
+3 decision-maker or prospective counterparty that could reasonably impair impartiality; and no
+4 compensation contingent upon whether the transaction occurs or, when serving as an appraiser or
+5 independentevaluator,uponthepriceorconsiderationobtained.
+6 V. "Major county asset" means real property having an estimated fair market value of
+7 $1,000,000 or more, or consisting of 25 acres or more with an estimated fair market value of
+8 $500,000ormore.
+9 VI. "Public purpose transaction" means a sale or covered lease for less than fair market
+10 value that is intended to produce a specific, measurable benefit to county residents, including
+11 affordablehousing,economicdevelopment,agriculturalpreservation,environmentalprotection,open
+12 spacepreservation,historicpreservation,healthorhumanservices,orcontinuedpublicaccess.
+13 VII. "Sale" means a conveyance of title or other transaction having the substantial economic
+14 effectoftransferringownershipbutexcludinganeasementorminorboundaryadjustmenthavingan
+15 estimatedvaluebelow$250,000unlessundertakenaspartofalargerrelatedtransaction.
+16 28:31 CoveredTransactions.
+17 I. The requirements of RSA 28:32 through RSA 28:40 shall apply to a sale when the real
+18 property has an estimated fair market value of $250,000 or more, or consists of 25 acres or more
+19 withanestimatedfairmarketvalueofatleast$100,000.
+20 II. The requirements applicable to leases shall apply only to a covered lease. A routine,
+21 short-term lease or agreement for temporary use that is not a covered lease remains subject to
+22 otherwise applicable law, including RSA 28:8-d, but is not subject to the procedures of this
+23 subdivision.
+24 III. Related or substantially contemporaneous transactions shall be aggregated when
+25 reasonablynecessarytoprevent subdivisionor structuring for thepurposeof avoidingathreshold in
+26 thissection.
+27 28:32 InitialPublicNotice.
+28 I. Before soliciting bids or proposals for a transaction subject to the requirements of this
+29 subdivision, the commissioners shall publish notice of the proposed sale or covered lease in at least
+30 one newspaper of general circulation within the county and shall prominently post the notice on the
+31 countywebsite.
+32 II. The notice shall describe the property, the nature of the proposed disposition, the
+33 proposedmethodandscheduleformarketing,andhowthepublicmayobtainadditionalinformation.
+34 III. Unless otherwise expressly provided, notice and disclosure periods required by this
+35 section may run concurrently. No provision shall be construed to require consecutive 30-day periods
+36 whentherequiredinformationisavailableforsimultaneouspublicreview.
+37 28:33 IndependentAppraisalandMarketAnalysis.
+
+HB223-FN-ASINTRODUCED
+-Page3-
+1 I. Prior to soliciting bids, proposals, or binding offers, the county commissioners shall obtain
+2 a written appraisal from a qualified, independent, and professional appraiser establishing the
+3 estimated fair market value or fair market rental value, as applicable. A market analysis obtained
+4 pursuanttoRSA28:6-amaysupplementbutshallnotreplacetheindependentappraisalrequiredby
+5 thissection.
+6 II. The appraisal may remain confidential while competitive bidding or active negotiations
+7 are pending, to the extent permitted by RSA 91-A and other law, when disclosure could reasonably
+8 impairthecounty'snegotiatingposition.
+9 III. The appraisal shall be made publicly available with the final transaction disclosure
+10 requiredbyRSA28:37atleast30daysbeforethefirstvoteonratification.
+11 IV. The county shall select, retain, and direct the appraiser. The county may require
+12 reimbursement of the appraisal cost as a disclosed closing expense, but a proposed purchaser or
+13 lesseeshallnotselect,supervise,ordirectlycompensatetheappraiser.
+14 28:34 CompetitiveMarketing.
+15 I. Thecommissionersshallmakereasonableeffortstoexposethepropertytothecompetitive
+16 marketinamannerreasonablycalculatedtoobtainfairvalueforthecounty.
+17 II. Competitive exposure may be accomplished through a licensed real estate broker and
+18 multiple-listing service, sealed bidding, public auction, request for proposals, direct solicitation of
+19 qualified prospective purchasers or lessees, or another commercially reasonable method identified in
+20 writing.
+21 III. Before bids or proposals are solicited, the commissioners shall publish the material
+22 evaluation criteria. Criteria may include financial return, proposed use, economic development
+23 benefit, affordable housing benefit, agricultural or environmental preservation, continued public
+24 access, historic preservation, bidder qualifications, contingencies, ability to close, and long-term
+25 fiscalimpact.
+26 28:35 Bids,Offers,andSelection.
+27 I. All bids, offers, and writtenproposals shall become public upon receipt, except that sealed
+28 bids shall remain confidential until the publicly announced opening, and information may be
+29 withheldwhenrequiredorpermittedbylaw.
+30 II. The county may select the proposal that provides the best overall financial and public
+31 value under the previously published criteria and is not required to select the highest monetary
+32 offer.
+33 III. When recommending an offer other than the highest monetary offer, the commissioners
+34 shall issue a written comparison stating the monetary difference, the material advantages and
+35 disadvantages of the competing offers, and the specific published criteria supporting the
+36 recommendation.
+37 IV. Selection of an offer other than the highest monetary offer shall not by itself require a
+
+HB223-FN-ASINTRODUCED
+-Page4-
+1 2/3vote of the countycommissioners unless the transactionis alsobelow thethreshold inRSA 28:38
+2 orotherwiserequiresapprovalunderthissubdivision.
+3 28:36 IndependentEvaluationofMajorCountyAssets.
+4 I. Before recommending the disposition of a major county asset, the commissioners shall
+5 obtainanindependentthird-partyevaluationoftheproposedtransaction.
+6 II. Theevaluationshalladdress:
+7 (a) The property's reasonably available lawful uses, which shall include but shall not
+8 controlledby,theappraiser'sopinionofhighestandbestuse;
+9 (b) Thereasonablenessoftheproposedpriceorleaseconsideration;
+10 (c) Theadequacyofcompetitivemarketing;
+11 (d) Reasonablyavailablealternativeusesormethodsofdisposition;
+12 (e) Thematerialfiscaleffects;and
+13 (f) Whetherthetransactionisinthefinancialandpublicinterestofthecounty.
+14 III. The evaluator shall be selected, retained, and directed by the county and shall satisfy
+15 the independence requirements of RSA 28:30. A broker engaged to market the property shall not
+16 serveastheindependentevaluatorofthesameproposedtransaction.
+17 28:37 FinalTransactionDisclosureandPublicReview.
+18 I. At least 30 days before the first meeting at which ratification will be considered, the
+19 commissioners shall provide the county convention, its executive committee, and the public with a
+20 writtenfinaltransactiondisclosureandshallpostitprominentlyonthecountywebsite.
+21 II. Thedisclosureshallcontain:
+22 (a) The identity of the proposed purchaser or lessee and, for an entity, its principal
+23 officers or managers and each known beneficial owner holding 25 percent or more of the ownership
+24 orcontrollinginterests,totheextentdisclosureispermittedbylaw;
+25 (b) The proposed price, lease consideration, term, renewal options, and all material
+26 financialterms;
+27 (c) Theappraisal,itsvaluationdate,andanymarketanalysis;
+28 (d) Alistofbidsandoffersreceivedandtheirmaterialterms;
+29 (e) Thedurationandmethodsofmarketing;
+30 (f) The identity, role, and compensation of each broker, appraiser, evaluator, consultant,
+31 developmentauthority,orothermaterialtransactionprofessional;
+32 (g) Any known familial, financial, business, or employment relationship between the
+33 proposedpurchaserorlesseeandacountycommissioner,countyemployeemateriallyinvolvedinthe
+34 transaction,memberofthecountyconvention,ormemberofitsexecutivecommittee;
+35 (h) Theindependentevaluationrequiredforamajorcountyasset;
+36 (i) The commissioners' written basis for recommending the transaction, including any
+37 comparisonrequiredbyRSA28:35;and
+
+HB223-FN-ASINTRODUCED
+-Page5-
+1 (j) For a public purpose transaction, the findings, restrictions, performance
+2 requirements,andrecaptureprovisionsrequiredbyRSA28:38andRSA28:39.
+3 III. Public notice of each meeting at which the transaction will be considered shall be
+4 provided at least 30 days before the first such meeting. The county convention and executive
+5 committee shall provide a reasonable opportunity for public comment before voting. One notice may
+6 coverseparatelyscheduledmeetingsifitstatesthedate,time,place,andpurposeofeachmeeting.
+7 28:38 BelowMarketandPublicPurposeTransactions.
+8 I. A sale for less than 90 percent of independently appraised fair market value shall not be
+9 ratified unless the commissioners issue written findings that the transaction serves a substantial
+10 public purpose and the transaction is approved by a 2/3 majority vote of both the county convention
+11 anditsexecutivecommittee.
+12 II. The written findings shall state the appraised value, proposed consideration, dollar and
+13 percentage discount, specific public purpose, expected measurable benefit to the county or its
+14 residents, why the purpose cannot reasonably be achieved through a market value transaction, and
+15 therestrictionsandremediesthatwillprotectthepublicinvestment.
+16 III. Acoveredleaseforlessthan90percentoffairmarketrentalvaluemaybeapprovedasa
+17 public purpose transaction only upon the same written findings and 2/3 approvals. The lease shall
+18 include enforceable performance standards, reporting requirements, and termination or repayment
+19 remediesifthepromisedpublicpurposeisnotperformed.
+20 IV. An opinion of highest and best use shall inform but shall not control whether a public
+21 purpose transaction is reasonable. The county may consider agricultural preservation, affordable
+22 housing, conservation, continued public access, or another lawful public purpose even when another
+23 usecouldproducegreatermonetaryconsideration.
+24 28:39 ProtectionandRecaptureofPublicValue.
+25 I. Every below market sale shall contain an enforceable deed restriction, covenant,
+26 reversionary interest, repayment obligation, or other legally appropriate instrument requiring the
+27 promised public use and protecting the county's financial interest for not less than 10 years, or for a
+28 longer period when required by the nature of the public benefit, another statute, or a funding
+29 program.
+30 II. If, during the protected period, the property is transferred or the required public use is
+31 discontinued or materially violated, the county shall be entitled to recover not less than the
+32 unamortized portion of the original public discount. The original public discount is the appraised
+33 fair market value at conveyance less the consideration paid. The recoverable amount shall decline
+34 by 10 percent on each anniversary of the conveyance, unless the governing instrument establishes a
+35 longerperiodorgreaterprotection.
+36 III. A transfer includes a sale, assignment, conveyance to an affiliate, or change in
+37 ownership or control of an entity when reasonably necessary to prevent evasion. The governing
+
+HB223-FN-ASINTRODUCED
+-Page6-
+1 instrument shall address partial transfers, refinancing, foreclosure, deeds in lieu of foreclosure,
+2 inheritance,condemnation,andtransfersamongaffiliates.
+3 IV. A bona fide foreclosure, inheritance, or transfer to another governmental entity may be
+4 exemptedfrom immediatepayment ifthesuccessorassumes theremainingpublicuse and recapture
+5 obligations. Refinancing that does not transfer control shall not itself trigger repayment, but shall
+6 not extinguish or subordinate the county's interest without express approval by the county
+7 conventionandexecutivecommittee.
+8 V. Documented capital improvements paid for by the purchaser shall not reduce recovery of
+9 the original unamortized discount, but shall be credited in calculating any additional recovery based
+10 uponnetappreciationifsuchanappreciation-sharingrequirementisincludedintheconveyance.
+11 28:40 IntergovernmentalTransfers.
+12 I. A transfer to the state, a municipality, another county, a school district, or another
+13 political subdivision may be made without conventional competitive marketing when the
+14 commissioners find in writing that the transfer serves a stated governmental purpose and that
+15 competitivemarketingwouldnotmateriallyadvancethecounty'sinterests.
+16 II. Such a transfer remains subject to appraisal, public notice, final disclosure, public
+17 comment, and ratification. A transfer for less than 90 percent of appraised fair market value
+18 requiresthefindings,2/3approvals,andpublicvalueprotectionsinRSA28:38andRSA28:39.
+19 III. If the receiving governmental entity transfers the property to a non-governmental
+20 person during the protected period, the recapture provisions shall apply unless the county approves
+21 substituteprotectionsbythesamevoterequiredfortheoriginaltransaction.
+22 IV. No general exemption is created for a transfer to a nonprofit organization or private
+23 development entity. Such a transaction may proceed as a public purpose transaction only under
+24 RSA28:38andRSA28:39.
+25 28:41 EmergencyAbbreviationofTime.
+26 I. The notice period may be shortened only when delay would create an imminent and
+27 substantial threat to public health or safety, cause a demonstrable and substantial financial loss to
+28 the county, or violate a court order or binding governmental deadline that could not have been
+29 reasonablyanticipated.
+30 II. Thecommissionersshallissuewrittenfindingsdescribingtheemergency,theharmlikely
+31 toresultfromdelay,theeffortsmadetoavoidexpeditedtreatment,andtheshortenedschedule. The
+32 shortened schedule must be approved by a 2/3 vote of both the county convention and its executive
+33 committee.
+34 III. An emergency shall not include administrative convenience, an ordinary financing
+35 deadline, or the expiration of a private offer standing alone. This section may shorten timing
+36 requirements but shall not waive appraisal, independent evaluation, disclosure, conflict of interest,
+37 publiccomment,approval,publicpurpose,orrecapturerequirements.
+
+HB223-FN-ASINTRODUCED
+-Page7-
+1 28:42 Records,Costs,andEnforcement.
+2 I. The county shall maintain the appraisal, evaluation, marketing record, bids and
+3 proposals, disclosures, meeting notices, minutes, findings, approvals, and final transaction
+4 documentsasgovernmentalrecordssubjecttoRSA91-Aandapplicableretentionlaw.
+5 II. Reasonable costs of appraisal, evaluation, marketing, and legal review shall initially be
+6 county expenses. The county may allocate or recover such costs through a solicitation or closing
+7 agreement, provided the allocation is disclosed and does not compromise the independence of any
+8 professional.
+9 III. A sale or covered lease made in material violation of this section shall not transfer a
+10 validinterestunlessacourtdeterminesthatinvalidationwouldinequityharmabonafidepurchaser
+11 orlesseewithoutnotice. Nothinginthissectionlimitsanyother remedyavailabletothecounty, the
+12 attorneygeneral,oranaggrievedcountytaxpayerunderapplicablelaw.
+13 2 PartnersinHousingProgram;CrossReference. AmendRSA12-O:72-atoreadasfollows:
+14 12-O:72-a Partners in Housing Program. The department shall establish a program, known as
+15 the partners in housing program, for the purpose of building workforce housing. Properties
+16 identified on the list created pursuant to RSA 674:1, VII shall be given priority for program funding.
+17 Available funding may be made by the department to housing developers to whom a municipality or
+18 county, pursuant to RSA 28:31 [28:8-c], transfers ownership of the municipally or county-owned
+19 propertyfor the purposeof residential development where at least 20percent of the housingunits to
+20 be developed will be affordable for a period of at least 20 years. The department shall adopt rules
+21 pursuanttoRSA541-AtoimplementtheprovisionsofthissectionnolaterthanDecember1,2026.
+22 3 New Paragraph; Authority to Contract for Professional Real Estate Services. Amend RSA
+23 28:6-abyinsertingafterparagraphIIthefollowingnewparagraph:
+24 III. Market analysis services provided shall not replace an independent appraisal and
+25 marketanalysisrequiredforthesaleandleaseofcounty-ownedpropertyunderRSA28:33.
+26 4 UseofRealProperty. AmendRSA28:8-d,Itoreadasfollows:
+27 I. No officer or employee of a county may enter into an agreement with any other person for
+28 the use of real property owned by the county unless such agreement meets the requirements
+29 established in RSA 28:29 through RSA 28:42 and has been approved by the county
+30 commissioners and is ratified by a majority vote of the county convention and the executive
+31 committeeofthecountyconvention.
+32 5 Repeal. RSA 28:8-c, relative to competitive bidding on sales and leases of real property, is
+33 repealed.
+34 6 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0473
+12/14/2026
+HB 223-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the sale and lease of county-owned real property.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+The fiscal impact of this bill on counties is indeterminable. Counties may experience increased expenditures
+associatedwithappraisal, evaluation,notice,disclosure, legalreview,and administrative requirements related
+tothesaleorleaseofcounty-ownedrealproperty;however,theimpactcannotbedeterminedasthenumberof
+transactionsisunknown.
+ItisassumedthatanyfiscalimpactwouldoccurafterFY2027.
+SOURCE(S)
+None

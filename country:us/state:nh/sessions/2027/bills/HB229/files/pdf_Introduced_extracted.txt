@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB229 -ASINTRODUCED
+2027SESSION
+27-0624
+11/05
+229
+HOUSEBILL
+ANACT removingthephrase"singlefamily"fromaccessorydwellingunitstatutes.
+SPONSORS: Rep.Mitchell,Carr.8;Rep.Brooks,Rock.9
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill removes references to "single-family" from "single-family dwellings" as they relate to
+accessory dwelling units and repeals the authority of a municipality to require owner occupancy of a
+dwellingunitonapropertycontaininganaccessorydwellingunit.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB229-ASINTRODUCED
+27-0624
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT removingthephrase"singlefamily"fromaccessorydwellingunitstatutes.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Local Land Use Planning and Regulatory Powers; Accessory Dwelling Units; Definitions.
+2 AmendRSA674:71,Itoreadasfollows:
+3 I. "Accessory dwelling unit" means a residential living unit that is located on a lot
+4 containing a [single-family] dwelling that provides independent living facilities for one or more
+5 persons,includingprovisionsforsleeping,eating,cooking,andsanitation,onthesameparcelofland
+6 as the principal dwelling unit it accompanies. Accessory dwelling units may be constructed at the
+7 sametimeastheprincipaldwellingunit.
+8 2 Local Land Use Planning and Regulatory Powers; Accessory Dwelling Units. Amend RSA
+9 674:72,I-IItoreadasfollows:
+10 I. A municipality that adopts a zoning ordinance pursuant to the authority granted in this
+11 chapter shall allow accessory dwelling units in all zoning districts that permit [single-family]
+12 dwellings. One accessory dwelling unit, which may be either attached or detached, shall be allowed
+13 as a matter of right. The municipality shall allow one accessory dwelling unit without additional
+14 requirements for lot size, except as described by this section, setbacks, aesthetic requirements,
+15 design review requirements, frontage, space limitations, or other controls beyond what would be
+16 requiredfora[single-family]dwellingwithoutanaccessorydwellingunit. Themunicipalitymaynot
+17 impose greater requirements for a septic system for a [single-family] home with an accessory
+18 dwellingunit than is required bythe department of environmental services. The municipalityis not
+19 required to allow more than one accessory dwelling unit for any [single-family] dwelling. [The
+20 municipality may prohibit accessory dwelling units associated with multiple single-family dwellings
+21 attached to each other, such as townhouses.] The municipality may prohibit accessory dwelling
+22 units associated with rented or leased land. Subsequent condominium conveyance of any accessory
+23 dwelling unit separate from that of the principal dwelling unit shall be prohibited, notwithstanding
+24 theprovisionsofRSA356-B:5,unlessallowedbythemunicipality.
+25 II. If a zoning ordinance contains no provisions pertaining to accessory dwelling units, then
+26 one accessory dwelling unit shall be deemed a permitted accessory use, as a matter of right, to any
+27 [single-family] dwelling in the municipality, and no municipal permits or conditions shall be
+28 requiredotherthanbuildingpermits,ifrequiredbystatute.
+29 3 AccessoryDwellingUnits. AmendRSA674:72,IVtoreadasfollows:
+30 IV. Any municipal regulation applicable to [single-family] dwellings shall also apply to the
+31 combination of a principal dwelling unit and an accessory dwelling unit, including but not limited to
+
+HB229 -ASINTRODUCED
+-Page2-
+1 lot coverage standards and standards for maximum occupancy per bedroom consistent with policy
+2 adopted by the United States Department of Housing and Urban Development, provided that such
+3 municipal regulations shall not be more restrictive for accessory dwelling units than for any single-
+4 family use in the same zoning district. If a municipality has established regulations requiring
+5 parking for the principal dwelling unit, it may require up to one additional parking space for each
+6 accessory dwelling unit. Required parking spaces may be provided either on-site or at a legally
+7 dedicatedoff-sitelocation,atthepropertyowner'sdiscretion.
+8 4 Repeal. RSA 674:72, VI, relative to owner occupancy requirements for properties containing
+9 accessorydwellingunits,isrepealed.
+10 5 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

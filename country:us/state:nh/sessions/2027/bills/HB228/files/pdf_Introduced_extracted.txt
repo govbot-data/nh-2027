@@ -1,0 +1,125 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB228 -ASINTRODUCED
+2027SESSION
+27-0565
+05/09
+228
+HOUSEBILL
+ANACT enabling health care providers to offer certain complementary and alternative
+healthcareservices.
+SPONSORS: Rep.Butler,Straf.12;Rep.Hurley,Straf.12
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill enables an individual to offer certain complementary and alternative health care
+services to patients notwithstanding state licensing requirements, provided that the individual does
+notengageincertainconduct,andtheindividualdisclosestheirqualificationstothepatient.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB228-ASINTRODUCED
+27-0565
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT enabling health care providers to offer certain complementary and alternative
+healthcareservices.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Complementary and Alternative Health Care Practice Act. Amend RSA by
+2 insertingafterchapter310-Cthefollowingnewchapter:
+3 CHAPTER310-D
+4 COMPLEMENTARYANDALTERNATIVEHEALTHCAREPRACTICEACT
+5 310-D:1 Short Title. This chapter may be cited as the "Complementary and Alternative Health
+6 CarePracticeAct".
+7 310-D:2 DefinitionofComplementaryandAlternativeHealthCareServices.
+8 I. “Complementary and alternative health care services” means the broad domain of
+9 complementaryandalternativehealingmethods,treatments,andservicesthat:
+10 (a) Are provided by persons who are not licensed, certified, or registered as health care
+11 practitionersorprofessionalsbytheofficeofprofessionallicensureandcertification;and
+12 (b) ArenotprohibitedunderRSA310-D:4.
+13 II. Complementaryandalternativehealthcarepracticesinclude,butarenotlimitedto:
+14 (1) Acupressure;
+15 (2) Anthroposophy;
+16 (3) Aromatherapy;
+17 (4) Ayurveda;
+18 (5) Cranialsacraltherapy;
+19 (6) Culturallytraditionalhealingpractices;
+20 (7) Detoxificationpracticesandtherapies;
+21 (8) Energetichealing;
+22 (9) Polaritytherapy;
+23 (10) Folkpractices;
+24 (11) Healing practices using food, food supplements, nutrients, and the physical
+25 forcesofheat,cold,water,touch,andlight;
+26 (12) Gersontherapy;
+27 (13) Colostrumtherapy;
+28 (14) Healingtouch;
+29 (15) Herbologyorherbalism;
+30 (16) Homeopathy;
+
+HB228 -ASINTRODUCED
+-Page2-
+1 (17) Iridology;and
+2 (18) Meditation.
+3 310-D:3 Licensing Exemption. Notwithstanding any provision of law to the contrary, a person
+4 who provides complementary and alternative health care services and who is not licensed by the
+5 stateofNewHampshiretopracticeahealthcareoccupationshallnotbeinviolationofanylicensing
+6 lawrelatingtohealthcareoccupationsandservicesunlessthatindividual:
+7 I. EngagesinanactivityprohibitedunderRSA310-D:4;or
+8 II. FailstofulfillthedutiessetforthinRSA310-D:5.
+9 310-D:4 Prohibited Acts. A person providing complementary and alternative health care
+10 servicesshallnot:
+11 I. Performsurgeryonanindividual.
+12 II. Administerx-rayradiationtoanindividual.
+13 III. Setfracturesonanindividual.
+14 IV. Prescribeordispenseprescriptiondrugsorcontrolledsubstancestoanindividual.
+15 V. Directlymanipulatethejointsorspineofanindividual.
+16 VI. Make a recommendation to discontinue current medical treatment prescribed by a
+17 licensedhealthcarepractitioner.
+18 VII. Hold himself or herself out as or imply that he or she is licensed by the state of New
+19 Hampshireasahealthcareproviderifheorsheisnot.
+20 310-D:5 Disclosures. Except for persons acting pursuant to the direction of licensed health care
+21 facilities or licensed health care providers while working within the scope of their employment or
+22 direction,acomplementaryandalternativehealthcarepractitionershalldoallofthefollowing:
+23 I. Provide to a client prior to rendering services a client information document, either in
+24 writing in plain language that the client understands or, if the client cannot read, orally in a
+25 languagetheclientunderstands,containingthefollowing:
+26 (a) The name, complementary and alternative health care title, business address, and
+27 telephonenumberofthepersonprovidingthecomplementaryandalternativehealthcareservices.
+28 (b) A statement that the person providing complementary and alternative health care
+29 servicesisnotahealthcarepractitionerlicensedbythestateofNewHampshire.
+30 (c) A statement describing the nature of the complementary and alternative health care
+31 servicesgenerallyprovided.
+32 (d) Thedegrees,education,training,experience,orotherqualifications,ifany,regarding
+33 the complementary and alternative health care services to be provided held by the person providing
+34 thecomplementaryandalternativehealthcareservice.
+35 II. Post a copyof theclient information document in aprominent locationin theoffice of the
+36 unlicensedcomplementaryandalternativehealthcarepractitioner.
+37 III. Obtain a written acknowledgment from a client, stating that the client has been
+
+HB228 -ASINTRODUCED
+-Page3-
+1 provided with a copy of the information document described in paragraph I. The client shall be
+2 provided with a copy of the written acknowledgment, which shall be maintained for 2 years by the
+3 complementary and alternative health care practitioner providing the complementary and
+4 alternativehealthcareservice.
+5 310-D:6 Civil Relief. Nothing in this chapter shall be construed to limit the right of any person
+6 to seek relief for negligence or any other civil remedy against a person providing services subject to
+7 therequirementsofthischapter.
+8 310-D:7 Scope of Practice. This chapter shall not affect the scope of practice of a health care
+9 professional licensed under this title or their right to practice complementary or alternative health
+10 care. This chapter shall not be construed to prevent a person from providing complementary or
+11 alternative health care services that would otherwise be exempt under this title. This chapter shall
+12 not be construed to require a person to be licensed to provide services who would otherwise be
+13 exemptunderthistitle.
+14 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

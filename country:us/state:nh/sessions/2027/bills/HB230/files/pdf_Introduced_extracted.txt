@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB230-FN-ASINTRODUCED
+2027SESSION
+27-0599
+07/05
+230-FN
+HOUSEBILL
+ANACT repealing the automatic rate reduction of the business enterprise tax in the event
+ofabusinesstaxsurplus.
+SPONSORS: Rep. Shepard, Straf. 4; Rep. Seibert, Hills. 21; Rep. Spahr, Graf. 12; Rep.
+Schamberg, Merr. 6; Rep. Paul, Straf. 19; Rep. York, Merr. 4; Rep. Grazier, Rock.
+11;Rep.Marshall,Rock.13
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals the automatic rate reduction of the business enterprise tax in the event of a
+businesstaxsurplus.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB230-FN-ASINTRODUCED
+27-0599
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealing the automatic rate reduction of the business enterprise tax in the event
+ofabusinesstaxsurplus.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeal. RSA 77-E:2-a, relative to the automatic rate reduction of the business enterprise tax
+2 uponacertifiedbusinesstaxsurplus,isrepealed.
+3 2 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0599
+12/22/2026
+HB 230-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT repealing the automatic rate reduction of the business enterprise tax in the
+event of a business tax surplus.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Potential Potential Potential
+Revenue $0 Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+RevenueFund(s) GeneralFundandEducationTrustFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill repeals the automatic rate decrease to the Business Enterprise Tax (BET) in the event of a certified
+businesstaxsurplus. IfthisbilltakeseffectpriortoapotentialcertificationthatconditionsestablishedinRSA
+77-E:2-aweremettodecreasetheBETtaxrate,theratereductionwouldnotoccur. Therefore,thisbillwould
+resultinapotentialincreaseinGeneralFundandEducationTrustFundrevenue.
+SOURCE(S)
+DepartmentofRevenueAdministration

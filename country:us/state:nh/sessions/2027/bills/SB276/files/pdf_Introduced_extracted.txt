@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB276-FN-ASINTRODUCED
+2027SESSION
+27-1085
+05/08
+276-FN
+SENATEBILL
+ANACT relative to home health care audits and regulation of home health care agencies
+andmakinganappropriationtherefor.
+SPONSORS: Sen. Altschiller, Dist 24; Rep. DiLorenzo, Rock. 10; Rep. Malloy, Rock. 24; Rep.
+Maggiore,Rock.23
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the initial license for home care agencies; requires the agencies to have a
+place of business in the state; and requires the agencies to meet clients in person for an initial
+evaluation. This bill also establishes auditor positions in the department of health and human
+servicesandmakesanappropriationtothedepartmentforthispurpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB276-FN-ASINTRODUCED
+27-1085
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to home health care audits and regulation of home health care agencies
+andmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 HomeHealthCareProvider. AmendRSA151:2-b,Itoreadasfollows:
+2 I. "Home health care provider" means any organization, business entity, or subdivision
+3 thereof, including a case management agency, whether public or private, whether operated for profit
+4 or not, which is engaged in arranging or providing, directly or through contract arrangement, one or
+5 more of the following: nursing services, home health aide services, or other therapeutic and related
+6 services which may include, but shall not be limited to, physical and occupational therapy, speech
+7 pathology, nutritional services, medical social services, personal care services, and homemaker
+8 services, which may be of a preventive, therapeutic, rehabilitative, health guidance or supportive
+9 nature to persons in their places of residence. Any home health care provider licensed under
+10 RSA 151:2, I(b) shall have a physical office or place of business in the state of New
+11 Hampshire.
+12 2 New Paragraph; Home Health Care Provider and Individual Home Care Service Provider.
+13 AmendRSA151:2-bbyinsertingafterparagraphVthefollowingnewparagraph:
+14 VI. Any inspection visit or validation of care provided by a home health care provider or
+15 individual home care service provider shall be conducted through an in-person meeting with the
+16 clienttoensuretheclient'ssafety.
+17 3 HomeHealthCareProviders;Agencies;Licenses. AmendRSA151:5,XI(b)toreadasfollows:
+18 (b) Agencies;[$250]$1,500foraninitiallicense;and$200foralicenserenewal.
+19 4 HomeCareClients'BillofRights. AmendRSA151:21-b,Itoreadasfollows:
+20 I. Homehealthcareprovidersshallprovideeachclientorclient'slegalrepresentativewitha
+21 written copy of the rights and responsibilities listed in paragraphs II and III of this section in
+22 advance of or during the initial evaluation visit and before initiation of care. The initial
+23 evaluation shall be conducted during an in-person meeting with the client. These rights
+24 apply only to the services delivered by or on behalf of the home health care provider. If a client
+25 cannot read the statement of rights it shall be read to the client in a language such client
+26 understands. For a minor or a client needing assistance in understanding these rights, both the
+27 clientandtheclient'slegalrepresentativeshallbefullyinformedoftheserights.
+28 5 DepartmentofHealthandHumanServices;AuditPositionsEstablished.
+29 I. Fourfull-time,classifiedauditorpositionsareestablishedinthedepartmentofhealthand
+30 human services at such labor grade and step as shall be determined by the director of state
+
+SB276-FN-ASINTRODUCED
+-Page2-
+1 personnel.
+2 II. The sum necessary to fund the auditor positions established in paragraph I is
+3 appropriated to the department of health and human services for the biennium ending June 30,
+4 2029. The governor is authorized to draw a warrant for said sum out of any money in the treasury
+5 nototherwiseappropriated.
+6 6 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1085
+12/18/2026
+SB 276-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to home health care audits and regulation of home health care
+agencies and making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/17/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

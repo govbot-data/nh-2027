@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB287 -ASINTRODUCED
+2027SESSION
+27-1413
+06/09
+287
+SENATEBILL
+ANACT repealing the school district local tax cap and administrative fixed cap on central
+officeadministrativebudgetsquestionforthestategeneralelectionof2028.
+SPONSORS: Sen.Altschiller,Dist24;Sen.Reardon,Dist15;Rep.Galanis,Rock.29
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals the school district local tax cap and administrative fixed cap on central office
+administrativebudgetsquestionforthestategeneralelectionof2028.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB287-ASINTRODUCED
+27-1413
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealing the school district local tax cap and administrative fixed cap on central
+officeadministrativebudgetsquestionforthestategeneralelectionof2028.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeal. Thefollowingarerepealed:
+2 I. RSA 32:5-i, relative to school district local tax cap and school administrative fixed cap on
+3 centralofficeadministrativebudgets.
+4 II. RSA 21-J:13, XV, relative to department of revenue administration rulemaking
+5 authority.
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,212 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB252-FN-ASINTRODUCED
+2027SESSION
+27-0850
+02/09
+252-FN
+HOUSEBILL
+ANACT relativetodefinedcoordinatedpoliticalexpenditures.
+SPONSORS: Rep. Muirhead, Graf. 12; Rep. Lane, Merr. 16; Rep. Newsom, Merr. 9; Rep. L.
+Parshall,Ches.16;Rep.B.Ward,Rock.39
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Createsandexpandsuponthedefinitionsofcoordinatedandindependentexpenditures.
+II. Createsanewmaximumexpenditurelimitforpoliticaladvocacycommittees.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB252-FN-ASINTRODUCED
+27-0850
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetodefinedcoordinatedpoliticalexpenditures.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Political Expenditures and Contributions; Definitions; Contribution. Amend RSA 664:2, VIII
+2 toreadasfollows:
+3 VIII. "Contribution" means anything of value received or made for the purpose of promoting
+4 thesuccessordefeatofacandidate,candidates,measure,measures,orpoliticalparty,including,but
+5 not limited to a payment, gift, subscription, assessment, contract, payment for services, dues
+6 advance, forbearance, loan to a candidate or political committee, coordinated expenditure, or
+7 personalorprofessionalservicesforlessthanfullconsideration,ortheuseofanythingofvalue.
+8 2 PoliticalExpenditures andContributions;Definitions;Independent Expenditure. Amend RSA
+9 664:2,XItoreadasfollows:
+10 XI. "Independentexpenditure"meansthedisbursementoffundsforanexpendituremadeby
+11 apolitical committeeor personthat promotes the success or defeat of any candidateor measure that
+12 is made without cooperation or consultation with any candidate, political committee of a candidate,
+13 oranyauthorizedagentofsuchcandidate,andwhicharenotmadeinconcertwith,orattherequest
+14 or suggestion of any political party, candidate, political committee of a candidate, or any authorized
+15 agentofsuchcandidate. Acoordinatedexpenditureisnotanindependentexpenditure.
+16 3 New Paragraph; Coordinated Expenditure. Amend RSA 664:2 by inserting after paragraph
+17 XXVIIthefollowingnewparagraph:
+18 XXVIII.(a) For the purpose of this paragraph, "firewall" means a written policy distributed
+19 to all employees, consultants, and clients affected by the policy that prevents the flow of information
+20 between:
+21 (1) Employees or consultants providing service to the person paying for the
+22 communication;and
+23 (2) Anyone, including employees, consultants, and advisors, providing services to a
+24 political party committee or to a candidate who is clearly identified in the communication or to the
+25 campaignofthecandidateopposingthecandidateclearlyidentifiedinthecommunication.
+26 (b) "Coordinatedexpenditure"means:
+27 (1) The republication of a candidate’s or political party’s campaign materials, unless
+28 suchrepublicationisusedtoopposethecandidateorpartythatcreatedthematerials;
+29 (2) An expenditure, as described in subparagraph (e), regardless of whether it meets
+30 a “conduct” standard as described in subparagraph (d), that is materially consistent with
+31 instructions, directions, or suggestions from a candidate or political party regarding the making of
+
+HB252-FN-ASINTRODUCED
+-Page2-
+1 expenditures, regardless of whether the instructions, directions, or suggestions are publicly
+2 available. The factors the attorney general shall consider in determining whether an expenditure is
+3 consistent with instructions, directions, or suggestions from a candidate or party under this
+4 paragraphinclude,butarenotlimitedto:
+5 (A) Noticeable placement of instructions, directions, or suggestions, such as on a
+6 discrete webpage or portion of a webpage containing one or more other factors identified in this
+7 paragraph;
+8 (B) Whether the instructions, directions, or suggestions include language
+9 indicatingthatinformationshouldbecommunicatedtoothers,suchas“votersneedtoknow”;
+10 (C) Whether the instructions, directions, or suggestions include targeted
+11 audience information, such as specific demographics or the location of intended or suggested
+12 recipients;and
+13 (D) Whether the instructions, directions, or suggestions include suggested
+14 methodsofcommunication, suchas indicatingthat recipientsneedto“see,”“hear,” or“seeonthego”
+15 information.
+16 (3) An expenditure that meets at least one conduct standard as described in
+17 subparagraph(d)andonecontentstandardasdescribedinsubparagraph(e).
+18 (c) “Coordinatedexpenditure”doesnotinclude:
+19 (1) Acommunicationthatappearsinanewsstory,commentary,oreditorial;or
+20 (2) Anexpenditureforanonpartisancandidatedebateorforum.
+21 (d) Forpurposesofdefiningcoordinatedexpenditures:
+22 (1) “Candidate” includes any person who is a candidate at the time of the
+23 expenditure, regardless of whether the person was a candidate at the time of the conduct
+24 constitutingcoordinationtookplace;and
+25 (2) References to a candidate or party include the political committee of such
+26 candidateorpartyandanyagents,executives,ormanagerswhoworkedforsuchpersonduringthe2
+27 yearsprecedingtheexpenditure.
+28 (e) Conduct constitutes coordination between a spender and a candidate or a political
+29 partythatbenefitsfromtheexpenditure,whenever:
+30 (1) An expenditure is not made totally independently of a candidate or party. An
+31 expenditure is not made totally independently if it is made pursuant to any expressed or implied
+32 agreement with, any general or particular understanding with, or pursuant to any request by or
+33 communicationwith,thecandidateorpoliticalpartyabouttheexpenditure;
+34 (2) During the 2 years preceding the expenditure, the candidate, immediate family
+35 members, or party directly or indirectly established, maintained, controlled, or principally funded
+36 thespender;
+37 (3) During the 2 years preceding the expenditure, a candidate or party official
+
+HB252-FN-ASINTRODUCED
+-Page3-
+1 solicited funds for the spender, provided fundraising information to the spender, appeared as a
+2 speaker at a fundraiser for the spender, or gave permission to be featured in the spender’s
+3 fundraisingefforts;
+4 (4) The expenditure is based on information about the candidate’s or party’s
+5 campaignneedsthatthecandidateorpartyprovidedtothespender;or
+6 (5) During the 2 years preceding the expenditure, the spender employed the services
+7 of a person who, during the same period, had executive or managerial authority for the candidate or
+8 party, was authorized to raise or expend funds for the candidate or party, or provided the candidate
+9 or party with professional services, other than accounting or legal services, related to campaign or
+10 fundraisingstrategy.
+11 (f) An expenditure, when coordinated, constitutes funds spent for the purpose of
+12 promotingthesuccessordefeatofacandidatewhenevertheexpenditureisfor:
+13 (1) A communication that expressly advocates for or against the nomination or
+14 electionofacandidate;thatpromotesthesuccessordefeatofacandidateorcandidate’sopponent;or
+15 refers to a clearly identified candidate at any time from 120 days before a primary election through
+16 thegeneralelection;
+17 (2) Anexpenditureforpartisanvoteractivity,suchasvoterregistration,getout-the-
+18 vote activity, phone banking, or generic campaign activity, in the jurisdiction where the candidate is
+19 seekingelection;or
+20 (3) An expenditure for research, design or production costs, polling expenses, data
+21 analytics, creating or purchasing mailing or social media lists, or other activities related to those
+22 describedinsubparagraphs(f)(1)or(f)(2).
+23 (g) An expenditure, when coordinated, constitutes funds spent for the purpose of
+24 promotingthesuccessordefeatofapartywhenevertheexpenditureisfor:
+25 (1) A communication that expressly advocates for the election of a candidate of the
+26 political party or against a candidate of an opposing political party; that promotes the success or
+27 defeat of a candidate of the political party or an opponent of a candidate of the political party
+28 (including generically advocating for the political party or against an opposing political party); or
+29 refers to a clearly identified candidate or political party at any time from 120 days before a primary
+30 electionthroughthegeneralelection;
+31 (2) Anexpenditureforpartisanvoteractivity,suchasvoterregistration,getout-the-
+32 voteactivity,phonebanking,orgenericcampaignactivity;or
+33 (3) An expenditure for research, design or production costs, polling expenses, data
+34 analytics, creating or purchasing mailing or social media lists, or other activities related to those
+35 definedinsubparagraphs(g)(1)or(g)(2).
+36 (h) Notwithstanding subparagraph (e)(5), expenditures involving former employees or
+37 common agents of a candidate or party are not coordinated expenditures if the spender implements
+
+HB252-FN-ASINTRODUCED
+-Page4-
+1 an effective firewall. A person who relies upon a firewall bears the burden of proof of showing that
+2 thefirewallwaseffective. Aneffectivefirewallmust:
+3 (1) Separatestaffwhoprovideaservicetothespenderinrelationtoitsexpenditures
+4 from other staff who provide services to a candidate or party supported by the spender’s
+5 expenditures;
+6 (2) Forbid an organization’s owners, executives, managers, and supervisors from
+7 simultaneouslyoverseeingtheworkofstaffseparatedbyafirewall;
+8 (3) Prohibittheflowofstrategicnon-publicinformationbetweenthespenderandthe
+9 candidate or party supported by the expenditures, and between specific staff who are separated by
+10 thefirewall;
+11 (4) Provide for physical and technological separation to ensure that strategic non-
+12 public information does not flow between the spender and the candidate or party, and between the
+13 specificstaffseparatedbythefirewall;and
+14 (5) Be in writing and distributed to all relevant employees and consultants before
+15 any relevant work is performed regarding both the general firewall policy and any specific firewall
+16 createdpursuanttosuchapolicy,andprovidedtotheattorneygeneraluponrequest.
+17 4 ProhibitedPoliticalContributions. AmendRSA664:4,III(d)toreadasfollows:
+18 (d) InexcessofthelimitsestablishedinparagraphIV[orV].
+19 5 PoliticalExpendituresandContributions;ProhibitedPoliticalContributions. RSA664:4,IVis
+20 repealedandreenactedtoreadasfollows:
+21 IV. By an individual, political committee, corporation, or any other person in excess of the
+22 followingamountsperelectioncycle:
+23 Contributedto: Maximumamountofcontribution:
+24 Candidateorcandidatecommittee $15,000
+25 Politicaladvocacyorganization $15,000
+26 Anyotherpoliticalcommitteeorpoliticalparty $30,000
+27 6 Repeal. RSA 664:4, V, relative to political contributions by committees or organizations, is
+28 repealed.
+29 7 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0850
+12/14/2026
+HB 252-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to defined coordinated political expenditures.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

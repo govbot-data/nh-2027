@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB279 -ASINTRODUCED
+2027SESSION
+27-1296
+07/05
+279
+SENATEBILL
+ANACT requiring the state to seek bids every 3 years for contracts to operate the state's
+educationfreedomaccountprogram.
+SPONSORS: Sen. Altschiller, Dist 24; Sen. Fenton, Dist 10; Sen. Prentiss, Dist 5; Rep. Balboni,
+Rock.38;Rep.Grazier,Rock.11
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires the education freedom account administrator to seek bids for contracts to
+overseeandoperatethestate'seducationfreedomaccountprogramevery3years.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB279-ASINTRODUCED
+27-1296
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring the state to seek bids every 3 years for contracts to operate the state's
+educationfreedomaccountprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 The State and Its Government; Department of Education; Education Freedom Accounts;
+2 Administrator. AmendRSA21-N:7-a,IItoreadasfollows:
+3 II. Contract with, and seek multiple contract bids from, scholarship organizations every
+4 3years,subjecttotheapprovalofthegovernorandexecutivecouncil.
+5 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

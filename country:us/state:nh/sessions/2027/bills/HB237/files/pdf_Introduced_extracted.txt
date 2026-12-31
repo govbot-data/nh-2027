@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB237 -ASINTRODUCED
+2027SESSION
+27-0702
+12/05
+237
+HOUSEBILL
+ANACT requiring the surrender of any out-of-state drivers' licenses or identification cards
+to the division of motor vehicles for the issuance of a New Hampshire driver's
+licenseoridentificationcard.
+SPONSORS: Rep.Miller,Straf.21;Rep.Johnson,Straf.11
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill limits persons receiving a driver's license or non-driver identification card to only one
+credential. This bill also requires persons to surrender their driver's license or non-driver
+identification card if issued by a jurisdiction other than New Hampshire as a condition for receipt of
+astate-issuednon-driver'spictureidentificationcard.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB237-ASINTRODUCED
+27-0702
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring the surrender of any out-of-state drivers' licenses or identification cards
+to the division of motor vehicles for the issuance of a New Hampshire driver's
+licenseoridentificationcard.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Drivers' Licenses; Issuance of Licenses; Driver Limited to One License; Non-driver
+2 IdentificationCardsAdded. AmendRSA263:4toreadasfollows:
+3 263:4 Driver Limited to One Credential [License]. No person shall receive a driver's license or
+4 non-driver identification card unless and until [he] they [surrenders] surrender to the division
+5 all valid driver's licenses or non-driver identification cards in [his] their possession issued to
+6 [him] them by any other jurisdiction. All surrendered driver's licenses or non-driver
+7 identification cards shall be returned by the division to the issuing department together with
+8 information that [the licensee is now licensed] a driver's license or non-driver identification
+9 cardwasissuedforthepersoninanewjurisdiction.
+10 2 Administration of Motor Vehicle Laws; Powers and Duties; Identification Cards; Surrender of
+11 CardsfromOtherJurisdictionsAdded. AmendRSA260:21,Itoreadasfollows:
+12 I. The department shall upon application issue a non-driver's picture identification card to
+13 any resident who is 12 years of age or older and does not possess a driver's license or a non-driver
+14 identification card in this or any other jurisdiction. Any previous driver licenses or non-
+15 driveridentificationcardsshallbesurrenderedtothedivisionofmotorvehicles.
+16 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

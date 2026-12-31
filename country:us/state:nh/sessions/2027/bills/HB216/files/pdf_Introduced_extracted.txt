@@ -1,0 +1,112 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB216-FN-ASINTRODUCED
+2027SESSION
+27-0912
+04/07
+216-FN
+HOUSEBILL
+ANACT relativetostateaidgrantsfortheprotectionofsewagedisposalfacilities.
+SPONSORS: Rep. D. Paige, Carr. 1; Rep. Rung, Hills. 12; Rep. Ebel, Merr. 7; Rep. J.
+MacDonald,Carr.6;Rep.Leishman,Hills.33;Rep.Burroughs,Carr.2;Rep.Paul,
+Straf.19;Sen.McConkey,Dist3
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill expands eligibility for state contributions to municipalities to include projects that
+protect existing sewage disposal facilities from erosion, flooding, slope failure, and other natural
+hazards.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB216-FN-ASINTRODUCED
+27-0912
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetostateaidgrantsfortheprotectionofsewagedisposalfacilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 SewageDisposalFacilities;Protection. AmendRSA486:1,I(a)toreadasfollows:
+2 (a) The state of New Hampshire shall pay annually 20 percent of the annual
+3 amortization charges, meaning principal and interest, on the eligible costs resulting from the
+4 acquisition, [and] construction, and protection of sewage disposal facilities by municipalities
+5 (meaningcounties,cities,towns,orvillagedistricts),inaccordancewithRSA485:8,RSA485-A:4,IX,
+6 and RSA 485-A:4, XII, for the control of water pollution. The word "construction" shall include
+7 engineering services, in addition to the construction of new sewage treatment plants, pumping
+8 stations, sewers, and sewer separation by storm drains when the latter can be demonstrated as a
+9 cost-effectivemethodforeliminatingacombinedseweroverflowstructure;thealtering,improvingor
+10 adding to existing treatment plants, pumping stations, sewers, and sewer separation by storm
+11 drains when the latter can be demonstrated as a cost-effective method for eliminating a combined
+12 sewer overflow structure; provided the construction has been directed by the department, or
+13 constitutes a voluntary undertaking designed to control or reduce pollution in the surface waters of
+14 the state as defined in RSA 485-A:2, and the plan therefor is approved in compliance with the
+15 provisions of RSA 485:8, RSA 485-A:4, IX, and RSA 485-A:4, XII. The term "protection," as used
+16 in this chapter, means the prevention, reduction, or mitigation of actual or threatened
+17 damage to sewage disposal facilities from erosion, flooding, slope failure, or other natural
+18 hazards. The term "eligible costs," as used in this chapter, except as noted, shall mean the entire
+19 cost of the construction of treatment plants, pumping stations, sewers and sewer separation by
+20 storm drains as defined in the Clean Water Act of 1977, less any other grant or subsidy. Cash
+21 payments, net of any other grant or subsidy, made by municipalities toward eligible costs shall also
+22 beeligibleforstatecontributionsinaccordancewiththissection.
+23 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0912
+12/22/2026
+HB 216-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to state aid grants for the protection of sewage disposal facilities.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateandlocalexpenditures.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+Indeterminable, Indeterminable,
+PotentialCosts $0 $0
+lessthan$500,000 lessthan$500,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 $0 $0 $0
+Indeterminable, Indeterminable,
+LocalRevenue $0 $0
+lessthan$500,000 lessthan$500,000
+LocalPotentialCosts $0 $0 Indeterminable Indeterminable
+METHODOLOGY
+This bill, effective 60 days after its passage, expands state aid grant eligibility to include projects that protect
+existingwastewaterinfrastructurefromnaturalhazardssuchaserosion,flooding,slopefailure,andothers.
+The Department of Environmental Services states that resiliency is already incorporated into wastewater
+infrastructureprojects,resultinginnooverallincreaseinstateaidgrantrequestsfromthoseprojects.However,
+the expansionwouldallow for other projects,suchas ariver erosionmitigationprojectdesignedtoprotect an
+existingwastewatertreatmentfacilityfromnaturalhazards,tobeeligibleforstateaidgrantsunderRSA486:1,
+I(a).
+
+The Department does not anticipate a significant increase in state aid grant requests from this expansion, and
+is currently aware of one relevant project, which would cost approximately $15,000,000. The Department
+reports that, if a state aid grant is awarded, payments would likely be made over a 20-year period. The
+Department conservatively estimates an annual payment of $225,000, assuming a 30% state contribution
+toward the original $15,000,000 principal, before accounting for principal forgiveness. The Department notes
+thatactualinterestrates,annualpayments,andpaybackperiodsvarywitheachpotentialapplication.
+Based on the potential cost of the known project and the Department's expectation that the bill would not
+significantlyincreasestateaidgrantrequests,theDepartmentestimatesanindeterminableincreaseinGeneral
+Fundexpendituresofnomorethan$500,000annuallybeginninginFY2029,withacorrespondingincreasein
+local revenues. To the extent municipalities undertake projects as a result of expanded grant eligibility, local
+expendituresmayalsoincreasebyanindeterminableamount.
+SOURCE(S)
+DepartmentofEnvironmentalServices

@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB274 -ASINTRODUCED
+2027SESSION
+27-1022
+09/05
+274
+SENATEBILL
+ANACT relativetoparticipationinfederalimmigrationprograms.
+SPONSORS: Sen.Altschiller,Dist24
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals the statute prohibiting the state or any political subdivision of the state from
+prohibitingorimpedingwithanylawenforcementagencyfromapplyingforentryorenteringintoan
+agreement withtheUnited States Immigrationand Customs Enforcement toparticipateina federal
+287(g)program.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB274-ASINTRODUCED
+27-1022
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoparticipationinfederalimmigrationprograms.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Anti-SanctuaryAct;Definitions. AmendRSA106-R:1,VI(c)-(e)toreadasfollows:
+2 (c) Providingafederalimmigrationagencyaccesstoaninmateforinterview;or
+3 (d) [Participating in any program or agreement authorized under section 287 of the
+4 ImmigrationandNationalityAct,8U.S.C.section1357;or
+5 (e)] Providing a federal immigration agency with an inmate's incarceration status or
+6 releasedate.
+7 2 Repeal. RSA106-P:1,relativetoparticipationinfederalimmigrationprograms,isrepealed.
+8 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

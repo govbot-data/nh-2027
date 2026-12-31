@@ -1,0 +1,132 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB250-FN-ASINTRODUCED
+2027SESSION
+27-0820
+11/09
+250-FN
+HOUSEBILL
+ANACT relativetoprotectionsfortenantsfacingdomesticviolence.
+SPONSORS: Rep. Manos, Rock. 12; Rep. DiLorenzo, Rock. 10; Rep. Howland, Straf. 20; Rep.
+Newell, Ches. 4; Rep. D. Paige, Carr. 1; Rep. Selig, Straf. 10; Sen. Altschiller, Dist
+24
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill expands protections for tenants who are victims of domestic violence and creates a
+causeofactionfortenantswhoarevictimsofdomesticviolencetoenforceprotectiveprovisions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB250-FN-ASINTRODUCED
+27-0820
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoprotectionsfortenantsfacingdomesticviolence.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Actions Against Tenants; Termination of Tenancy. Amend RSA 540:2, VII(f)-(g) to read as
+2 follows:
+3 (f) A tenant who has obtained a protective order from a court of competent
+4 jurisdiction granting him or her possession of a dwelling to the exclusion of one or more
+5 other tenants or household members may request that the excluded tenant or household
+6 member be removed from the lease. The lessor or owner shall comply with the request and
+7 removetheexcludedtenantfromthelease.
+8 (g) Nothing in this section shall preclude eviction for nonpayment of rent unless the
+9 courtfindsthatthe nonpaymentofrentisthedirectresultofanyactof abuseasdefinedin
+10 RSA173-B:1,I,actof coercivecontrol asdefinedinRSA173-B:1,II-a,theftcrime asdefined
+11 in RSA 637, or fraud crime under RSA 638 committed by the perpetrator of abuse or by
+12 othersontheirbehalf.
+13 (h) A landlord may evict on any grounds set forth in RSA 540:2, II which are unrelated
+14 todomesticviolence,sexualassault,orstalking.
+15 (i) A violation of this paragraph by a lessor shall constitute a violation of RSA
+16 540-A:3,XIandmaybeenforcedunderRSA540-A:4.
+17 [(g)] (j) The defense set forth in subparagraph VII(a) shall be an affirmative defense to
+18 possessoryactionsbroughtpursuanttosubparagraphII(b),(c),(d),or(e)ofthissection.
+19 2 New Paragraph; Actions Against Tenants; Termination of Lease by Tenant Due to Domestic
+20 Violence. AmendRSA540:11-bbyinsertingafterparagraphIVthefollowingnewparagraph:
+21 V. A violation of this section by a lessor shall constitute a violation of RSA 540-A:3, XI and
+22 maybeenforcedbytheproceduresandrelieffoundinRSA540-A:4.
+23 3 New Paragraph; Prohibited Acts and Security Deposits; Certain Acts Prohibited. Amend RSA
+24 540-A:3byinsertingafterparagraphXthefollowingnewparagraph:
+25 XI. No lessor may willfully violate any of the provisions intended to protect and assist
+26 tenant victims of domestic violence, sexual assault, and stalking under RSA 540:2, VII or RSA
+27 540:11-b.
+28 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0820
+12/22/2026
+HB 250-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to protections for tenants facing domestic violence.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+Indeterminable,at
+Indeterminable,at Indeterminable,
+PotentialCosts $0 least$962,000to
+least$946,000 atleast$952,000
+$972,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+Thisbill,effective60daysafteritspassage,amendsRSA540:2,VIItoexpandtenantprotectionstovictimsof
+domesticviolence.Thebillallowsatenantwhohasobtainedaprotectiveordergrantingthetenantpossession
+of the dwelling to request that the landlord remove the excluded tenant or household member from the lease
+and requires the landlord to comply with the request. The bill also prevents eviction for failure to pay rent if
+the court finds said failure to be a direct result of any act of abuse under RSA 173-B:1, I, an act of coercive
+controlunderRSA173-B:1,II-a,atheftcrimeunderRSA637,orafraudcrimeunderRSA638committedby
+theperpetratorofabuseorothersontheirbehalf.Thebilladditionallyestablishesacivilcauseofactionagainst
+landlordswhoviolatetenantprotectionsunderRSA540:2,VIIorRSA540:11-b.
+TheJudicialBranchstatesthisbillcouldresultinadditionallitigationwithinthecourtsystembytheindividual
+who has been removed from the lease. The Branch states the bill would extend eviction proceedings on the
+groundsoffailuretopayrentfroma30minutehearingtoatleasthalf-dayhearing(anadditional3.25hours),
+
+duetotheneedforafullevidentiaryhearingtodetermineifoneoftheexceptionsismet.Further,theBranch
+expectsthenewcivilviolationstoincreaseitsexpenditures.
+TheBranchstatesthatitisunabletodeterminethenumberofcasesthebillwouldapplyto.However,in2025,
+there were 5,051 landlord tenant cases under RSA 540:2, and the Branch estimates 20% of these cases, or
+approximately 1,000 cases, would be affected by the proposed legislation. As a result of this, the Branch
+anticipatesneedingatleast2circuitcourtjudgesand2seniorcourtoperationspecialists(Grade19,Step1)to
+support the provisions of this bill, assuming a start date of 07/01/2027. The costs associated with these
+positionsareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2027
+CircuitCourtJudge
+Salary $189,000 $189,000 $189,000
+Benefits $174,000 $178,000 $178,000
+MiscellaneousCosts $10,000 $1,000 $1,000
+TotalCostforOnePosition $373,000 $368,000 $368,000
+TotalCircuitCourtJudgeCosts(2positions) $746,000 $736,000 $736,000
+SeniorCourtOperationSpecialist(Grade19,Step1)
+Salary $41,000 $43,000 $45,000
+Benefits $58,000 $61,000 $62,000
+MiscellaneousCosts $4,000 $1,000 $1,000
+TotalCostforOnePosition $103,000 $105,000 $108,000
+TotalSeniorCourtOperationSpecialistCosts(2positions) $206,000 $210,000 $216,000
+TotalEstimatedCostsforFourPositions $952,000 $946,000 $952,000
+Note:thisbilldoesnot provideauthorizationnorfundingfornewpersonnel.
+The Branch also anticipates needing revisions to its case management system, court forms, manuals, and
+procedures,aswellastrainingforstaffandjudges,costingbetween$10,000and$20,000inFY2028.
+SOURCE(S)
+JudicialBranch

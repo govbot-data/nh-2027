@@ -1,0 +1,84 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB296-FN-A-ASINTRODUCED
+2027SESSION
+27-1584
+02/08
+296-FN-A
+SENATEBILL
+ANACT establishingtheNewHampshirefilmproductionendowmentfund.
+SPONSORS: Sen.Altschiller,Dist24
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes the New Hampshire film production endowment fund in the department of
+naturalandculturalresourcestopromotetheNewHampshirefilmindustry.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB296-FN-A-ASINTRODUCED
+27-1584
+02/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingtheNewHampshirefilmproductionendowmentfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; New Hampshire Film Production Endowment Fund. Amend RSA 6:12, I
+2 byinsertingaftersubparagraph(419)thefollowingnewsubparagraph:
+3 (420) Moneys deposited in the New Hampshire film production endowment fund
+4 establishedinRSA12-A:71.
+5 2 New Subdivision; New Hampshire Film Production Endowment Fund. Amend RSA 12-A by
+6 insertingaftersection70thefollowingnewsubdivision:
+7 NewHampshireFilmProductionEndowmentFund
+8 12-A:71 NewHampshireFilmProductionEndowmentFundEstablished.
+9 I. There is hereby established in the department of natural and cultural resources a fund to
+10 be known as the New Hampshire film production endowment fund which shall be kept distinct and
+11 separate from all funds. The New Hampshire film production endowment fund shall be used to
+12 promote the film industry in New Hampshire. The commissioner may accept gifts, donations of
+13 money, grants, or any state or federal funds. Moneys collected under this paragraph shall be
+14 depositedintheNewHampshirefilmproductionendowmentfund.
+15 II. The commissioner shall establish rules under RSA 541-A relative to the disbursement of
+16 theNewHampshirefilmproductionendowmentfund.
+17 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1584
+12/21/2026
+SB 296-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing the New Hampshire film production endowment fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpendituresandrevenue.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable Indeterminable
+Revenue $0
+Increase Increase Increase
+RevenueFund(s) NewHampshireFilmProductionEndowmentFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 Indeterminable Indeterminable Indeterminable
+FundingSource(s) NewHampshireFilmProductionEndowmentFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill, effective 60 days after passage, establishes a new dedicated fund within the Department of Natural
+and Cultural Resources (Department) known as the New Hampshire Film Production Endowment Fund
+(fund), to promote the film industry in New Hampshire. The commissioner may accept gifts, donations of
+money, grants, or any state or federal funds. Money collected shall be deposited in the fund and kept distinct
+andseparatefromallfunds.TotheextentfundsarereceivedbytheDepartmenttobedepositedintothefund,
+it is assumed the Department would expend the funds, once rules are established. The fiscal impact is
+indeterminable,asitisnotknownhowmuchwouldbedepositedintothefund.
+ItisassumedthefiscalimpactwouldoccurafterFY2027.
+SOURCE(S)
+None

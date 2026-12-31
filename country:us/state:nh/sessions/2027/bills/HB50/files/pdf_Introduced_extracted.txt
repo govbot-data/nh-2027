@@ -1,0 +1,244 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB50-FN-ASINTRODUCED
+2027SESSION
+27-0986
+05/09
+50-FN
+HOUSEBILL
+ANACT relativetoprotectingconsumersbyremovingbarrierscreatedbymedicaldebt.
+SPONSORS: Rep. Simpson, Rock. 33; Rep. LaMontagne, Straf. 17; Rep. York, Merr. 4; Rep.
+Grazier, Rock. 11; Rep. P. Lovett, Graf. 8; Rep. Beer, Merr. 12; Rep. Wade, Straf.
+21;Rep.M.Murray,Hills.37;Sen.Telerski,Dist13;Sen.Prentiss,Dist5
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillregulatesmedicaldebtbylimitingdebtcollectionpracticesbyhealthcareproviders and
+collection entities, prohibiting certain collection fees, capping interest rates, and requiring health
+care providers to offer the consumer the opportunity to purchase the debt before assigning it to a
+collection entity. This bill also prohibits a consumer reporting agency from reporting information
+relatedtomedicaldebt.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB50-FN-ASINTRODUCED
+27-0986
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoprotectingconsumersbyremovingbarrierscreatedbymedicaldebt.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Regulation of Medical Debt for Consumer Protection. Amend RSA by inserting
+2 afterchapter358-Uthefollowingnewchapter:
+3 CHAPTER358-V
+4 REGULATIONOFMEDICALDEBTFORCONSUMERPROTECTION
+5 358-V:1 Definitions. Inthischapter:
+6 I. "Collection entity" means any individual, partnership, corporation, trust, estate,
+7 cooperative, association, government or government subdivision, agency, or other entity that either
+8 purchasesmedicaldebtorcollectsmedicaldebtonbehalfofanotherentity.
+9 II. "Collectionaction"meansanyofthefollowingactions:
+10 (a) Attemptingtocollect adebtfrom apatientbyreferringthedebt directlyor indirectly
+11 to a collection entity, debt collector, or any third party retained by or on behalf of a health care
+12 provider.
+13 (b) Suing the patient or enforcing an arbitration or mediation clause in any documents,
+14 includingcontracts,agreements,statements,orbills;or
+15 (c) Directlyorindirectlycausingareporttobemadetoaconsumerreportingagency.
+16 III. "Consumer report" and "consumer reporting agency" have the same meanings as in RSA
+17 359-B:3,IVandVI,respectively.
+18 IV. "File"hasthesamemeaningasinRSA359-B:3,VII.
+19 V. "Health caregoods" means goods, including, but not limited to, products, devices, durable
+20 medicalequipment,andprescriptiondrugs.
+21 VI. "Health care provider" has the same meaning as in RSA 420-J:3, XXI, including but not
+22 limitedtohospitalsandnonprofithospital-affiliatedclinics.
+23 VII. "Healthcareservices"hasthesamemeaningasusedinRSA420-J:3,XXII.
+24 VIII. "Medical debt" means an obligation or alleged obligation of a consumer to pay any
+25 amount related tothe receipt bythe consumer of health care goods or health careservices. "Medical
+26 debt" does not include debt charged to a credit card unless the credit card is issued under an open-
+27 endorclosed-endcreditplanofferedsolelyforthepaymentofhealthcareservices.
+28 IX. "Patient"includesanyguarantorsofthepatient'smedicaldebts.
+29 358-V:2 Prohibition. OnorafterJanuary1,2028:
+30 I. A consumer reporting agency shall not report or maintain in the file on a consumer
+31 informationrelatingtoamedicaldebt.
+
+HB50-FN-ASINTRODUCED
+-Page2-
+1 II. Any health care provider or any collection entity doing business in this state shall not
+2 report any portion of a medical debt to a consumer reporting agency for use in a consumer report. A
+3 healthcareproviderdoingbusinessinthisstateshallincludeinanycontractenteredintoonorafter
+4 the effective date of this section for the purchase or collection of medical debt, a provision that
+5 prohibitsthereportingofanyportionofsuchmedicaldebttoaconsumerreportingagency.
+6 III. Any portion of medical debt that is reported to a consumer reporting agency shall be
+7 voidandunenforceable.
+8 IV. A health care provider or collection entity that knows, or reasonably should know, that
+9 an internal review, external review, or other appeal of a health insurance decision which provides
+10 thebasisforamedicaldebtispendingnoworwaspendingwithintheprevious60daysshallnot:
+11 (a) Communicate with the patient regarding the unpaid charges for health care services
+12 orhealthcaregoodsforthepurposeofseekingtocollectthecharges;
+13 (b) Initiatea lawsuit or arbitration proceeding against the patient relativeto the unpaid
+14 chargesforhealthcareservicesorhealthcaregoods;or
+15 (c) Takeanyothercollectionactions.
+16 V. No health care provider or collection entity may initiate an action to secure a lien on a
+17 medical debtor’s primary residence if the lien is intended to secure payment for health care services
+18 or health care goods or a debt related to the same, including, but not limited to, pre- and post-
+19 judgment attachments pursuant to RSA 511 and 511-A, and post-judgment liens pursuant to RSA
+20 524:13.
+21 VI. No health care provider or collection entity may apply to a court for periodic payment of
+22 a judgment against a medical debtor pursuant to RSA 524:6-a, initiate the trustee process pursuant
+23 toRSA512,ortakeanyotherlegalactiontoseizesuchmedicaldebtor’swagestocollectpaymentfor
+24 healthcareservicesorhealthcaregoodsoradebtrelatedtothesame.
+25 358-V:3 CollectionActions,MedicalDebt,Limits.
+26 I. Notwithstanding anyprovision of law or regulationto thecontrary, a healthcare provider
+27 or collection entity shall not engage in any collection actions until 120 days after the first bill for a
+28 medicaldebthasbeensentandtheproviderorcollectionentityhasofferedthepatientwhoowesthe
+29 medicaldebtareasonablepaymentplan.
+30 II. At least 60 days before taking any collection actions, a health care provider or collection
+31 entityshallprovidetothepatientatleastoneadditionalbillandanoticecontainingthefollowing:
+32 (a) Identifying the collection actions that will be initiated in order to obtain payment;
+33 and
+34 (b) Providing a deadline after which such collection actions will be initiated, which date
+35 isnoearlierthan30daysafterthedateofnotice.
+36 III. Any communication made by a health care provider or collection entity to a patient in
+37 the course of trying to collect a medical debt shall include a statement, in at least 14-point boldface
+
+HB50-FN-ASINTRODUCED
+-Page3-
+1 font, that the provider or collection entity has not reported the debt to a consumer reporting agency
+2 and that if the debt, or any part of it, has been reported to a consumer reporting agency, the portion
+3 reportedisvoidandunenforceable.
+4 IV. Ahealthcareprovider shall not sell apatient's debt toanother partyunless, prior to the
+5 sale, the provider has entered into a legally binding written agreement with the medical debt
+6 purchaser pursuant to which the medical debt purchaser or collection entity is prohibited from
+7 engaginginanyactionsinparagraphsIIandIII.
+8 V. A health care provider or collection entity shall not engage in any collection actions
+9 against a patient who accepts and complies with the terms of a reasonable payment plan offered by
+10 the health care provider or collection entity pursuant to this section. A health care provider or
+11 collection entity shall not charge an interest rate of more than 3 percent per annum on late
+12 paymentstoamedicaldebtsubjecttoareasonablepaymentplan,andshallprovideagraceperiodof
+13 atleast60daysforlatepayments.
+14 VI. Acceptance of a reasonable payment plan pursuant to this section by a patient shall not
+15 constitute an admission that the debt is valid. A patient who accepts a reasonable payment plan
+16 shallretainanylegaldefensesthatwouldotherwisebeavailableinacollectionaction.
+17 VII.(a) Notwithstanding any other provision of law, a health care provider or collection
+18 entity shall not charge, impose, add to the balance of a medical debt, or collect from a patient any
+19 fee,cost,orchargeinconnectionwiththebillingorcollectionofamedicaldebt.
+20 (b) The fees, costs, and charges prohibited under this paragraph include, but are not
+21 limitedto:
+22 (1) Latefees;
+23 (2) Collectionfeesorcommissions;
+24 (3) Paymentplanfees;
+25 (4) Paymentprocessingorconveniencefees;and
+26 (5) Returnedpaymentfees.
+27 (c) Thisparagraphshallnotprohibit:
+28 (1) Chargesforthehealthcaregoodsorhealthcareservicesthemselves;or
+29 (2) InterestchargedincompliancewithparagraphsVandVIII.
+30 (d) Any fee, cost, or charge imposed in violation of this paragraph is void and
+31 unenforceable, and any amount collected in violation of this paragraph shall be refunded to the
+32 patientwithin30days.
+33 VIII. Themaximumrateofinterestonmedicaldebtshallbe3percentperannum.
+34 358-V:4 RequirementthatHealthCareProvidersEngageinFairPracticeswhenSellingMedical
+35 Debt.
+36 I. A health care provider may not assign, sell, or otherwise transfer a debt for health care
+37 services or health care goods to a collection entity for less than the total amount of the debt unless
+
+HB50-FN-ASINTRODUCED
+-Page4-
+1 the health care provider has offered the patient responsible for the debt the opportunity to acquire
+2 the debt at the same or reduced amount as the collection entity before the collection entity acquires
+3 thedebtfromthehealthcareprovider.
+4 II. A collection entity may not collect or attempt to collect a debt for health care goods or
+5 services against a consumer unless the collection entity has acquired the debt from a health care
+6 entitythathascompliedwiththerequirementsofparagraphI.
+7 358-V:5 Remedies.
+8 I. Any violation of this chapter shall constitute an unfair or deceptive act or practice within
+9 the meaning of RSA 358-A:2. Any right, remedy, or power set forth in RSA 358-A may be used to
+10 enforcetheprovisionsofthischapter.
+11 II. The rights, obligations, and remedies provided in this chapter shall be in addition to any
+12 otherrights,obligations,orremediesprovidedforbylaworinequity.
+13 358-V:6 SeverabilityClause.
+14 If any provision of this chapter or its application to any person or circumstances is held invalid,
+15 the invalidity does not affect other provisions or applications of this chapter that can be given effect
+16 without the invalid provision or application, and to this end the provisions of this chapter are
+17 severable.
+18 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0986
+12/22/2026
+HB 50-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to protecting consumers by removing barriers created by medical
+debt.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+DepartmentofJustice
+Indeterminable,at Indeterminable,
+$0 $0
+PotentialCosts least$269,000 atleast$276,000
+JudicialandCorrectionalSystem
+$0 Indeterminable
+FundingSource(s) ConsumerProtectionFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+EstimatedPoliticalSubdivisionImpact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill, effective January 1, 2028, regulates medical debt by restricting debt collection practices, prohibiting
+certainfees,cappinginterestratesat3%perannum,andprohibitingthereportingofmedicaldebttoconsumer
+
+reportingagencies.
+DepartmentofJusticeImpact
+The provisions of this bill would be enforceable by the Department of Justice's Consumer Protection and
+Antitrust Bureau, as any violation would be considered a violation of the state's Consumer Protection Act
+(RSA 358-A). The Department states this bill would likely increase the number of consumer complaints,
+investigations, prosecutions, and enforcement actions handled by the Bureau. While the Department cannot
+determinethenumberofadditionalcomplaints,investigations,andlitigationmattersthatmayresultfromthis
+bill, it estimates it would need at least one additional unclassified attorney and one investigative paralegal
+(SOC23-05,Step3),bothstartingon07/01/28,toadequatelyenforcetheprovisionsofthisbill.Theestimated
+costsassociatedwiththesepositionsareasfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+StartDateJuly1,2028
+Attorney(Unclassified)
+Salary $0 $105,000 $105,000
+Benefits $0 $53,000 $55,000
+MiscellaneousCosts $0 $8,000 $8,000
+TotalAttorneyCosts $0 $166,000 $168,000
+InvestigativeParalegal(SOC23-05,Step3)
+Salary $0 $54,000 $56,000
+Benefits $0 $43,000 $46,000
+MiscellaneousCosts $0 $6,000 $6,000
+TotalInvestigativeParalegalCosts $0 $103,000 $108,000
+TotalEstimatedCostsforTwoPositions $0 $269,000 $276,000
+Note:thisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+The Department anticipates these expenditures would be paid from Consumer Protection Funds. The actual
+fiscalimpactisindeterminableasthenumberofadditionalcomplaintsandenforcementactionsisunknown.
+JudicialandCorrectionalSystemsImpact
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Department of Justice, Judicial Branch, Judicial Council, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

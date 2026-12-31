@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB282 -ASINTRODUCED
+2027SESSION
+27-1338
+11/05
+282
+SENATEBILL
+ANACT establishing a committee to study the qualifications for guardians ad litem and to
+studyalternativeresolutionsforcoparentingplans.
+SPONSORS: Sen.Chandley,Dist11;Sen.Altschiller,Dist24;Sen.Long,Dist20;Sen.Watters,
+Dist4;Rep.N.Murphy,Hills.12;Rep.Raymond,Hills.5
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a committee to study how states license or qualify guardians ad litem and
+solutionsavailablefordiscrepantcoparentingplans.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB282-ASINTRODUCED
+27-1338
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a committee to study the qualifications for guardians ad litem and to
+studyalternativeresolutionsforcoparentingplans.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Committee Established. There is established a committee to study licensing requirements for
+2 guardiansadlitemandresolutionsforcoparentingplanswithdiscrepancies.
+3 2 MembershipandCompensation.
+4 I. Themembersofthecommitteeshallbeasfollows:
+5 (a) Onemembersofthesenate,appointedbythepresidentofthesenate.
+6 (b) Two members of the house of representatives, appointed by the speaker of the house
+7 ofrepresentatives.
+8 II. Members of the committee shall receive mileage at the legislative rate when attending to
+9 thedutiesofthecommittee.
+10 3 Duties. Thecommitteeshall:
+11 I. Studyhowguardianad litemlicensingrequirements andqualificationsdiffer bystateand
+12 determine whether current standards are adequate or require modification in order to meet the
+13 needsofthestate.
+14 II. Make recommendations for guardian ad litem qualifications that are adequate to meet
+15 theneedsofNewHampshire.
+16 III. Study current solutions in place for when discrepancies exist between coparenting plans
+17 andmakerecommendationsforalternativeresolutions.
+18 IV. Seekinputfrominterestedpartiesandrelevantstateagencies.
+19 4 Chairperson; Quorum. The members of the study committee shall elect a chairperson from
+20 among the members. The first meeting of the committee shall be called by the senate member. The
+21 first meeting of the committee shall be held within 45 days of the effective date of this section. A
+22 majorityofmembersofthecommitteeshallconstituteaquorum.
+23 5 Report. The committee shall report its findings and any recommendations for proposed
+24 legislation to the president of the senate, the speaker of the house of representatives, the senate
+25 clerk,thehouseclerk,thegovernor,andthestatelibraryonorbeforeNovember1,2027.
+26 6 EffectiveDate. Thisactshalltakeeffectuponitspassage.

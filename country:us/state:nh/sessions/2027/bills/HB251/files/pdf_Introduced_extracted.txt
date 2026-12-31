@@ -1,0 +1,61 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB251 -ASINTRODUCED
+2027SESSION
+27-0824
+11/05
+251
+HOUSEBILL
+ANACT relativetotippoolingandsharingandautomaticservicecharges.
+SPONSORS: Rep.B.Sullivan,Sull.1;Rep.Avellani,Carr.4;Rep.Cahill,Rock.10
+COMMITTEE: Labor,IndustrialandRehabilitativeServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides that employers administering a tip pooling or sharing arrangement must
+include an example of the arrangement in its documentation. This bill further provides that the
+employer must provide a written notice to the employee, and specifies the content of that notice and
+requires certain employers using a service charge to disclose the allocation of that charge on an
+itemizedreceiptgiventothecustomer.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB251-ASINTRODUCED
+27-0824
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotippoolingandsharingandautomaticservicecharges.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 MinimumWageLaw;TipPoolingandSharing. AmendRSA279:26-b,IItoreadasfollows:
+2 II. No employer is precluded from administering a valid tip pooling or tip sharing
+3 arrangement, including suggesting reasonable and customary practices, documenting agreed upon
+4 practice, and mediating disputes between employees regarding a valid tip pooling or tip sharing
+5 arrangement, provided that the employer does not require [or coerce] employees toparticipate in the
+6 tip pooling or tip sharing arrangement, and that the employer provides written notice of any
+7 current arrangement regarding tip pooling or tip sharing and the employee acknowledges
+8 in writing receipt of such notice. The notice shall state that employee participation in tip
+9 pooling is voluntary and which staff to share with is at the discretion of the employee who
+10 mayoptoutonanyshift.
+11 2 New Section; Minimum Wage Law; Automatic Service Charges. Amend RSA 279 by inserting
+12 aftersection26-bthefollowingnewsection:
+13 279:26-c AutomaticServiceCharges.
+14 I. As used in this section, "automatic service charge" means a separately designated, fixed
+15 percentageamountcollectedbyemployersfromcustomersthatisforservicesprovidedbyemployees,
+16 or is described in such a way that customers might reasonably believe that the amounts are for such
+17 services.
+18 II. Anemployerthatappliesaservicechargeforthesaleoffood,beverage,or entertainment
+19 services shall disclose in an itemized receipt provided to the customer the percentage of the
+20 automatic service charge that is paid or is payable directly to the employee or employees serving the
+21 customer. If any portion of the service charge is not going directly to the employee or employees
+22 servingthecustomer,thereceiptshallstateforwhatpurposesanysuchportionisbeingallocated.
+23 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

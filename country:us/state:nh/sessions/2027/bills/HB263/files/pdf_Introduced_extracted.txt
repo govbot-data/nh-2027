@@ -1,0 +1,79 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB263-FN-ASINTRODUCED
+2027SESSION
+27-1077
+06/09
+263-FN
+HOUSEBILL
+ANACT repealingtherequirementfora128questioncivicsexaminationinhighschools.
+SPONSORS: Rep. Barrett, Graf. 9; Rep. Kerwin, Hills. 40; Rep. Hakken-Phillips, Graf. 12; Rep.
+Tellez,Hills.40
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals the requirement for a 128 question civics examination in high school to be
+eligibleforagraduationcertificate.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB263-FN-ASINTRODUCED
+27-1077
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealingtherequirementfora128questioncivicsexaminationinhighschools.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Instruction in National and State History and Government, and Civics. Amend RSA 189:11,
+2 II(b)toreadasfollows:
+3 (b) Tobeeligibleforagraduationcertificate,astudentinapublic,charteredpublic,non-
+4 public school, or a privately incorporated school that serves as a public school in the state, shall
+5 attain a locally sanctioned passing grade on the competency assessment[, and shall score 70 percent
+6 or better on the 128 question civics (history and government) naturalization examination developed
+7 by the 2020 United States Citizen and Immigration Services. Public and chartered public schools
+8 shallusetheassessmentprovidedbythedepartmentofeducation].
+9 2 Applicability. The repeal of this requirement shall apply to all students currently enrolled or
+10 enrolled in the future. No student currently enrolled in high school shall have their graduation
+11 certificatedelayedordeniedsolelybecausetheypreviouslyfailedthe128questioncivics(historyand
+12 government) naturalization examination developed by the 2020 United State Citizen and
+13 ImmigrationServices.
+14 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1077
+12/23/2026
+HB 263-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT repealing the requirement for a 128 question civics examination in high
+schools.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillwoulddecreasestateexpenditures.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+$204,274 $208,131 $212,000
+PotentialCosts $0
+Decrease Decrease Decrease
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+Thisbillrepealstherequirementthathighschoolstudentspassa128-questioncivicsexaminationtograduate.
+The Department of Education currently administers the examination through a contracted statewide
+assessmentsystem.RepealingthisrequirementwoulddecreaseGeneralFundexpendituresby$204,274inFY
+2028,$208,131inFY2029,and$212,000inFY2030.
+SOURCE(S)
+DepartmentofEducation

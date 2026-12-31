@@ -1,0 +1,41 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB258 -ASINTRODUCED
+2027SESSION
+27-1100
+04/09
+258
+HOUSEBILL
+ANACT repealingtheprohibitionofcertainmunicipaldevelopmentrestrictions.
+SPONSORS: Rep.Fracht,Graf.16;Rep.Rung,Hills.12;Rep.Maggiore,Rock.23;Rep.Gilman,
+Rock.11
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals provisions relating to certain municipal development restrictions, including
+limitsonroadlength,capsonthenumberofhousinglotsonadead-endroadorstreet,theplacement
+of utilities within certain buffer, wetland buffer, and conservation areas, and restrictions or
+requirementsregardingbuildingorlotsizeforaffectedproperties.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB258-ASINTRODUCED
+27-1100
+04/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealingtheprohibitionofcertainmunicipaldevelopmentrestrictions.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeal. RSA 674:21-b, relative to the prohibition of certain municipal development
+2 restrictions,isrepealed.
+3 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

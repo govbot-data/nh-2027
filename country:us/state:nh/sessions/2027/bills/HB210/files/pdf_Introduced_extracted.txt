@@ -1,0 +1,141 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB210 -ASINTRODUCED
+2027SESSION
+27-0369
+12/05
+210
+HOUSEBILL
+ANACT retainingproceduresforwithdrawalfromacooperativeschooldistricttorequire a
+vote for withdrawal by members of all districts, and modifying the procedures for
+discontinuanceofschools.
+SPONSORS: Rep. E. Kelly, Merr. 8; Rep. Luneau, Merr. 9; Rep. Damon, Sull. 8; Rep. M.
+Murray, Hills. 37; Rep. N. Germana, Ches. 15; Rep. Schamberg, Merr. 6; Rep.
+Bricchi,Merr.15;Rep.Spratt,S,Hills.36
+COMMITTEE: EducationPolicyandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Retains procedures for withdrawal from a cooperative school district which were existing in
+law prior to October 8, 2026, by requiring all members of a cooperative school district to vote on
+withdrawal.
+II. Reestablishes the alternative option for withdrawal from a cooperative school district
+whereby a 3/5 supermajority of voters from the withdrawing preexisting district may vote to
+withdraw,unlessnegatedbya3/5supermajorityofvotersintheentirecooperativedistrict.
+III. Reestablishes certain procedures and requirements relative to the discontinuance of high
+schools.
+IV. Repeals certain provisions of law relative to withdrawal from a cooperative school district
+anddiscontinuanceofschools.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB210-ASINTRODUCED
+27-0369
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT retainingproceduresforwithdrawalfromacooperativeschooldistricttorequire a
+vote for withdrawal by members of all districts, and modifying the procedures for
+discontinuanceofschools.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Withdrawal From Cooperative School District; Procedure for Review; Withdrawal Plan
+2 SubmissionModified. AmendRSA195:25,VItoreadasfollows:
+3 VI. Ifthestateboardapprovesthewithdrawalplan, whethersubmittedbythecommitteeor
+4 by minority report, the plan shall be submitted to the voters of the [withdrawing] cooperative
+5 schooldistrictinaccordancewithRSA195:29.
+6 2 Withdrawal From Cooperative School District; Vote on Withdrawal; Procedures Modified.
+7 AmendRSA195:29toreadasfollows:
+8 195:29 VoteonWithdrawal. Ifthestateboardapprovestheplanforwithdrawal,theboardshall
+9 cause the withdrawal plan to be published once in some newspaper generally circulated within the
+10 cooperativeschooldistrict. Uponreceiptofawrittennoticeoftheboard'sapprovalofthewithdrawal
+11 agreement, the school board of the cooperative district shall cause the withdrawal plan to be filed
+12 with the clerk of the cooperative school district and submitted to the voters of the [withdrawing]
+13 districtassoonasmayreasonablybepossibleatanannualorspecialmeetingcalledforthepurpose,
+14 the voting to be by ballot with the use of the checklist, after reasonable opportunity for debate in
+15 open meeting. The article in the warrant for the [withdrawing] district meeting and the question on
+16 theballottobeusedatthemeetingshallbeinsubstantiallythefollowingform:
+17 "ShalltheschooldistrictaccepttheprovisionsofRSA195(asamended)providingforthewithdrawal
+18 of the preexisting district of ____________________ from the ____________________ cooperative school
+19 district in accordance with the provisions of the proposed withdrawal plan filed with the school
+20 districtclerk?"
+21 Yes____________________No____________________
+22 I. If a majority of voters present and voting in the withdrawing preexisting district vote in
+23 thenegative,againstwithdrawal,thenthewithdrawalprocessisterminated.
+24 II. If a [3/5 supermajority] majority of the voters present and voting in the withdrawing
+25 preexisting district shall vote in the affirmative, in favor of withdrawal, and a majority of the
+26 voters present and voting in the entire cooperative district shall vote in the affirmative, in
+27 favor of withdrawal, the clerk of the cooperative school district shall forthwith send to the state
+28 board of education a certified copy of the warrant, certificate of posting, evidence of publication, and
+29 minutesofthemeeting.
+
+HB210 -ASINTRODUCED
+-Page2-
+1 III. If a 3/5 supermajority of the voters present and voting in the withdrawing
+2 preexisting district vote in the affirmative, in favor of the withdrawal, the clerk of the
+3 cooperative school district shall forthwith send to the state board of education a certified
+4 copy of the warrant, certificate of posting, evidence of publication, and minutes of the
+5 meeting unless a 3/5 supermajority of the voters present and voting in the entire
+6 cooperativedistrictvoteinthenegative,againstwithdrawal.
+7 IV. If the state board of education finds that a [3/5 supermajority] majority of the voters
+8 presentandvoting,inthewithdrawingpreexistingdistrictandtheentirecooperativedistrict,or
+9 by the alternative supermajority vote under paragraph III, have voted in favor of the
+10 withdrawal plan, it shall issue its certificate to that effect and such certificate shall be conclusive
+11 evidence of the withdrawal of the preexisting district and the continuation of the cooperative school
+12 district as of the date of its issuance, or the dissolution of a 2-district cooperative if the cooperative
+13 was formed by 2 preexisting districts. A withdrawal plan shall be prepared and it shall provide for
+14 thedispositionofpropertyheldwithinthecooperativeandastatementofassumptionofliabilities.
+15 3 School Districts; High Schools; Discontinuance Established. RSA 194:35 is repealed and
+16 reenactedtoreadasfollows:
+17 194:35 Discontinuance. Nohighschoolshallbediscontinued,orthelocationthereofbechanged,
+18 except by the superior court, on petition of 20 or more legal voters of the town or district in which
+19 such high school is located, in addition to a majority of the school board for said town or district,
+20 after such notice as the court may order and proof that the educational interests of the town or
+21 districtrequiresuchdiscontinuanceorchange.
+22 4 Cooperative School Districts; School Board ; Powers and Duties Modified. Amend the
+23 introductoryparagraphofRSA195:5toreadasfollows:
+24 195:5 School Board; Powers and Duties. The cooperative school board elected at the
+25 organization meeting shall organize and take office at the close of such meeting and proceed to
+26 assume its responsibilities and duties with respect to the administration and planning of the new
+27 cooperative school district; provided, however, that the cooperative board shall have no
+28 administrative authority as to the schools in the pre-existing districts until the date of operating
+29 responsibility. Thereafter all cooperative school district officers shall assume office at the close of
+30 the annual meeting. The cooperative school board shall have the same powers and duties as school
+31 boards in school districts as prescribed by RSA 189 [, with the exception of the additional duty to
+32 review documents as described in RSA 195:5-a]. Except as provided in this chapter, all the
+33 provisions of this chapter or of any other general law relating to or affecting school districts in the
+34 stateshallapplytocooperativeschooldistrictsorganizedashereinprovided.
+35 5 AREA Schools, Discontinuance of Schools; Cross-Reference Added. Amend RSA 195-A:9 to
+36 readasfollows:
+37 195-A:9 Discontinuance of Schools Replaced by an Area School. Upon the date of operating
+
+HB210 -ASINTRODUCED
+-Page3-
+1 responsibility of an area school, the school buildings of the various sending districts and receiving
+2 district which formerly served the same grades as the area school and have been rendered surplus
+3 thereby under the approved plan, shall automatically be deemed closed and discontinued
+4 notwithstanding [any other provision of law] the provisions of RSA 194:35 or any other
+5 applicable statute, unless the school district in which any such building is located shall have
+6 expresslyvotedtodevotethesametosomedifferenteducationaluse.
+7 6 Repeal. Thefollowingarerepealed:
+8 I. RSA189:29-c,relativetothedutyofschoolboardstoprovideschooldistrictreports.
+9 II. RSA194:3-f,relativetothediscontinuanceofschools.
+10 III. RSA194:3-g,relativetothemunicipaloptiontopreservethediscontinuanceofaschool.
+11 IV. RSA194-C:3-a,relativetoschoolclosuresbyschooladministrativeunits.
+12 V. RSA 194-C:5, IV, relative to the duty of school administrative unit school boards to
+13 provideschooladministrativeunitreports.
+14 VI. RSA 195:5-a, relative to the duty of cooperative school boards to provide cooperative
+15 schooldistrictreports.
+16 VII. RSA195:10-a,relativetoschoolclosuresbycooperativeschooldistricts.
+17 VIII. 2026, 303:6, relative to cooperative school district compliance with discontinuance of
+18 schoolsandmunicipaloptionpreservationrequirements.
+19 7 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

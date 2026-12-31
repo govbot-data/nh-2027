@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB206 -ASINTRODUCED
+2027SESSION
+27-0082
+04/05
+206
+HOUSEBILL
+ANACT relativetothecost-effectivenessreviewofsystemsbenefitschargeprograms.
+SPONSORS: Rep. McGhee, Hills. 35; Rep. Major, Rock. 9; Rep. Cormen, Graf. 17; Rep. Caplan,
+Merr.8;Rep.Thomas,Hills.12;Sen.Altschiller,Dist24;Sen.Watters,Dist4
+COMMITTEE: Science,TechnologyandEnergy
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill updates the criteria the public utilities commission uses to evaluate the cost
+effectivenessofutilityenergyprograms.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB206-ASINTRODUCED
+27-0082
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothecost-effectivenessreviewofsystemsbenefitschargeprograms.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Electric Utility Restructuring; Cost Effectiveness. RSA 374-F:3, VI-a(d)(4) is repealed and
+2 reenactedtoreadasfollows:
+3 (4) Cost effectiveness. The commission's review of cost effectiveness shall be based
+4 upon the latest available Avoided Energy Supply Cost Study for New England, the results of any
+5 Evaluation, Measurement, and Valuation studies by the department of energy in cooperation with
+6 energy stakeholders, and the use of the Granite State Test. The commission shall use cost benefit
+7 per unit as only one factor in considering whether the utilities have prioritized program offerings
+8 appropriately within customer classes. Other considerations may include state energy goals like
+9 increasing fuel diversity, lowering energy cost and demand through energy efficiencies and local,
+10 sustainable supply that also lowers emissions and costs. Utility plans may include new efficiency
+11 programs to aid customers in older home systems conversions to provide immediate savings on
+12 energybills.
+13 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

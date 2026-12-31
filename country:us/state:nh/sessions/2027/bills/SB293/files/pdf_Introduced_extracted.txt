@@ -1,0 +1,61 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB293 -ASINTRODUCED
+2027SESSION
+27-1481
+11/05
+293
+SENATEBILL
+ANACT relativetodiscriminationpreventioninschools.
+SPONSORS: Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Chandley, Dist 11; Sen. Harned,
+Dist 7; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen.
+Watters,Dist4;Sen.Webber,Dist2;Rep.Riggs,Rock.29;Rep.Galanis,Rock.29;
+Rep.Berch,Ches.6
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires school districts and chartered public schools to, on an annual basis, provide
+copies of their discrimination policies to the civil rights unit and the department of education and
+publicly report any efforts taken to prevent, assess the presence of, intervene in, and respond to
+discriminationinschools.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB293-ASINTRODUCED
+27-1481
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetodiscriminationpreventioninschools.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Education;Pupils;DiscriminationinPublicSchools. AmendRSA193:39toreadasfollows:
+2 193:39 DiscriminationPreventionPolicyRequired.
+3 I. Each school district and chartered public school shall [develop] have a policy that [guides
+4 the development and implementation of] establishes a coordinated plan to prevent, assess the
+5 presence of, intervene in, and respond to incidents of discrimination or other misconduct on the
+6 basis of age, sex, gender identity, sexual orientation, race, color, marital status, familial status,
+7 disability, religion, national origin, or any other classes protected under RSA 354-A. Each school
+8 district and chartered public school shall post this policy on their public website and
+9 provide a copy of this policy to the department of education and the civil rights unit of the
+10 attorneygeneral'soffice.
+11 II. Eachschooldistrictandcharteredpublicschoolshallproduceanannualreport
+12 detailingitseffortstoprevent,assessthepresenceof,intervenein,andrespondtoincidents
+13 of discrimination or other misconduct on the basis of age, sex, gender identify, sexual
+14 orientation, race, color, marital status, familial status, disability, religion, national
+15 origin, or any other classes protected under RSA 354-A. Included in this report shall be
+16 future steps the school district or charted public school plans to take to improve or adjust
+17 its policy or practices. Each school district and charted public school shall post a copy of
+18 this annual report on the school district's website and, upon request, provide a copy of this
+19 annual report to the department of education or the civil rights unit of the attorney
+20 general'soffice.
+21 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,117 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB272-FN-ASINTRODUCED
+2027SESSION
+27-0805
+06/09
+272-FN
+SENATEBILL
+ANACT directing the department of health and human services to establish a climate and
+healthprotectionprogram.
+SPONSORS: Sen. Chandley, Dist 11; Sen. Altschiller, Dist 24; Sen. Harned, Dist 7; Sen. Long,
+Dist 20; Sen. McLaughlin, Dist 9; Sen. Prentiss, Dist 5; Sen. Watters, Dist 4; Sen.
+Webber, Dist 2; Rep. N. Germana, Ches. 15; Rep. Rung, Hills. 12; Rep. Thomas,
+Hills.12
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the department of health and human services to establish a climate and health
+protectionprograminresponsetohealththreatsassociatedwithachangingenvironment.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB272-FN-ASINTRODUCED
+27-0805
+06/0
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT directing the department of health and human services to establish a climate and
+healthprotectionprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Department of Health and Human Services; Climate and Health Protection
+2 Program. AmendRSA126-Abyinsertingaftersection87thefollowingnewsection:
+3 126-A:87-a Climate and Health Protection Program. The department of health and human
+4 servicesshallestablishaclimateandhealthprotectionprogramto:
+5 I. Collect and analyze data on current and emerging impacts on human health of the
+6 changing environment in order to inform policies and actions to protect the health of New
+7 Hampshire residents. Monitoring by the department shall include, but not be limited to, the health
+8 impactsofthefollowing:
+9 (a) Highheatindexdays.
+10 (b) Illnessesrelatedtoticks,mosquitos,andotherclimatesensitivevectors.
+11 (c) Episodesoftorrentialrainfallandresultantflooding.
+12 (d) Risingsealevelsandresultantfloodinganderosion.
+13 (e) Intense storms causing direct trauma, power outages, and health care services
+14 disruption.
+15 (f) Airqualityconcerns,includingrelatedtowildfires.
+16 (g) Longerandmoreintensepollenseasons.
+17 II. Plan and implement strategies to prevent and respond to current and emerging health
+18 threats associated with a changing environment. Such plans and strategies shall prioritize, but not
+19 belimitedto,preventingandrespondingtotheissuesidentifiedinparagraphI.
+20 III. Develop and make available to New Hampshire residents education, information, and
+21 resources to help them protect themselves from current and emerging threats to health, to include
+22 butnotbelimitedtoprotectionfromtheissuesidentifiedinparagraphI.
+23 IV. Assure that New Hampshire residents are alerted to impending environmental crises
+24 thatcouldimpacttheirhealth,suchasfrompoorairquality,flooding,orstorms.
+25 V. Aligntheseefforts withtheeffortsofthestatehealthimprovementplanadvisorycouncil,
+26 established in RSA 126-A:88, as well as other state agencies and organizations working on
+27 adaptation to environmental health threats in order to create a well-coordinated prevention and
+28 responsesystemandtoavoidredundancy.
+29 VI. Adviselegislatorsand executiveofficers onpolicies and actions toprotect and respond to
+30 the health threats to New Hampshire residents due to a changing environment and include such
+
+SB272-FN-ASINTRODUCED
+-Page2-
+1 findingsandrecommendationsaspartoftheannualreportsubmittedpursuanttoRSA126-A:88,VI.
+2 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0805
+12/21/2026
+SB 272-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT directing the department of health and human services to establish a
+climate and health protection program.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $209,000 $213,000 $221,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill requires the Department of Health and Human Services to establish a climate and health protection
+program. The Department assumes it will need to establish a program manager position to support the
+following:
+· Publiceducationandoutreachactivities;
+· Coordinationwithpartneragenciesandorganizations;and
+· Preparationofannualreportsandpolicyrecommendations
+The Department notes that in 2016, it established a similar program with federal funds of $200,000 per year,
+but that those funds ended in 2022. The Department provides the estimated costs for the position and related
+programcostsbelow.
+ProgramManager FY2028 FY2029 FY2030
+position(SOC11-07)
+
+Salary $95,000 $100,000 $105,000
+Benefits $49,000 $52,000 $55,000
+OtherCosts $65,000 $61,000 $61,000
+Total $209,000 $113,000 $221,000
+SOURCE(S)
+DepartmentofHealthandHumanServices

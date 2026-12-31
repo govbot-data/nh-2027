@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB249 -ASINTRODUCED
+2027SESSION
+27-0796
+11/07
+249
+HOUSEBILL
+ANACT relativetolimitingresidentialdensityreduction.
+SPONSORS: Rep. Cook, Rock. 37; Rep. Howland, Straf. 20; Rep. Allen Davis, Ches. 18; Rep.
+McEachern,Carr.6;Rep.Newell,Ches.4
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillenablesmunicipalitiestopreventreductionoflotsinzoningordinances.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB249-ASINTRODUCED
+27-0796
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetolimitingresidentialdensityreduction.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Local Land Use Planning and Regulatory Powers; Innovative Land Use
+2 Controls. Amend RSA 674:21, I by inserting after subparagraph (n) the following new
+3 subparagraph:
+4 (o) Protectionofresidentialdensity.
+5 2 New Paragraph; Local Land Use Planning and Regulatory Powers; Innovative Land Use
+6 Controls; Local Option Protection of Residential Density. Amend RSA 674:21 by inserting after
+7 paragraphVIIthefollowingnewparagraph:
+8 VIII. As used in this section, “protection of residential density” means an ordinance
+9 protecting the number of dwelling units lawfully existing on a lot, parcel, or tract of land. Such
+10 ordinance may apply throughout the municipality or within such districts or areas as the ordinance
+11 specifies. An ordinance adopted pursuant to this paragraph shall not apply to an application for
+12 land-use approval filed before the effective date of the ordinance, which shall be reviewed under the
+13 laws,ordinances,andregulationsotherwiseapplicabletosuchapplication.
+14 (a) An ordinance adopted pursuant to this paragraph shall prohibit the adoption,
+15 amendment, or enforcement of any local zoning ordinance, zoning map, subdivision regulation, site
+16 plan regulation, or other land use regulation to the extent that such ordinance, map, regulation, or
+17 enforcement would require or result in a reduction in the number of dwelling units lawfully existing
+18 on a lot, parcel, or tract of land under local land use regulations in effect on the effective date of the
+19 ordinance adopted pursuant to this paragraph. Such ordinance shall apply to applications for
+20 subdivision approval, site plan approval, redevelopment, reconstruction, or other land use approval,
+21 and to any other action by a municipal land use board or administrative official that would reduce
+22 the number of dwelling units lawfully existing on a lot, parcel, or tract of land under local land use
+23 regulationsineffectontheeffectivedateoftheordinanceadoptedpursuanttothisparagraph.
+24 (b) No ordinance adopted under this paragraph may override applicable state fire,
+25 building, environmental, and other requirements under RSA 153, 155-A, 485-A, or any other
+26 provisionoflaw. Norshallanysuchordinancebeconstruedtoprohibitazoningboardofadjustment
+27 fromexercisingitsauthoritytograntavariancepursuanttoRSA674:33.
+28 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

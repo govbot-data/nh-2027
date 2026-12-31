@@ -1,0 +1,38 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB241 -ASINTRODUCED
+2027SESSION
+27-0720
+12/05
+241
+HOUSEBILL
+ANACT relativetotheuseofsupplementalrepairplatesbymotorvehiclerepairers.
+SPONSORS: Rep.Miller,Straf.21;Rep.Johnson,Straf.11
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill repeals the provision permitting repairers use of supplemental repair plates on vehicles
+forthesolepurposeofallowingacustomertotestdriveavehicle.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB241-ASINTRODUCED
+27-0720
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheuseofsupplementalrepairplatesbymotorvehiclerepairers.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Repeal. RSA 261:136-a, III, relative to repairer use of supplemental repair plates on vehicles
+2 forthesolepurposeofallowingacustomertotestdriveavehicle,isrepealed.
+3 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

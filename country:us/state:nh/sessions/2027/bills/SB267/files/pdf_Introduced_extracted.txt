@@ -1,0 +1,42 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB267-ASINTRODUCED
+2027SESSION
+27-0777
+05/09
+267
+SENATEBILL
+ANACT relativetoMedicaidcoverageoftelehealthservices.
+SPONSORS: Sen.Reardon,Dist15
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillremovesareferenceto"primarycare"inthecontextofauthorizationunderMedicaidfor
+remotepatientmonitoringthroughtelehealthservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB267-ASINTRODUCED
+27-0777
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoMedicaidcoverageoftelehealthservices.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 MedicaidCoverageofTelehealthServices. AmendtheintroductoryparagraphofRSA167:4-d,
+2 III(a)(2)toreadasfollows:
+3 (2) By which telemedicine services for [primary care and] remote patient monitoring
+4 shallonlybecovered intheevent that thepatient has alreadyestablishedcareat anoriginatingsite
+5 via face-to-face in-person service. A provider shall not be required to establish care via face-to-face
+6 in-personservicewhen:
+7 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

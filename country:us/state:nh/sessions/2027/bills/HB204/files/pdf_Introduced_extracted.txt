@@ -1,0 +1,141 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB204-FN-ASINTRODUCED
+2027SESSION
+27-0084
+05/07
+204-FN
+HOUSEBILL
+ANACT relative to payment by the state of a portion of retirement system contributions of
+politicalsubdivisionemployers.
+SPONSORS: Rep. B. Sullivan, Sull. 1; Rep. Damon, Sull. 8; Rep. Massimilla, Graf. 1; Rep.
+Bordes, Belk. 5; Rep. N. Germana, Ches. 15; Rep. V. Hall, Merr. 3; Rep. Z. Hill,
+Graf.15;Sen.Fenton,Dist10
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides that the state shall pay a portion of the employer contributions for teachers
+and group II employees of political subdivisions. The bill also preserves the state's contribution
+requirementsunder2025,142(HB282).
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB204-FN-ASINTRODUCED
+27-0084
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to payment by the state of a portion of retirement system contributions of
+politicalsubdivisionemployers.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle;Purpose.
+2 I. Thisactmaybeknownasthe"PropertyTaxReliefActof2027."
+3 II. This act renews a promise made by state to municipalities and restores the state’s
+4 contributionofaportionoftheretirementcostsofteachers,firefighters,andlocalpolice. Itspurpose
+5 is to help ease the local property tax burden, provide property tax relief to the cities and towns, and
+6 enhancepubliceducationandpublicsafety.
+7 2 Retirement System; Employer Contributions; State Share of Contributions. Amend RSA 100-
+8 A:16,II(b)and(c)toreadasfollows:
+9 (b) The contributions of each employer for benefits under the retirement system on
+10 account of group II members shall consist of a percentage of the earnable compensation of its
+11 members to be known as the "normal contribution," and an additional amount to be known as the
+12 "accrued liability contribution;" provided that beginning with state fiscal year 2028 and for each
+13 state fiscal year thereafter, the state shall pay the normal contribution and accrued liability
+14 contributions attributable to [this act] the state under 2025, 142 and any employer other than the
+15 state, shall pay the remaining percentage, thereof; and provided further that, in the case of group II
+16 members employed by the state, the state shall pay both normal and accrued liability contributions.
+17 Beginning with state fiscal year 2029 and for each state fiscal year thereafter, for group II
+18 members for whom the state contribution is not addressed in 2025, 142, any employer other
+19 than the state shall pay 82.5 percent of normal and accrued liability contributions, and
+20 17.5 percent thereof shall be paid by the state. The rate percent of such normal contribution,
+21 including contributions on behalf of group II members whose group II creditable service is in excess
+22 of 40years, ineachinstance shall befixed onthebasis of theliabilities of thesystem withrespect to
+23 the particular members of the various member classifications as shown by actuarial valuations,
+24 except as provided in subparagraph (i). The board of trustees of the retirement system shall certify
+25 the amount required for each such state payment and each biennium thereafter, and the total
+26 amount of the state grants, to the treasurer. The governor is authorized to draw a warrant for said
+27 sumoutofanymoneyinthetreasurynototherwiseappropriated.
+28 (c) The contributions of each employer for benefits under the retirement system on
+29 account of group I members shall consist of a percentage of the earnable compensation of its
+30 members to be known as the "normal contribution," and an additional amount to be known as the
+
+HB204-FN-ASINTRODUCED
+-Page2-
+1 "accrued liability contribution;" provided that beginning with state fiscal year [2013] 2029 and for
+2 each state fiscal year thereafter, in the case of teachers, any employer other than the state,
+3 shall pay 82.5 percent of such total contributions, and 17.5 percent thereof shall be paid by
+4 the state; and provided further that, in case of teacher members employed by the state, the
+5 state shall pay both normal and accrued liability contributions. The rate percent of such normal
+6 contributionineachinstanceshallbefixedonthebasisoftheliabilitiesofthesystemwithrespectto
+7 the particular members of the various member classifications as shown by actuarial valuation,
+8 exceptasprovidedinsubparagraph(i).
+9 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027,at12:01am.
+
+27-0084
+12/15/2026
+HB 204-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to payment by the state of a portion of retirement system
+contributions of political subdivision employers.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures and decrease political subdivision expenditures, but it does not
+include an appropriation. Any fiscal impact would need to be addressed either through amending this bill to
+add funding, or through new future budget requests as part of the operating budget process. The potential
+impactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $67,090,000 $68,890,000
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+PotentialCosts $0 $0 ($67,090,000) ($68,890,000)
+*The New Hampshire Retirement System states it is not able to separate the fiscal impact of this
+legislationbetweencountyandlocalgovernment,thereforethefiscalimpactisshowntogetheraspolitical
+subdivisions.
+METHODOLOGY
+The bill requires the state to pay 17.5 percent of contributions of retirement system employers other than the
+State for group I teachers and group II members not covered under HB 282, Chapter 142, Laws of 2025
+beginning in FY 2029. The New Hampshire Retirement System (NHRS) states the proposed change affects
+thepensioncontributionrate,butnotthemedicalsubsidycontributionrate.TheNHRSindicatesthisbilldoes
+notimpacttheNHRSunfundedactuarialaccruedliability(UAAL)orfundedratiobecauseitdoesnotchange
+the total amount of employer contributions due to the retirement system, only the funding source. Because
+
+this bill shifts the impact from political subdivisions to the state the fiscal impact of this bill is an increase in
+generalfundexpendituresanddecreaseinpoliticalsubdivisionexpendituresby$67.09millioninFY2029and
+$68.89millioninFY2030,and$70.70millioninFY2031. Seetablesbelowformoredetailoffiscalimpact.
+Net Impact on State Employer Contributions
+ExpectedEmployerDollarIncrease(Decrease)DuetoProposal($inMillions)
+FY2028 FY2029 FY2030 FY2031
+Employees - - - -
+Teachers - $44.78 $45.90 $47.04
+Police - $14.19 $14.61 $15.05
+Fire - $8.12 $8.38 $8.61
+TOTAL $0 $67.09 $68.89 $70.70
+Net Impact on Political Subdivisions Employer Contributions
+ExpectedEmployerDollarIncrease(Decrease)DuetoProposal($inMillions)
+FY2028 FY2029 FY2030 FY2031
+Employees - - - -
+Teachers - ($44.78) ($45.90) ($47.04)
+Police - ($14.19) ($14.61) ($15.05)
+Fire - ($8.12) ($8.38) ($8.61)
+TOTAL $0.00 ($67.09) ($68.89) ($70.70)
+SOURCE(S)
+NewHampshireRetirementSystem

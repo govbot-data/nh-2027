@@ -1,0 +1,154 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB226-FN-ASINTRODUCED
+2027SESSION
+27-0563
+09/05
+226-FN
+HOUSEBILL
+ANACT establishing conditions in order to participate in federal 287(g) immigration
+programs.
+SPONSORS: Rep. N. Germana, Ches. 15; Rep. Harriott-Gathright, Hills. 10; Rep. A. Murray,
+Hills.20;Rep.Newell,Ches.4;Rep.Raymond,Hills.5;Rep.Tellez,Hills.40;Rep.
+Erskine,Hills.22;Rep.Lias,Hills.4
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Prohibits the seeking of or accepting of any federal funding directly arising out of
+participationinafederal287(g)immigrationprogram.
+II. Establishes conditions related to conduct and potential civil or criminal consequences that
+federal agents must agree to in the agreement to participate in a federal 287(g) immigration
+program or else the state, county, or local law enforcement agency is prohibited from entering into
+theagreement.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB226-FN-ASINTRODUCED
+27-0563
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing conditions in order to participate in federal 287(g) immigration
+programs.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ParticipationinFederalImmigrationPrograms. AmendRSA106-P:1toreadasfollows:
+2 106-P:1 ParticipationinFederalImmigrationPrograms.
+3 I. Neither the state nor any county, municipality, or other political subdivision of this state
+4 shall prohibit or impede any state, county, or local law enforcement agency from applying for entry
+5 or entering into an agreement with the United States Immigration and Customs Enforcement to
+6 participateinafederal287(g)programpursuantto8U.S.C.section1357(g).
+7 II. Any state, county, or local law enforcement agency with an agreement with the
+8 United States Immigration and Customs Enforcement to participate in a federal 287(g)
+9 program pursuant to 8 U.S.C. section 1357(g) shall not, after the effective date of this
+10 paragraph, request or accept any federal funds directly arising out of participation in this
+11 program.
+12 III. For any state, county, or local law enforcement agency that enters into an
+13 agreement with the United States Immigration and Customs Enforcement to participate in
+14 a federal 287(g) program pursuant to 8 U.S.C. section 1357(g) on or after the effective date
+15 of this paragraph, that agreement shall include the following provisions or the law
+16 enforcementagencyisbarredfromenteringintotheagreement:
+17 (a) That any federal agent operating pursuant to the federal immigration
+18 enforcement agreement within the jurisdiction of the law enforcement agency shall comply
+19 with all applicable laws of the state while conducting any immigration enforcement
+20 activitywithinthestate;
+21 (b) That any federal agent operating pursuant to the federal immigration
+22 enforcement agreement within the jurisdiction of the law enforcement agency shall be
+23 clearlyidentifiedasanagentofUnitedStatesImmigrationandCustomsEnforcement;
+24 (c) That no agent of United States Immigration and Customs Enforcement shall
+25 conduct any immigration enforcement activity on the property of any school, faith-based
+26 organization,orcourthousewithinthejurisdictionofthelawenforcementagency;
+27 (d) That, by entering into such federal immigration enforcement agreement,
+28 United States Immigration and Customs Enforcement and its agents consent to the
+29 jurisdictionof thecourtsofthe statefor anycivil orcriminal proceedingsarisingfrom any
+30 violation of the laws of the state committed while acting in the performance of their
+
+HB226-FN-ASINTRODUCED
+-Page2-
+1 official duties within the jurisdiction of the law enforcement agency pursuant to such
+2 federalimmigrationenforcementagreement;
+3 (e) That neither United States Immigration and Customs Enforcement nor its
+4 agents shall make general requests or demands for information from the law enforcement
+5 agencythatarenotrelatedtotheinvestigationofaspecificperson;
+6 (f) That neither United States Immigration and Customs Enforcement nor any
+7 of its agents shall request information from the law enforcement agency regarding the
+8 immigration or citizenship status of any person unless such request is made pursuant to a
+9 validjudicialwarrantorjudicialsubpoena;
+10 (g) That no federal agent, for the purpose of conducting any immigration
+11 enforcement activity, shall enter a home within the jurisdiction of the law enforcement
+12 agencywithoutavalidjudicialwarrant;and
+13 (h) That, in addition to the provisions of subparagraph (d), by entering into
+14 suchfederalimmigrationenforcementagreement,UnitedStatesImmigrationandCustoms
+15 Enforcement and its agents agree that any discharge of a firearm involving any agent
+16 while such agent is in the performance of his official duties within the jurisdiction of the
+17 law enforcement agency shall be investigated by the attorney general to determine whether
+18 anystatelawswereviolated.
+19 IV. The provisions of paragraph III do not apply to any agreement with the United
+20 States Immigration and Customs Enforcement to participate in a federal 287(g) program
+21 pursuantto8U.S.C.section1357(g)existingbeforetheeffectivedateofparagraphIII.
+22 V. Nothing in this section is intended to limit any state, county, or local law
+23 enforcement agency from enforcing any valid court-issued warrants or orders. Further,
+24 nothing in this section shall be construed to prohibit a state, county, or local law
+25 enforcement agency from investigating, or assisting in the investigation of, a state or
+26 federal crime, including operations conducted with, or as part of, a joint state-federal law-
+27 enforcementtaskforce.
+28 2 Anti-SanctuaryAct;Definitions. AmendRSA106-R:1,VI(d)toreadasfollows:
+29 (d) Participating in any program or agreement authorized under section 287 of the
+30 Immigration and Nationality Act, 8 U.S.C. section 1357, though subject to the provisions of RSA
+31 106-P;or
+32 3 Severability. Ifanyprovisionofsections1and2ofthisact,ortheapplicationofanyprovision
+33 to any person or circumstance is held to be invalid, the remainder of such sections, and their
+34 applicationtoanyotherpersonsorcircumstancesshallnotbeaffectedthereby.
+35 4 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0563
+12/28/2026
+HB 226-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing conditions in order to participate in federal 287(g) immigration
+programs.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable
+RevenueFund(s) Federal
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 $0 $0 $0
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 Indeterminable
+CountyPotentialCosts $0 $0 $0 $0
+LocalRevenue $0 Indeterminable
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+This bill prohibits state, county, and local law enforcement agencies from requesting or accepting federal
+funding directly related to participation in the federal 287(g) immigration program and establishes certain
+conditions for entering into new participation agreements. The Department of Safety and the Fish and Game
+Departmentindicateneitherhasrequestednorreceivedfederalfundingrelatedtoparticipationintheprogram.
+Anypotentialdecreaseinfuturestaterevenueisindeterminable.
+
+To the extent county and local law enforcement agencies participate in the federal 287(g) program, this bill
+may result in a decrease in federal funding otherwise available to such agencies. Any impact on county and
+localrevenuesandexpendituresisindeterminableandwouldvarybasedontheextentofparticipationandthe
+amountoffederalfundingotherwisereceived.
+SOURCE(S)
+DepartmentofSafety,FishandGameDepartment,andDepartmentofJustice
