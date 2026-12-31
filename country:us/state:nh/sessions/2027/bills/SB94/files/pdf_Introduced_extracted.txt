@@ -1,0 +1,65 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB94-ASINTRODUCED
+2027SESSION
+27-0503
+05/09
+94
+SENATEBILL
+ANACT allowing compentency-validated LPNs to determine and pronounce deaths under
+certaincircumstances.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. Gannon, Dist 23; Sen. Pearl, Dist 17; Sen. Prentiss,
+Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows licensed practical nurses to determine and pronounce deaths in accordance with
+writtenpoliciesandproceduresoftheorganizationwithwhichtheLPNisassociated.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB94-ASINTRODUCED
+27-0503
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT allowing compentency-validated LPNs to determine and pronounce deaths under
+certaincircumstances.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Scope of Practice; Licensed Practical Nurse; Determination and
+2 Pronouncement of Death. Amend RSA 326-B:13 by inserting after paragraph III the following new
+3 paragraph:
+4 III-a. A licensed practical nurse (LPN) may determine and pronounce death, but shall not
+5 certifydeath.
+6 (a) An LPN may assume responsibility for the determination and pronouncement of
+7 death only if there are written policies and procedures relating to the determination and
+8 pronouncement of death in the organization with which the LPN is associated as an employee or by
+9 contract,provided:
+10 (1) The decedent was under the care of a health care practitioner qualified to certify
+11 causeofdeath;
+12 (2) ThedecedentwasapatientoftheorganizationwithwhichtheLPNisassociated;
+13 and
+14 (3) There is a "do not resuscitate order" in the patient's record when the decedent
+15 was assisted by mechanical life support systems at the time of determination and pronouncement of
+16 death.
+17 (b) An LPN who assumes responsibility for the determination and pronouncement of
+18 death shall be knowledgeable of the laws and regulations regarding death and human remains
+19 whichaffectthenurse'spracticeofthisresponsibility.
+20 (c) An LPN who assumes responsibility for the determination and pronouncement of
+21 deathshall:
+22 (1) Performaphysicalassessmentofthepatient'scondition;
+23 (2) Ensure that family and physician and other caregivers are notified of the death;
+24 and
+25 (3) Document the findings of the assessment and notification in all appropriate
+26 records.
+27 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

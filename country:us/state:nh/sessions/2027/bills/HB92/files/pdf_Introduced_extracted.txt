@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB92 -ASINTRODUCED
+2027SESSION
+27-0056
+04/07
+92
+HOUSEBILL
+ANACT prohibiting members of the Pease development authority board of directors from
+engaging in commercial or personal usage or dealings connected with the Pease
+developmentauthority'sproperty.
+SPONSORS: Rep.Weyler,Rock.14
+COMMITTEE: Resources,RecreationandDevelopment
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillprohibits membersofthe Peasedevelopment authorityboardof directorsfrom engaging
+in commercial or personal usage or dealings connected with the Pease development authority's
+property.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB92-ASINTRODUCED
+27-0056
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibiting members of the Pease development authority board of directors from
+engaging in commercial or personal usage or dealings connected with the Pease
+developmentauthority'sproperty.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Pease Development Authority; Disqualification of Member; Commercial or Personal Dealings.
+2 AmendRSA12-G:6toreadasfollows:
+3 12-G:6 DisqualificationofMember.
+4 I. If any director, or the spouse or issue of any director, shall be interested either directly or
+5 indirectly or shall be a director, officer, or employee of or have an ownership interest in any firm or
+6 corporation interested directly or indirectly in any contract or other matter with the authority,
+7 including any loan to any eligible mortgagor or loan to or purchase of any loan from any lending
+8 institution, such interest shall be disclosed to the board and shall be set forth in the minutes of the
+9 board. The member having such interest shall not participate on behalf of the authority in any
+10 proceedingsordecisionrelatingtosuchcontractormatter.
+11 II. No director shall engage in any commercial or personal dealings or usage
+12 involving property owned, managed, connected to, or controlled by the authority. Any
+13 directorwhoviolatesthisprovisionshallbesubjecttoremovalfromtheboard.
+14 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

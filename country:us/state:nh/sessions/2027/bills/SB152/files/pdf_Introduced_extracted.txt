@@ -1,0 +1,151 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB152-FN-A-ASINTRODUCED
+2027SESSION
+27-0774
+09/05
+152-FN-A
+SENATEBILL
+ANACT directing the police standards and training council to develop training in student
+safety, establishing a safe and resilient schools pilot program and fund and
+making an appropriation therefor, and directing the department of education to
+requirecertaincontinuingeducation.
+SPONSORS: Sen. Watters, Dist 4; Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Harned,
+Dist 7; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist 17; Sen. Webber, Dist 2; Rep.
+Luneau,Merr.9;Rep.Johnson,Straf.11
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Directsthepolicestandardsandtrainingcounciltodevelopcertaintraininginstudentsafety.
+II. Establishes a safe and resilient schools pilot program and fund, and makes an appropriation
+tothefund.
+III. Directsthedepartmentofeducationtorequirecertaincontinuingeducation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB152-FN-A-ASINTRODUCED
+27-0774
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT directing the police standards and training council to develop training in student
+safety, establishing a safe and resilient schools pilot program and fund and
+making an appropriation therefor, and directing the department of education to
+requirecertaincontinuingeducation.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Directives; Police Standards and Training Council. The police standards and training council
+2 (PSTC)shall:
+3 I. Develop training best practice models for inclusion in crisis intervention team (CIT)
+4 training that enhance training on students in crisis, student mental health, neurodivergent
+5 students, and adults with developmental disabilities and neurodivergence. The PSTC shall consult
+6 with NAMI-NH and other partners to determine changes to CIT training. The PSTC shall include,
+7 asfeasible,additionaltrainingonneurodivergence,studentsincrisis,andstudents'mentalhealth.
+8 II. Provide guidance to police departments on the availability of in-person and virtual
+9 training for offices in mental health education, including overviews of such conditions as
+10 schizophrenia, bipolar disorder, depression, and PTSD, and related law enforcement de-escalation
+11 techniques. The PSTC shall establish guidelines for including CIT training and mental health
+12 educationaspartofcontinuingeducation.
+13 2 Safe and Resilient Schools Pilot Program; Purpose. The general court finds that school safety
+14 and resilience for New Hampshire schools enables schools and students to prevent and respond to
+15 crises and disruptive behaviors and to avoid escalation. Warning signs, social isolation, bullying, or
+16 untreated emotional distress can be identified, and schools can replace or supplement punitive or
+17 exclusionary discipline to avoid amplifying alienation, which can increase the risk for both
+18 suicidality and targeted aggression. In New Hampshire, collaborative partnerships among schools,
+19 police, and youth service agencies have already reduced juvenile justice placements and repeat
+20 behavioral incidents through proactive, trauma-informed engagement. Moreover, increasing
+21 awareness and training relating to neurodivergent students can also replace or supplement punitive
+22 or exclusionary discipline. Schools with safety and resilience programs have recorded increased
+23 instructional time and improved behavioral health outcomes. New Hampshire can build on this
+24 success by establishing a voluntary school safety and resilience program to create standards uniting
+25 safetyandsupport.
+26 3 New Sections; Safeand Resilient Schools Pilot Program. Amend RSA193-F byinserting after
+27 section10thefollowingnewsections:
+28 193-F:11 Safe and Resilient Schools Pilot Program. There is established in the department of
+29 educationasafeandresilientschoolspilotprogram.
+
+SB152-FN-A-ASINTRODUCED
+-Page2-
+1 I. The department shall select up to 5 schools to participate in the safe and resilient schools
+2 pilot program. The department shall develop guidelines concerning best practices for safe and
+3 resilient schools, including education and training for identification, prevention, and early
+4 intervention for students in mental health crises and other behavioral issues, and best practices,
+5 identification, and early intervention for students who may be neurodivergent. Guidelines shall
+6 include models of parental or guardian involvement and collaboration with partners, including law
+7 enforcement. Participatingschoolsshall:
+8 (a) Implement a multi-tiered system of support for behavioral health and wellness
+9 (MTSS-B) and a behavioral threat assessment and management (BTAM) framework. Schools shall
+10 coordinate student wellness, neurodivergent student supports, and suicide prevention with
+11 behavioral threat and violence prevention. The school shall align MTSS-B implementation with the
+12 New Hampshire MTSS-B fidelity inventory tier 2/3 module, and BTAM implementation with the
+13 BTAMfidelityimplementationchecklist.
+14 (b) Commit to designating and training staff to coordinate MTSS-B and BTAM, and to
+15 train participating teachers and staff in the areas of classroom management, student wellness,
+16 neurodivergent student supports, and suicide prevention with behavioral threat and violence
+17 prevention.
+18 (c) Establish relationships with designated municipal police department personnel to
+19 establish protocols for coordinating response to assistance for students in crisis and neurodivergent
+20 students.
+21 (d) Establish guidelines for data collection on recommended programs and standards,
+22 including, but not limited to, the number of staff trained, students reached, and office discipline
+23 referrals.
+24 II. The department of education shall report annually commencing June 30, 2028 on
+25 activities of the pilot program and any recommendations for proposed legislation to the house
+26 committeesoneducationfundingandeducationpolicyandadministration,thesenatecommitteeson
+27 educationandeducationfinance,thehouseclerk,andthesenateclerk.
+28 193-F:12 NewHampshireSafeandResilientSchoolsFund.
+29 I. There is established in the office of the state treasurer a fund to be known as the New
+30 Hampshire safe and resilient schools pilot program fund. The moneys in the fund shall be
+31 nonlapsing. The state treasurer may invest moneys in the fund as provided by law, with interest
+32 receivedonsuchinvestmentcreditedtothefund.
+33 II. Thefundshallincludeanysumsappropriatedforsuchpurpose,including:
+34 (a) Availablefederalandstategrants.
+35 (b) Privatesectorgrants,gifts,ordonationsofanykind.
+36 III. Any fund expenditures shall require approval by the commissioner of the department of
+37 education,andapprovalbythejointfiscalcommitteeofthegeneralcourt.
+
+SB152-FN-A-ASINTRODUCED
+-Page3-
+1 4 New Subparagraph; Application of Receipts. Amend RSA 6:12, I(b) by inserting after
+2 subparagraph(419)thefollowingnewsubparagraph:
+3 (420) Moneys deposited in the New Hampshire safe and resilient schools fund
+4 establishedinRSA193-F:12.
+5 5 Directive;Department ofEducation. Thedepartment ofeducationshallcreateacredentialing
+6 requirement for continuing education for neurodiversity and classroom management, including
+7 classroomsupports,universalaccommodations,de-escalation,andothertechniques.
+8 6 Appropriation. From funds not otherwise appropriated and from funding designated for the
+9 department of education for student mental health from the META settlement fund, $500,000 shall
+10 be deposited into the New Hampshire safe and resilient school fund established in RSA 193-F:12. It
+11 shall support personnel in the department of education to direct the safe and resilient schools pilot
+12 programestablishedinRSA193-F:11andprovidesupportforschoolsinthepilotprogram.
+13 7 Prospective Repeal; 2030. RSA 193-F:11, relative to the safe and resilient schools pilot
+14 program,isrepealed.
+15 8 EffectiveDate.
+16 I. Section7ofthisactshalltakeeffectJuly1,2030.
+17 II. TheremainderofthisactshalltakeeffectJuly1,2027.
+
+27-0774
+12/21/2026
+SB 152-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT directing the police standards and training council to develop training in
+student safety, establishing a safe and resilient schools pilot program and
+fund and making an appropriation therefor, and directing the department
+of education to require certain continuing education.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Education and Police Standards and Training Council. The agencies were contacted on
+12/03/2026 for a fiscal note worksheet. When completed, the fiscal note will be forwarded to the Senate
+Clerk'sOffice.

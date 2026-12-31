@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB158 -ASINTRODUCED
+2027SESSION
+27-0809
+04/05
+158
+HOUSEBILL
+ANACT relative to municipalities denying building or occupancy permits for property
+adjacenttoclassVIroadsundercertaincircumstances.
+SPONSORS: Rep.L.Parshall,Ches.16;Rep.McGhee,Hills.35
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows municipalities to consider road maintenance, public safety, and related issues
+whengrantingbuildingoroccupancypermitsforpropertyadjacenttoclassVIhighways.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB158-ASINTRODUCED
+27-0809
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to municipalities denying building or occupancy permits for property
+adjacenttoclassVIroadsundercertaincircumstances.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Planning and Zoning; Local Land Use Planning and Regulatory Powers; Erection of Buildings
+2 onStreets. RSA674:41,I(c)isrepealedandreenactedtoreadasfollows:
+3 (c) IsaclassVIhighway,providedthat:
+4 (1) The local governing body after review and comment by the planning board has
+5 voted to authorize the issuance of building permits for the erection of buildings on said class VI
+6 highwayoraportionthereof;and
+7 (2) The municipality neither assumes responsibility for maintenance of said class VI
+8 highwaynorliabilityforanydamagesresultingfromtheusethereof;and
+9 (3) Prior to the issuance of a building permit, the applicant shall produce evidence
+10 that notice of the limits of municipal responsibility and liability has been recorded in the county
+11 registryofdeeds;or
+12 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

@@ -1,0 +1,261 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+CACR3 -ASINTRODUCED
+2027SESSION
+27-0163
+12/08
+CONSTITUTIONALAMENDMENT
+3
+CONCURRENTRESOLUTION
+RELATINGTO: thegovernor.
+PROVIDINGTHAT: there be a lieutenant governor who shall assume the duties of the governor if
+thegovernorisincapacitated.
+SPONSORS: Rep. Moffett, Merr. 4; Rep. Lloyd, Hills. 8; Rep. Seibert, Hills. 21; Rep.
+Schultz,Merr.29;Rep.Foss,Hills.41;Rep.Coker,Belk.2
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This constitutional amendment concurrent resolution establishes the office of lieutenant
+governor and modifies the succession provisions in the event a governor is unable to perform the
+dutiesoftheoffice,includingremovingthestatetreasurerfromsuchsuccessionprovisions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype
+
+CACR3-ASINTRODUCED
+27-0163
+12/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+CONCURRENTRESOLUTIONPROPOSINGCONSTITUTIONALAMENDMENT
+RELATINGTO: thegovernor.
+PROVIDINGTHAT: there be a lieutenant governor who shall assume the duties of the governor if
+thegovernorisincapacitated.
+BeitResolvedbytheHouseofRepresentatives,theSenateconcurring,thatthe
+ConstitutionofNewHampshirebeamendedasfollows:
+1 I. Thatarticles41,42,49,and49-aofthesecondpartoftheconstitutionbeamendedtoread
+2 asfollows:
+3 [Art.]41. [Governor,SupremeExecutiveMagistrate;LieutenantGovernor.]
+4 There shall be a supreme executive magistrate, who shall be styled the Governor of the State of
+5 New Hampshire, and whose title shall be His Excellency. There shall be a Lieutenant Governor
+6 chosen at the same time, and for the same term as the governor. The executive power of the
+7 state is vested in the governor. The governor shall be responsible for the faithful execution of the
+8 laws. He may, by appropriate court action or proceeding brought in the name of the state, enforce
+9 compliance with any constitutional or legislative mandate, or restrain violation of any constitutional
+10 or legislative power, duty, or right, by any officer, department or agency of the state. This authority
+11 shall not be construed to authorize any action or proceedings against the legislative or judicial
+12 branches.
+13 [Art.] 42. [Election of Governor and Lieutenant Governor; Return of Votes; Electors; If No
+14 Choice,LegislaturetoElectOneoftheTwoHighestCandidates;QualificationsforGovernor.]
+15 The governor and lieutenant governor shall be chosen biennially in the month of November [;
+16 and]. The governor and lieutenant governor shall be chosen jointly, by the casting by each
+17 voter of a single vote applicable to both offices. [the] The votes for governor and lieutenant
+18 governor shall bereceived, sorted, counted, certified andreturned, inthesamemanner as thevotes
+19 for senators; and the secretary shall lay the same before the senate and house of representatives, on
+20 the first Wednesday following the first Tuesday of January to be by them examined, and in case of
+21 an election by a plurality of votes through the state, the choice shall be by them declared and
+22 published. And the qualifications of electors of the governor and lieutenant governor shall be the
+23 sameas thosefor senators; and if no [person] personsshall have apluralityof votes, thesenate and
+24 house of representatives shall, by joint ballot elect [one of] the [two] respective persons, having the
+25 highest number of votes, who shall be declared governor and lieutenant governor. And no person
+26 shall be eligible to [this] either office, unless at the time of his election, he shall have been an
+27 inhabitantofthisstatefor7yearsnextpreceding,andunlessheshallbeoftheageof30years.
+
+CACR3 -ASINTRODUCED
+-Page2-
+1 [Art.] 49. [[President of Senate] Lieutenant Governor, etc., To Act as Governor When Office
+2 Vacant; [Speaker of House] President of Senate to Act When Office of [President of Senate]
+3 LieutenantGovernorIsalsoVacant.]
+4 In the event of the death, resignation, removal from office, failure to qualify, physical or mental
+5 incapacity, absence from the state, or other incapacity of the governor, the [president of the senate]
+6 lieutenant governor, for the time being, shall act as governor until the vacancy is filled or the
+7 incapacityisremoved;andifthe[presidentofthesenate]lieutenantgovernor,foranyoftheabove
+8 named causes, shall become incapable of performing the duties of governor, the same shall devolve
+9 uponthe[speaker of thehouse of representatives] president of the senate, for thetime being, or in
+10 the case of the like incapacity of the [speaker] president of the senate, upon the speaker of the
+11 house of representatives [secretary of state], or in case of his like incapacity, upon the secretary
+12 of state [treasurer], each of whom, in that order, shall act as governor, as hereinabove provided,
+13 until the vacancy is filled or the incapacity removed. Whenever a vacancy for the duration or
+14 remainder of the governor's term of office occurs before the commencement of the last year of such
+15 term, a special election for governor shall take place to fill the vacancy, as provided by law.
+16 Whenever the [speaker of the house] president of the senate acts as governor, he shall act as such
+17 onlyuntil suchtimeas thevacancyis filled ortheincapacityremoved ineither theofficeof governor
+18 or of [president of the senate] lieutenant governor, whichever occurs first. Whenever either the
+19 [secretary of state] speaker of the house of representatives or the [treasurer] secretary of state
+20 acts as governor, he shall act as such only until such time as the vacancy is filled or the incapacity
+21 removedintheofficesofgovernor,of[presidentofthesenate]lieutenantgovernororof[speakerof
+22 the house] president of the senate, whichever occurs first. While acting as governor under this
+23 article,thelieutenantgovernor,presidentofthesenate,speakerofthehouse,orsecretaryofstate
+24 [orstatetreasurer],asthecasemaybe,shallbestyledActingGovernor,shallnotberequiredtotake
+25 an additional oath of office, shall have and exercise all the powers, duties and authorities of, and
+26 receive compensation equal to that of the office of governor; and the capacity of each such officer to
+27 serveas lieutenantgovernor, as presidentof thesenateaswell as senator,speaker ofthehouse of
+28 representatives as well as representative, or secretary of state, [or state treasurer,] as the case may
+29 be, or to receive the compensation of such office, shall be suspended only. While the governor or an
+30 acting governor is absent from the state on official business, he shall have the power and authority
+31 totransactsuchbusiness.
+32 [Art.] 49-a [Prolonged Failure to Qualify; Vacancy in Office of Governor Due to Physical or
+33 MentalIncapacity,etc.]
+34 Whenever the governor transmits to the secretary of state and president of the senate his
+35 written declaration that he is unable to discharge the powers and duties of his office by reason of
+36 physical or mental incapacity and until he transmits to them a written declaration to the contrary,
+37 the [president of the senate] lieutenant governor, for the time being, shall act as governor as
+
+CACR3 -ASINTRODUCED
+-Page3-
+1 provided in article 49, subject to the succession provisions therein set forth. Whenever it reasonably
+2 appearstotheattorneygeneralandamajorityofthecouncilthatthegovernorisunabletodischarge
+3 the powers and duties of his office by reason of physical or mental incapacity, but the governor is
+4 unwillingorunabletotransmithiswrittendeclarationtosucheffectasaboveprovided,theattorney
+5 general shall file a petition for declaratory judgment in the supreme court requesting a judicial
+6 determination of the ability of the governor to discharge the powers and duties of his office. After
+7 notice and hearing, the justices of the supreme court shall render such judgment as they find
+8 warranted by a preponderance of the evidence; and, if the court holds that the governor is unable to
+9 discharge the powers and duties of his office, the [president of the senate] lieutenant governor, for
+10 the time being, shall act as governor as provided in article 49, subject to the succession provisions
+11 therein set forth, until such time as the disability of the governor is removed or a newly elected
+12 governor is inaugurated. Such disability, once determined by the supreme court, may be removed
+13 upon petition for declaratory judgment to the supreme court by the governor if the court finds, after
+14 notice and hearing, by a preponderance of the evidence that the governor is able to discharge the
+15 powers and duties of his office. Whenever such disability of the governor, as determined by his
+16 writtendeclaration or by judgment of the supreme court, has continued for a period of 6 months, the
+17 general court may, by concurrent resolution adopted by both houses, declare the office of governor
+18 vacant. Whenever the governor elect fails to qualify by reason of physical or mental incapacity or
+19 any cause other than death or resignation, for a period of 6 months following the inauguration date
+20 established by this constitution, the general court may, by concurrent resolution adopted by both
+21 houses, declare the office of governor vacant. The provisions of article 49 shall govern the filling of
+22 such vacancy, either by special election or continued service of an acting governor. If the general
+23 court is not in session when any such 6-month period expires, the acting governor, upon written
+24 request of at least 1/4 of the members of each house, shall convene the general court in special
+25 session for the sole purpose of considering and acting on the question whether to declare a vacancy
+26 intheofficeofgovernorunderthisarticle.
+27 II. That the above amendment proposed to the constitution be submitted to the qualified
+28 votersofthestateatthestategeneralelectiontobeheldinNovember,2028.
+29 III. That the selectmen of all towns, cities, wards and places in the state are directed to
+30 insert in their warrants for the said 2028 election an article to the following effect: To decide
+31 whether the amendments of the constitution proposed by the 2027 session of the general court shall
+32 beapproved.
+33 IV. Thatthewordingofthequestionputtothequalifiedvotersshallbe:
+34 “Are you in favor of amending articles 41, 42, 49, and 49-a of the second part of the constitution to
+35 readasfollows:
+36 [Art.]41. [Governor,SupremeExecutiveMagistrate;LieutenantGovernor.]
+37 There shall be a supreme executive magistrate, who shall be styled the Governor of the State of
+
+CACR3 -ASINTRODUCED
+-Page4-
+1 New Hampshire, and whose title shall be His Excellency. There shall be a Lieutenant Governor
+2 chosen at the same time, and for the same term as the governor. The executive power of the state is
+3 vested in the governor. The governor shall be responsible for the faithful execution of the laws. He
+4 may, by appropriate court action or proceeding brought in the name of the state, enforce compliance
+5 with any constitutional or legislative mandate, or restrain violation of any constitutional or
+6 legislative power, duty, or right, by any officer, department or agency of the state. This authority
+7 shall not be construed to authorize any action or proceedings against the legislative or judicial
+8 branches.
+9 [Art.] 42. [Election of Governor and Lieutenant Governor; Return of Votes; Electors; If No
+10 Choice,LegislaturetoElectOneoftheTwoHighestCandidates;QualificationsforGovernor.]
+11 Thegovernor and lieutenant governor shall bechosenbienniallyinthemonthof November. The
+12 governorandlieutenantgovernorshallbechosenjointly,bythecastingbyeachvoterofasinglevote
+13 applicable to both offices. The votes for governor and lieutenant governor shall be received, sorted,
+14 counted, certified and returned, in the same manner as the votes for senators; and the secretary
+15 shall lay the same before the senate and house of representatives, on the first Wednesday following
+16 the first Tuesday of January to be by them examined, and in case of an election by a plurality of
+17 votes through the state, the choice shall be by them declared and published. And the qualifications
+18 of electors of the governor and lieutenant governor shall be the same as those for senators; and if no
+19 persons shall have a plurality of votes, the senate and house of representatives shall, by joint ballot
+20 elect the respective persons, having the highest number of votes, who shall be declared governor and
+21 lieutenant governor. And no person shall be eligible to either office, unless at the time of his
+22 election,heshallhavebeenaninhabitantofthisstatefor7yearsnextpreceding,andunlessheshall
+23 beoftheageof30years.
+24 [Art.] 49. [Lieutenant Governor, etc., To Act as Governor When Office Vacant; President of
+25 SenatetoActWhenOfficeofLieutenantGovernorIsalsoVacant.]
+26 In the event of the death, resignation, removal from office, failure to qualify, physical or mental
+27 incapacity, absence from the state, or other incapacity of the governor, the lieutenant governor, for
+28 the time being, shall act as governor until the vacancy is filled or the incapacity is removed; and if
+29 thelieutenantgovernor,foranyoftheabovenamedcauses,shallbecomeincapableofperformingthe
+30 duties of governor, the same shall devolve upon the president of the senate, for the time being, or in
+31 the case of the like incapacity of the president of the senate, upon the speaker of the house of
+32 representatives, or in case of his like incapacity, upon the secretary of state, each of whom, in that
+33 order, shall act as governor, as hereinabove provided, until the vacancy is filled or the incapacity
+34 removed. Whenever a vacancy for the duration or remainder of the governor's term of office occurs
+35 before the commencement of the last year of such term, a special election for governor shall take
+36 place to fill the vacancy, as provided by law. Whenever the president of the senate acts as governor,
+37 he shall act as such only until such time as the vacancy is filled or the incapacity removed in either
+
+CACR3 -ASINTRODUCED
+-Page5-
+1 the office of governor or of lieutenant governor, whichever occurs first. Whenever either the speaker
+2 of the house of representatives or the secretary of state acts as governor, he shall act as such only
+3 until such time as the vacancy is filled or the incapacity removed in the offices of governor, of
+4 lieutenant governor or of president of the senate, whichever occurs first. While acting as governor
+5 under this article, the lieutenant governor, president of the senate, speaker of the house, or
+6 secretary of state, as the case may be, shall be styled Acting Governor, shall not be required to take
+7 an additional oath of office, shall have and exercise all the powers, duties and authorities of, and
+8 receive compensation equal to that of the office of governor; and the capacity of each such officer to
+9 serve as lieutenant governor, as president of the senate as well as senator, speaker of the house of
+10 representatives as well as representative, or secretary of state, as the case may be, or to receive the
+11 compensation of such office, shall be suspended only. While the governor or an acting governor is
+12 absent from the state on official business, he shall have the power and authority to transact such
+13 business.
+14 [Art.] 49-a [Prolonged Failure to Qualify; Vacancy in Office of Governor Due to Physical or
+15 MentalIncapacity,etc.]
+16 Wheneverthegovernortransmitstothesecretaryofstateandpresidentofthesenatehiswritten
+17 declaration that he is unable to discharge the powers and duties of his office by reason of physical or
+18 mental incapacity and until he transmits to them a written declaration to the contrary, the
+19 lieutenant governor, for the time being, shall act as governor as provided in article 49, subject to the
+20 succession provisions therein set forth. Whenever it reasonably appears to the attorney general and
+21 a majority of the council that the governor is unable to discharge the powers and duties of his office
+22 by reason of physical or mental incapacity, but the governor is unwilling or unable to transmit his
+23 written declaration to such effect as above provided, the attorney general shall file a petition for
+24 declaratory judgment in the supreme court requesting a judicial determination of the ability of the
+25 governortodischargethepowersanddutiesofhisoffice. Afternoticeandhearing,thejusticesofthe
+26 supreme court shall render such judgment as they find warranted by a preponderance of the
+27 evidence;and,ifthecourtholdsthatthegovernorisunabletodischargethepowersanddutiesofhis
+28 office, the lieutenant governor, for the time being, shall act as governor as provided in article 49,
+29 subjecttothesuccessionprovisionsthereinsetforth,untilsuchtimeasthedisabilityofthegovernor
+30 is removed or a newly elected governor is inaugurated. Such disability, once determined by the
+31 supreme court, may be removed upon petition for declaratory judgment to the supreme court by the
+32 governor if the court finds, after notice and hearing, by a preponderance of the evidence that the
+33 governor is able to discharge the powers and duties of his office. Whenever such disability of the
+34 governor, as determined by his written declaration or by judgment of the supreme court, has
+35 continued for a period of 6 months, the general court may, by concurrent resolution adopted by both
+36 houses, declare the office of governor vacant. Whenever the governor elect fails to qualify by reason
+37 of physical or mental incapacity or any cause other than death or resignation, for a period of 6
+
+CACR3 -ASINTRODUCED
+-Page6-
+1 months following the inauguration date established by this constitution, the general court may, by
+2 concurrent resolution adopted by both houses, declare the office of governor vacant. The provisions
+3 of article 49 shall govern the filling of such vacancy, either by special election or continued service of
+4 an acting governor. If the general court is not in session when any such 6-month period expires, the
+5 actinggovernor, upon writtenrequest of at least 1/4of themembers of eachhouse, shall convene the
+6 general court in special session for the sole purpose of considering and acting on the question
+7 whethertodeclareavacancyintheofficeofgovernorunderthisarticle.”
+8 V. That the secretary of state shall print the question to be submitted on a separate ballot
+9 with other constitutional questions or on the official ballot. The ballot containing the question shall
+10 include2ovalsnexttothequestionallowingthevotertovote“Yes”or“No.” Ifnoovalismarked,the
+11 ballotshallnotbecountedonthequestion. Theoutsideoftheballotshallbethesameastheregular
+12 official ballot except that the words “Questions Relating to Constitutional Amendments proposed by
+13 the2027GeneralCourt”shallbeprintedinboldtypeatthetopoftheballot.
+14 VI. Thatiftheproposedamendmentisapprovedby2/3ofthosevotingontheamendment, it
+15 becomeseffectivewhenthegovernorproclaimsitsadoption.
+16 VII. Voters'Guide.
+17 AT THE PRESENT TIME, there is no office of lieutenant governor in New
+18 Hampshire. Intheeventagovernorisincapacitatedorotherwiseunabletoperformthedutiesofthe
+19 office, the constitution provides that the president of the senate shall assume the duties of the
+20 governor. If the president of the senate is unable to assume or perform the duties of the governor,
+21 the constitution provides that speaker of the house of representatives, the secretary of state, or the
+22 statetreasurerwouldactasgovernor,inthatorder.
+23 IF THE AMENDMENT IS ADOPTED, there will be a lieutenant governor, elected
+24 jointly with the governor. If the governor were to become incapacitated or otherwise unable to
+25 perform the duties of the office, the lieutenant governor would be the first in order of succession to
+26 assume the duties of governor, followed by the president of the senate, the speaker of the house of
+27 representatives,andthesecretaryofstate.

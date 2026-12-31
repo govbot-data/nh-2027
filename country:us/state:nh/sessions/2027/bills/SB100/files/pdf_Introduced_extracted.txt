@@ -1,0 +1,252 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB100-FN-ASINTRODUCED
+2027SESSION
+27-1191
+07/05
+100-FN
+SENATEBILL
+ANACT relative to duties of the department of education and school administrative units;
+and relative to career and technical education credentials and assessments and
+makinganappropriationtherefor.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Chandley,
+Dist 11; Sen. Fenton, Dist 10; Sen. Harned, Dist 7; Sen. Long, Dist 20; Sen.
+McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen. Perkins Kwoka, Dist 21; Sen.
+Prentiss, Dist 5; Sen. Reardon, Dist 15; Sen. Roy, Dist 12; Sen. Telerski, Dist 13;
+Sen.Webber,Dist2;Rep.Balboni,Rock.38
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrequires:
+I. The department of education to develop and periodically revise a statewide, 5-year career and
+technicaleducationstrategicplanandmakesanappropriationtherefor.
+II. The department of education to submit annual reports regarding trends of Free Application
+for Federal Student Aid (FAFSA) completion and strategies and goals to increase completion by
+students.
+III. The department of education to include in its biennial budget requests the funding
+necessarytomaintainthe5-yearcareerandtechnicaleducationstrategicplan.
+IV. School administrative units to annually report on the number and percentage of graduating
+highschoolseniorswhohavecompletedtheFAFSA.
+V. The department of education to provide ACT WorkKeys Applied Math, Graphic Literacy, and
+Workplace Documents assessments to career and technical education program concentrators
+enrolledinapprovedregionalsecondarycareerandtechnicaleducationprograms.
+VI. The department of education to submit annual reports regarding the number of
+participatingstudents,credentialattainmentrates,andprogramcosts.
+VII. Appropriates money from the education trust fund to the department of education for the
+purpose of providing ACT WorkKeys Applied Math, Graphic Literacy, and Workplace Documents
+assessments.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB100-FN-ASINTRODUCED
+27-1191
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to duties of the department of education and school administrative units;
+and relative to career and technical education credentials and assessments and
+makinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 StatementofPurpose. Thepurposeofthisactisto:
+2 I. Establish a comprehensive statewide career and technical education strategic planning
+3 process led by the department of education, in collaboration with the department of business and
+4 economic affairs, the department of employment security, postsecondary institutions, and other
+5 relevantstateagencies.
+6 II. Establishacoordinatedstatewidevisionforcareerandtechnicaleducationthat:
+7 (a) Aligns secondary and postsecondary educational programming with the state's
+8 workforceandeconomicdevelopmentpriorities;and
+9 (b) Is informed by employers, career and technical education instructors and
+10 administrators, academic and career counselors, work-based learning coordinators, registered
+11 apprenticeship sponsors, district administrators, state agencies with responsibilities related to
+12 education, workforce development, economic development, employment, organizations serving
+13 students facing barriers to educational and workforce participation, students, families, workforce
+14 developmentorganizations,postsecondaryinstitutions,andotherstakeholders.
+15 III. Identify workforce needs, opportunities to expand access to career and technical
+16 education programs, opportunities to strengthen partnerships among education and workforce
+17 stakeholders, and strategies to improve the use of data to support continuous improvement and
+18 informeddecision-making.
+19 IV. Provide all career and technical education (CTE) program concentrators access to the
+20 ACT WorkKeys Applied Math, Graphic Literacy, and Workplace Documents assessments, or
+21 comparableworkforcereadinessassessmentsapprovedbythedepartmentofeducation.
+22 V. Expand access to workforce readiness credentials for CTE concentrators while
+23 strengthening the state's ability to measure and report career readiness outcomes through New
+24 Hampshire'scareerandtechnicaleducationaccountabilitysystemandsupportingthestate'sCollege
+25 andCareerReadiness(CCR)accountabilityframework.
+26 2 New Section; Regional Career and Technical Education; Workforce Readiness Credentials.
+27 AmendRSA188-Ebyinsertingaftersection11thefollowingnewsection:
+28 188-E:11-a CareerandTechnicalEducationStrategicPlan.
+29 I. The department of education, in collaboration with the department of business and
+
+SB100-FN-ASINTRODUCED
+-Page2-
+1 economic affairs, the department of employment security, postsecondary institutions, and other
+2 relevant state agencies and workforce development partners, shall develop, maintain, and
+3 periodicallyreviseacomprehensivestatewide5-yearcareerandtechnicaleducationstrategicplan.
+4 II. Thestrategicplanshall:
+5 (a) Identifycurrentandprojectedworkforceneedsandcareerpathwaysalignedwiththe
+6 state'seconomicandworkforcedevelopmentpriorities.
+7 (b) Include input from employers, industry organizations, workforce development
+8 partners, postsecondary institutions, career and technical education instructors and administrators,
+9 academic and career counselors, work-based learning coordinators, registered apprenticeship
+10 sponsors, district administrators, state agencies with responsibilities related to education, workforce
+11 development, economic development, employment, organizations serving students facing barriers to
+12 educational and workforce participation, students and families regarding workforce skill needs,
+13 careeropportunities,andcareerandtechnicaleducationprogramaccessibilityandeffectiveness.
+14 (c) Promote partnerships among school districts, regional career and technical education
+15 centers,institutionsofhighereducation,employers,andworkforcedevelopmentorganizations.
+16 (d) Establish statewide goals and performance measures for career and technical
+17 educationprograms.
+18 (e) Assess opportunities and barriers related to student access to career and technical
+19 educationprograms,includingregionalcapacityandworkforcedemand.
+20 (f) Analyze statewide access, participation, and student performance data for career and
+21 technical education programs, and identify opportunities to improve statewide data systems,
+22 programevaluation,anddata-informeddecision-making.
+23 (g) Identify opportunities to align and coordinate secondary and postsecondary career
+24 and technical education programs, workforce development initiatives, registered apprenticeships,
+25 andeconomicdevelopmentstrategies.
+26 (h) Establish an implementation framework that identifies roles and responsibilities,
+27 timelines,resourceneeds,andmeasuresofprogresstowardstatewidestrategicgoals.
+28 III.(a) The department shall contract with a qualified, independent third-party consultant
+29 with demonstrated expertise in strategic planning, career and technical education, workforce
+30 development, and economic development to lead and conduct the statewide strategic planning
+31 processanddevelopthestrategicplanunderthedirectionofthedepartment.
+32 (b) The contracted service provider shall be responsible for project management,
+33 research, data collection and analysis, statewide, regional, and local stakeholder engagement,
+34 facilitation, development of strategic recommendations, and preparation of the strategic plan and
+35 associatedimplementationframework.
+36 (c) The department shall retain oversight of the strategic planning process and final
+37 authorityovertheadoption,maintenance,andrevisionofthestrategicplan.
+
+SB100-FN-ASINTRODUCED
+-Page3-
+1 IV. In developing and updating the strategic plan, the department shall consult with the
+2 advisory council on career and technical education established in RSA 188-E:10-b, and other
+3 stakeholdersasdeterminedbythedepartment.
+4 V. The department shall review and update the strategic plan no less than once every 5
+5 years.
+6 VI. Thedepartmentshallpublishtheinitialstrategicplannolaterthan24monthsafterthe
+7 effectivedateofthecontractforprofessionalservicesrequiredunderparagraphIII.
+8 3 New Section; Regional Career and Technical Education; Workforce Readiness Credentials.
+9 AmendRSA188-Ebyinsertingaftersection12thefollowingnewsection:
+10 188-E:12-a WorkforceReadinessCredentials.
+11 I. The department of education shall provide the ACT WorkKeys Applied Math, Graphic
+12 Literacy, and Workplace Documents assessments, or other comparable workforce readiness
+13 assessments approved by the department, to all career and technical education program
+14 concentrators enrolled in approved regional secondary career and technical education programs.
+15 Suchassessmentsshallbeadministeredforthepurposeof:
+16 (a) Providing eligible students access to the ACT WorkKeys National Career Readiness
+17 Certificate credential, or another substantially comparable workforce readiness credential
+18 recognizedbythedepartment;
+19 (b) Supporting the measurement and reporting of career and technical education
+20 program performance outcomes, including academic proficiency indicators in mathematics, reading,
+21 andlanguagearts;and
+22 (c) Providing an industry-recognized measure of career and workforce readiness for
+23 participatingstudents.
+24 II. Upon commencement of statewide implementation pursuant to paragraph VIII(c), all
+25 career and technical education program concentrators enrolled in approved regional secondary
+26 career and technical education programs shall participate in the assessments identified in
+27 paragraph I. Approved career and technical education centers, sending schools, and the department
+28 shall provide for administration of the assessments. The department may establish alternative
+29 assessment administration procedures for students enrolled in out-of-state career and technical
+30 educationprograms.
+31 III. The state board of education may adopt rules, pursuant to RSA 541-A, as necessary to
+32 implement this section, including identification of career and technical education program
+33 concentrators, assessment administration, student eligibility, reporting requirements, credential
+34 attainment, accountability measures, testing accommodations, approval of comparable assessments
+35 and credentials, and data collection. The department may adopt policies and procedures consistent
+36 withsuchrules.
+37 IV. Assessment results and credential attainment under this section may be used by the
+
+SB100-FN-ASINTRODUCED
+-Page4-
+1 department for purposes of measuring, reporting, and evaluating career and technical education
+2 program performance, career readiness outcomes, and college and career readiness (CCR)
+3 accountabilitymeasuresunderstateandfederalaccountabilitysystems.
+4 V. The department shall submit an annual report to the state board of education, the house
+5 education policy and administration committee, the house finance committee, the senate education
+6 committee, and the fiscal committee of the general court for the first 5 years following
+7 commencement of statewide implementation under paragraph VIII(c) regarding the number of
+8 participating students, credential attainment rates, program costs, and such other information as
+9 maybenecessarytoevaluateprogrameffectiveness.
+10 VI. Nothing in this section shall be construed to limit the use of other industry-recognized
+11 credentialsorassessmentswithinapprovedcareerandtechnicaleducationprograms.
+12 VII. Participationintheassessmentsauthorizedunderthissectionshallnotsatisfy,replace,
+13 or alter any statewide assessment requirement otherwise established by law, rule, or department
+14 policy. Nothing in this section shall be construed to modify the requirement that eligible students
+15 participateinthestatewideassessmentsystemadministeredbythedepartment.
+16 VIII.(a) During the 2027-2028 school year, the department shall undertake activities
+17 necessary to implement this section, including procurement of assessment services, development of
+18 data collection and reporting systems, establishment of administrative procedures, and staffing
+19 necessarytoadministertheprogram.
+20 (b) The department may conduct voluntary pilot implementation during the 2028-2029
+21 schoolyear.
+22 (c) Fullimplementationofthissectionshallcommencewiththe2029-2030schoolyear.
+23 4 New Paragraphs; Department of Education; Required Annual Reports. Amend RSA 21-N:14
+24 byinsertingafterparagraphIIthefollowingnewparagraphs:
+25 III. The department shall report to the governor, president of the senate, speaker of the
+26 house of representatives, chairpersons of committees on education in the house and senate, and the
+27 board of higher education, on or before September 1 of each year, the number, percentage, and
+28 trendsofFreeApplicationforFederalStudentAid(FAFSA)completion.
+29 IV. In consultation with school administrative unit superintendents, the community college
+30 system of New Hampshire, the university system of New Hampshire, the board of education, and
+31 Granite Edvance, the department shall annually identify strategies and goals to increase Free
+32 ApplicationforFinancialAid(FAFSA)completionbyNewHampshirestudents.
+33 5 New Section; Department of Education; Funding Requests for the Statewide Career and
+34 Technical Education Strategic Plan. Amend RSA 21-N by inserting after section 14 the following
+35 newsection:
+36 21-N:15 Funding Requests for the Statewide Career and Technical Education Strategic Plan.
+37 The department shall include in its biennial budget requests the funding necessary to maintain,
+
+SB100-FN-ASINTRODUCED
+-Page5-
+1 evaluate, and periodically revise the statewide career and technical education strategic plan,
+2 includingfundingforcontractedprofessionalservices.
+3 6 New Section; School Administrative Units; Annual Reports Required. Amend RSA 194-C by
+4 insertingaftersection13thefollowingnewsection:
+5 194-C:14 Annual Reports Required. Each school administrative unit shall report annually to
+6 the department of education the number and percentage of graduating high school seniors who have
+7 completedtheFreeApplicationforFinancialAid(FAFSA)form.
+8 7 Appropriation; Department of Education. Notwithstanding the provisions of RSA 198:39, I,
+9 the sum of $500,000 for the biennium ending June 30, 2029, is hereby appropriated from the
+10 education trust fund to the department of education for the purpose of supporting the development
+11 of the statewide career and technical education strategic plan established in RSA 188-E:11-a. Such
+12 funds shall be available only for contracted professional services required under RSA 188-E:11-a,
+13 including strategic planning, facilitation, stakeholder engagement, research, data collection and
+14 analysis,publicoutreach,projectmanagement,anddevelopmentofthestrategicplanandassociated
+15 implementation framework. Such funds shall be nonlapsing. The governor is authorized to draw a
+16 warrantforsaidsumoutofanymoneyintheeducationtrustfundnototherwiseappropriated.
+17 8 Appropriation; Department of Education. Notwithstanding the provisions of RSA 198:39, I,
+18 the sum of $350,000 for the fiscal year ending June 30, 2028, and the sum of $450,000 for the fiscal
+19 yearendingJune30,2029,areherebyappropriatedfromtheeducationtrustfundtothedepartment
+20 of education for the purpose of providing ACT WorkKeys Applied Math, Graphic Literacy, and
+21 Workplace Documents assessments, or other comparable workforce readiness assessments approved
+22 by the department, and supporting student attainment of the ACT WorkKeys National Career
+23 ReadinessCertificateor another substantiallycomparableworkforce readiness credential recognized
+24 by the department. The governor is authorized to draw a warrant for said sum out of any money in
+25 theeducationtrustfundnototherwiseappropriated.
+26 9 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-1191
+12/18/2026
+SB 100-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to duties of the department of education and school administrative
+units; and relative to career and technical education credentials and
+assessments and making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislation service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/11/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

@@ -1,0 +1,366 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB202-FN-ASINTRODUCED
+2027SESSION
+27-1232
+09/08
+202-FN
+HOUSEBILL
+ANACT relative to the administration of alcohol concentration and presence of chemical
+substancestests.
+SPONSORS: Rep.Roy,Rock.31;Sen.Pearl,Dist17
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill updates urine tests to oral fluid tests in numerous statutes concerning the
+administrationofalcoholconcentrationandpresenceofchemicalsubstancestests.
+Thisbillisarequestofthedepartmentofsafety.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB202-FN-ASINTRODUCED
+27-1232
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the administration of alcohol concentration and presence of chemical
+substancestests.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Driving or Operating Under the Influence of Drugs or Liquor; Implied Consent of Driver or
+2 Operator to Submit to Testing to Determine Alcohol Concentration. Amend RSA 265-A:4 to read as
+3 follows:
+4 265-A:4 Implied Consent of Driver or Operator to Submit to Testing to Determine Alcohol
+5 Concentration. Any person who drives, operates, or attempts to operate an OHRV, drives or
+6 attempts to drive a vehicle upon the ways of this state, or operates or attempts to operate a boat
+7 upon the public waters of the state shall be deemed to have given consent to physical tests and
+8 examinations for the purpose of determining whether such person is under the influence of
+9 intoxicating liquor or controlled drugs, prescription drugs, over-the-counter drugs, or any other
+10 chemicalsubstances, naturalor synthetic,whichimpairaperson'sabilitytodriveandtoachemical,
+11 infrared molecular absorption, or liquid or gas chromatograph test or tests of any or all of any
+12 combination of the following: blood, [urine] oral fluid, or breath, for the purpose of determining the
+13 controlled drug, prescription drug, over-the-counter drug, or any other chemical substance, natural
+14 or synthetic, which impairs a person's ability to drive content of such person's blood or alcohol
+15 concentrationif arrested for anyoffense arisingout of acts alleged to have been committed while the
+16 person was driving, operating, attempting to operate, or in actual physical control of an OHRV,
+17 driving, attempting to drive, or in actual physical control of a vehicle, or operating, attempting to
+18 operate, or in actual physical control of a boat while under the influence of intoxicating liquor or
+19 controlled drugs, prescription drugs, over-the-counter drugs, or any other chemical substances,
+20 natural or synthetic, which impair a person's ability to drive or while having an alcohol
+21 concentrationinexcessofthestatutorylimitscontainedinRSA265-A:2orRSA265-A:3. Thetestor
+22 tests shall be administered at the direction of a law enforcement officer, peace officer, or authorized
+23 agenthavingreasonablegroundstobelievethepersontohavebeendriving,operating,attemptingto
+24 operate, or in actual physical control of an OHRV, driving or in actual physical control of a vehicle,
+25 or operating or in actual physical control of a boat while under the influence of intoxicating liquor or
+26 controlled drugs, prescription drugs, over-the-counter drugs, or any other chemical substances,
+27 natural or synthetic, which impair a person's ability to drive or while having an alcohol
+28 concentration of 0.08 or more, or in the case of a person under the age of 21, 0.02 or more. A copy of
+29 the report of any such test shall be furnished by the law enforcement agency to the person tested
+30 within48hours of receipt of thereport by theagencybycertified mail directed totheaddress shown
+
+HB202-FN-ASINTRODUCED
+-Page2-
+1 on such person's license or other identification furnished by the person. Results of a test of the
+2 breath shall be furnished immediately in writing to the person tested by the certified breath testing
+3 operator conducting the test. When the incident involves an accident resulting in death or serious
+4 bodily injury to any person as provided in RSA 265-A:16, the prerequisites of RSA 265-A:8 shall not
+5 apply. ProperlytrainedpersonneloftheUnitedStatesCoastGuardmayarrestandconducttestson
+6 persons who are believed to be under the influence of intoxicating liquor or controlled drugs,
+7 prescription drugs, over-the-counter drugs, or any other chemical substances, natural or synthetic,
+8 whichimpairaperson'sabilitytodriveoracombinationthereof,andwhoareinphysicalcontrolofa
+9 boatoperatinguponthepubliccoastalwatersofthisstate.
+10 2 Driving or Operating Under the Influence of Drugs or Liquor; Administration of Alcohol
+11 ConcentrationTests. AmendRSA265-A:5,II-Vtoreadasfollows:
+12 II. Allsuchbloodand[urine]oralfluidtestsmadeunderthedirectionofalawenforcement
+13 officer, authorized agent, or peace officer shall be conducted in the forensic science laboratory of the
+14 department of safety established in RSA 106-B:2-a or, in the case of blood and [urine] oral fluid
+15 samples to be tested for the presence of controlled drugs, prescription drugs, over-the-counter drugs,
+16 or any other chemical substances, natural or synthetic, which impair a person's ability to drive in
+17 any other laboratory capable of conducting such tests which is licensed under the laws of this or any
+18 other state and whichhas also beenlicensed by theU.S. Department of Health and Human Services
+19 undertheClinicalLaboratoryImprovementActof1988,asamended.
+20 III. The successful completion of the external standard reference check shall be admissible
+21 evidence that the instrument was properly calibrated at the time of the test. The external standard
+22 reference check shall be performed according to the schedule required in rules adopted by the
+23 commissionerofthedepartmentofsafetypursuanttoRSA541-A.
+24 IV. No tests of blood, [urine] oral fluid, or breath authorized by RSA 265-A:4 shall be
+25 considered as evidence in any proceeding before any administrative officer or court unless such test
+26 is performed in accordance with methods prescribed by the commissioner of the department of
+27 safety. The commissioner of the department of safety shall have exclusive authority for equipment
+28 testing, law enforcement training, and administration of grant programs relating to alcohol
+29 concentrationtests.
+30 V. The commissioner of the department of safety shall adopt rules pursuant to RSA 541-A
+31 relativeto:
+32 (a) Methods and procedures for the testing of blood, [urine] oral fluid, and breath to
+33 determine alcohol concentration and controlled drug, prescription drug, over-the-counter drug, or
+34 any other chemical substance, natural or synthetic, which impairs a person's ability to drive content
+35 ofaperson'sblood;
+36 (b) Techniques or methods for ascertaining the qualifications and competence of
+37 individualstoconductsuchtests;
+
+HB202-FN-ASINTRODUCED
+-Page3-
+1 (c) Methodsandproceduresforthedeliveryandprocessingofsamplesofsuchtests;
+2 (d) Forms relative to taking samples for alcohol concentration tests for admission as
+3 evidencepursuanttoRSA265-A:12,IV;
+4 (e) A requirement that any laboratory that conducts tests pursuant to RSA 265-A:7 be
+5 accreditedbyanynationallyrecognizedaccreditingbody;and
+6 (f) Suchother matters as are required tocarry out theprovisions of this chapter relative
+7 toalcoholconcentrationtests.
+8 3 Driving or Operating Under the Influence of Drugs or Liquor; Additional Tests. Amend RSA
+9 265-A:7,IItoreadasfollows:
+10 II. A sample of blood taken or oral fluid pursuant to RSA 265-A:4 shall be of sufficient
+11 quantitytoallow2tests;andthetestinglaboratoryshallretainforaperiodof30dayssubsequentto
+12 the test conducted pursuant to RSA 265-A:4 a quantity of said sample sufficient for another test,
+13 whichquantityshallbemadeavailabletotherespondentorhisorhercounseluponrequest.
+14 4 Driving or Operating Under the Influence of Drugs or Liquor; Prerequisite to Tests. Amend
+15 RSA265-A:8,Itoreadasfollows:
+16 I. Before any test of a person's blood, [urine] oral fluid, or breath specified in RSA 265-A:4
+17 isgiven,thelawenforcementofficer,authorizedagent,orpeaceofficershall:
+18 (a) Informthearrestedpersonofhisorherrighttohaveanadditionaltestortestsofhis
+19 orherbloodororalfluidmadebyapersonofhisorherownchoosing;
+20 (b) Affordthearrestedpersonanopportunitytorequestsuchadditionaltest;and
+21 (c) Inform the arrested person of the consequences of his or her refusal to permit a test
+22 atthedirectionofthelawenforcementofficer.
+23 5 DrivingorOperatingUndertheInfluenceofDrugsorLiquor;Evidence. AmendRSA265-A:11
+24 toreadasfollows:
+25 265-A:11 Evidence.
+26 I. Uponcomplaint, information,indictment, or trial of anypersoncharged withtheviolation
+27 of RSA 265-A:2, the court may admit evidence of physical testing of the defendant for being under
+28 theinfluenceofintoxicatingliquororcontrolleddrugs,prescriptiondrugs,over-the-counterdrugs,or
+29 any other chemical substances, natural or synthetic, which impair a person's ability to drive as
+30 providedinRSA265-A:4,andofthecontrolleddrug,prescriptiondrug,over-the-counterdrug,orany
+31 other chemical substance, natural or synthetic, which impairs a person's ability to drive content of
+32 the defendant's blood or oral fluid and the defendant's alcohol concentration, as shown by a test of
+33 his or her breath[,] or blood[, or urine] as provided in RSA 265-A:4. Evidence that there was, at the
+34 time alleged, an alcohol concentration of 0.03 or less is prima facie evidence that the defendant was
+35 not under the influence of intoxicating liquor. Evidence that there was, at the time alleged, an
+36 alcohol concentration of more than 0.03 and less than 0.08 is relevant evidence but is not to be given
+37 prima facie effect in indicating whether or not the defendant was under the influence of intoxicating
+
+HB202-FN-ASINTRODUCED
+-Page4-
+1 liquor, but such fact may be considered with other competent evidence in determining the guilt or
+2 innocenceofthedefendant. Evidencethattherewas,atthetimealleged,analcoholconcentrationof
+3 0.08 or more is prima facie evidence that the defendant was under the influence of intoxicating
+4 liquor. In addition, evidence that there was, at the time alleged, an alcohol concentration of 0.08 or
+5 more shall, in conjunction with the evidence otherwise required by RSA 265-A:2, I(b) of driving or
+6 attempting to drive a vehicle upon a way, constitute a separate offense under RSA 265-A:2, I(b); and
+7 evidence that there was, at the time alleged, an alcohol concentration of 0.08 or more shall, in
+8 conjunction with the evidence otherwise required by RSA 265-A:3, II of driving or attempting to
+9 drive a vehicle upon a way and of one or more of the circumstances specified in RSA 265-A:3, II(a),
+10 (b), (c), and (d) constitute a separate offense under RSA 265-A:3, II; and evidence that there was, at
+11 the time alleged, an alcohol concentration of 0.16 or more shall, in conjunction with the evidence
+12 otherwise required by RSA 265-A:3, III of driving or attempting to drive a vehicle upon a way,
+13 constituteaseparateoffenseunderRSA265-A:3,III.
+14 II. Upon complaint, information, indictment, or trial of any person charged with a violation
+15 oftheprovisionsof RSA265-A:2,IIrelativetotheoperationofboatsbyapersonundertheinfluence
+16 of intoxicating liquor or a controlled drug, prescription drug, over-the-counter drug, or any other
+17 chemical substance, natural or synthetic, which impairs a person's ability to drive the court may
+18 admit evidence of the defendant's alcohol concentration at the time alleged, as shown by a chemical,
+19 infrared molecular absorption, or liquid or gas chromatograph test or tests of his or her breath[,
+20 urine,] or blood. Evidence that there was, at the time alleged, an alcohol concentration of 0.08 or
+21 more, is prima facie evidence that the defendant was under the influence of intoxicating liquor.
+22 Evidencethatthedefendanthad,atthetimealleged,analcoholconcentrationofmorethan0.03and
+23 less than 0.08 is relevant evidence and may be considered with other competent evidence in
+24 determining whether or not the defendant was under the influence of intoxicating liquor. Evidence
+25 that the defendant had, at the time alleged, an alcohol concentration of 0.03 or less is prima facie
+26 evidencethatthedefendantwasnotundertheinfluenceofintoxicatingliquor.
+27 6 Driving or Operating Under the Influence of Drugs or Liquor; Refusal of Consent. Amend the
+28 introductoryparagraphofRSA265-A:14,Itoreadasfollows:
+29 I. If a person under arrest for any violation or misdemeanor under RSA 265 or RSA 215-A
+30 refuses upon the request of a law enforcement officer, authorized agent, or peace officer to submit to
+31 physical tests or to a test of blood, [urine] oral fluid, or breath designated by the law enforcement
+32 officer,authorizedagent,orpeaceofficertoasprovidedinRSA265-A:4,noneshallbegiven,but:
+33 7 Driving or Operating Under the Influence of Drugs or Liquor; Refusal of Consent. Amend
+34 RSA265-A:14,IIItoreadasfollows:
+35 III. A refusal of consent for both post-arrest physical testing and testing of blood, [urine]
+36 oral fluid, or breath following any one arrest shall be deemed one refusal for the purposes of this
+37 section.
+
+HB202-FN-ASINTRODUCED
+-Page5-
+1 8 Driving or Operating Under the Influence of Drugs or Liquor; Preliminary Test. Amend RSA
+2 265-A:15toreadasfollows:
+3 265-A:15 Preliminary[Breath]Test.
+4 I. Any law enforcement officer, authorized agent, or peace officer, who has been certified by
+5 the police standards and training council according to standards for such certification contained in
+6 rules adopted by said council pursuant to RSA 541-A, having reasonable grounds to believe that a
+7 person has been driving, operating, attempting to operate, or in actual physical control of an OHRV,
+8 driving, attempting to drive, or in actual physical control of a vehicle, or operating, attempting to
+9 operate, or in actual physical control of a boat upon the public waters of the state while under the
+10 influence of intoxicating liquor or controlled drug, prescription drug, over-the-counter drug, or any
+11 other chemical substance, natural or synthetic, which impairs a person's ability to drive or while the
+12 person'salcoholconcentrationwas0.08ormoreorinthecaseofapersonundertheageof21,0.02or
+13 moreor inthecaseof apersonlicensed tooperateand operatingacommercial vehicle or operatinga
+14 commercial vessel and licensed pursuant to RSA 270-E:22 at the time of the offense, 0.04 or more
+15 may, without making an arrest, request that such person submit to a preliminary breath test for
+16 alcohol concentration and/or an oral fluid test for the presence of controlled drug,
+17 prescription drug, over-the-counter drug, or any other chemical substance, natural or
+18 synthetic, which impairs a person's ability to drive, to be administered by the officer. The
+19 resultsofanytestadministeredunderthissectionmaybeintroducedintoevidenceinacourtforany
+20 relevant purpose. Failure to submit to the test shall not constitute a violation of this chapter.
+21 Evidence of a failure to submit to a preliminary breath test or oral fluid test shall not be
+22 admissible in court in any prosecution under this subdivision, except for the purpose of determining
+23 whether the officer had probable cause to arrest the person. The provisions of this section shall not
+24 limit the introduction of any other competent evidence bearing on the question of whether a person
+25 charged with violating RSA 265-A:2, I(a), RSA 265-A:2, II, or RSA 265-A:3 was under the influence
+26 of intoxicating liquor or any controlled drug, prescription drug, over-the-counter drug, or any other
+27 chemical substance, natural or synthetic, which impairs a person's ability to drive. Nothing
+28 contained in this section shall be construed to prevent or require a subsequent test pursuant to RSA
+29 265-A:4. The police officer requesting the test shall advise orally the person to be tested that his or
+30 herfailuretotakethetestorhisorhertakingofthetestshallnotbeconstruedtopreventorrequire
+31 a subsequent test pursuant to RSA 265-A:4. The results of the test shall be furnished immediately
+32 tothepersontestedbythepoliceofficeradministeringthetestandinwriting,ifrequested.
+33 II. No device may be used to give a chemical test under the provisions of this section unless
+34 ithasbeenapprovedastotypeandmakebythedepartmentofsafety.
+35 III. The commissioner of thedepartment of safetyshall adopt rules, pursuant toRSA 541-A,
+36 relative to methods and procedures for evaluation and approval of preliminary breath test and oral
+37 fluidtestdevices.
+
+HB202-FN-ASINTRODUCED
+-Page6-
+1 9 Driving or Operating Under the Influence of Drugs or Liquor; Implied Consent Requirements
+2 forCommercialMotorVehicleDrivers. AmendRSA265-A:25,Itoreadasfollows:
+3 I. AnypersonwhodrivesacommercialmotorvehicleuponthewaysofNewHampshireshall
+4 bedeemedtohavegivenconsent,subjecttotheprovisionsofRSA265-A:4,toatestortestsofanyor
+5 all or any combination of the following: blood, breath, or [urine] oral fluid, for the purpose of
+6 determiningthatperson'salcoholconcentration,orthepresenceofotherdrugs.
+7 10 Implied Consent of Operator of Aircraft to Submit to Testing to Determine Alcohol
+8 Concentration. AmendRSA422:28-atoreadasfollows:
+9 422:28-a Implied Consent of Operator of Aircraft to Submit to Testing to Determine Alcohol
+10 Concentration. Any person who operates or attempts to operate an aircraft on the ground, on the
+11 public waters, or in the air in this state shall be deemed to have given consent to physical tests and
+12 examinations for the purpose of determining whether the person is under the influence of
+13 intoxicating liquor or controlled drugs, and to a chemical, infrared molecular absorption, or liquid or
+14 gas chromatograph test or tests of any or all of any combination of the following: blood, [urine] oral
+15 fluid, or breath for the purpose of determining the controlled drug content of the person's blood or
+16 oral fluid, or alcohol concentration if arrested for any offense arising out of acts alleged to have
+17 been committed while the person was operating, attempting to operate, or in actual physical control
+18 of an aircraft while under the influence of intoxicating liquor or controlled drugs or while having an
+19 alcohol concentration of 0.04 or more. The test or tests shall be administrated at the direction of a
+20 peace officer having reasonable grounds to believe the person to have been operating, attempting to
+21 operate, or in actual physical control of an aircraft in this state while under the influence of
+22 intoxicating liquor or controlled drugs or while having an alcohol concentration of 0.04 or more. A
+23 copy of the report of any such test shall be furnished by the law enforcement agency to the person
+24 tested within 48 hours of receipt of the report by the agency by certified mail directed to the address
+25 shown on identification furnished by the person. Results of a test of the breath shall be furnished
+26 immediatelyinwritingtothepersontestedbythelawenforcementofficerconductingthetest.
+27 11 Hunting, Fishing, and Trapping; Implied Consent to Submit to Test to Determine Alcohol
+28 Concentration. AmendRSA214:20-d,Itoreadasfollows:
+29 I. Any person who target practices, takes, or attempts to take wildlife in this state by use of
+30 a firearm, bow and arrow, crossbow and bolt, or any other weapon, shall be deemed to have given
+31 consent to physical tests and examinations for the purpose of determining whether that person is
+32 under the influence of intoxicating liquor or any controlled drug or any combination of intoxicating
+33 liquor and controlled drug, and to chemical, infrared molecular absorption, or liquid or gas
+34 chromatograph test or tests of any or any combination of the following: blood, [urine] oral fluid, or
+35 breath, for the purposes of determining the controlled drug content of the person's blood or oral
+36 fluid, or alcohol concentration if arrested for any offense arising out of acts alleged to have been
+37 committed while the person was target practicing, hunting, taking, or attempting to take wildlife,
+
+HB202-FN-ASINTRODUCED
+-Page7-
+1 while under the influence of intoxicating liquor or controlled drugs or any combination of alcohol or
+2 controlled drugs or while having an alcohol concentration of 0.08 or more, or in the case of a person
+3 under the age of 21, 0.02 or more. The test or tests shall be administered at the direction of a law
+4 enforcementofficerhavingreasonablegroundstobelievethepersontohavebeenhunting,taking, or
+5 attemptingto take wildlifewhile under theinfluence of intoxicatingliquor or anycontrolled drug, or
+6 anycombinationofintoxicatingliquorandcontrolleddrug.
+7 12 Hunting, Fishing, and Trapping; Administration of Blood Alcohol Concentration Tests.
+8 AmendRSA214:20-ftoreadasfollows:
+9 214:20-f Administration of Blood Alcohol Concentration Tests. All and any alcohol
+10 concentration tests performed as authorized in RSA 214:20-d shall be conducted pursuant to the
+11 requirementsofRSA265-A:5,relativetothetestingofblood,[urine]oralfluid,andbreath.
+12 13 Hunting, Fishing, and Trapping; Prerequisites to Tests. Amend the introductory paragraph
+13 ofRSA214:20-m,Itoreadasfollows:
+14 I. Beforeanytest of aperson'sblood, [urine] oral fluid,or breathspecified inRSA214:20-d
+15 isgiven,thelawenforcementofficershall:
+16 14 Drivers'Licenses;SuspensionforForfeituresofRecognizances. AmendRSA263:56-dtoread
+17 asfollows:
+18 263:56-d Suspension for Forfeitures of Recognizances. Notwithstanding the provisions of RSA
+19 263:56-a, the procedure for suspension of licenses and collection of payments for forfeited
+20 recognizances for driving offenses shall be in accordance with RSA 597:38-b. Payments collected by
+21 the court under RSA 597:38-b shall be deposited into a special fund, known as the default bench
+22 warrant fund. The commissioner may draw on such fund to pay the cost of state, county, and local
+23 law enforcement officials who make arrests pursuant to bench warrants issued for persons
+24 improperlyatlargefordriving-relatedoffensesuptoamaximumamountof$100perbenchwarrant.
+25 The commissioner shall adopt rules, pursuant to RSA 541-A, relative to the disbursement of moneys
+26 from the default bench warrant fund to pay the costs related to law enforcement officials and bench
+27 warrants. The commissioner may also draw upon such fund to pay for costs associated with oral
+28 fluid,breath,orbloodalcoholordrugtesting[,upontherecommendationoftheadvisorycommittee
+29 onbreathanalyzermachinespursuanttoRSA106-G:1].
+30 15 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-1232
+12/11/2026
+HB 202-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the administration of alcohol concentration and presence of
+chemical substances tests.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+DepartmentofSafety
+$435KinFY28,$145KinFY29,and$150KinFY30
+PotentialCosts $0
+JudicialandCorrectionalSystem
+Indeterminable
+FundingSource(s) GeneralFundandHighwayFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts $0 Indeterminable
+METHODOLOGY
+This bill replaces urine testing with oral fluid testing under implied consent laws. It also allows law
+enforcementofficerstorequestapreliminaryoralfluidtestbeforearrestwhentheyhavereasonablegroundsto
+
+suspect a vehicle or boat operator is impaired by drugs or other substances. Oral fluid samples collected as
+evidence in driving under the influence (DUI) investigations to the NH State Police Forensic Laboratory for
+drug testing. Because these samples are easy to collect and the process is less invasive, the Department of
+Safetyexpectsthisbillwouldresultinanindeterminableincreaseinsamplesreceivedfortesting.
+DepartmentofSafetyImpact
+The Department states it would need to purchase a testing instrument (LC-MS/MS) to analyze oral fluid
+samples at an estimated cost of $350,000, with ongoing annual software costs of $20,000. In addition, the
+Departmentstatesitwouldneedtohireone(1)newforensicscientistposition(SOC19-07,startingstep3,start
+date01/01/28).Seecostsummarybelow:
+EstimatedCosts FY2028 FY2029 FY2030
+PositionRelatedCosts*
+Salary $31,000 $62,000 $65,000
+Benefits $21,000 $45,000 $47,000
+MiscellaneousCosts
+$33,000 $18,000 $18,000
+(supplies,officeequipment,ITexpenses,etc…)
+TotalPositionRelatedCosts $85,000 $125,000 $130,000
+OtherCosts–TestingInstrument&Software $350,000 $20,000 $20,000
+TotalEstimatedCosts $435,000 $145,000 $150,000
+*Itshouldbenotedthisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+JudicialandCorrectionalSystemImpact
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf.
+SOURCE(S)
+Department of Safety, Judicial Branch, Judicial Council, Department of Justice, Department of Corrections,
+NewHampshireAssociationofCounties,andNewHampshireMunicipalAssociation

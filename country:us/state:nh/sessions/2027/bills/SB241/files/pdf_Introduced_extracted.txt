@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB241-FN-ASINTRODUCED
+2027SESSION
+27-1450
+02/09
+241-FN
+SENATEBILL
+ANACT establishing a full-time administrative assistant position within the executive
+councilandmakinganappropriationtherefor.
+SPONSORS: Sen.Gray,Dist6
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a full-time administrative assistant position within the executive council
+andmakesanappropriationtherefor.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB241-FN-ASINTRODUCED
+27-1450
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a full-time administrative assistant position within the executive
+councilandmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Executive Council; New Classified Position. There is established within the executive council
+2 the position of 43-6010, secretaries and administrative assistants - 5, who shall be a full-time
+3 classifiedemployeebeginningataSOC43,payband5,step5.
+4 2 Appropriation;ExecutiveCouncil.
+5 I. For the fiscal year ending June 30, 2027, the governor is authorized to draw a warrant
+6 from any money in the treasury not otherwise appropriated in an amount necessary to fund the
+7 positionestablishedinsection1ofthisactfromtheeffectivedateoftheactthroughJune30,2027.
+8 II. There is hereby appropriated to the executive council the sum of $77,808 for the fiscal
+9 year ending June 30, 2028 and $81,894 for fiscal year ending June 30, 2029, for the purpose of
+10 fundingthepositionestablishedinsection1ofthisactand$4,000forthefiscalyearendingJune30,
+11 2028 and $4,000 for the fiscal year ending June 30, 2029 for the purpose of in-state travel. The
+12 governor is authorized to draw a warrant for said sums out of any money in the treasury not
+13 otherwiseappropriated.
+14 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-1450
+12/15/2026
+SB 241-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a full-time administrative assistant position within the
+executive council and making an appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Possible
+Appropriation(s)* Indeterminable $82,000 $86,000 $0
+Increase
+FundingSource(s) GeneralFund
+Possible
+PotentialCosts Indeterminable $97,000 $101,000 $106,000
+Increase
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+Thisbillestablishesafull-timeadministrativeassistantpositionwithintheExecutiveCouncilandappropriates
+$82,000 in FY 2028 for $86,000 in FY 2029 for the purposes of funding the position as well as in-state travel
+expenses. However, the actual salary/benefits cost of a 43-6010 administrative assistant classified employee
+beginningataSOC43,payband5,step5wouldbe$93,000inFY2028,$97,000inFY2029,and$102,000in
+FY2030plusthe$4,000peryearforin-statetravel.
+Additionally, this bill contains language that appropriates sufficient General Funds to cover the cost of the
+positiontobefundedifthisbillweretobeeffectiveinFY2027.Itisassumedthispositionandin-statetravel,
+were it to be established, would have its funding considered in FY 2030 and beyond as part of the state
+operatingbudgetprocess.
+SOURCE(S)
+None

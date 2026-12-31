@@ -1,0 +1,140 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB222-FN-ASINTRODUCED
+2027SESSION
+27-1258
+12/08
+222-FN
+SENATEBILL
+ANACT relativetolicenseplateidentificationofplug-inelectricvehicles.
+SPONSORS: Sen. Prentiss, Dist 5; Sen. Bell, Dist 18; Sen. Fenton, Dist 10; Sen. Gannon, Dist
+23; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. Webber, Dist 2; Rep.
+Chouinard,Straf.15;Rep.Goley,Hills.21;Rep.M.Pearson,Rock.34;Rep.Soucy,
+Merr.21
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires the director of the division of motor vehicles to issue number plates for all plug-in
+electric vehicles that bear a readily identifiable designation indicating a vehicle is a plug-in electric
+vehicle.
+II. Definestheterm,"plug-inelectricvehicle".
+III. Requires owners of plug-in electric vehicles to install plates bearing such designation upon
+receipt,andestablishesapenaltyforfailuretoinstallafteraspecifictimeperiod.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB222-FN-ASINTRODUCED
+27-1258
+12/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetolicenseplateidentificationofplug-inelectricvehicles.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Plug-In Electric Vehicle Number Plate Designations. Amend RSA 261 by
+2 insertingaftersection75-cthefollowingnewsection:
+3 261:75-d Plug-InElectricVehicleNumberPlateDesignations.
+4 I. For the purposes of this section, “plug-in electric vehicle” means a battery electric vehicle
+5 asdefinedinRSA236:132,I,oraplug-inhybridelectricvehicleasdefinedinRSA236:132,VIII.
+6 II.(a) Beginning January 1, 2028, the director shall issue number plates for all plug-in
+7 electric vehicles, which shall bear a readily identifiable designation indicating that a vehicle is a
+8 plug-in electric vehicle. The requirement shall apply to all number plate types issued for such
+9 vehicles,includingvanity,special,andallothernumberplates.
+10 (b) The director, in consultation with the state fire marshal and representatives of fire,
+11 emergency medical services, and law enforcement agencies, shall determine the design, placement,
+12 and visibility of the designation. The designation shall not obscure the registration number,
+13 validationsticker,statename,orstatemottootherwiserequiredbylaw.
+14 (c) No later than January 1, 2030, every plug-in electric vehicle registered in this state
+15 shalldisplaynumberplatesbearingthedesignationrequiredunderthisparagraph.
+16 III.(a) Beginning January 1, 2028, a person registering a newly acquired plug-in electric
+17 vehicleshallreceivenumberplatesbearingthedesignationrequiredbyRSA261:75-d,II(a).
+18 (b) A plug-in electric vehicle owner transferring an existing vanity or special number
+19 plate to a plug-in electric vehicle number plate may temporarily display the existing plate until the
+20 division of motor vehicles issues a replacement bearing the required designation. The division shall
+21 preservetheexistingregistrationnumberandplatetypetotheextentpracticable.
+22 (c) An owner of a plug-in electric vehicle registered before January 1, 2028, may
+23 continue displaying existing plates until replacement plates bearing the required designation are
+24 issued. The division shall distribute replacement plates through the registration renewal process or
+25 another process established by the director, provided that all affected vehicles comply by January 1,
+26 2030.
+27 (d) An owner of a plug-in electric vehicle shall be subject to same fees for renewal for a
+28 number plate bearing the required designation as their existing number plate prior to replacement.
+29 Owners shall not be subject to any other additional fees for the issuance of number plates bearing
+30 therequireddesignation.
+31 (e) An owner shall install replacement plates upon receipt. An owner shall not be
+
+SB222-FN-ASINTRODUCED
+-Page2-
+1 subjecttoapenaltysolelyfordisplayingexistingplatesduringanauthorizedtransitionperiodunder
+2 this paragraph. An owner may be subject to a penalty pursuant to RSA 261:176, II-a for failure to
+3 installreplacementplatesuponreceipt.
+4 IV. The division shall establish procedures to ensure that plates bearing a plug-in electric
+5 vehicle designation are not transferred to a vehicle that does not meet the definition for plug-in
+6 electricvehicleasdescribedinthissection.
+7 V. The director shall adopt rules pursuant to RSA 541-A relative to vehicle identification,
+8 platedesign,issuance,replacement,transfers,andimplementationofthissection.
+9 VI. On or before November 1, 2027, the director of the division of motor vehicles shall
+10 submit a report to the house transportation standing committee and senate transportation standing
+11 committee. The report shall address the proposed designation, consultation with first responders,
+12 implementation schedule, manufacturing and administrative costs, effects on existing plate types,
+13 andanyadditionallegislationorappropriationnecessarytoimplementtheprovisionsofthissection.
+14 2 New Paragraph; Registration Penalties and Offenses; Misuse or Failure to Display Plates;
+15 Plug-in. AmendRSA261:176byinsertingafterparagraphIIthefollowingnewparagraph:
+16 II-a. Any person who fails to install plug-in electric vehicle replacement plates upon receipt
+17 fromthedivisionpursuanttoRSA261:75-dshallbeguiltyofaviolation.
+18 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1258
+12/18/2026
+SB 222-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to license plate identification of plug-in electric vehicles.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state expenditures, but it does not include an appropriation. Any fiscal impact would
+needtobeaddressedeitherthroughthereallocationofexistingresources,amendingthisbilltoaddfunding,or
+throughnewfuturebudgetrequestsaspartoftheoperatingbudgetprocess.Thepotentialimpactsareoutlined
+below.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PlateReplacementCosts
+$525,400TotalFY2028-FY2030
+PotentialCosts $0
+SystemModificationCosts
+$170,000inFY2028
+Restricted-HighwayFundCostofCollections-Perthestateconstitution,
+costsassociatedwiththecollection/administrationofhighwayfund
+FundingSource(s)
+revenuebytheDepartmentofSafetyisdeductedpriortofundsbeing
+creditedasunrestrictedhighwayfundrevenueandReflectorizedPlateFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+Thisbillrequiresallbatteryelectricandplug-inhybridelectricvehiclesregisteredinNewHampshiretodisplay
+number plates bearing a readily identifiable designation indicating the vehicle is a plug-in electric vehicle.
+Beginning January 1, 2028, designated plates must be issued for newly acquired vehicles, with all existing
+qualifyingvehiclesrequiredtodisplaysuchplatesbyJanuary1,2030.Thebillprohibitsadditionalfeesforthe
+issuanceofdesignatedplatesandestablishesaviolationforfailuretoinstallreplacementplatesuponreceipt.
+Currently,there are approximately 25,000 battery electric andplug-inhybrid electric vehicles registeredin the
+State, up from approximately 21,000 the prior year. Assuming a similar annual net increase, an estimated
+37,000 vehicles would require replacement plates by January 1, 2030. At an estimated cost of $4.30 per plate
+
+setand$9.90forshipping,totalreplacementcostsareestimatedat$525,400(37,000x$14.20).Inaddition,the
+Departmentestimatesone-timecostsof$170,000tomodifyitsvehicleregistrationandplateissuancesystems,
+bringingtotalestimatedimplementationcoststo$695,400.
+SOURCE(S)
+DepartmentofSafety

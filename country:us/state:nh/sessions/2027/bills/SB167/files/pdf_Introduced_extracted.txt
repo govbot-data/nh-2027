@@ -1,0 +1,669 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB167-FN-ASINTRODUCED
+2027SESSION
+27-1368
+11/09
+167-FN
+SENATEBILL
+ANACT adopting the recognition of emergency medical services personnel licensure
+interstatecompact.
+SPONSORS: Sen.Prentiss, Dist 5;Sen. Altschiller, Dist24; Sen. Birdsell,Dist 19; Sen. Fenton,
+Dist 10; Sen. Gannon, Dist 23; Sen. Harned, Dist 7; Sen. Reardon, Dist 15; Rep.
+Chouinard,Straf.15;Rep.M.Pearson,Rock.34
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill adopts the recognition of emergency medical services personnel licensure interstate
+compact.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB167-FN-ASINTRODUCED
+27-1368
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT adopting the recognition of emergency medical services personnel licensure
+interstatecompact.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Recognition of Emergency Medical Services Personnel Licensure Interstate
+2 Compact. AmendRSA153-Abyinsertingaftersection38thefollowingnewsubdivision:
+3 RecognitionofEmergencyMedicalServicesPersonnelLicensureInterstateCompact
+4 153-A:39 Interstate Compact Adopted. The state of New Hampshire hereby adopts the
+5 provisionsoftherecognitionofemergencymedicalservicespersonnellicensureinterstatecompactas
+6 follows:
+7 SECTION1. PURPOSE
+8 In order to protect the public through verification of competency and ensure accountability for
+9 patient care related activities, all states license emergency medical services (EMS) personnel, such
+10 as emergency medical technicians (EMTs), advanced EMTs, and paramedics. This compact is
+11 intended to facilitate the day-to-day movement of EMS personnel across state boundaries in the
+12 performance of their EMS duties as assigned by an appropriate authority and authorize state EMS
+13 officestoaffordimmediatelegalrecognitiontoEMSpersonnellicensedinamemberstate.
+14 This compact recognizes that states have a vested interest in protecting the public’s health and
+15 safety through their licensing and regulation of EMS personnel and that such state regulation
+16 shared among the member states will best protect public health and safety. This compact is
+17 designedtoachievethefollowingpurposesandobjectives:
+18 1. IncreasepublicaccesstoEMSpersonnel;
+19 2. Enhancethestates’abilitytoprotectthepublic’shealthandsafety,especiallypatientsafety;
+20 3. Encourage the cooperation of member states in the areas of EMS personnel licensure and
+21 regulation;
+22 4. Support licensing of military members who are separating from an active-duty tour and their
+23 spouses;
+24 5. Facilitate the exchange of information between member states regarding EMS personnel
+25 licensure,adverseaction,andsignificantinvestigatoryinformation;
+26 6. Promote compliance with the laws governing EMS personnel practice in each member state;
+27 and
+28 7. Invest all member states with the authority to hold EMS personnel accountable through the
+29 mutualrecognitionofmemberstatelicenses.
+30 SECTION2. DEFINITIONS
+
+SB167-FN-ASINTRODUCED
+-Page2-
+1 Inthiscompact:
+2 A. “Advanced emergency medical technician (AEMT)” means an individual licensed with
+3 cognitive knowledge and a scope of practice that corresponds to that level in the National EMS
+4 EducationStandardsandNationalEMSScopeofPracticeModel.
+5 B. “Adverse action” means any administrative, civil, equitable, or criminal action permitted
+6 byastate’slawswhichmaybeimposedagainstlicensedEMSpersonnelbyastateEMSauthorityor
+7 state court, including, but not limited to, actions against an individual’s license such as revocation,
+8 suspension, probation, consent agreement, monitoring, or other limitation or encumbrance on the
+9 individual’s practice, letters of reprimand or admonition, fines, criminal convictions, and state court
+10 judgmentsenforcingadverseactionsbythestateEMSauthority.
+11 C. “Alternative program” means a voluntary, non-disciplinary substance abuse recovery
+12 programapprovedbyastateEMSauthority.
+13 D. “Certification” means the successful verification of entry-level cognitive and psychomotor
+14 competencyusingareliable,validated,andlegallydefensibleexamination.
+15 E. “Commission” means the national administrative body of which all states that have
+16 enactedthecompactaremembers.
+17 F. “Emergency medical technician (EMT)” means an individual licensed with cognitive
+18 knowledge and a scope of practice that corresponds to that level in the National EMS Education
+19 StandardsandNationalEMSScopeofPracticeModel.
+20 G. “Home state” means a member state where an individual is licensed to practice
+21 emergencymedicalservices.
+22 H. “License” means: the authorization by a state for an individual to practice as an EMT,
+23 AEMT,paramedic,oralevelinbetweenEMTandparamedic.
+24 I. “Medical director” means a physician licensed in a member state who is accountable for
+25 thecaredeliveredbyEMSpersonnel.
+26 J. “Memberstate”meansastatethathasenactedthiscompact.
+27 K. “Privilege to practice” means an individual’s authority to deliver emergency medical
+28 servicesinremotestatesasauthorizedunderthiscompact.
+29 L. “Paramedic” means an individual licensed with cognitive knowledge and a scope of
+30 practice that corresponds to that level in the National EMS Education Standards and National EMS
+31 ScopeofPracticeModel.
+32 M. “Remotestate”meansamemberstateinwhichanindividualisnotlicensed.
+33 N. “Restricted” means the outcome of an adverse action that limits a license or the privilege
+34 topractice.
+35 O. “Rule” means awritten statement by theinterstate commissionpromulgated pursuant to
+36 section 12 of this compact that is of general applicability; implements, interprets, or prescribes a
+37 policy or provision of the compact; or is an organizational, procedural, or practice requirement of the
+
+SB167-FN-ASINTRODUCED
+-Page3-
+1 commission and has the force and effect of statutory law in a member state and includes the
+2 amendment,repeal,orsuspensionofanexistingrule.
+3 P. “Scope of practice” means defined parameters of various duties or services that may be
+4 provided by an individual with specific credentials. Whether regulated by rule, statute, or court
+5 decision,ittendstorepresentthelimitsofservicesanindividualmayperform.
+6 Q. “Significantinvestigatoryinformation”means:
+7 1. Investigative information that a state EMS authority, after a preliminary inquiry that
+8 includes notification and an opportunity to respond if required by state law, has reason to believe, if
+9 proved true, would result in the imposition of an adverse action on a license or privilege to practice;
+10 or
+11 2. Investigative information that indicates that the individual represents an immediate threat
+12 to public health and safety regardless of whether the individual has been notified and had an
+13 opportunitytorespond.
+14 R. “State”meansanystate,commonwealth,district,orterritoryoftheUnitedStates.
+15 S. “State EMS authority” means the board, office, or other agency with the legislative
+16 mandatetolicenseEMSpersonnel.
+17 SECTION3. HOMESTATELICENSURE
+18 A. Any member state in whichan individual holds acurrent license shall be deemed a home
+19 stateforpurposesofthiscompact.
+20 B. Any member state may require an individual to obtain and retain a license to be
+21 authorized to practice in the member state under circumstances not authorized by the privilege to
+22 practiceunderthetermsofthiscompact.
+23 C. A home state’s license authorizes an individual to practice in a remote state under the
+24 privilegetopracticeonlyifthehomestate:
+25 1. Currently requires the use of the National Registry of Emergency Medical Technicians
+26 (NREMT)examinationasaconditionofissuinginitiallicensesattheEMTandparamediclevels;
+27 2. Hasamechanisminplaceforreceivingandinvestigatingcomplaintsaboutindividuals;
+28 3. Notifies the commission, in compliance with the terms herein, of any adverse action or
+29 significantinvestigatoryinformationregardinganindividual;
+30 4. Requires a criminal background check of all applicants for initial licensure, including the use
+31 of the results of fingerprint or other biometric data checks compliant with the requirements of the
+32 Federal Bureau of Investigation with the exception of federal employees who have suitability
+33 determination in accordance with 5 C.F.R. section 731.202 and submit documentation of such as
+34 promulgatedintherulesofthecommission;and
+35 5. Complieswiththerulesofthecommission.
+36 SECTION4. COMPACTPRIVILEGETOPRACTICE
+37 A. Member states shall recognize the privilege to practice of an individual licensed in
+
+SB167-FN-ASINTRODUCED
+-Page4-
+1 anothermemberstatethatisinconformancewithsection3.
+2 B. To exercise the privilege to practice under the terms and provisions of this compact, an
+3 individualmust:
+4 1. Beatleast18yearsofage;
+5 2. Possess a current unrestricted license in a member state as an EMT, AEMT, paramedic, or
+6 state recognized and licensed level with a scope of practice and authority between EMT and
+7 paramedic;and
+8 3. Practiceunderthesupervisionofamedicaldirector.
+9 C. An individual providing patient care in a remote state under the privilege to practice
+10 shall functionwithinthescopeof practiceauthorized bythehome stateunless and until modified by
+11 anappropriateauthorityintheremotestateasmaybedefinedintherulesofthecommission.
+12 D. Except as provided in section 4 subsection C, an individual practicing in a remote state
+13 will besubject totheremotestate’s authorityand laws. Aremotestatemay, inaccordancewith due
+14 process and that state’s laws, restrict, suspend, or revoke an individual’s privilege to practice in the
+15 remote state and may take any other necessary actions to protect the health and safety of its
+16 citizens. Ifaremotestatetakesactionitshallpromptlynotifythehomestateandthecommission.
+17 E. Ifanindividual’slicenseinanyhomestateisrestrictedorsuspended,theindividualshall
+18 notbeeligibletopracticeinaremotestateundertheprivilegetopracticeuntiltheindividual’shome
+19 statelicenseisrestored.
+20 F. If an individual’s privilege to practice in any remote state is restricted, suspended, or
+21 revoked, the individual shall not be eligible to practice in any remote state until the individual’s
+22 privilegetopracticeisrestored.
+23 SECTION5. CONDITIONSOFPRACTICEINAREMOTESTATE
+24 An individual may practice in a remote state under a privilege to practice only in the
+25 performance of the individual’s EMS duties as assigned by an appropriate authority, as defined in
+26 therulesofthecommission,andunderthefollowingcircumstances:
+27 1. The individual originates a patient transport in a home state and transports the patient to a
+28 remotestate;
+29 2. Theindividualoriginatesinthehomestateandentersaremotestatetopickupapatientand
+30 providecareandtransportofthepatienttothehomestate;
+31 3. The individual enters a remote state to provide patient care and/or transport within that
+32 remotestate;
+33 4. The individual enters a remote state to pick up a patient and provide care and transport to a
+34 thirdmemberstate;
+35 5. Otherconditionsasdeterminedbyrulespromulgatedbythecommission.
+36 SECTION6. RELATIONSHIPTOEMERGENCYMANAGEMENTASSISTANCECOMPACT
+37 Upon a member state’s governor’s declaration of a state of emergency or disaster that activates
+
+SB167-FN-ASINTRODUCED
+-Page5-
+1 the Emergency Management Assistance Compact (EMAC), all relevant terms and provisions of
+2 EMAC shall apply and to the extent any terms or provisions of this compact conflicts with EMAC,
+3 the terms of EMAC shall prevail with respect to any individual practicing in the remote state in
+4 responsetosuchdeclaration.
+5 SECTION 7. VETERANS, SERVICE MEMBERS SEPARATING FROM ACTIVE-DUTY
+6 MILITARY,ANDTHEIRSPOUSES
+7 A. Member states shall consider a veteran, active military service member, and member of
+8 the National Guard and Reserves separating from an active-duty tour, and a spouse thereof, who
+9 holds a current valid and unrestricted NREMT certification at or above the level of the state license
+10 beingsoughtassatisfyingtheminimumtrainingandexaminationrequirementsforsuchlicensure.
+11 B. Member states shall expedite the processing of licensure applications submitted by
+12 veterans, active military service members, and members of the National Guard and Reserves
+13 separatingfromanactive-dutytour,andtheirspouses.
+14 C. All individuals functioning with a privilege to practice under this section remain subject
+15 totheadverseactionsprovisionsofsection8.
+16 SECTION8. ADVERSEACTIONS
+17 A. A home state shall have exclusive power to impose adverse action against an individual’s
+18 licenseissuedbythehomestate.
+19 B. Ifanindividual’slicenseinanyhomestateisrestrictedorsuspended,theindividualshall
+20 notbeeligibletopracticeinaremotestateundertheprivilegetopracticeuntiltheindividual’shome
+21 statelicenseisrestored.
+22 1. All home state adverse action orders shall include a statement that the individual’s compact
+23 privileges are inactive. The order may allow the individual to practice in remote states with prior
+24 writtenauthorizationfromboththehomestateandremotestate’sEMSauthority.
+25 2. An individual currently subject to adverse action in the home state shall not practice in any
+26 remote state without prior written authorization from both the home state and remote state’s EMS
+27 authority.
+28 C. A member state shall report adverse actions and any occurrences that the individual’s
+29 compact privileges are restricted, suspended, or revoked to the commission in accordance with the
+30 rulesofthecommission.
+31 D. A remote state may take adverse action on an individual’s privilege to practice within
+32 thatstate.
+33 E. Anymemberstatemaytakeadverseactionagainstanindividual’sprivilegetopracticein
+34 that state based on the factual findings of another member state, so long as each state follows its
+35 ownproceduresforimposingsuchadverseaction.
+36 F. A home state’s EMS authority shall investigate and take appropriate action with respect
+37 toreportedconductinaremotestateasitwouldifsuchconducthadoccurredwithinthehomestate.
+
+SB167-FN-ASINTRODUCED
+-Page6-
+1 Insuchcases,thehomestate’slawshallcontrolindeterminingtheappropriateadverseaction.
+2 G. Nothing in this compact shall override a member state’s decision that participation in an
+3 alternative program may be used in lieu of adverse action and that such participation shall remain
+4 non-public if required by the member state’s laws. Member states must require individuals who
+5 enteranyalternativeprogramstoagreenottopracticeinanyothermemberstateduringthetermof
+6 thealternativeprogramwithoutpriorauthorizationfromsuchothermemberstate.
+7 SECTION9. ADDITIONALPOWERSINVESTEDINAMEMBERSTATE’SEMSAUTHORITY
+8 A member state’s EMS authority, in addition to any other powers granted under state law, is
+9 authorizedunderthiscompactto:
+10 1. Issue subpoenas for both hearings and investigations that require the attendance and
+11 testimony of witnesses and the production of evidence. Subpoenas issued by a member state’s EMS
+12 authority for the attendance and testimony of witnesses, and/or the production of evidence from
+13 another member state, shall be enforced in the remote state by any court of competent jurisdiction,
+14 according to that court’s practice and procedure in considering subpoenas issued in its own
+15 proceedings. The issuing state EMS authority shall pay any witness fees, travel expenses, mileage,
+16 and other fees required by the service statutes of the state where the witnesses and/or evidence are
+17 located;and
+18 2. Issue cease and desist orders to restrict, suspend, or revoke an individual’s privilege to
+19 practiceinthestate.
+20 SECTION 10. ESTABLISHMENT OF THE INTERSTATE COMMISSION FOR EMS
+21 PERSONNELPRACTICE
+22 A. The compact states hereby create and establish a joint public agency known as the
+23 interstatecommissionforEMSpersonnelpractice.
+24 1. Thecommissionisabodypoliticandaninstrumentalityofthecompactstates.
+25 2. Venue is proper and judicial proceedings byor against thecommissionshall bebrought solely
+26 and exclusively in a court of competent jurisdiction where the principal office of the commission is
+27 located. The commission may waive venue and jurisdictional defenses to the extent it adopts or
+28 consentstoparticipateinalternativedisputeresolutionproceedings.
+29 3. Nothinginthiscompactshallbeconstruedtobeawaiverofsovereignimmunity.
+30 B. Membership,voting,andmeetings.
+31 1. Each member state shall have and be limited to one delegate. The responsible official of the
+32 state EMS authority or his designee shall be the delegate to this compact for each member state.
+33 Any delegate may be removed or suspended from office as provided by the law of the state from
+34 which the delegate is appointed. Any vacancy occurring in the commission shall be filled in
+35 accordance with the laws of the member state in which the vacancy exists. In the event that more
+36 than one board, office, or other agency with the legislative mandate to license EMS personnel at and
+37 above the level of EMT exists, the governor of the state will determine which entity will be
+
+SB167-FN-ASINTRODUCED
+-Page7-
+1 responsibleforassigningthedelegate.
+2 2. Each delegate shall be entitled to one vote with regard to the promulgation of rules and
+3 creation of bylaws and shall otherwise have an opportunity to participate in the business and affairs
+4 ofthecommission. Adelegateshallvoteinpersonorbysuchothermeansasprovidedinthebylaws.
+5 The bylaws may provide for delegates’ participation in meetings by telephone or other means of
+6 communication.
+7 3. The commission shall meet at least once during each calendar year. Additional meetings
+8 shallbeheldassetforthinthebylaws.
+9 4. All meetings shall be open to the public, and public notice of meetings shall be given in the
+10 samemannerasrequiredundertherulemakingprovisionsinsection12.
+11 5. Thecommissionmayconveneinaclosed,non-publicmeetingifthecommissionmustdiscuss:
+12 a. Non-complianceofamemberstatewithitsobligationsunderthecompact;
+13 b. The employment, compensation, discipline or other personnel matters, practices, or
+14 procedures related to specific employees or other matters related to the commission’s internal
+15 personnelpracticesandprocedures;
+16 c. Current,threatened,orreasonablyanticipatedlitigation;
+17 d. Negotiationofcontractsforthepurchaseorsaleofgoods,services,orrealestate;
+18 e. Accusinganypersonofacrimeorformallycensuringanyperson;
+19 f. Disclosure of trade secrets or commercial or financial information that is privileged or
+20 confidential;
+21 g. Disclosure of information of a personal nature where disclosure would constitute a
+22 clearlyunwarrantedinvasionofpersonalprivacy;
+23 h. Disclosureofinvestigatoryrecordscompiledforlawenforcementpurposes;
+24 i. Disclosure of informationrelated toanyinvestigatoryreports prepared byor onbehalf
+25 of or for use of the commission or other committee charged with responsibility of investigation or
+26 determinationofcomplianceissuespursuanttothecompact;or
+27 j. Mattersspecificallyexemptedfromdisclosurebyfederalormemberstatestatute.
+28 6. If a meeting, or portion of a meeting, is closed pursuant to this provision, the commission’s
+29 legal counsel or designee shall certify that the meeting may be closed and shall reference each
+30 relevant exempting provision. The commission shall keep minutes that fully and clearly describe all
+31 matters discussed in a meeting and shall provide a full and accurate summary of actions taken, and
+32 the reasons therefore, including a description of the views expressed. All documents considered in
+33 connectionwithanactionshallbeidentifiedinsuchminutes. Allminutesanddocumentsofaclosed
+34 meetingshallremainunderseal,subjecttoreleasebyamajorityvoteofthecommissionororderofa
+35 courtofcompetentjurisdiction.
+36 C. The commission shall, by a majority vote of the delegates, prescribe bylaws and/or rules
+37 to govern its conduct as may be necessary or appropriate to carry out the purposes and exercise the
+
+SB167-FN-ASINTRODUCED
+-Page8-
+1 powersofthecompact,includingbutnotlimitedto:
+2 1. Establishingthefiscalyearofthecommission;
+3 2. Providingreasonablestandardsandprocedures:
+4 a. Fortheestablishmentandmeetingsofothercommittees;and
+5 b. Governing any general or specific delegation of any authority or function of the
+6 commission;
+7 3. Providing reasonable procedures for calling and conducting meetings of the commission,
+8 ensuring reasonable advance notice of all meetings, and providing an opportunity for attendance of
+9 such meetings by interested parties, with enumerated exceptions designed to protect the public’s
+10 interest, the privacy of individuals, and proprietary information, including trade secrets. The
+11 commission may meet in closed session only after a majority of the membership votes to close a
+12 meeting in whole or in part. As soon as practicable, the commission must make public a copy of the
+13 votetoclosethemeetingrevealingthevoteofeachmemberwithnoproxyvotesallowed;
+14 4. Establishingthetitles,dutiesandauthority, andreasonableproceduresfor theelectionof the
+15 officersofthecommission;
+16 5. Providing reasonable standards and procedures for the establishment of the personnel
+17 policies and programs of the commission. Notwithstanding any civil service or other similar laws of
+18 any member state, the bylaws shall exclusively govern the personnel policies and programs of the
+19 commission;
+20 6. Promulgating a code of ethics to address permissible and prohibited activities of commission
+21 membersandemployees;
+22 7. Providing a mechanism for winding up the operations of the commission and the equitable
+23 disposition of any surplus funds that may exist after the termination of the compact after the
+24 paymentand/orreservingofallofitsdebtsandobligations;
+25 8. Thecommissionshallpublishitsbylawsandfileacopythereof,andacopyofanyamendment
+26 thereto,withtheappropriateagencyorofficerineachofthememberstates,ifany.
+27 9. Thecommissionshallmaintainitsfinancialrecordsinaccordancewiththebylaws.
+28 10. The commission shall meet and take such actions as are consistent with the provisions of
+29 thiscompactandthebylaws.
+30 D. Thecommissionshallhavethefollowingpowers:
+31 1. The authority to promulgate uniform rules to facilitate and coordinate implementation and
+32 administration of this compact. The rules shall have the force and effect of law and shall be binding
+33 inallmemberstates;
+34 2. To bring and prosecute legal proceedings or actions in the name of the commission, provided
+35 that the standing of any state EMS authority or other regulatory body responsible for EMS
+36 personnellicensuretosueorbesuedunderapplicablelawshallnotbeaffected;
+37 3. Topurchaseandmaintaininsuranceandbonds;
+
+SB167-FN-ASINTRODUCED
+-Page9-
+1 4. To borrow, accept, or contract for services of personnel, including, but not limited to,
+2 employeesofamemberstate;
+3 5. To hire employees, elect or appoint officers, fix compensation, define duties, grant such
+4 individuals appropriate authority to carry out the purposes of the compact, and to establish the
+5 commission’s personnel policies and programs relating to conflicts of interest, qualifications of
+6 personnel,andotherrelatedpersonnelmatters;
+7 6. To accept any and all appropriate donations and grants of money, equipment, supplies,
+8 materials and services, and to receive, utilize and dispose of the same; provided that at all times the
+9 commissionshallstrivetoavoidanyappearanceofimproprietyand/orconflictofinterest;
+10 7. To lease, purchase, accept appropriate gifts or donations of, or otherwise to own, hold,
+11 improve or use, any property, real, personal or mixed; provided that at all times the commission
+12 shallstrivetoavoidanyappearanceofimpropriety;
+13 8. To sell convey, mortgage, pledge, lease, exchange, abandon, or otherwise dispose of any
+14 propertyreal,personal,ormixed;
+15 9. Toestablishabudgetandmakeexpenditures;
+16 10. Toborrowmoney;
+17 11. To appoint committees, including advisory committees comprised of members, state
+18 regulators, state legislators or their representatives, and consumer representatives, and such other
+19 interestedpersonsasmaybedesignatedinthiscompactandthebylaws;
+20 12. Toprovideandreceiveinformationfrom,andtocooperatewith,lawenforcementagencies;
+21 13. Toadoptanduseanofficialseal;and
+22 14. To perform such other functions as may be necessary or appropriate to achieve the purposes
+23 ofthiscompactconsistentwiththestateregulationofEMSpersonnellicensureandpractice.
+24 E. Financingofthecommission.
+25 1. The commission shall pay, or provide for the payment of, the reasonable expenses of its
+26 establishment,organization,andongoingactivities.
+27 2. Thecommissionmayacceptanyandallappropriaterevenuesources,donations,andgrantsof
+28 money,equipment,supplies,materials,andservices.
+29 3. The commission may levy on and collect an annual assessment from each member state or
+30 impose fees on other parties to cover the cost of the operations and activities of the commission and
+31 itsstaff,whichmustbeinatotalamountsufficienttocoveritsannualbudgetasapprovedeachyear
+32 for which revenue is not provided by other sources. The aggregate annual assessment amount shall
+33 be allocated based upon a formula to be determined by the commission, which shall promulgate a
+34 rulebindinguponallmemberstates.
+35 4. Thecommissionshallnotincurobligationsofanykindpriortosecuringthefundsadequateto
+36 meet the same; nor shall the commission pledge the credit of any of the member states, except by
+37 andwiththeauthorityofthememberstate.
+
+SB167-FN-ASINTRODUCED
+-Page10-
+1 5. The commission shall keep accurate accounts of all receipts and disbursements. The receipts
+2 and disbursements of the commission shall be subject to the audit and accounting procedures
+3 established under its bylaws. However, all receipts and disbursements of funds handled by the
+4 commission shall be audited yearly by a certified or licensed public accountant, and the report of the
+5 auditshallbeincludedinandbecomepartoftheannualreportofthecommission.
+6 F.Qualifiedimmunity,defense,andindemnification.
+7 1. The members, officers, executive director, employees and representatives of the commission
+8 shall be immune from suit and liability, either personally or in their official capacity, for any claim
+9 for damage to or loss of property or personal injury or other civil liability caused by or arising out of
+10 anyactualorallegedact,error,oromissionthatoccurred,orthatthepersonagainstwhomtheclaim
+11 is made had a reasonable basis for believing occurred within the scope of commission employment,
+12 duties, or responsibilities; provided that nothing in this paragraph shall be construed to protect any
+13 such person from suit and/or liability for any damage, loss, injury, or liability caused by the
+14 intentionalorwillfulorwantonmisconductofthatperson.
+15 2. The commission shall defend any member, officer, executive director, employee, or
+16 representative of the commission in any civil action seeking to impose liability arising out of any
+17 actual or alleged act, error, or omission that occurred within the scope of commission employment,
+18 duties,orresponsibilities,orthatthepersonagainstwhomtheclaim ismadehadareasonable basis
+19 for believing occurred within the scope of commission employment, duties, or responsibilities;
+20 providedthatnothinghereinshallbeconstruedtoprohibitthatpersonfromretaininghisorherown
+21 counsel; and provided further, that the actual or alleged act, error, or omission did not result from
+22 thatperson’sintentionalorwillfulorwantonmisconduct.
+23 3. The commission shall indemnify and hold harmless any member, officer, executive director,
+24 employee, or representative of the commission for the amount of any settlement or judgment
+25 obtainedagainstthat personarisingout ofanyactualoralleged act,error,or omissionthat occurred
+26 within the scope of commission employment, duties, or responsibilities, or that such person had a
+27 reasonable basis for believing occurred within the scope of commission employment, duties, or
+28 responsibilities, provided that the actual or alleged act, error, or omission did not result from the
+29 intentionalorwillfulorwantonmisconductofthatperson.
+30 SECTION11. COORDINATEDDATABASE
+31 A. The commission shall provide for the development and maintenance of a coordinated
+32 database and reporting system containing licensure, adverse action, and significant investigatory
+33 informationonalllicensedindividualsinmemberstates.
+34 B. Notwithstanding any other provision of state law to the contrary, a member state shall
+35 submit a uniform data set to the coordinated database on all individuals to whom this compact is
+36 applicableasrequiredbytherulesofthecommission,including:
+37 1. Identifyinginformation;
+
+SB167-FN-ASINTRODUCED
+-Page11-
+1 2. Licensuredata;
+2 3. Significantinvestigatoryinformation;
+3 4. Adverseactionsagainstanindividual’slicense;
+4 5. Anindicatorthatanindividual’sprivilegetopracticeisrestricted,suspended,orrevoked;
+5 6. Non-confidentialinformationrelatedtoalternativeprogramparticipation;
+6 7. Anydenialofapplicationforlicensure,andthereason(s)forsuchdenial;and
+7 8. Other information that may facilitate the administration of this compact, as determined by
+8 therulesofthecommission.
+9 C. The coordinated database administrator shall promptly notify all member states of any
+10 adverseactiontakenagainst,orsignificantinvestigativeinformationon,anyindividualinamember
+11 state.
+12 D. Member states contributing information to the coordinated database may designate
+13 information that may not be shared with the public without the express permission of the
+14 contributingstate.
+15 E. Any information submitted to the coordinated database that is subsequently required to
+16 beexpungedbythelawsofthememberstatecontributingtheinformationshallberemovedfromthe
+17 coordinateddatabase.
+18 SECTION12. RULEMAKING
+19 A. The commission shall exercise its rulemaking powers pursuant to the criteria set forth in
+20 this section and the rules adopted thereunder. Rules and amendments shall become binding as of
+21 thedatespecifiedineachruleoramendment.
+22 B. If a majority of the legislatures of the member states rejects a rule, by enactment of a
+23 statute or resolution in the same manner used to adopt the compact, then such rule shall have no
+24 furtherforceandeffectinanymemberstate.
+25 C. Rules or amendments to the rules shall be adopted at a regular or special meeting of the
+26 commission.
+27 D. Prior to promulgation and adoption of a final rule or rules by the commission, and at
+28 least 60 days in advance of the meeting at which the rule will be considered and voted upon, the
+29 commissionshallfileanoticeofproposedrulemaking:
+30 1. Onthewebsiteofthecommission;and
+31 2. On the website of each member state EMS authority or the publication in which each state
+32 wouldotherwisepublishproposedrules.
+33 E. Thenoticeofproposedrulemakingshallinclude:
+34 1. The proposed time, date, and location of the meeting in which the rule will be considered and
+35 votedupon;
+36 2. Thetextoftheproposedruleoramendmentandthereasonfortheproposedrule;
+37 3. Arequestforcommentsontheproposedrulefromanyinterestedperson;and
+
+SB167-FN-ASINTRODUCED
+-Page12-
+1 4. The manner in which interested persons may submit notice to the commission of their
+2 intentiontoattendthepublichearingandanywrittencomments.
+3 F. Priortoadoptionofaproposedrule,thecommissionshallallowpersonstosubmitwritten
+4 data,facts,opinions,andarguments,whichshallbemadeavailabletothepublic.
+5 G. The commission shall grant an opportunity for a public hearing before it adopts a rule or
+6 amendmentifahearingisrequestedby:
+7 1. Atleast25persons;
+8 2. Agovernmentalsubdivisionoragency;or
+9 3. Anassociationhavingatleast25members.
+10 H. Ifahearingisheldontheproposedruleoramendment,thecommissionshallpublishthe
+11 place,time,anddateofthescheduledpublichearing.
+12 1. All persons wishing to be heard at the hearing shall notify the executive director of the
+13 commission or other designated member in writing of their desire to appear and testify at the
+14 hearingnotlessthan5businessdaysbeforethescheduleddateofthehearing.
+15 2. Hearingsshallbeconductedinamannerprovidingeachpersonwhowishestocommentafair
+16 andreasonableopportunitytocommentorallyorinwriting.
+17 3. No transcript of the hearing is required, unless a written request for a transcript is made, in
+18 which case the person requesting the transcript shall bear the cost of producing the transcript. A
+19 recording may be made in lieu of a transcript under the same terms and conditions as a transcript.
+20 This subsection shall not preclude the commission from making a transcript or recording of the
+21 hearingifitsochooses.
+22 4. Nothinginthissectionshallbeconstruedasrequiringaseparatehearingoneachrule. Rules
+23 maybegroupedfortheconvenienceofthecommissionathearingsrequiredbythissection.
+24 I. Followingthescheduledhearingdate,orbythecloseofbusinessonthescheduledhearing
+25 date if the hearing was not held, the commission shall consider all written and oral comments
+26 received.
+27 J. The commission shall, by majority vote of all members, take final action on the proposed
+28 rule and shall determine the effective date of the rule, if any, based on the rulemaking record and
+29 thefulltextoftherule.
+30 K. If no written notice of intent to attend the public hearing by interested parties is
+31 received, the commission may proceed with promulgation of the proposed rule without a public
+32 hearing.
+33 L. Upon determination that an emergency exists, the commission may consider and adopt
+34 an emergency rule without prior notice, opportunity for comment, or hearing, provided that the
+35 usual rulemaking procedures provided in the compact and in this section shall be retroactively
+36 applied to the rule as soon as reasonably possible, in no event later than 90 days after the effective
+37 date of the rule. For the purposes of this provision, an emergency rule is one that must be adopted
+
+SB167-FN-ASINTRODUCED
+-Page13-
+1 immediatelyinorderto:
+2 1. Meetanimminentthreattopublichealth,safety,orwelfare;
+3 2. Preventalossofcommissionormemberstatefunds;
+4 3. Meet a deadline for the promulgation of an administrative rule that is established by federal
+5 laworrule;or
+6 4. Protectpublichealthandsafety.
+7 M. The commission or an authorized committee of the commission may direct revisions to a
+8 previously adopted rule or amendment for purposes of correcting typographical errors, errors in
+9 format, errors in consistency, or grammatical errors. Public notice of any revisions shall be posted
+10 on the website of the commission. The revision shall be subject to challenge by any person for a
+11 period of 30 days after posting. The revision may be challenged only on grounds that the revision
+12 results in a material change to a rule. A challenge shall be made in writing, and delivered to the
+13 chair of the commission prior to the end of the notice period. If no challenge is made, the revision
+14 will take effect without further action. If the revision is challenged, the revision may not take effect
+15 withouttheapprovalofthecommission.
+16 SECTION13. OVERSIGHT,DISPUTERESOLUTION,ANDENFORCEMENT
+17 A. Oversight.
+18 1. The executive, legislative, and judicial branches of state government in each member state
+19 shall enforce this compact and take all actions necessary and appropriate to effectuate the compact’s
+20 purposes and intent. The provisions of this compact and the rules promulgated hereunder shall
+21 havestandingasstatutorylaw.
+22 2. All courts shall take judicial notice of the compact and the rules in any judicial or
+23 administrative proceeding in a member state pertaining to the subject matter of this compact which
+24 mayaffectthepowers,responsibilities,oractionsofthecommission.
+25 3. The commission shall be entitled to receive service of process in any such proceeding, and
+26 shall have standing to intervene in such a proceeding for all purposes. Failure to provide service of
+27 process to the commission shall render a judgment or order void as to the commission, this compact,
+28 orpromulgatedrules.
+29 B. Default,technicalassistance,andtermination.
+30 1. If the commission determines that a member state has defaulted in the performance of its
+31 obligationsorresponsibilitiesunderthiscompactorthepromulgatedrules,thecommissionshall:
+32 a. Provide written notice to the defaulting state and other member states of the nature
+33 of the default, the proposed means of curing the default and/or any other action to be taken by the
+34 commission;and
+35 b. Provideremedialtrainingandspecifictechnicalassistanceregardingthedefault.
+36 2. If a state in default fails to cure the default, the defaulting state may be terminated from the
+37 compact upon an affirmative vote of a majority of the member states, and all rights, privileges, and
+
+SB167-FN-ASINTRODUCED
+-Page14-
+1 benefits conferred by this compact may be terminated on the effective date of termination. A cure of
+2 the default does not relieve the offending state of obligations or liabilities incurred during the period
+3 ofdefault.
+4 3. Termination of membership in the compact shall be imposed only after all other means of
+5 securingcompliancehavebeenexhausted. Noticeofintenttosuspendorterminateshallbegivenby
+6 the commission to the governor, the majority and minority leaders of the defaulting state’s
+7 legislature,andeachofthememberstates.
+8 4. Astatethathasbeenterminatedisresponsibleforallassessments,obligations,andliabilities
+9 incurred through the effective date of termination, including obligations that extend beyond the
+10 effectivedateoftermination.
+11 5. The commission shall not bear any costs related to a state that is found to be in default or
+12 that has been terminated from the compact, unless agreed upon in writing between the commission
+13 andthedefaultingstate.
+14 6. The defaulting state may appeal the action of the commission by petitioning the U.S. District
+15 Court for the District of Columbia or the federal district where the commission has its principal
+16 offices. The prevailing member shall be awarded all costs of such litigation, including reasonable
+17 attorney’sfees.
+18 C. Disputeresolution.
+19 1. Upon request by a member state, the commission shall attempt to resolve disputes related to
+20 thecompactthatariseamongmemberstatesandbetweenmemberandnon-memberstates.
+21 2. The commission shall promulgate a rule providing for both mediation and binding dispute
+22 resolutionfordisputesasappropriate.
+23 D. Enforcement.
+24 1. The commission, in the reasonable exercise of its discretion, shall enforce the provisions and
+25 rulesofthiscompact.
+26 2. Bymajorityvote,thecommissionmayinitiatelegalactionintheUnitedStatesDistrictCourt
+27 for the District of Columbia or the federal district where the commission has its principal offices
+28 against a member state in default to enforce compliance with the provisions of the compact and its
+29 promulgatedrulesandbylaws. Thereliefsoughtmayincludebothinjunctivereliefanddamages. In
+30 theeventjudicialenforcementisnecessary,theprevailingmembershallbeawardedallcostsofsuch
+31 litigation,includingreasonableattorney’sfees.
+32 3. The remedies herein shall not be the exclusive remedies of the commission. The commission
+33 maypursueanyotherremediesavailableunderfederalorstatelaw.
+34 SECTION 14. DATE OF IMPLEMENTATION OF THE INTERSTATE COMMISSION FOR
+35 EMSPERSONNELPRACTICEANDASSOCIATEDRULES,WITHDRAWAL,ANDAMENDMENT
+36 A. The compact shall come into effect on the date on which the compact statute is enacted
+37 into law in the tenth member state. The provisions, which become effective at that time, shall be
+
+SB167-FN-ASINTRODUCED
+-Page15-
+1 limited to the powers granted to the commission relating to assembly and the promulgation of rules.
+2 Thereafter, the commission shall meet and exercise rulemaking powers necessary to the
+3 implementationandadministrationofthecompact.
+4 B. Any state that joins the compact subsequent to the commission’s initial adoption of the
+5 rulesshallbesubjecttotherulesastheyexistonthedateonwhichthecompactbecomeslawinthat
+6 state. Any rule that has been previously adopted by the commission shall have the full force and
+7 effectoflawonthedaythecompactbecomeslawinthatstate.
+8 C. Any member state may withdraw from this compact by enacting a statute repealing the
+9 same.
+10 1. A member state’s withdrawal shall not take effect until 6 months after enactment of the
+11 repealingstatute.
+12 2. Withdrawal shall not affect the continuing requirement of the withdrawing state’s EMS
+13 authority to comply with the investigative and adverse action reporting requirements of this act
+14 priortotheeffectivedateofwithdrawal.
+15 D. Nothing contained in this compact shall be construed to invalidate or prevent any EMS
+16 personnellicensureagreementorothercooperativearrangementbetweenamemberstateandanon-
+17 memberstatethatdoesnotconflictwiththeprovisionsofthiscompact.
+18 E. This compact may be amended by the member states. No amendment to this compact
+19 shall become effective and binding upon any member state until it is enacted into the laws of all
+20 memberstates.
+21 SECTION15. CONSTRUCTIONANDSEVERABILITY
+22 Thiscompactshallbeliberallyconstruedsoastoeffectuatethepurposesthereof. Ifthiscompact
+23 shall be held contrary to the constitution of any state member thereto, the compact shall remain in
+24 full force and effect as to the remaining member states. Nothing in this compact supersedes state
+25 laworrulesrelatedtolicensureofEMSagencies.
+26 2 New Paragraph; Emergency Medical and Trauma Services Coordinating Board. Amend RSA
+27 153-A:3byinsertingafterparagraphVIthefollowingnewparagraph:
+28 VII. There is established a standing subcommittee of the coordinating board to monitor the
+29 implementation of the recognition of emergency medical services personnel licensure interstate
+30 compactenactedunderRSA153-A:39,theactivitiesoftheInterstateCommissionforEMSPersonnel
+31 Practice,andtheparticipationofNewHampshireinthecompact.
+32 (a) The subcommittee shall consist of 5 members of the coordinating board appointed by
+33 the chair of the coordinating board. Membership shall represent different disciplines within the
+34 coordinating board, with no more than 2 members representing the same association. Members
+35 shallservewithoutcompensation.
+36 (b) The subcommittee shall meet at least twice annually and shall receive reports from
+37 New Hampshire’s delegate to the commission concerning compact implementation, commission
+
+SB167-FN-ASINTRODUCED
+-Page16-
+1 activities,proposedrules,andmattersaffectingNewHampshire’sparticipationinthecompact.
+2 (c) The subcommittee may submit reports and recommendations to the coordinating
+3 board, the commissioner, the general court, and the governor regarding New Hampshire’s
+4 participationinthecompact.
+5 (d) The subcommittee shall bring any rule proposed for consideration or adoption by the
+6 commission before the coordinating board for public discussion at its next regularly scheduled
+7 meeting. New Hampshire’s delegate to the commission shall promptly provide the coordinating
+8 board with notices of proposed rules, the text of such rules, and applicable public comment and
+9 adoption deadlines, and shall make such information available to emergency medical services
+10 personnel in this state. If necessary to permit public discussion and submission of comments before
+11 an applicable commission deadline, the chair of the coordinating board shall call an additional
+12 meeting. New Hampshire’s delegate shall receive public input through this process and convey such
+13 input to the commission for consideration before adoption of the proposed rule. Emergency rules
+14 adopted pursuant to thecompact shall be brought before the coordinating board at its next regularly
+15 scheduled meeting, and public input shall be conveyed to the commission as part of the subsequent
+16 rulemakingprocessrequiredbythecompact.
+17 (e) The department of safety shall not establish or increase fees for emergency medical
+18 services personnel licensure under this chapter for the purpose of funding an annual assessment
+19 imposeduponthestatebythecommission.
+20 (f) The coordinating board shall review decisions of the commission. If the commission
+21 approves an action that increases the cost to the state of membership in the compact, the
+22 coordinating board may recommend to the general court that New Hampshire withdraw from the
+23 compactinaccordancewithitswithdrawalprovisions.
+24 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1368
+12/10/2026
+SB 167-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT adopting the recognition of emergency medical services personnel licensure
+interstate compact.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillhasatotalfiscalimpactoflessthan$10,000ineachofthefiscalyears2027through2030.
+SOURCE(S)
+DepartmentofSafety.

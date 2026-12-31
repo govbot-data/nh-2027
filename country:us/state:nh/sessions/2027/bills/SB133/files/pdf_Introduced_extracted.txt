@@ -1,0 +1,267 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB133 -ASINTRODUCED
+2027SESSION
+27-1043
+07/05
+133
+SENATEBILL
+ANACT relativetodeceptiveAI-generatedadvertisingcontent.
+SPONSORS: Sen. Reardon, Dist 15; Sen. Altschiller, Dist 24; Sen. Fenton, Dist 10; Sen.
+McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen. Prentiss, Dist 5; Sen. Watters,
+Dist4;Rep.McGhee,Hills.35
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. ProhibitstheuseofAI-advertisementsincertaininstances.
+II. CreatesstandardsfordevelopersanddeployersofAI-advertisementstoseekcompliancewith
+prohibitionsagainstAI-advertisements.
+III. Empowers the department of justice, consumer protection division to seek civil penalties for
+violations.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB133-ASINTRODUCED
+27-1043
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetodeceptiveAI-generatedadvertisingcontent.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This Act shall be known and may be cited as the "Deceptive AI-Generated
+2 AdvertisingContentProtectionAct."
+3 2 New Subdivision; Regulation of AI-Generated Advertising Content. Amend RSA 358-A by
+4 insertingaftersection13thefollowingnewsubdivision:
+5 RegulationofAI-GeneratedAdvertisingContent
+6 358-A:14 Definitions. Inthissubdivision:
+7 I. "Artificial intelligence system" means a machine-based system that, for a given set of
+8 human-defined objectives, can make predictions, recommendations, or decisions influencing real or
+9 virtual environments, consistent with the definition set forth in 15 U.S.C. section 9401(3). The term
+10 shall not include computational processes that only assist human decision-making without
+11 independently generating outputs that influence environments, including, but not limited to,
+12 spreadsheets,calculators,databases,andconventionalsearchengines.
+13 II. "Generative artificial intelligence system" means an artificial intelligence system that
+14 can generate derived synthetic content, including, but not limited to, text, images, video, and audio,
+15 thatemulatesthestructureandcharacteristicsofthesystem’strainingdata.
+16 III. "Synthetic content" means audio, visual, audiovisual, or textual content generated or
+17 materially altered by an artificial intelligence system so as to appear to be created by a natural
+18 person or to depict events, persons, places, or things that did not actually occur or exist as depicted.
+19 Contentshallnotbeconsidered“materiallyaltered”forpurposesofthissubdivisionifthealterations
+20 consist of minor modifications that do not lead to significant changes to the perceived contents or
+21 meaning of the content. Minor modifications shall include, but are not limited to, changes to
+22 brightness or contrast, sharpening, saturating, applying filters, resizing, scaling, cropping, format
+23 conversions, resampling, denoising, and removal of background noise in audio. “Synthetic content”
+24 shallnotincludecontentthat:
+25 (a) Isevidentlyartistic,creative,satirical,orfictionalinnature;or
+26 (b) Wouldnotreasonablymisleadareasonablepersonastoitsauthenticityororigin.
+27 IV. "Deceptive AI-generated advertising content" means synthetic content used in
+28 commercialadvertising,marketing,orpromotionalcommunicationsthat:
+29 (a) Is sponsored, published, or disseminated without a clear and conspicuous disclosure
+30 thatthecontentwasgeneratedormateriallyalteredbyanartificialintelligencesystem;and
+31 (b) Is designed or reasonably likely to materially mislead a reasonable consumer
+
+SB133 -ASINTRODUCED
+-Page2-
+1 regarding a material fact about a product, service, or commercial transaction, such that a consumer
+2 is induced to make a purchasing decision or take a commercial action that the consumer would not
+3 haveotherwisetakenabsentinformedconsent.
+4 V. "Materially misleading" means likely to affect a reasonable person’s conduct, decision-
+5 making,orunderstandingofamaterialfactregardingacommercialproduct,service,ortransaction.
+6 VI. "Materially altered" means that an artificial intelligence system has been used to add,
+7 remove, replace, or modify any element of audio, visual, audiovisual, or textual content in a manner
+8 likely to change a reasonable consumer's perception of the substance, meaning, source, or
+9 authenticityofthecontent,viewedinthecontextinwhichitisdisseminated.
+10 (a) Material alterations shall include, without limitation, depicting a person saying or
+11 doing something the person did not say or do; fabricating or changing a testimonial, review, or
+12 endorsement;andmisrepresentingaproduct'sappearance,features,performance,orresults.
+13 (b) Content shall not be materially altered solely because of adjustments to brightness,
+14 contrast,orcolor;croppingorresizing;formatconversionorcompression;denoising;orsimilarminor
+15 modifications, unless such modifications remove information material to a consumer's purchasing
+16 decisionorchangethemeaningofthecontent.
+17 VII. "Developer" means any person that designs, codes, produces, or intentionally and
+18 substantially modifies a generative artificial intelligence system that is offered, sold, licensed, or
+19 otherwise made available to persons in this state. The term shall not include a person who makes
+20 only minor modifications, such as fine-tuning through a publicly available application programming
+21 interface, unless such modifications substantially alter the system’s capability to generate synthetic
+22 content.
+23 VIII. "Deployer" means any person doing business in this state that uses, or directs the use
+24 of, a generative artificial intelligence system in connection with advertising, marketing, or
+25 promotional activities directed at consumers in this state. The term shall include advertisers,
+26 brands, agencies, and any other entity that commissions, approves, or publishes deceptive AI-
+27 generatedadvertisingcontent.
+28 IX. "Platform" means any person that operates an online service, website, or application
+29 through which advertising content is distributed, displayed, or made available to consumers in this
+30 state. The term shall include advertising networks, social media platforms, streaming services,
+31 programmatic advertising exchanges, and any other digital intermediary through which advertising
+32 contentreachesconsumers.
+33 X. "Clear andconspicuous disclosure"meansadisclosurethat ispresentedinamanner that
+34 is readily noticeable, readable, and understandable to a reasonable consumer, taking into account
+35 the medium, format, and context of the communication in which the disclosure appears. For
+36 purposesofthisparagraph,adisclosureisclearandconspicuousonlyifitis:
+37 (a) Proximate to the synthetic content to which it relates, and not solely contained in
+
+SB133 -ASINTRODUCED
+-Page3-
+1 terms of service, privacy policies, or other documents that a consumer is unlikely to read in
+2 connectionwithviewingtheadvertisingcontent;
+3 (b) Inatypesizeandformatthatisreadilynoticeableandlegibleinthecontextinwhich
+4 itispresented;and
+5 (c) Inthesamelanguageastheadvertisingcontenttowhichitrelates.
+6 XI. "Consumer" means a natural person who is acting primarily for personal, family, or
+7 householdpurposes.
+8 XII. "Person"meansanynaturalperson,corporation,partnership,limitedliabilitycompany,
+9 association,jointventure,trust,governmentalentity,oranyotherlegalorcommercialentity.
+10 358-A:15 ProhibitionsonAI-GeneratedAdvertising.
+11 I. No person shall disseminate, cause to be disseminated, or sponsor deceptive AI-generated
+12 advertisingcontentincommercewithinthisstate.
+13 II. TheprohibitionssetforthinparagraphIshallapplyregardlessofwhetherthegenerative
+14 artificial intelligence system is deployed directly by the person or through an agent, contractor,
+15 subcontractor,orthird-partyplatform.
+16 III. Each distinct dissemination, publication, or deployment of deceptive AI-generated
+17 advertisingcontentshallconstituteaseparateviolationofthissubdivision.
+18 IV. Thissubdivisionshallnotapplyto:
+19 (a) Internal research, development, or testing of generative artificial intelligence
+20 systemsnotintendedforpublicdisseminationandnotdisseminatedtoconsumers;
+21 (b) Lawenforcement,nationalsecurity,orjudicialusesthatareauthorizedbyapplicable
+22 federalorstatelaw;
+23 (c) Content used solely for accessibility or translation purposes where no deception is
+24 intendedorreasonablyforeseeable;
+25 (d) Purely editorial or journalistic content produced by a bona fide news organization,
+26 providedthatsuchcontentisnotcommercialadvertisingasdefinedinthissubdivision;or
+27 (e) Content that a reasonable person would understand is not an authentic depiction of
+28 real events, persons, or things, including parody, satire, evident fiction, and content clearly labeled
+29 asillustrativeorhypothetical.
+30 358-A:16 ObligationsbyDevelopersandDeployers.
+31 I. Any developer of a generative artificial intelligence system whose outputs are used or
+32 foreseeablyusedinthecreationofadvertisingcontentshallexercisereasonablecaretoprovidetools,
+33 documentation, technical features, or other mechanisms that enable deployers to comply with this
+34 subdivision. Such tools or features shall include, where technically feasible, the capability to
+35 generate, embed, or facilitate disclosures or provenance indicators in synthetic content produced by
+36 thesystem.
+37 II. Developersshallprovidedeployerswithdocumentationthatdescribes,ataminimum:
+
+SB133 -ASINTRODUCED
+-Page4-
+1 (a) The system's intended uses and reasonably foreseeable uses in advertising and
+2 marketingcontexts;
+3 (b) Known limitations, risks, or propensities of the system to generate content that may
+4 bemateriallymisleading;and
+5 (c) Recommendeddisclosurepracticesandcomplianceguidancefordeployers.
+6 III. Nothing in this subdivision shall be construed to require the disclosure of trade secrets,
+7 confidential business information, or proprietary algorithms, provided that developers shall not
+8 invoke trade secret protections to avoid providing the documentation required under paragraph II
+9 wheresuchdocumentationcanbeprovidedwithoutrevealingtradesecrets.
+10 IV. Any deployer or advertiser that uses or causes to be used synthetic content in
+11 advertising, marketing, or promotional communications directed at consumers in this state shall
+12 include a clear and conspicuous disclosure, as defined in RSA 358-A:14, X, that the content was
+13 generatedormateriallyalteredbyanartificialintelligencesystem.
+14 V. Deployers shall implement and maintain reasonable procedures to identify and review
+15 synthetic content used in advertising for compliance with this subdivision before dissemination.
+16 Such procedures shall be commensurate with the size and resources of the deployer, the volume and
+17 natureoftheadvertisingcontent,andtheriskofconsumerharm.
+18 VI. Platforms that distribute or display advertising content to consumers in this state shall
+19 implement commercially reasonable measures, commensurate with the platform's size, resources,
+20 and technical capabilities, to detect and flag AI-generated advertising content that lacks disclosures
+21 requiredunderthisAct.
+22 VII. Upon receiving a notice from any person, including the attorney general, that specific
+23 advertising content distributed through the platform's service violates this subdivision, a platform
+24 shall,withinareasonabletimenottoexceed30calendardaysafterreceiptofsuchnotice:
+25 (a) Removeordisableaccesstotheidentifiedcontent;or
+26 (b) Require that the identified content be accompanied by a clear and conspicuous
+27 disclosurethatitwasgeneratedormateriallyalteredbyanartificialintelligencesystem.
+28 358-A:17 LiabilityandEnforcement.
+29 I. The attorney general shall have primary enforcement authority under this subdivision
+30 andmayinvestigateandbringenforcementactionsforviolationsofthissubdivision.
+31 II. Before bringing an enforcement action under this subdivision, the attorney general shall
+32 provide written notice to the alleged violator identifying the specific provisions of this subdivision
+33 that are allegedly violated, not later than 90 days before commencing such action. The attorney
+34 generalshallnotbringtheenforcementactionif,withinthe90-daycureperiod,theallegedviolator:
+35 (a) Curesthenoticedviolation;
+36 (b) Provides the attorney general with a written statement, supported by
+37 documentation,describingtheactionstakentocuretheviolation;and
+
+SB133 -ASINTRODUCED
+-Page5-
+1 (c) Provides the attorney general with a written statement describing the changes made
+2 to the violator's internal policies, procedures, or practices to provide reasonable assurance that the
+3 violationwillnotrecur.
+4 III. In any enforcement action brought under this subdivision, the attorney general may
+5 seekcivilpenaltiesasfollows:
+6 (a) Foreachviolation,acivilpenaltynottoexceed$10,000;or
+7 (b) For each violation that the court finds was knowing, willful, or reckless, a civil
+8 penalty not to exceed $50,000. Each separate dissemination or deployment of deceptive AI-
+9 generated advertising content shall constitute a separate violation for purposes of calculating civil
+10 penalties.
+11 IV. Theattorneygeneralmayseekinjunctiveordeclaratoryrelief,including,butnotlimited
+12 to, orders requiring the disclosure, correction, labeling, or removal of deceptive AI-generated
+13 advertisingcontent,andordersprohibitingfutureviolationsofthissubdivision.
+14 V. The attorney general may issue civil investigative demands, subpoenas, and other
+15 compulsory process as authorized under RSA 358-A or other applicable law to investigate potential
+16 violationsofthissubdivision.
+17 VI. Deployers and advertisers shall bear primary liability for deceptive AI-generated
+18 advertising content that they commission, approve, direct, or disseminate. A deployer or advertiser
+19 that violates this subdivision shall be liable without regard to the conduct of the developer or
+20 platform,exceptasprovidedintheaffirmativedefensessetforthinRSA358-A:18.
+21 VII. Adevelopershallbeliableunderthissubdivisiononlywherethedeveloper:
+22 (a) Had actual knowledge that its generative artificial intelligence system was being
+23 used to generate deceptive AI-generated advertising content in violation of this subdivision and
+24 failedtotakecommerciallyreasonablestepstopreventsuchuse;or
+25 (b) Marketed, designed, or promoted its generative artificial intelligence system
+26 specifically for the creation of deceptive advertising content or content intended to mislead
+27 consumers.
+28 VIII. Aplatformshallbeliableunderthissubdivisiononlywheretheplatform:
+29 (a) Had actual knowledge of specific deceptive AI-generated advertising content on its
+30 service and failed to act in accordance with RSA 358-A:16 within a reasonable time after obtaining
+31 suchknowledge;or
+32 (b) Received compensation specifically for the targeted promotion, prioritization, or
+33 distributionofcontentthattheplatformkneworshouldhaveknownviolatedthissubdivision.
+34 358-A:18 SafeHarborsandAffirmativeDefenses.
+35 I. Itshallbeanaffirmativedefensetoanyactionbroughtunderthissubdivisionthat:
+36 (a) The synthetic content at issue was clearly and conspicuously disclosed as AI-
+37 generated or materially AI-altered at the time of dissemination, in accordance with the disclosure
+
+SB133 -ASINTRODUCED
+-Page6-
+1 requirementsofthissubdivision;
+2 (b) The use of synthetic content constituted parody, satire, or commentary protected by
+3 the First Amendment to the United States Constitution or an applicable state constitution, and a
+4 reasonablepersonwouldnotbelievethecontenttobeanauthenticdepictionofactualevents;or
+5 (c) The defendant reasonably relied on written representations or certifications from a
+6 third-party regarding the third-party's compliance with this subdivision or the suitability of the
+7 systemforuseinadvertising.
+8 II. A platform shall not be liable under this subdivision for the distribution of deceptive AI-
+9 generatedadvertisingcontentiftheplatform:
+10 (a) Maintains and enforces a publicly available policy prohibiting the dissemination of
+11 deceptiveAI-generatedadvertisingcontentthatdoesnotincludeaclearandconspicuousdisclosure;
+12 (b) Provides an accessible mechanism, such as a reporting tool or designated point of
+13 contact, through which any person may report suspected violations of this subdivision occurring on
+14 theplatform'sservice;and
+15 (c) Acts within a reasonable time, not to exceed 30 calendar days after receiving a
+16 crediblereport,toremoveorrequireappropriatelabelingoftheidentifiedcontent.
+17 358-A:19 Pursuit of Remedies. This subdivision shall not preclude the pursuit of any remedy
+18 otherwiseavailabletoapersonunderfederalorstatelaw.
+19 358-A:20 AffirmationofFreedomofSpeechandExpression. Nothinginthissubdivisionshallbe
+20 construed tolimit, restrict, or infringe upon therights or freedoms of anyperson, includingthe right
+21 to freedom of speech and freedom of expression guaranteed in the First Amendment to the United
+22 States Constitution, New Hampshire's constitution, or any other provision of federal or state law
+23 otherwiseprotectingfreespeechorexpression.
+24 358-A:21 Preemption. Any conflict with the provisions of this subdivision and federal law or
+25 regulation shall preempt and supersede any provision of this subdivision. If any provision of this
+26 subdivision is found to be preempted by federal law or regulation, such preemption shall not affect
+27 thevalidityorenforceabilityoftheremainingprovisionsofthissubdivision.
+28 358-A:22 Severability. If any provision of this subdivision or the application thereof to any
+29 person or circumstances is held invalid, such invalidity shall not affect other provisions or
+30 applicationsofthechapterwhichcanbegiveneffectwithouttheinvalidprovisionorapplication,and
+31 tothisendtheprovisionsofthischapteraredeclaredtobeseverable.
+32 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB83-ASINTRODUCED
+2027SESSION
+27-0656
+09/05
+83
+SENATEBILL
+ANACT relative to allowing audio and visual recordings at the New Hampshire youth
+developmentcenter.
+SPONSORS: Sen.Birdsell,Dist19;Sen.Carson,Dist14;Sen.Long,Dist20
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes the use of cameras equipped with audio and visual recordings at the New
+Hampshireyouthdevelopmentcenter.
+Thisbillisarequestofthedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB83-ASINTRODUCED
+27-0656
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to allowing audio and visual recordings at the New Hampshire youth
+developmentcenter.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Wiretapping and Eavesdropping; Exceptions. Amend RSA 570-A:2, II by
+2 insertingaftersubparagraph(m)thefollowingnewsubparagraph:
+3 (n) The New Hampshire youth development center to audio and video record in carrying
+4 outitsfunctionspursuanttoRSA621:1,IV.
+5 2 New Paragraph; New Hampshire Youth Development Center; Administration. Amend RSA
+6 621:1byinsertingafterparagraphIIIthefollowingnewparagraph:
+7 IV. The New Hampshire youth development center is authorized to use cameras equipped
+8 withaudio and visual recordings in carryingout its functions both withinand outsidethe facility, as
+9 exemptedinRSA570-A:2,II(n).
+10 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

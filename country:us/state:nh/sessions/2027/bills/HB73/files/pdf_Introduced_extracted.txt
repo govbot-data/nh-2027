@@ -1,0 +1,59 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB73 -ASINTRODUCED
+2027SESSION
+27-0171
+11/09
+73
+HOUSEBILL
+ANACT establishing an affirmative defense to eviction proceedings for certain residential
+tenantsdeprivedoffederalassistance.
+SPONSORS: Rep. O'Rorke, Ches. 7; Rep. Gruber, Ches. 9; Rep. Lucas, Graf. 7; Rep. N.
+Germana, Ches. 15; Rep. P. Jones, Ches. 3; Rep. Bricchi, Merr. 15; Rep. W.
+Thomas,Hills.12
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillestablishesanaffirmativedefenseforcertainresidentialtenantsinevictionproceedings
+who aredeprived of federal assistanceduetoan unanticipated halt of suchassistance. This bill also
+providesagraceperiodforsuchtenantstomakerentpaymentsnotpaidduringtheperiodwherethe
+affirmativedefenseispermitted.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB73-ASINTRODUCED
+27-0171
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing an affirmative defense to eviction proceedings for certain residential
+tenantsdeprivedoffederalassistance.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraphs; Actions Against Tenants; Residential Tenants; Affirmative Defense
+2 Established. AmendRSA540:3byinsertingafterparagraphIthefollowingnewparagraphs:
+3 I-a. It shall be an affirmative defense for any residential tenant in an eviction proceeding
+4 whereduetotheunanticipatedhaltoffederalassistancesuchtenant:
+5 (a) Received 50 percent less of their usual monthly income due to the unanticipated halt
+6 offederalassistance;and
+7 (b) The eviction is a result of the nonpayment of rent during a period where federal
+8 assistancepaymentstothetenantweredisruptedby:
+9 (1) A massive disruption to the receipt of federal benefits, including but not limited
+10 todisruptionscausedbyagovernmentshutdown;or
+11 (2) A disruption unrelated to any fault or change of eligibility of the individual
+12 tenant.
+13 I-b. The affirmative defense established in paragraph I-a shall apply for 90 days subsequent
+14 to the residential tenant being deprived of federal assistance due to an unanticipated halt.
+15 Following this 90 day period, residential tenants shall have a 9 month grace period to make such
+16 rent payments accrued during the 90 day period. During such grace period, landlords may not take
+17 actiononthenonpaymentofrentfromthat90dayperiodbeforetheendofthe9monthgraceperiod.
+18 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

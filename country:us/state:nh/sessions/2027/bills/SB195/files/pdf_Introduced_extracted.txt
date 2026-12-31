@@ -1,0 +1,304 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB195 -ASINTRODUCED
+2027SESSION
+27-0977
+02/08
+195
+SENATEBILL
+ANACT relativetoranked-choicevotinginstateandpresidentialprimaries.
+SPONSORS: Sen.McLaughlin,Dist9;Sen.PerkinsKwoka,Dist21;Sen.Webber,Dist2
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillestablishesranked-choicevotingforstateandpresidentialprimaryelections.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB195-ASINTRODUCED
+27-0977
+02/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoranked-choicevotinginstateandpresidentialprimaries.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Ranked-Choice Voting. Amend RSA 652 by inserting after section 16-h the
+2 followingnewsection:
+3 652:16-i Ranked-Choice Voting. "Ranked-choice voting" means the method of casting and
+4 tabulating votes in which voters rank candidates in order of choice and tabulation proceeds in
+5 rounds,asfollows:
+6 I. Pursuant to RSA 659:61-b to determine which candidate in a state primary or general
+7 election has a plurality of votes for the election to a single-seat office, including office in a single-
+8 memberrepresentativedistrict.
+9 II. Pursuant to RSA 659:61-c to determine which candidates in a state primary or general
+10 election have a plurality of votes for the election to an office in a multi-member representative
+11 district.
+12 III. Pursuant to RSA 659:61-d to determine which candidates in a presidential primary
+13 electionhavereceivedacertainminimumpercentageofvotes.
+14 2 VotingMaterials. AmendRSA656:6toreadasfollows:
+15 656:6 Designation of Office. Immediately to the left of the set of party columns shall be an
+16 offices column which shall list the offices, each preceded by the word "For," for which the candidates
+17 whosenamesarelistedinthepartycolumnshavebeennominated,asin"ForGovernor[.]"or,inthe
+18 case of multi-representative districts, "For election of [here insert number to be elected]
+19 Representatives." Below the appropriate phrase shall be printed in small but easily legible letters:
+20 "Rankcandidatesinorderofpreference."
+21 [I. "Vote for not more than 1" (if there is only one office to be filled, such as the governor or
+22 statesenator);or
+23 II. "Vote for up to X" (insert the number of offices to be filled) "X will be elected" (insert the
+24 numberofofficestobefilled).]
+25 3 BallotCountingDevices;Testing. AmendRSA656:42,VIII(e)(4)toreadasfollows:
+26 (4) Thetownorcityclerkshallmarkthetestballotsinsuchawayastodemonstrate
+27 a vote for each candidate on at least one test ballot, as well as votes for less than and more than the
+28 number of candidates that may be voted for an office, write-ins, multiple votes for a candidate who
+29 appearsinmorethanonepartycolumnforthesameofficeonageneralelectionballot,andballotson
+30 which there are no votes. The clerk shall mark [as many as possible of the combinations of choices
+31 that a voter may indicate on the ballot] as many variations or rankings as are reasonably
+
+SB195 -ASINTRODUCED
+-Page2-
+1 necessarytodemonstratetheaccuracyofthedevice.
+2 4 MarkingtheBallot;InstructionstoVoters. AmendRSA659:17toreadasfollows:
+3 659:17 Marking the Ballot; Instructions to Voters. The secretary of state shall provide on the
+4 top of the general election ballot the following voting instructions. The secretary of state is
+5 authorized to replace the phrase "Make the appropriate mark" with an appropriate description and
+6 exampleof[themarktobemadeforthetypeofballotinuse,suchas"Makeacross(X)inthebox"or
+7 "Completely fill in the oval":] how to "Rank candidates in order of preference," such as
+8 "Completelyfillintheoval":
+9 1) ToVote
+10 Make the appropriate mark to the right of your choice. For each office, [vote for up to the number of
+11 candidates stated in the sentences: "Vote for not more than 1" (if there is only one office to be filled,
+12 such as governor or state senator); or "Vote for up to X;" "X will be elected" (insert the number of
+13 offices to be filled). If you vote for more than the stated number of candidates, your vote for that
+14 office will not be counted] rank the candidates in the order of your preference. If you vote for
+15 more than the stated number of candidates, your vote for that office will not be counted or,
+16 inthecaseofranked-choicevoting,thismeansthateachrankingmayonlybeusedonce.
+17 2) ToVotebyWrite-In
+18 To vote for a person whose name is not printed on the ballot, write in the name of the person in the
+19 "write-in" space. In cities and towns where an electronic ballot counting device is used for the
+20 counting of ballots, as provided in RSA 656:40, there shall be a square, box, oval, or other
+21 appropriatesymbol for directingthevoters where tomake theappropriatemarkdirectlytotheright
+22 ofeach"write-in"space.
+23 5 Optional Counting of Votes at Additional Polling Places. Amend RSA 659:59 to read as
+24 follows:
+25 659:59 Optional Counting of Votes at Additional Polling Places. The moderator may order the
+26 assistant moderator in writing to process absentee ballots and to count the votes cast at the
+27 additional polling place in the presence of and with the assistance of the assistant town clerk and
+28 election officials in the manner prescribed by this chapter. The counting of votes in state
+29 elections at an additional polling place shall be coordinated with the counting at the
+30 central polling place in order to facilitate counting by the ranked-choice method described
+31 in RSA 659:61-a. After the processing of absentee ballots and the counting are complete, the
+32 assistant moderator shall place the counted ballots in the ballot box and shall seal it, and the
+33 assistant townclerk shall certify thesame. The assistant moderator shall also seal in apackage the
+34 duplicate checklists used at the additional polling place together with the absentee envelopes and
+35 the spoiled and unused ballots; and he or she, together with the assistant town clerk, shall
+36 immediately deliver the ballot box, checklists, absentee envelopes, unused and spoiled ballots, and a
+37 written report of [his] the count signed by [him] the assistant moderator and the assistant town
+
+SB195 -ASINTRODUCED
+-Page3-
+1 clerk to the moderator of the town at the central polling place. If the moderator does not order the
+2 counting as provided herein, the assistant moderator shall comply with the provisions of RSA
+3 659:62.
+4 6 New Sections; Determination of Winner in Election for an Office Elected by Ranked-Choice
+5 Voting. AmendRSA659byinsertingaftersection61thefollowingnewsections:
+6 659:61-a Definitions Applied to Ranked-Choice Voting. As used in this section and in RSA
+7 659:61-bthrough RSA 659:61-d, unless the context otherwise indicates, the following terms have the
+8 followingmeanings.
+9 I. "Activepreference"meansthehighestcontinuingrankingonacontinuingballot.
+10 II. "Batch elimination" means the simultaneous defeat of multiple candidates because, with
+11 respecttosuchcandidates,oneofthefollowingapplies:
+12 (a) The candidate cannot be elected because the candidate's active preference total in a
+13 round of the ranked-choice voting tabulation plus the total of all continuing ballots that could
+14 possibly be transferred to the candidate in future rounds from candidates with fewer active
+15 preferences or an equal number of active preferences would not be enough to surpass the candidate
+16 withthenexthigheractivepreferencetotalintheround.
+17 (b) The candidate has a lower active preference total than a candidate described in
+18 subparagraph(a).
+19 III. "Continuingballot"meansaballotthatisnotanexhaustedballot.
+20 IV. "Continuing candidate" means a candidate who has not been defeated or, in a multi-
+21 memberrepresentativedistrict,whoisnotanelectedcandidate.
+22 V. "Elected candidate" means a candidate determined to be a winner in a multi-member
+23 representativedistrict.
+24 VI. "Electionthreshold" means thenumber of activepreferences sufficient for acandidate to
+25 be elected in a multi-member representative district, equal to the quotient of the number of
+26 continuing ballots in the first round of counting divided by the number of candidates to be elected in
+27 a particular multi-member representative district plus one, such quotient rounded down to the
+28 nearestwholenumber,plusone.
+29 VII. "Excess preferences" means, for each candidate who becomes an elected candidate in a
+30 particular round, the positive difference between such elected candidate's total number of active
+31 preferencesandtheelectionthreshold.
+32 VIII. "Exhausted ballot" means a ballot that does not rank any continuing candidate,
+33 contains an overvote at the highest continuing ranking, or contains 2 or more sequential skipped
+34 rankingsbeforeitshighestcontinuingranking.
+35 IX. "Highest continuing ranking" means the highest ranking on a voter's ballot for a
+36 continuingcandidate.
+37 X. "Last-place candidate" means the candidate with the lowest active preference total in a
+
+SB195 -ASINTRODUCED
+-Page4-
+1 roundoftheranked-choicevotingtabulationoranyothercandidatesubjecttobatchelimination.
+2 XI. "Minimum percentage of votes" means a percentage threshold reported by a political
+3 party to the secretary of state not less than 60 days prior to a presidential primary election, above
+4 whichallcontinuingcandidatesshallbeapportioneddelegates.
+5 XII. "Overvote" means a circumstance in which a voter has ranked more than one candidate
+6 atthesameranking.
+7 XIII. "Ranking" means the number assigned on a ballot by a voter to a candidate to express
+8 the voter's preference for that candidate. Ranking number one is the highest ranking, ranking
+9 number2isthenext-highestranking,andsoon.
+10 XIV. "Round" means an instance of the sequence of voting tabulation steps established in
+11 RSA659:61-b.
+12 XV. "Skipped ranking" means a circumstance in which a voter has left a ranking blank and
+13 ranksacandidateatasubsequentranking.
+14 XVI. "Transfer ratio" means for each elected candidate in a particular round, the quotient of
+15 the excess preferences for such elected candidate divided by the number of active preferences for
+16 suchcandidate.
+17 XVII. "Transfer value" means the proportion of an active preference that a ballot will
+18 contribute to its highest continuing ranking. Each ballot begins with a transfer value of 1 and is
+19 subsequentlymultipliedbytheapplicabletransferratio.
+20 659:61-b Determination of Winner in Elections for an Office Elected by Ranked-Choice Voting;
+21 SingleSeatOffices.
+22 I. Except as provided in paragraphs II and III, the following procedures shall be used to
+23 determinewhichcandidatehasthepluralityofvotesforpurposesofidentifyingthewinnerinastate
+24 primary election and a state general election for a single seat office by ranked-choice voting.
+25 Tabulation shall proceed in rounds. In each round, the number of active preferences for each
+26 continuingcandidateshall be counted. Eachcontinuing ballot counts as one activepreference for its
+27 highest-ranked continuing candidate for that round. Exhausted ballots are not counted for any
+28 continuingcandidate. Theroundthenendswithoneofthefollowing2potentialoutcomes:
+29 (a) If there are 2 or fewer continuing candidates, the candidate with the most active
+30 preferencesisdeterminedtobethepersonreceivingthepluralityofvotesandisdeclaredthewinner
+31 oftheelection.
+32 (b) If there are more than 2 continuing candidates, the last-place candidate, or
+33 candidates,isdefeatedandanewroundbegins.
+34 II. If 2 or more last-place candidates are tied and batch elimination does not apply, the last-
+35 place candidate who was credited with the fewest active preferences in the prior round shall be
+36 declared defeated. If 2 or more of such tied candidates were tied in the prior round also, the second
+37 tie shall be decided by referring similarly to the standing of candidates, in terms of active
+
+SB195 -ASINTRODUCED
+-Page5-
+1 preferences,inthesecond-priorround. Thisprincipleshallbeappliedsuccessivelyasmanytimesas
+2 may be necessary; a tie shown in any prior round being decided by referring to the standing of the
+3 tied candidates in the round immediately preceding the round in which the tie exists. Any tie not
+4 otherwiseprovidedforshallbedecidedbylot.
+5 III. Two or more candidates may be defeated simultaneously by batch elimination in any
+6 roundoftabulation.
+7 IV. For purposes of determining the eligibility of and status as political parties, the number
+8 of votes cast for a party's or political organization's candidate in a state general election is the
+9 number of active preferences credited to that candidate after the initial counting in the first round
+10 describedinparagraphI.
+11 659:61-c Determination of Winners in Elections for Offices Elected by Ranked-Choice Voting;
+12 Multi-MemberRepresentativeDistricts.
+13 I. Except as provided in paragraphs II and III, the following procedures shall be used to
+14 determine which candidates have the plurality of votes for purposes of identifying the winners in a
+15 state primary election and a state general election in a multi-member representative district.
+16 Tabulation shall proceed in rounds. In each round, the number of active preferences for each
+17 continuing candidate shall be counted. Each continuing ballot counts as an active preference at its
+18 transfer value for its highest-ranked continuing candidate for that round. Exhausted ballots are not
+19 counted for any continuing candidate. The round then ends with one of the following 3 potential
+20 outcomes,tobetestedsequentially:
+21 (a) If one or more continuing candidates have a number of active preferences that are
+22 greater than or equal to the election threshold, such candidates are determined to be winners of the
+23 election by a plurality of votes. If the number of candidates determined to have been winners of the
+24 election, collectively and in any round, equals the number of members to be elected in a particular
+25 multi-member representative district, the tabulation shall then cease. If the number of candidates
+26 determined to have been winners of the election, collectively and in any round, is less than the
+27 number of members to be elected in a particular multi-member representative district, then the
+28 transfer values of the active preferences for the elected candidates in the current round are
+29 calculatedandanewroundbegins.
+30 (b) If the number of continuing candidates plus elected candidates equals the number of
+31 members to be elected in a particular multi-member representative district, then all remaining
+32 continuing candidates shall be determined to be winners of the election by a plurality of votes and
+33 thetabulationshallthencease.
+34 (c) If no continuing candidate has received a number of active preferences that are
+35 greater than or equal to the election threshold, then the last-place candidate, or candidates, is
+36 defeatedandanewroundbegins.
+37 II. If 2 or more last-place candidates are tied and batch elimination does not apply, the last-
+
+SB195 -ASINTRODUCED
+-Page6-
+1 place candidate who was credited with the fewest active preferences in the prior round shall be
+2 declared defeated. If 2 or more of such tied candidates were tied in the prior round also, the second
+3 tie shall be decided by referring similarly to the standing of candidates, in terms of active
+4 preferences,inthesecond-priorround. Thisprincipleshallbeappliedsuccessivelyasmanytimesas
+5 may be necessary, a tie shown in any prior round being decided by referring to the standing of the
+6 tied candidates in the round immediately preceding the round in which the tie exists. Any tie not
+7 otherwiseprovidedforshallbedecidedbylot.
+8 III. Two or more candidates may be defeated simultaneously by batch elimination in any
+9 roundoftabulation.
+10 659:61-d PresidentialPrimaries;DeterminingtheMinimumPercentageofVotes.
+11 I. Preferences for party candidates to national party conventions, as provided for in RSA
+12 653:5, shall be determined using ranked-choice voting pursuant to this section. Tabulation shall
+13 proceed in rounds. In each round, the number of active preferences for each continuing candidate
+14 shall be counted. Each continuing ballot counts as one active preference for its highest-ranked
+15 continuing candidate for that round. Exhausted ballots are not counted for any continuing
+16 candidate. Theroundthenendswithoneofthefollowing2potentialoutcomes:
+17 (a) All continuing candidates have received a sufficient number of active preferences
+18 such that the quotient of each candidate's active preferences, divided by the number of continuing
+19 ballots in the applicable round, is greater than or equal to the minimum percentage of votes, in
+20 which case the tabulation shall cease and the secretary of state shall report to the applicable
+21 political party thenames of the continuingcandidates and the number of activepreferences received
+22 bytheminthefinalround.
+23 (b) At least one continuing candidate has received a number of active preferences such
+24 that the quotient of such candidate's active preferences, divided by the number of continuing ballots
+25 in the applicable round, is less than the minimum percentage of votes, in which case the last-place
+26 candidateiseliminatedandanewroundbegins.
+27 II. If2ormorelast-placecandidatesaretied,thelast-placecandidatewhowascreditedwith
+28 the fewest active preferences in the prior round shall be declared eliminated. If 2 or more of such
+29 tied candidates were tied in the prior round also, the second tie shall be decided by referring
+30 similarly to the standing of candidates, in terms of active preferences, in the second-prior round.
+31 This principle shall be applied successively as many times as may be necessary, a tie shown in any
+32 prior round being decided by referring to the standing of the tied candidates in the round
+33 immediately preceding the round in which the tie exists. Any tie not otherwise provided for shall be
+34 decidedbylot.
+35 7 ContentofReturn. AmendRSA659:73,I(a)toreadasfollows:
+36 (a) The name of each candidate printed on the ballot and the number of votes that
+37 candidate received for the listed office including any write-in votes for the same office on the same
+
+SB195 -ASINTRODUCED
+-Page7-
+1 ballot where the voter did not mark the printed candidate name. In a state general election, the
+2 vote count shall refer to the number of active preference votes for the candidate at the
+3 conclusion of counting by the ranked-choice method described in RSA 659:61-a through
+4 RSA 659:61-d, and if expressed as a percentage, is the portion of total ballots cast in that
+5 race.
+6 8 GeneralElection;CanvassandDeclaration. AmendRSA659:81toreadasfollows:
+7 659:81 Canvass and Declaration Generally. Except as provided in RSA 659:82, when the
+8 secretary of state has received the returns for an office from all towns or wards comprising the
+9 elective district for that office, he or she shall examine, record and total such returns and shall
+10 declare elected to the office the same number of persons as the number of officers to which the
+11 district is entitled; provided that those persons declared officers-elect shall be those persons who
+12 received the highest number of votes cast for said office, which in an election using ranked-
+13 choice voting, refers to the highest number of active preferences at the conclusion of
+14 countingbytheranked-choicemethoddescribedinRSA659:61-athroughRSA659:61-d.
+15 9 PrimaryElection;CanvassandDeclaration. AmendRSA659:86toreadasfollows:
+16 659:86 Canvass and Declaration Generally. Except as provided in RSA 659:87, when, for each
+17 political party having an official state primary election ballot, the secretary of state has received the
+18 returnsforanominationfromalltownsorwardscomprisingtheelectivedistrictforthatoffice,heor
+19 she shall examine, record and total such returns and, for each political party, shall declare
+20 nominatedfortheofficethesamenumberofpersonsasthenumberofofficerstowhichthedistrictis
+21 entitled;providedthatthosepersonsdeclarednominatedfortheofficeshallbethosepersonswho,on
+22 each party ballot, received the highest number of votes cast for the office, except as provided in RSA
+23 659:91. In a state primary election using ranked-choice voting, the highest number of votes
+24 refers to the highest number of active preferences at the conclusion of counting by the
+25 ranked-choicemethoddescribedinRSA659:61-athroughRSA659:61-d.
+26 10 Nominations. AmendRSA659:88,IItoreadasfollows:
+27 II. If a person is disqualified from a nomination in accordance with the provisions of
+28 paragraph I, then the nomination shall be awarded to the qualified person who received the highest
+29 numberofvotes,providedthatpersonreceivedatleast35votesorvotesequaling10percentormore
+30 of thetotal ballots cast for that partyin thestateprimary election, whichever is smaller. In a state
+31 primary election, the nominee shall be the person with the highest number of active
+32 preferences at the conclusion of counting by the ranked-choice method described in RSA
+33 659:61-athroughRSA659:61-d.
+34 11 Applicability. Sections1-10ofthisactshalltakeeffectwithrespecttoallelectionsonJuly1,
+35 2027
+36 12 EffectiveDate. Thisactshalltakeeffectuponitspassage.

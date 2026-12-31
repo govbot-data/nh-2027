@@ -1,0 +1,303 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB223-FN-ASINTRODUCED
+2027SESSION
+27-1300
+12/05
+223-FN
+SENATEBILL
+ANACT limiting the use of facial verification and facial recognition technology by the
+department of safety relative to photographs and images collected for driver's
+licensesornondriveridentificationcards.
+SPONSORS: Sen.Prentiss,Dist5
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Prohibits the use of facial verification and facial recognition technology by the department of
+safety relative to driver's license and nondriver identification card photographs, except for expressly
+authorizedpurposes.
+II. Definesone-to-onefacialverificationandone-to-manyfacialrecognition.
+III. Permitsthedivisionofmotorvehiclestouseone-to-onefacialverificationforthepurposesof
+credential identity verification and fraud prevention, and permits the commissioner of safety to
+authorizecertainpermittedusesforone-to-manyfacialrecognition.
+IV. Expressly prohibits facial verification and facial recognition searches for immigration
+enforcementpurposes,includingunderanyexigentcircumstancesexception.
+V. Establishes requirements governing access, disclosure, human review, contractor oversight,
+data security, retention, and deletion relative to the permitted uses of such technology, and
+establishesanindividualrighttoseekinjunctivereliefforthoseaggrievedbynon-permitteduses.
+VI. Requires independent annual compliance auditing, including review of every one-to-many
+facialrecognitionsearch,andannualreportingtothelegislatureandthepublic.
+VII. Requires publication of a privacy impact assessment and adoption of administrative rules
+priortoimplementation.
+Thisbillisarequestofthedepartmentofsafety.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB223-FN-ASINTRODUCED
+27-1300
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT limiting the use of facial verification and facial recognition technology by the
+department of safety relative to photographs and images collected for driver's
+licensesornondriveridentificationcards.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Drivers' Licenses; Form of License; Use of Facial Recognition Technology Prohibited;
+2 ExceptionAdded. RSA263:40-bisrepealedandreenactedtoreadasfollows:
+3 263:40-b UseofFacialRecognitionTechnologyLimited.
+4 I.(a) The department shall not use or permit any person or entity to use on its behalf, facial
+5 verification or facial recognition technology in connection with the taking, processing, storage,
+6 retention, or use of any photograph or digital image collected for purposes of a driver's license or
+7 non-driveridentificationcard,exceptasexpresslyauthorizedbythissection.
+8 (b) Thecommissionerofthedepartmentofsafetyshallhaveauthorityandresponsibility
+9 for oversight of the uses authorized under this section. The division of motor vehicles shall be
+10 responsibleforadministrationoftheprogram.
+11 II. Inthissection:
+12 (a) “Facial recognition technology” means an automated or semi-automated process that
+13 comparesfacialcharacteristicstoidentifyorverifyanindividual.
+14 (b) “Biometric template” means a mathematical or digital representation of facial
+15 characteristicsderivedfromaphotographordigitalimage.
+16 (c) “One-to-one facial verification” means the comparison of an individual's photograph
+17 or digital image with a photograph or digital image associated with the identity claimed by that
+18 individual.
+19 (d) “One-to-manyfacialrecognition”meansthecomparisonofanindividual'sphotograph
+20 or digital image against multiple photographs or digital images associated with different individuals
+21 forthepurposeofdeterminingidentity.
+22 (e)(1) “Exigentcircumstances”meansspecificandarticulablecircumstancesinvolvingan
+23 imminent threat of death or serious bodilyinjury toan individual, in whichimmediate identification
+24 is reasonably necessary to prevent or mitigate such harm and conventional methods of identification
+25 areinsufficientorimpracticablewithinthetimeavailable.
+26 (2) Exigent circumstances shall not include immigration enforcement, routine
+27 criminalinvestigations,administrativeconvenience,orgeneralizedpublicsafetyconcerns.
+28 III. The division of motor vehicles may use one-to-one facial verification technology solely in
+29 connection with a pending application for issuance, renewal, or replacement of a driver's license or
+
+SB223-FN-ASINTRODUCED
+-Page2-
+1 non-driver identification card to verify the applicant's identity and prevent credential fraud. Such
+2 verification may be performed by the division's authorized contractor acting exclusively on behalf of
+3 the department, with the results reported to the division. Each use shall be associated with a
+4 specific pending application and a documented authorized purpose. No additional photographs or
+5 biometric information shall be collected solely for routine credential verification. One-to-many facial
+6 recognitioncomparisonsshallnotbepermittedforroutinecredentialidentityverification.
+7 IV.(a) The commissioner may authorize a one-to-many facial recognition comparison solely
+8 for:
+9 (1) Theidentificationofadeceasedindividual;or
+10 (2) The identification of an individual under exigent circumstances as defined in
+11 paragraphII.
+12 (b) Each request shall be considered on a case-by-case basis and shall be subject to the
+13 followingrequirements:
+14 (1) A written request shall be submitted by the requesting law enforcement agency
+15 ortheofficeofthechiefmedicalexaminer.
+16 (2) The requesting agency shall document the specific circumstances necessitating
+17 thesearch,itsauthorizedpurpose,andwhyconventionalmethodsofidentificationareinsufficientor
+18 impracticable.
+19 (3) For the identification of a deceased individual, any request submitted by a law
+20 enforcementagencyshallbemadeincoordinationwiththeofficeofthechiefmedicalexaminer.
+21 (4) For the identification of a deceased individual, prior written, informed consent
+22 shall be obtained from the legally authorized next of kin of the individual reasonably believed to be
+23 deceased.
+24 (5) Prior written authorization shall be obtained from the commissioner or the
+25 commissioner'sspecificallyauthorizeddesignee.
+26 (6) The comparison shall be conducted exclusively by the division of motor vehicles
+27 oritsauthorizedcontractoractingonbehalfofthedepartment.
+28 (7) Any potential match shall be subject to trained human review and independent
+29 corroborationbeforeadeterminationofidentityismade.
+30 (8) All requests, authorizations, consents, comparisons, disclosures, and dispositions
+31 shallbedocumentedandsubjecttotheconfidentiality,security,retention,deletion,andindependent
+32 auditingrequirementsofthissection.
+33 (c) Information obtained pursuant to an exception under this paragraph shall not be
+34 used for any purpose other than the specific purpose for which the comparison was authorized,
+35 except as expressly required by controlling federal law or a binding court order. No outside agency
+36 shall be permitted direct access to or independent searches of the facial recognition system or
+37 credential photograph database for facial recognition purposes. Every use of one-to-many facial
+
+SB223-FN-ASINTRODUCED
+-Page3-
+1 recognition under this paragraph shall be subject to independent annual compliance auditing
+2 pursuant to paragraph X. Notwithstanding any other provision of this section, no exception
+3 authorized under this paragraph, including exigent circumstances, shall authorize a facial
+4 verificationorfacialrecognitionsearchforimmigrationenforcementpurposes.
+5 V. The department, any agents thereof, and any contractors and subcontractors under
+6 contractwiththedepartmentshallnot:
+7 (a) Conduct searches at the request of another agency or for purposes unrelated to those
+8 expresslyauthorizedunderthissection.
+9 (b) Use the system for general criminal investigations, surveillance, identification of
+10 persons in public places, or monitoring constitutionally protected activity, except for the specific
+11 identificationpurposesexpresslyauthorizedunderparagraphIV.
+12 (c) Conductfacial verificationor facialrecognitionsearchesfor immigrationenforcement
+13 purposesorattherequestofanyagencyforsuchpurposes.
+14 (d) Voluntarilydisclosephotographs,biometrictemplates,candidatelists,matchresults,
+15 or other information generated or maintained pursuant to this section for immigration enforcement
+16 purposes.
+17 (e) Provideimmigrationenforcementagencieswithdirectaccesstothefacialverification
+18 orfacialrecognitionsystem.
+19 (f) Connect the system to surveillance cameras, automated license plate readers,
+20 booking-photodatabases,orotherexternalimagedatabases.
+21 (g) Permit outside agencies to access or search the system, or contribute program
+22 photographs or biometric templates to an interstate, federal, or commercial facial recognition
+23 database.
+24 (h) Conductbulkcomparisonsamongexistingcredentialrecords.
+25 (i) Invoke exigent circumstances or any other exception established under this section to
+26 circumventtheprohibitiononimmigrationenforcementsearches.
+27 VI. A potential match shall constitute an investigative lead only and shall not establish
+28 fraud or identity. No application shall be denied, and no credential suspended or revoked, solely on
+29 a facial verification or facial recognition result. Any such action shall require trained human review
+30 and independent corroborating evidence. No arrest, detention, or other adverse law enforcement
+31 action shall be based solely upon a facial recognition result. Before adverse action relative to a
+32 credential application or credential status, the applicant or credential holder shall receive written
+33 notice, a meaningful explanation of the basis for the proposed action, and an opportunity to correct
+34 errors and obtain an administrative hearing. An alternative identity-verification process shall be
+35 availablewithoutanadditionalfee.
+36 VII.(a) Records generated under this section shall constitute motor vehicle records.
+37 Notwithstanding RSA 260:14, biometric templates, candidate lists, match results, and other facial
+
+SB223-FN-ASINTRODUCED
+-Page4-
+1 verificationorfacialrecognitionoutputsshallnotbedisclosedoutsidethedepartmentexcept:
+2 (1) To the affected individual or the individual's authorized representative, with
+3 identifyinginformationaboutotherindividualsprotected;
+4 (2) To a contractor strictly as necessary to perform authorized services under
+5 paragraphVIII;
+6 (3) Totheofficeofthechiefmedicalexaminerorrequestinglawenforcementagency,
+7 solely to the extent necessary to communicate an independently corroborated identification
+8 authorizedunderparagraphIV;
+9 (4) To an independent auditor strictly as necessary to conduct the compliance audit
+10 requiredunderparagraphX;or
+11 (5) Asexpresslyrequiredbycontrollingfederallaworabindingcourtorder.
+12 (b) No disclosure shall authorize another agency to access or independently search the
+13 system. Original credential photographs shall remain subject to otherwise applicable law but shall
+14 not be disclosed for outside facial recognition searches except as expressly required by controlling
+15 federal law or a binding court order. Any disclosure expressly required by controlling federal law or
+16 a binding court order shall be documented, including the legal basis, requesting entity, and
+17 information disclosed, and shall be subject to independent annual compliance auditing. A legally
+18 compelled disclosure shall not, by itself, constitute authorization to conduct a facial verification or
+19 facialrecognitionsearchotherwiseprohibitedunderthissection.
+20 (c) No information generated pursuant to this section shall be voluntarily disclosed or
+21 usedforimmigrationenforcementpurposes.
+22 VIII.(a) Access shall be limited to specifically authorized, trained personnel, as recognized
+23 bythedepartment. Allcontractsenteredintoshallrequireprovisionsguaranteeingcompliancewith
+24 this section, prompt reporting of unauthorized access, cooperation with independent compliance
+25 audits,andverificationofthedeletionofinformationpursuanttoparagraphIX.
+26 (b) Contractorsandsubcontractorsshall:
+27 (1) Act solely on the department's behalf and shall not sell, independently retain,
+28 disclose,reuse,oruseprograminformationtotrainorimprovealgorithms.
+29 (2) Notindependentlyauthorizefacialverificationorfacialrecognitionsearches.
+30 (c) Programinformationshallbeencryptedinstorageandtransmissionandprotectedby
+31 multi-factorauthentication,accesscontrols,andrecordedauditlogs.
+32 IX.(a) Biometrictemplates:
+33 (1) Associated with an applicant shall be deleted within 30 days after final
+34 dispositionoftheapplication,includinganyadministrativeappeal.
+35 (2) Generated from existing credential photographs for comparison shall be deleted
+36 uponcompletionoftheauthorizedcomparison.
+37 (3) Generated for purposes authorized under paragraph IV shall be deleted upon
+
+SB223-FN-ASINTRODUCED
+-Page5-
+1 completionoftheauthorizedcomparison.
+2 (b) Candidate lists, match results, and other facial verification or facial recognition
+3 outputs shall be deleted within 90 days after final disposition of the application or closure of the
+4 identification request, except to the extent necessary for a pending contested proceeding or a legally
+5 requiredpreservationobligation.
+6 (c) Any retained information shall remain subject to this section and shall be deleted
+7 when the obligation ends. Audit logs and documentation necessary to establish statutory compliance
+8 shallberetainedfor3yearsandshallnotcontainfacialimagesorbiometrictemplates.
+9 (d) This paragraph shall not require deletion of original credential photographs
+10 otherwiselawfullyretained.
+11 X.(a) The department shall obtain an independent annual compliance audit of all uses of
+12 facial verification and facial recognition technology authorized under this section, including use by
+13 contractorsandsubcontractors.
+14 (b) Theauditorshallbe:
+15 (1) Independent of the department's program administration and shall have no
+16 financial interest in the provision of facial verification or facial recognition services to the
+17 department.
+18 (2) Provided access to records necessary to determine compliance, subject to the
+19 confidentialityandsecurityrequirementsofthissection.
+20 (c) Every one-to-many facial recognition search shall be independently audited to
+21 determinewhether:
+22 (1) Thesearchwasconductedsolelyforapurposeexpresslyauthorizedbystatute;
+23 (2) Thecircumstancesnecessitatingthesearchwereadequatelydocumented;
+24 (3) Any claimed exigent circumstances satisfied the statutory definition established
+25 underparagraphII;
+26 (4) Allrequiredauthorizationsandconsentswereobtained;
+27 (5) Access,disclosure,security,retention,anddeletionrequirementsweresatisfied;
+28 (6) The prohibition on immigration enforcement searches, access, and voluntary
+29 disclosurewasobserved;
+30 (7) Any identification was subject to appropriate human review and independent
+31 corroboration;and
+32 (8) Informationobtainedwasnotusedforanyunauthorizedpurpose.
+33 (d) Thecommissionershall:
+34 (1) Publish an annual report and submit such report to the president of the senate,
+35 the speaker of the house of representatives, and the chairs of the senate and house judiciary
+36 committees;and
+37 (2) Promptly address any identified violations and suspend non-compliant uses until
+
+SB223-FN-ASINTRODUCED
+-Page6-
+1 correctiveactionhasbeencompleted.
+2 (e) The annual report shall not contain personally identifiable information, and shall
+3 includeaggregateinformationon:
+4 (1) Thenumberofone-to-oneandone-to-manycomparisons,reportedseparately;
+5 (2) The number, purpose, requesting agency, and disposition of requests made
+6 pursuanttoparagraphIV,includingrequestsapprovedanddenied;
+7 (3) The number of searches conducted for deceased-person identification and under
+8 exigentcircumstances,reportedseparately;
+9 (4) Confirmedcredentialfraud,confirmedidentifications,anderroneousmatches;
+10 (5) Complaints,unauthorizedaccess,andviolationsofthissection;
+11 (6) The number and legal basis of disclosures required by controlling federal law or
+12 bindingcourtorders;
+13 (7) Any requests for immigration enforcement searches or disclosures, including
+14 theirdisposition;and
+15 (8) Independentauditfindingsandcorrectiveactionstaken.
+16 XI. Any individual aggrieved by a violation of this section may seek injunctive relief in
+17 superiorcourt.
+18 XII. The commissioner shall not establish additional exceptions, expand the statutory
+19 definitionofexigentcircumstances,orexpandtheauthorizedusesordisclosuresoffacialverification
+20 orfacialrecognitiontechnologythroughadministrativerulemaking.
+21 2 AgencyDirective;DepartmentofSafety;Commissioner.
+22 I. The commissioner shall publish a privacy impact assessment relative to the prospective
+23 useoffacialrecognitiontechnologybythedivisionofmotorvehiclesasdescribedinthisact.
+24 II. The department shall not implement or use facial verification or facial recognition
+25 technology pursuant to RSA 263:40-b until the commissioner has published the privacy impact
+26 assessmentandadoptedadministrativerulespursuanttoRSA541-A.
+27 3 NewSubparagraph;RulemakingAuthority;CommissionerofSafety;UseofFacialRecognition
+28 Technology Added. Amend RSA 21-P:14, II by inserting after subparagraph (ee) the following new
+29 subparagraph:
+30 (ff) Governance, authorized use, case-by-case authorization, documentation of exigent
+31 circumstances, consent, accuracy and demographic-performance testing, human review, alternative
+32 verification, contractor and subcontractor oversight, access controls, retention, security, independent
+33 auditing, complaints, corrective action, reporting, and disclosure relative to the use of facial
+34 verificationandfacialrecognitiontechnologyunderRSA263:40-b. Suchrulesshallnotexpandupon
+35 theuses,exceptions,ordisclosuresauthorizedbyRSA263:40-b.
+36 4 EffectiveDate.
+37 I. Sections2and3ofthisactshalltakeeffectuponitspassage.
+
+SB223-FN-ASINTRODUCED
+-Page7-
+1 II. Theremainderofthisactshalltakeeffect180daysafteritspassage.
+
+27-1300
+12/21/2026
+SB 223-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT limiting the use of facial verification and facial recognition technology by
+the department of safety relative to photographs and images collected for
+driver's licenses or nondriver identification cards.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/18/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

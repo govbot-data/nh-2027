@@ -1,0 +1,122 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB227 -ASINTRODUCED
+2027SESSION
+27-1337
+06/09
+227
+SENATEBILL
+ANACT relative to ballot access and voter registration deadlines to account for the new
+stateprimarydate.
+SPONSORS: Sen. Bell, Dist 18; Sen. Altschiller, Dist 24; Sen. Fenton, Dist 10; Sen. McCarthy,
+Dist16;Sen.Watters,Dist4;Sen.Webber,Dist2;Rep.Muirhead,Graf.12
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill adjusts ballot access and voter registration deadlines to account for the state primary
+movingfromSeptembertoJune.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB227-ASINTRODUCED
+27-1337
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to ballot access and voter registration deadlines to account for the new
+stateprimarydate.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Voters and Checklists; Hearings on Alterations to Party Registration. Amend RSA 654:32 to
+2 readasfollows:
+3 654:32 Hearings onAlterations toPartyRegistration. Beforeeachstateor presidential primary
+4 election, the supervisors of the checklist shall be in session before each primary for the change of
+5 registration of legal voters as provided in RSA 654:11, RSA 654:34, [or] and 654:34-a [or both].
+6 Before the presidential primary, the session shall be on the Friday preceding the first day of the
+7 filing period, between 7:00 p.m. and 7:30 p.m. and at the discretion of the supervisors for extended
+8 hours. Before the state primary election, the session shall be on [Tuesday] Thursday before the
+9 first Friday in March between 7:00 p.m. and 7:30 p.m. and at the discretion of the supervisors for
+10 extendedhours.
+11 2 Checklists;AllStateElections;SessionforCorrection. AmendRSA654:27toreadasfollows:
+12 654:27 Session for Correction. In cities and towns, the supervisors of the checklist shall be in
+13 session for the correction of the checklist at some suitable place in the city or town on a day
+14 designated by the supervisors which shall be 6 to 13 days prior to the election and upon which all
+15 hearings shall be finally closed; provided that whenever more than one meeting is required within a
+16 21-day period, the first required meeting may serve to fulfill the requirements of the remaining
+17 meetings. However, for towns that hold a town election or town meeting on the second
+18 Tuesday in March in accordance with RSA 669:1 or RSA 39:1, the final session for
+19 correction shall be held on the Thursday before the first Friday in March during state
+20 general election years. All sessions for the correction of the checklist shall be for no less than 30
+21 minutes and at the discretion of the supervisors for additional hours. Notice of the day, hour, and
+22 place of each session of the board of supervisors shall be given upon the checklists first posted in 2
+23 appropriateplacesoneofwhichshallbethecityortown'sInternetwebsite,ifsuchexists,orshallbe
+24 published in a newspaper of general circulation in the city or town at least 7 days prior to each such
+25 session. The reconvening of any session which has been adjourned shall not require the publication
+26 ofnotice.
+27 3 Nomination by Nomination Papers; General Provisions. Amend RSA 655:40 to read as
+28 follows:
+29 655:40 General Provisions. As an alternative to nomination by party primary, a candidate may
+30 have his or her name placed on the ballot for the state general election by submitting the requisite
+
+SB227 -ASINTRODUCED
+-Page2-
+1 number of nomination papers. Such papers shall contain the name and domicile of the candidate,
+2 the office for which the candidate is nominated, and the political organization or principles the
+3 candidate represents. Nomination papers shall be signed by such persons only as are registered to
+4 voteatthestategeneralelection. Novotershallsignmorethanonenominationpaperforeachoffice
+5 to be voted for, and no nomination paper shall contain the names of more candidates than there are
+6 offices to be filled. Each voter shall sign and date an individual nomination paper. Nomination
+7 papers shall be dated in the year of the election or in October, November, or December of the
+8 priorcalendaryear.
+9 4 Nomination by Nomination Papers; Nomination of Organization. Amend RSA 655:40-a to
+10 readasfollows:
+11 655:40-a Nomination of Organization. A political organization may have its name placed on the
+12 ballot for the state general election by submitting the requisite number of nomination papers, in the
+13 formprescribedbythesecretaryofstate,pursuanttoRSA655:42,III. Suchpapersshallcontainthe
+14 name of the political organization and shall be signed by such persons only as are registered to vote
+15 at the state general election. No voter shall sign more than one nomination paper which allows a
+16 political organization access to the state general election ballot. Nomination papers shall be signed
+17 and dated in the year of the election or in October, November, or December of the prior
+18 calendaryear.
+19 5 General Provisions; Hearing Date. Amend the introductory paragraph of RSA 665:5, I to read
+20 asfollows:
+21 I. If necessary, theballot law commissionshall meet onthe[third] fourth Thursdayof June
+22 in each general election year and the third Friday following the presidential primary election in
+23 ordertohearanddecide:
+24 6 Conduct of Primary; Vacancy for Office on Party Ticket. Amend RSA 655:37 to read as
+25 follows:
+26 655:37 Vacancy for Office on Party Ticket. If, after the holding of a state primary election, a
+27 vacancy exists for any office on a party ticket, such vacancy may be filled as provided in this section.
+28 The appropriate party committee shall notify the secretary of state in writing of a person they
+29 designate to fill the vacancy. The person so designated shall, no later than the [first] second
+30 Tuesday following the primary election, file with the secretary of state a declaration of candidacy as
+31 provided in RSA 655:17 with the understanding that, where the form says primary election, it shall
+32 be construed to mean general election. If the candidate is designated for the office of governor,
+33 executive councilor, state senator, or state representative, he or she shall also file, no later than the
+34 [first] second Tuesday following the primary, the appropriate affidavit as provided in RSA 655:29.
+35 Any candidate who has not filed all the forms required by this section within the required period of
+36 timeshallnothavehisorhernameprintedonthestategeneralelectionballotforthatoffice.
+37 7 Canvass and Declaration; State Primary Election; Write-in Votes and Nomination. Amend
+
+SB227 -ASINTRODUCED
+-Page3-
+1 RSA659:88,I(b)toreadasfollows:
+2 (b) Apersonwhosenamewasnotprintedanywhereontheofficialstateprimaryelection
+3 ballot, and who receives the nomination of a party by write-in vote in a primary election and wishes
+4 to accept the nomination, shall file a declaration of candidacy with the secretary of state no later
+5 than the [first] second Monday after the primary. The declaration of candidacy shall be filed with
+6 the understanding that, where the form says "primary election," it shall be construed to mean
+7 "general election." Such person shall not, however, be required to pay the administrative
+8 assessmentunderRSA655:19-c.
+9 8 EffectiveDates.
+10 I. Sections1and5ofthisactshalltakeeffectJanuary1,2028at12:01a.m.
+11 II. TheremainderofthisactshalltakeeffectJanuary1,2028.

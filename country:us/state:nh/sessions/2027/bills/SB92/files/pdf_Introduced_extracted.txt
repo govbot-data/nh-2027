@@ -1,0 +1,204 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB92-FN-ASINTRODUCED
+2027SESSION
+27-0253
+04/08
+92-FN
+SENATEBILL
+ANACT relativetotheregulationandtaxationofagrivoltaics.
+SPONSORS: Sen.Watters,Dist4;Sen. Harned,Dist7;Sen. McLaughlin,Dist9;Sen. Reardon,
+Dist 15; Rep. Bixby, Straf. 13; Rep. McGhee, Hills. 35; Rep. Cormen, Graf. 17;
+Rep.N.Germana,Ches.15;Rep.Paul,Straf.19
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines agrivoltaics and specifies their treatment by stating that they are permitted
+under local planning and zoning, that their installation and removal trigger the applicable property
+tax and land-use change tax consequences, that they are included within the state's renewable
+energy classifications, and that qualifying facilities receive the designated credit adjustments under
+netmetering.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB92-FN-ASINTRODUCED
+27-0253
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotheregulationandtaxationofagrivoltaics.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Electric Renewable Portfolio Standard; Definitions; Agrivoltaics. Amend
+2 RSA362-F:2byinsertingafterparagraphXVIthefollowingnewparagraph:
+3 XVII. "Agrivoltaics" means the intentional co-location of agricultural production and solar
+4 energygenerationonagriculturallandthat:
+5 (a) Is designed to prioritize and sustain agricultural productivity while simultaneously
+6 integrating renewable energy generation, with energy generated making a substantial but not
+7 exclusivecontributiontoagriculturalandhouseholdoperations;
+8 (b) Allows the ongoing production and sale of marketable agricultural products
+9 throughoutthesolararray'slife;
+10 (c) Is a part of a farm business that is consistent with commercial agricultural
+11 production;
+12 (d) Has provisions for decommissioning to protect the land's agricultural resources and
+13 productivity;
+14 (e) Doesnotsignificantlydisplacefarmingactivity;and
+15 (f) Ensures flexibility for farmers to adapt to market conditions and support operational
+16 needs.
+17 2 PlanningandZoning;Agrivoltaics. AmendRSA672:1,III-athroughIII-dtoreadasfollows:
+18 III-a. Properregulationsencourageenergyefficientpatternsofdevelopment,theuseofsolar
+19 energy, including adequate access to direct sunlight for solar energy uses, and the use of other
+20 renewable forms of energy, and energy conservation. Therefore, the installation of solar, including
+21 agrivoltaics, as defined in 362-F:2, XVII, wind, or other renewable energy systems or the
+22 building of structures that facilitate the collection of renewable energy shall not be unreasonably
+23 limited by use of municipal zoning powers or by the unreasonable interpretation of such powers
+24 exceptwherenecessarytoprotectthepublichealth,safety,andwelfare;
+25 III-b. Agriculture makes vital and significant contributions to the food supply, the economy,
+26 the environment and the aesthetic features of the state of New Hampshire, and the tradition of
+27 using the land resource for agricultural production is an essential factor in providing for the
+28 favorable quality of life in the state. Natural features, terrain and the pattern of geography of the
+29 state frequently place agricultural land in close proximity to other forms of development and
+30 commonly in small parcels. Agricultural activities are a beneficial and worthwhile feature of the
+31 New Hampshire landscape. Agritourism, as defined in RSA 21:34-a, is undertaken by farmers to
+
+SB92-FN-ASINTRODUCED
+-Page2-
+1 contributetoboththeeconomicviabilityandthelong-termsustainabilityoftheprimaryagricultural
+2 activities of New Hampshire farms. Agricultural activities and agritourism shall not be
+3 unreasonably limited by use of municipal planning and zoning powers or by the unreasonable
+4 interpretation of such powers. Agrivoltaics, as defined in 362-F:2, XVII, contributes to the
+5 economic viability and the long-term sustainability of the primary agricultural activities
+6 of New Hampshire farms, and provided the facility's nameplate capacity is below the
+7 threshold at which the site evaluation committee has jurisdiction over energy facilities
+8 under RSA 162-H:2, XII, agrivoltaics shall be a permitted use by right, and subject to
+9 generally applicable wetlands permitting requirements under RSA 482-A:3, I and
+10 alterationof terrainpermittingrequirementsunderRSA485-A:17,includingany permitby
+11 notificationprocessestablishedthereunder;
+12 III-c. Forestry, when practiced in accordance with accepted silvicultural principles,
+13 constitutes a beneficial and desirable use of New Hampshire's forest resource. Forestry contributes
+14 greatly to the economy of the state through a vital forest products industry; and to the health of the
+15 state's forest and wildliferesources through sustained forest productivity, and through improvement
+16 of wildlife habitats. New Hampshire's forests are an essential component of the landscape and add
+17 immeasurably to the quality of life for the state's citizens. Because New Hampshire is a heavily
+18 forested state, forestry activities, including the harvest and transport of forest products, are often
+19 carried out inclose proximitytopopulated areas. Further, theharvesting of timber often represents
+20 the only income that can be derived from property without resorting to development of the property
+21 formoreintensiveuses,and,pursuanttoRSA79-A:1,thestateofNewHampshirehasdeclaredthat
+22 it is in the public interest to encourage preservation of open space by conserving forest and other
+23 natural resources. Therefore, forestry activities, including the harvest and transport of forest
+24 products, shall not be unreasonably limited by use of municipal planning and zoning powers or by
+25 theunreasonableinterpretationofsuchpowers;
+26 III-d. For purposes of paragraphs III-a, III-b, III-c, and III-e, "unreasonable interpretation"
+27 includes the failure of local land use authorities to recognize that agriculture,[ and] agritourism,
+28 and agrivoltaics operations or activities as defined in RSA 21:34-a, forestry, renewable energy
+29 systems, and commercial and recreational fisheries, when practiced in accordance with applicable
+30 laws and regulations, are traditional, fundamental and accessory uses of land throughout New
+31 Hampshire, and that a prohibitionupon theseuses cannot necessarily beinferred from the failure of
+32 anordinanceorregulationtoaddressthem;
+33 3 New Paragraph; Land Use Change Tax; Agrivoltaics. Amend RSA 79-A:7 by inserting after
+34 paragraphI-athefollowingnewparagraph:
+35 I-b. When a change in land use occurs pursuant to RSA 79-A:7, IV through VI for use for
+36 agrivoltaics as defined in 362-F:2, XVII, it shall be subject to the land use change tax established in
+37 this section. When an agrivoltaics facility is removed, the land shall be eligible for current use
+
+SB92-FN-ASINTRODUCED
+-Page3-
+1 designation.
+2 4 New Section; Exemption for Agrivoltaics Facilities. Amend RSA 72 by inserting after section
+3 62thefollowingnewsection:
+4 72:62-a ExemptionforAgrivoltaicsFacilities. EachcityandtownmayadoptunderRSA72:27-a
+5 an exemption from the assessed value, for property tax purposes, of an agrivoltaics facility, as
+6 definedinRSA362-F:2,XVII,andtheimprovementsthereto.
+7 5 New Subparagraph; Land Use Change Tax; Agrivoltaics. Amend RSA 79-A:7, II by inserting
+8 aftersubparagraphfthefollowingnewsubparagraph:
+9 (g) A municipality may charge a lesser rate than 10 percent for land removed from
+10 current use under RSA 79-A:7, IV through VI, and it may adopt an exemption from the assessed
+11 valueunder72:62-a.
+12 6 Solar Energy Systems Exemption; Application for Exemption; Agrivoltaics. Amend RSA 72:64
+13 toreadasfollows:
+14 72:64 Application for Exemption. Applications for exemptions under RSA 72:62 and 72:62-a
+15 shallbegovernedbytheprovisionsofRSA72:33,72:34,and72:34-a.
+16 7 ElectricRenewableEnergyClasses;Agrivoltaics. AmendRSA362-F:4toreadasfollows:
+17 II. Class II (New Solar) shall include the production of electricity from solar technologies,
+18 provided the source began operation after January 1, 2006, including agrivoltaics, as defined in
+19 362-F:2,XVII.
+20 8 Net Energy Metering; Surplus Generation; Agriovoltaics. Amend RSA 362-A:9, XIV(c)(1) to
+21 readasfollows:
+22 (c)(1) NotwithstandingparagraphV,agrouphostshallbepaidforitssurplusgeneration
+23 at the end of each billing cycle at rates consistent with the credit the group host receives relative to
+24 its own net metering under either subparagraph IV(a) or (b) or alternative tariffs that may be
+25 applicable pursuant to paragraph XVI. Alternatively, a group host may elect to receive credits on
+26 thecustomer electric bill for each member and thehost, withthe utilitybeing allowed the most cost-
+27 effectivemethodofdoingsoaccordingtoanamountorpercentagespecifiedforeachmemberonPUC
+28 form 909.09 (Application to Register or Re-register as a Host), along with a 3 cent per kWh addition
+29 from July 1, 2019 through July 1, 2021 and a 2.5 cent per kWh addition thereafter for low-moderate
+30 income community solar projects, as defined in RSA 362-F:2, X-a, and a 2.5 cent per kWh
+31 addition for new agrivoltaics projects, as defined in 362-F:2, XVII, which are eligible for
+32 net metering. The cent per kWh addition to the credit provided to any particular low-moderate
+33 income community solar project shall be in the amount in effect on the date that the commission
+34 issues a group host registration number for that project. The amount of the cent per kWh addition
+35 shall be grandfathered in accordance with the grandfathering provisions of the net metering tariff
+36 for customer-generators applicable to the project as in effect on the date the commission issues the
+37 projectagrouphostregistrationnumber.
+
+SB92-FN-ASINTRODUCED
+-Page4-
+1 9 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0253
+Revised12/30/2026
+SB 92-FN- Fiscal Note
+Bill As Introduced
+AN ACT relative to the regulation and taxation of agrivoltaics.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 IndeterminableIncrease-State'sElectricityCosts
+GeneralFund,EducationTrustFund,HighwayFund,andVariousAgency
+FundingSource(s)
+Funds
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 IndeterminableIncrease
+LocalRevenue $0 IndeterminableDecrease
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+This bill defines agrivoltaics, which combines agricultural production and solar energy generation on
+agriculturalland,andestablishesprovisions relativetomunicipalplanningandzoning,propertytaxation,and
+netmeteringcompensation.
+The Department of Energy states this bill provides an additional 2.5 cents per kilowatt-hour in net metering
+compensationforeligiblenewagrivoltaicprojects.Theadditionalcompensationpaidbyelectricutilitieswould
+
+be recovered from ratepayers, including state, county, and local governments. The State accounts for
+approximately 1 percent of electricity sold in New Hampshire. The fiscal impact is indeterminable as the
+number of qualifying projects and the amount of electricity eligible for the additional compensation are
+unknown.
+Thisbillalsoallowsmunicipalitiestoreducethelandusechangetaxratebelowthecurrent10percentratefor
+qualifying land and adopt a property tax exemption for agrivoltaic facilities and related improvements.
+Municipalities electing to reduce the land use change tax rate may experience an indeterminable decrease in
+local revenue. Municipalities adopting a property tax exemption may shift the property tax burden to other
+taxpayers.
+ItisassumedanyfiscalimpactwouldoccurafterFY2027.
+SOURCE(S)
+DepartmentofEnergy

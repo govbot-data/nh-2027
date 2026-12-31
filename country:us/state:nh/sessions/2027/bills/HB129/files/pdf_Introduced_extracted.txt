@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB129 -ASINTRODUCED
+2027SESSION
+27-0541
+05/07
+129
+HOUSEBILL
+ANACT relative to amendment of contracts between health carriers and participating
+providersorfacilities.
+SPONSORS: Rep.Hunt,Ches.14
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires health carriers to provide advance notice to participating providers or facilities
+before making certain contract changes and limits the number of times such changes may be made
+inayear.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB129-ASINTRODUCED
+27-0541
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to amendment of contracts between health carriers and participating
+providersorfacilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subparagraph; Managed Care Law; Provider Contract Standards. Amend RSA 420-J:8,
+2 VIIIbyinsertingaftersubparagraph(f)thefollowingnewsubparagraph:
+3 (g)(1) A health carrier shall provide a participating provider or facility with 60 days
+4 notice of a proposed change to a contract, including any attachment, exhibit, and provider manual,
+5 only 4 times per calendar year effective on January 1, April 1, July 1, and October 1, except that at
+6 anytime:
+7 (A) The carrier and the participating provider or facility may mutually agree to
+8 waivethe60-daynoticerequirement;
+9 (B) Acarrier mayfileanotice of aproposed change inresponsetoa requirement
+10 ofthestateorfederalgovernment;or
+11 (C) A carrier may file a notice of a proposed change due to a change in current
+12 proceduralterminologycodesusedbytheAmericanMedicalAssociation.
+13 (2) Aspartof thenoticerequirementunderthis subparagraph,ahealthcarrier shall
+14 provide to the participating provider or facility, printed or electronically, a copy of the contract,
+15 including any attachment, exhibit, and provider manual, without the changes and a copy of the
+16 revisedcontract, attachment,exhibit, and/orprovider manualwithchangesindicated byunderlining
+17 andboldingaddedlanguageandbyvisuallystrikingthroughdeletedlanguage.
+18 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

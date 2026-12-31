@@ -1,0 +1,60 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB79 -ASINTRODUCED
+2027SESSION
+27-0143
+06/09
+79
+HOUSEBILL
+ANACT prohibitingthehuntingofcoyoteduringpup-rearingseason.
+SPONSORS: Rep. C. Harvey, Ches. 6; Rep. N. Germana, Ches. 15; Rep. Horrigan, Straf. 10;
+Sen. Watters, Dist 4; Rep. Burroughs, Carr. 2; Rep. Bixby, Straf. 13; Rep. Gruber,
+Ches.9;Rep.D.Fox,Ches.2
+COMMITTEE: FishandGameandMarineResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillprohibitsthehuntingandtakingofcoyoteduringcoyotepup-rearingseason.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB79-ASINTRODUCED
+27-0143
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT prohibitingthehuntingofcoyoteduringpup-rearingseason.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Coyote; Closed Season. Amend RSA 208 by inserting after section 1-e the
+2 followingnewsection:
+3 208:1-f Coyote;ClosedSeason.
+4 I. The executive director of the fish and game department with the consent of the fish and
+5 game commission is hereby authorized to establish a season to coincide with critical coyote pup-
+6 rearing season when it shall be unlawful to hunt, take, or attempt to take coyote (Canis latrans) in
+7 thisstate.
+8 II. The executive director of the fish and game department with the consent of the fish and
+9 game commission shall establish the season under paragraph I to protect coyote during the pup-
+10 rearing period, when adult coyotes are actively provisioning dependent young as determined by New
+11 Hampshirewildlifebiologists.
+12 III. TheprovisionsofparagraphIshallnotapplyto:
+13 (a) The taking of coyote by a landowner, or a person authorized in writing by the
+14 landowner, actively engaged in the protection of livestock, poultry, or crops on the landowner’s
+15 property,subjecttoreportingrequirementsestablishedbytheexecutivedirector.
+16 (b) The taking of coyote by a conservation officer or other law enforcement officer in the
+17 performanceofofficialduties.
+18 (c) The taking of coyote pursuant to a depredation permit issued by the executive
+19 directorunderexistingauthority.
+20 IV. A person who violates paragraph I shall be guilty of a violation for a first offense and a
+21 misdemeanorforanysubsequentoffense.
+22 V. The executive director may adopt rules under RSA 541-A to implement this section,
+23 includingreportingrequirementsfortakingsunderparagraphIII(a).
+24 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

@@ -1,0 +1,110 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB62-ASINTRODUCED
+2027SESSION
+27-0261
+12/08
+62
+SENATEBILL
+ANACT requiring the department of education to provide access to information and
+resourcesrelatedtowatersafetyeducationandswimminginstruction.
+SPONSORS: Sen. Abbas, Dist 22; Sen. Altschiller, Dist 24; Sen. Creighton, Dist 8; Sen.
+McLaughlin, Dist 9; Sen. Prentiss, Dist 5; Sen. Watters, Dist 4; Rep. Ball, Rock.
+25
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires the department of education to identify existing informational materials and
+resources regarding water safety education and age-appropriate swimming instruction, and to make
+suchmaterialsandresourceselectronicallyavailable.
+II. Requires each school district and chartered public school to provide electronic access to such
+materialsandresourceswhichhavebeenmadeavailablebythedepartment.
+III. Defineswatersafetyeducation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB62-ASINTRODUCED
+27-0261
+12/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring the department of education to provide access to information and
+resourcesrelatedtowatersafetyeducationandswimminginstruction.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Statement of Purpose. This purpose of this act is to reduce childhood drowning by improving
+2 access to water safety information and resources for age-appropriate swimming instruction, a need
+3 highlighted by the advocacy of Every Child a Swimmer. It uses existing state and school
+4 communicationchannelstoconnectNewHampshirefamilieswiththeseresources.
+5 2 New Section; Health and Sanitation; School Health Services; Informational Materials
+6 RegardingWaterSafety. AmendRSA200byinsertingaftersection40-ethefollowingnewsection:
+7 200:40-f InformationalMaterialsRegardingWaterSafety.
+8 I. For the purposes of this section, "water safety education" means age-appropriate
+9 educationintendedto:
+10 (a) Promotesafetyin,on,andaroundbodiesofwater;and
+11 (b) Reducetherisksofinjuryordrowning.
+12 II. The department of education shall identify existing informational materials and
+13 resourcesregardingwatersafetyeducationandage-appropriateswimminginstructionandshall:
+14 (a) Make such materials and resources electronically available by posting on the
+15 departmentofeducation'sInternetwebsite;or
+16 (b) Provideaccesstosuchmaterialsandresourceswhicharemadeavailableby:
+17 (1) Federal,state,orlocalgovernmentalentities;
+18 (2) Nonprofitorganizations;or
+19 (3) Anyotherentitiesasthedepartmentdeterminestobeappropriate.
+20 III. Suchinformationalmaterialsandresourcesshallincludethefollowing,eitherdirectlyor
+21 throughlinkstoexistingresources:
+22 (a) Information regarding water safety and the role of water safety education and
+23 swimminginstructioninreducingtheriskofinjuryordrowning;and
+24 (b) Information or existing resources that may assist parents and guardians in locating
+25 age-appropriate water safety education and swimming instruction, including free or reduced-cost
+26 opportunitieswhereavailable.
+27 IV. Upon theinitial enrollment of astudent, each school district and chartered public school
+28 shall provide the student’s parent or guardian, or the student if the student is 18 years of age or
+29 older, with electronic access to the information made available by the department pursuant to
+30 paragraph II. The manner in which electronic access is provided shall be determined by the school
+
+SB62-ASINTRODUCED
+-Page2-
+1 district or chartered public school, and may include incorporation into existing electronic enrollment
+2 materials, posting on an existing school or district website, or another electronic communication
+3 method.
+4 V.(a) Nothinginthissectionshallrequirethedistributionofprintedmaterials.
+5 (b) Nothing in this section shall be construed to require a school district, chartered
+6 publicschool,orpublicschoolto:
+7 (1) Providewatersafetyeducationcoursesorswimminglessons;
+8 (2) Addtoormodifyitscurriculum;
+9 (3) Hire or train personnel for purposes of providing water safety education or
+10 swimminginstruction;
+11 (4) Provide transportation for a student to attend water safety education courses or
+12 swimminglessons;
+13 (5) Excuse a student from any portion of the school day to attend water safety
+14 educationcoursesorswimminglessons;
+15 (6) Contract with, certify, approve, endorse, investigate, or verify any provider of
+16 watersafetyeducationorswimminginstruction;
+17 (7) Create, maintain, or periodically update a list or directory of water safety
+18 educationorswimminginstructionproviders;
+19 (8) Collect or report data regarding student participation in water safety education
+20 coursesorswimminglessons;
+21 (9) Obtain an acknowledgment, certification, or other documentation from a parent,
+22 guardian, student, or provider concerning receipt of the information or participation in water safety
+23 educationorswimminginstruction;
+24 (10) Establish or administer a new water safety or swimming instruction program;
+25 or
+26 (11) Make any expenditure other than any incidental administrative cost associated
+27 with providing electronic access to information through an existing enrollment or communication
+28 process.
+29 (c) Nothing in this section shall be construed as an endorsement by the state, the
+30 departmentofeducation,aschooldistrict,charteredpublicschool,orpublicschoolofanythird-party
+31 water safety education course, swimming instruction program, organization, or provider referenced
+32 throughinformationalresourcesmadeavailablepursuanttothissection.
+33 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

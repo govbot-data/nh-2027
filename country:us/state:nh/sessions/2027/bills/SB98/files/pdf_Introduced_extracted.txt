@@ -1,0 +1,346 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB98-FN-ASINTRODUCED
+2027SESSION
+27-0889
+02/09
+98-FN
+SENATEBILL
+ANACT establishing automatic voter registration and establishing procedures for the
+transmissionofvoterregistrationdata.
+SPONSORS: Sen. Telerski, Dist 13; Sen. Bell, Dist 18; Sen. Fenton, Dist 10; Sen. Harned, Dist
+7; Sen. McLaughlin, Dist 9; Sen. Reardon, Dist 15; Rep. Lane, Merr. 16; Rep.
+Muirhead, Graf. 12; Rep. Johnson, Straf. 11; Rep. Darby, Hills. 11; Rep. Shams,
+Hills.11
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Establishes automatic voter registration at the division of motor vehicles for individuals who
+areeligibletoregisterandprovidesanoptionforindividualstodecline.
+II. Establishes procedures for the secure, electronic transmission of voter registration data to be
+uploadedtothestatewidecentralizedvoterregistrationdatabase.
+III. Establishesdataprivacyandsecuritymeasuresforvoterregistrationdata.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB98-FN-ASINTRODUCED
+27-0889
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing automatic voter registration and establishing procedures for the
+transmissionofvoterregistrationdata.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Secure Automatic Voter Registration. Amend RSA 654 by inserting after
+2 section15thefollowingnewsubdivision:
+3 SecureAutomaticRegistrationVoterRegistration
+4 654:15-a VoterRegistrationattheDivisionofMotorVehicles.
+5 I. Inthissection:
+6 (a) "Covered transaction" means an application for the issuance, renewal, or
+7 replacement of a driver's license issued under RSA 263 or a non-driver's picture identification card
+8 issued under RSA 260:21, RSA 260:21-a, or RSA 260:21-b, or a change of name or address on a
+9 driver's license or non-driver's picture identification card, whether conducted in person or
+10 electronically.
+11 (b) "Citizenshipdocument"meansadocumentpresentedtothedivisionofmotorvehicles
+12 in the course of a covered transaction that demonstrates United States citizenship including a
+13 United States passport or passport card, excluding a United States national passport or passport
+14 card, a birth certificate issued by a United States state or territory, a certificate of naturalization, a
+15 certificate of citizenship, a consular report of birth abroad, or any other document designated by the
+16 secretary of state by rule, in consultation with the commissioner of the department of safety, as
+17 demonstratingUnitedStatescitizenship.
+18 (c) "Noncitizen document" means a document presented to the division of motor vehicles
+19 in the course of a covered transaction that demonstrates that the applicant is not a United States
+20 citizen, including a permanent resident card, an employment authorization document, foreign
+21 passport bearing a current United States visa, or any other document designated by the secretary of
+22 state by rule, in consultation with the commissioner of the department of safety, as demonstrating
+23 thatthepersonisnotaUnitedStatescitizen.
+24 (d) "Electronic record" means the information transmitted by the division of motor
+25 vehiclestothesecretaryofstateunderparagraphIII.
+26 (e) "Voter database" means the statewide centralized voter registration database
+27 establishedunderRSA654:45.
+28 (f) "Supervisors of the checklist" shall, consistent with RSA 652:15, include any board of
+29 registrars or similar body performing the functions of registering voters and correcting the checklist
+30 incities.
+
+SB98-FN-ASINTRODUCED
+-Page2-
+1 II.(a) If an applicant presents a citizenship document in the course of a covered transaction,
+2 the division of motor vehicles shall confirm in its records that the applicant satisfies the citizenship
+3 requirementforvoterregistration.
+4 (b) If the records division of the division of motor vehicles clearly demonstrates that an
+5 applicant presented a citizenship document in a prior transaction, the applicant shall be treated as
+6 havingpresentedacitizenshipdocumentinthecourseofacoveredtransaction.
+7 (c) If an applicant presents a noncitizen document in the course of the covered
+8 transaction, the division of motor vehicles shall not offer the applicant the opportunity to register to
+9 voteunderthissectionandshallnottransmitanelectronicrecordfortheapplicant.
+10 (d) Ifsubparagraphs (a),(b), and(c) donot apply,thedivisionof motorvehicles shall not
+11 offer the applicant the opportunity to register to vote under this section and shall not transmit an
+12 electronicrecordfortheapplicant.
+13 (e) If any information was recorded in a prior transaction indicating that the applicant
+14 was not a United States citizen, such information shall not, by itself, prevent the applicant from
+15 proceeding under subparagraphs (a) or (b). When an applicant presents a citizenship document,
+16 including a certificate of naturalization, the division of motor vehicles shall update any records of
+17 citizenshipstatusmaintainedtoreflecttheapplicant'scitizenshipstatus.
+18 III.(a) At least one time each business day, the division of motor vehicles shall transmit to
+19 the secretary of state, by secure electronic transmission and in a format agreed upon by the
+20 commissionerofthedepartmentofsafetyandthesecretaryofstatethatcanbeuploadedtothevoter
+21 database,anelectronicrecordforeachapplicantwho:
+22 (1) Is confirmed as satisfying the citizenship requirement in subparagraph II(a) or
+23 II(b);and
+24 (2) Isorwillbeatleast18yearsofageonthedayofthenextelection.
+25 (b) Theelectronicrecordshallcontaintheapplicant'sfulllegalname,dateofbirth,place
+26 of birth, if available, domicile address, mailing address, if different, driver's license or nondriver's
+27 identification card number, signature image, the date of the covered transaction, and whether the
+28 applicant'scitizenshipwasconfirmedundersubparagraphII(a)orII(b).
+29 (c) Electronic records transmitted under this section shall be used solely for voter
+30 registration and list maintenance as provided in this chapter. Such records shall not be used or
+31 transferredtocreateorenhanceafederalidentificationdatabase.
+32 (d) The agreement between the commissioner of the department of safety and the
+33 secretary of state as required by RSA 654:45, IV(b) shall be amended to include the services
+34 necessarytoimplementthissection.
+35 IV.(a) Within one business day of receiving the electronic record, the secretary of state shall
+36 determine whether the applicant is already registered to vote in New Hampshire, whether records
+37 available to the secretary of state indicate that the applicant is disqualified due to a criminal
+
+SB98-FN-ASINTRODUCED
+-Page3-
+1 convictionpursuanttoRSA654:5orRSA654:6,orwhethertheapplicantisaparticipantintheNew
+2 Hampshire address confidentiality program established in RSA 7:41 through RSA 7:48. The
+3 secretary of state shall not forward the records of participants in the New Hampshire address
+4 confidentialityprogram.
+5 (b) If the applicant is not registered to vote in New Hampshire and is not disqualified,
+6 the secretary of state shall forward the electronic record to the city or town clerk or supervisors of
+7 the checklist of the town or ward of the applicant's domicile address. At their next session, the
+8 supervisorsshalladdtheapplicant'snametothechecklist.
+9 (c) If the applicant is registered to vote in a different town or ward in New Hampshire
+10 than the domicile address provided to the division of motor vehicles, the secretary of state shall
+11 forwardtheelectronicrecordtothesupervisorsofthechecklistofthetownorwardoftheapplicant's
+12 domicile address, who at the next session, shall process the record as a transfer of the applicant's
+13 registration, and shall notify the supervisors of the checklist of the town or ward of the applicant's
+14 prior registration, who shall promptly remove the applicant's name from their checklist. A transfer
+15 underthissubparagraphshallnotchangetheperson'spartyaffiliation.
+16 (d) IftheapplicantisregisteredtovoteinthesametownorwardinNewHampshirebut
+17 at a different address than the domicile address provided to the division of motor vehicles, or if only
+18 the person's name has changed, the secretary of state shall forward the electronic record to the
+19 supervisors of the checklist of that town or ward, who, at their next session, shall update the
+20 person's registration. An update under this subparagraph shall not change the person's party
+21 affiliation.
+22 (e) For purposes of RSA 654:12, the electronic record shall constitute proof of the
+23 applicant's age, domicile, and identity, and, if the applicant's citizenship was confirmed under
+24 subparagraphII(a)orII(b),proofoftheapplicant'scitizenship.
+25 (f) The supervisors of the checklist shall not deny registration on the basis that an
+26 electronic record does not include information other than the information required by subparagraph
+27 III(b). If an electronic record does not contain additional information for registration, the
+28 supervisors shall add the applicant's name to the checklist, request the additional information from
+29 theapplicantbymail,andaddtheadditionalinformationuponreceiptoftheinformation.
+30 (g) Ifthesupervisorsofthechecklistdeterminethatanapplicantisnotqualifiedtovote,
+31 theyshallnotifytheapplicantinwritingofthedeterminationandthereasonsforit.
+32 (h) No additional application, signature other than the signature included in the
+33 electronic record under paragraph III, or appearance by the applicant shall be required for the
+34 supervisorsofthechecklisttouseanelectronicrecordunderthissection.
+35 (i) A registration under this section shall be effective on the date the supervisors of the
+36 checklistaddtheapplicant'snametothechecklist.
+37 V.(a) Upon the addition of an applicant's name to the checklist under paragraph IV, the
+
+SB98-FN-ASINTRODUCED
+-Page4-
+1 secretary of state, on behalf of the supervisors of the checklist, shall send the person by
+2 nonforwardablemailanoticeinaformprescribedbythesecretaryofstate. Thenoticeshallinclude:
+3 (1) A statement that the person has been registered to vote and the person's town or
+4 ward,andpollinglocation.
+5 (2) The qualifications for voting set forth in 654:7, I, the penalties for registering to
+6 vote if not qualified, and a statement that if the person is not qualified to vote, the person shall
+7 declineregistrationusingthereturnform.
+8 (3) Instructionsfordecliningregistration.
+9 (4) A statement that if the person declines registration, that fact will remain
+10 confidential and that information shall only be used to process the declination and for reporting
+11 election administration statistics, and that the office at which the person's covered transaction
+12 occurred will remain confidential and shall only be used for reporting election administration
+13 statistics.
+14 (5) A statement that the person has been registered as an undeclared voter, an
+15 opportunity to select a party affiliation using the return form, an explanation that an undeclared
+16 voter may choose to vote the ballot of any party at a primary election and may thereafter register
+17 onceagainasanundeclaredvoter,asprovidedinRSA654:34,II(b).
+18 (6) Information on how to participate in the New Hampshire address confidentiality
+19 programestablishedinRSA7:41throughRSA7:48.
+20 (7) Instructionsforcorrectingtheperson'sregistrationinformation.
+21 (b) The notice shall be accompanied by a postage prepaid return form, addressed to the
+22 secretaryofstate,bywhichthepersonmaydeclineregistrationorselectapartyaffiliation.
+23 (c) If thepersonreturnstheform declines registration, thesecretaryof stateshall notify
+24 the supervisors of the checklist, who shall cancel the person's registration, and the person shall be
+25 deemed to have never registered. If the person voted in an election after being registered under this
+26 sectionandbeforetheformisreturned,thedeclinationshallhavenoeffect.
+27 (d) If the person returns the form and selects a party affiliation, the supervisors of the
+28 checklist shall register the person's party membership under RSA 654:15. A party selection under
+29 this subparagraph shall be part of the person's initial registration and shall not be considered an
+30 affiliation or change of party affiliation under RSA 654:34 or RSA 654:34-a, regardless of when the
+31 form is received. The voter's party affiliation shall be effective as of the date the supervisors add
+32 theirnametothechecklist.
+33 (e) A returned form on whichthe person neither declines registration nor selects a party
+34 affiliationshallhavenoeffect.
+35 (f) If notice is returned as undeliverable, the secretary of state shall notify the
+36 supervisorsofthechecklist,whoshallproceedasprovidedinRSA654:44.
+37 (g) Informationrelatingtoaperson'sdeclinationofregistrationshallnotbeusedforany
+
+SB98-FN-ASINTRODUCED
+-Page5-
+1 purposeexceptfortheprocessingofthedeclinationandreportingelectionadministrationstatistics.
+2 VI. Following the update or transfer of a registration under paragraph IV(c) or IV(d), the
+3 secretary of state, on behalf of the supervisors of the checklist, shall send the person by forwardable
+4 mail a notice of the change, with a postage prepaid return form by which the person may verify or
+5 correct the information. If the person indicates that the change was made in error, the secretary of
+6 state shall coordinate with the supervisors of the checklist to promptly correct the person's
+7 registration.
+8 VII.(a) Anelectronicrecordreceivedafterthefinalsessionofthesupervisorsofthechecklist
+9 before an election shall be held and processed under paragraph IV at the first session of the
+10 supervisorsofthechecklistfollowingthatelection.
+11 (b) Nothing in this paragraph shall limit a person's ability to register to vote at the
+12 polling location on election day or to register with the supervisors of the checklist as otherwise
+13 providedinthischapter.
+14 VIII.(a) A registration processed under this section shall be presumed to have been officially
+15 authorizedbythestate. Apersonwhoisnotqualifiedtovotebutwhobecomesregisteredunderthis
+16 section and votes or attempts to vote shall not be subject to any penalty under RSA 659:34, I(a) or
+17 I(e) unless the person knowingly or purposely took voluntary action to register to vote or to vote
+18 knowingthepersonisnotqualifiedtovote.
+19 (b) Thisparagraphshallnotapplytoapersonwhoknowinglyorpurposelymakesafalse
+20 claimofUnitedStatescitizenship.
+21 (c) If the supervisors of the checklist determine that a person registered under this
+22 section is not qualified to vote, they shall cancel the person's registration, and the person shall be
+23 deemednevertohaveregistered.
+24 IX. Records and information created under this section, including a person's declination of
+25 registration and the office at which a person's covered transaction occurred shall be treated as
+26 information contained in the voter database for purposes of RSA 654:45, VI, whether or not the
+27 person'sinformationisenteredintothevoterdatabase.
+28 X.(a) The secretary of state shall establish technological security requirements for the
+29 transmission of information under this section. The division of motor vehicles shall not begin
+30 transmittingelectronicrecordsuntilitcomplieswithsuchrequirements.
+31 (b) Before electronic records are transmitted under this section, the secretary of state
+32 and the commissioner of the department of safety shall jointly audit the systems established under
+33 this section for accuracy and data quality, including the accurate exclusion of applicants who have
+34 presented noncitizen documents, and shall certify the results of the audit to the chairpersons of the
+35 house and senate standing committees with jurisdiction over election law. Following
+36 implementation, the secretary of state and the commissioner of the department of safety, shall
+37 conductregularauditsandrandomchecksofsuchsystems.
+
+SB98-FN-ASINTRODUCED
+-Page6-
+1 (c) On or before January 15 of each year, the secretary of state shall submit to the
+2 governor, the speaker of the house of representatives, the president of the senate, and the
+3 chairpersons of the house and senate standing committees with jurisdiction over election law, and
+4 shall make publicly available, a report on the implementation of this section during the prior
+5 calendar year. The report shall include the number of electronic records transmitted, the number of
+6 personsnewlyregistered,thenumberofregistrationsupdatedortransferredbrokendownbytypeof
+7 update,thenumberofpersonswhodeclinedregistration,thenumberofpersonswhoselectedaparty
+8 affiliation on the return form, and information on the implementation of audits and security
+9 protocols. Such information shall be reported by source agency and by the age of the persons
+10 included. Thereportshallnotincludeanypersonallyidentifiableinformation.
+11 (d) The secretary of state and the commissioner of the department of safety may adopt
+12 rulespursuanttoRSA541-A,asnecessarytoimplementthissection.
+13 XI. Nothinginthissectionshallbeconstruedto:
+14 (a) ChangethequalificationsforvotingestablishedinRSA654:7,I;
+15 (b) Create additional requirements for voter registration or limit any method of proving
+16 qualificationsavailableunderRSA654:12oranyotherstatute;or
+17 (c) Limit registration at the polling location under RSA 654:7-a or registration with the
+18 townorcityclerkorthesupervisorsofthechecklistunderthischapter.
+19 XII.(a) The secretary of state may designate a state agency that, in the course of providing
+20 services, collects the name, date of birth, and domicile address of its clients and verifies their United
+21 States citizenship by document or database verification sufficient to satisfy the standards of
+22 paragraphII,totransmitelectronicrecordsforvoterregistrationunderthissection.
+23 (b) Adesignationunderthisparagraphshallbemadebywrittenagreementbetweenthe
+24 secretary of state and the head of a designated agency. No designated agency shall begin
+25 transmitting electronic records until it complies with the security requirements established under
+26 paragraphX.
+27 (c) Electronic records received from a designated agency shall be processed under
+28 paragraphsIVthroughXasifreceivedbythedivisionofmotorvehicles,subjecttoanymodifications
+29 necessaryrequiredbylaw.
+30 (d) An agency shall not begin verifying citizenship in the course of providing services for
+31 thesolepurposeoftransmittingelectronicrecordsunderthisparagraph.
+32 2 New Paragraph; Voter Registration Form. Amend RSA 654:7 by inserting after paragraph III
+33 thefollowingnewparagraph:
+34 IV. An electronic record transmitted under RSA 654:15-a shall be deemed a completed voter
+35 registration form under paragraph III, and the applicant shall not be required to complete or sign a
+36 separateform.
+37 3 New Paragraph; Determining Applicant Qualifications. Amend RSA 654:12 by inserting after
+
+SB98-FN-ASINTRODUCED
+-Page7-
+1 paragraphVIthefollowingnewparagraph:
+2 VII. An electronic record processed under RSA 654:15-a shall satisfy the requirements of
+3 thissectiontotheextendprovidedinRSA654:15-a,IV(e). Informationinthevoterdatabasederived
+4 from a covered transaction under RSA 654:15-a may be used to provide proof of qualifications under
+5 paragraphVI,includingatthepollingplaceonthedayoftheelection.
+6 4 PartyRegistration. AmendRSA654:15toreadasfollows:
+7 654:15 Party Registration. Whenever names are added to the checklist the supervisors shall
+8 register the party membership of the voter if he desires such membership registered, including a
+9 party selection made pursuant to RSA 654:5-a, V. The party membership of each voter may be
+10 registered by writing in ink, printing, or rubber stamping after the name of such voter the first 3
+11 lettersofthenameofthepartywithwhichheregisters.
+12 5 New Paragraph; Change of Registration. Amend RSA 654:34 by inserting after paragraph V
+13 thefollowingnewparagraph:
+14 VI. Paragraph IV shall not apply to voters newly registered under RSA 654:15-a, who have
+15 selectedapartyaffiliationasprovidedinRSA654:15-a,V(d).
+16 6 ChangeofPartyAffiliation. AmendRSA654:34-a,IIItoreadasfollows:
+17 III. No application for a change of party affiliation shall be accepted on the day of a primary
+18 election,exceptasprovidedinRSA654:34,IandII. ApartyselectionmadeunderRSA654:15-a,
+19 V(d)shallnotbeconsideredanapplicationforachangeofpartyaffiliation.
+20 7 ReportsofChangeofAddress. AmendRSA654:36-btoreadasfollows:
+21 654:36-b Reports of Change of Address. If the supervisors of the checklist receive a report from
+22 the United States Postal Service or the department of safety directly or as communicated by the
+23 secretary of state through the centralized voter registration database that a voter has permanently
+24 changed his or her address to another town, city, or state, they shall strike that name from the
+25 checklistat thenext sessionfor thecorrectionofthechecklist. Thesupervisors of thechecklist shall
+26 retain the report in accordance with RSA 33-A:3-a. As an alternative, the supervisors of the
+27 checklist may first send a 30-day notice letter and then shall remove the name from the checklist if
+28 the voter does not respond to that notice as set forth in RSA 654:44. An electronic record
+29 transmitted under RSA 654:15-a indicating that a voter has changed his or her domicile
+30 address to another town or ward in New Hampshire shall be processed as a transfer as
+31 providedinRSA654:15-a,VI.
+32 8 AnnualVerification. AmendRSA654:39,IVtoreadasfollows:
+33 IV. For the purpose of this section, a person shall be deemed reregistered and need not
+34 appearbeforethesupervisorsif:
+35 (a) Thepersonvotedinanyelectionwithinthe5yearsimmediatelyprecedinganannual
+36 verification;[or]
+37 (b) Thepersonhasbeenaddedtothechecklistsincethelaststategeneralelection[.];or
+
+SB98-FN-ASINTRODUCED
+-Page8-
+1 (c) Thepersoncompletedacoveredtransaction,asdefinedinRSA654:15-a,I(a),
+2 since the last state general election, and the domicile address provided in that transaction
+3 isthesameastheperson'sdomicileaddressonthechecklist.
+4 9 RecordsandCertification. AmendRSA260:14,III-ftoreadasfollows:
+5 III-f. Motorvehiclerecordsrelevanttovoterregistrationshallbeprovidedtothesecretaryof
+6 state pursuant to RSA 654:45 and RSA 654:15-a. These records may be further transferred by the
+7 secretary of state or otherwise made available by the secretary of state to city or town clerks,
+8 supervisorsofthechecklist,orotherelectionofficialsforpurposesofvoterregistration.
+9 10 Implementation.
+10 Thesecretaryofstateandthecommissionerofthedepartmentofsafetyshalljointlydevelopand
+11 implement the systems necessary to carry out RSA 654:15-a as inserted by section 1 of this act.
+12 Upon completion of the audit required by RSA 654:15-a, X(b), the secretary of state shall certify to
+13 the governor, the speaker of the house of representatives, and the president of the senate that such
+14 systemsareoperational.
+15 11 EffectiveDate. ThisactshalltakeeffectJuly1,2029.
+
+27-0889
+12/18/2026
+SB 98-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing automatic voter registration and establishing procedures for
+the transmission of voter registration data.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/16/2026.
+Duetotimeconstraints,afiscalnoteisunabletobeprovidedforthisbillatthistime. Oncefinalized,thefiscal
+notewillbeforwardedtotheSenateClerk'sOffice.

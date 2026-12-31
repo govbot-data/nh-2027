@@ -1,0 +1,146 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB111-FN-ASINTRODUCED
+2027SESSION
+27-0271
+07/05
+111-FN
+SENATEBILL
+ANACT establishing a program to provide books to young children and making an
+appropriationtherefor.
+SPONSORS: Sen. Abbas, Dist 22; Sen. Altschiller, Dist 24; Sen. Birdsell, Dist 19; Sen. Carson,
+Dist 14; Sen. Fenton, Dist 10; Sen. Gannon, Dist 23; Sen. Pearl, Dist 17; Sen.
+Watters,Dist4
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a program, in partnership with the Dollywood Foundation, to provide high-
+quality, age-appropriate books to children at no cost to their families and makes an appropriation to
+thedepartmentofeducationforthispurpose.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB111-FN-ASINTRODUCED
+27-0271
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing a program to provide books to young children and making an
+appropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 StatementofPurpose. Thegeneralcourtherebyrecognizesthat:
+2 I. Dolly Parton's Imagination Library is a nationally recognized early childhood book-gifting
+3 program that mails high-quality, age-appropriate books each month to enrolled children from birth
+4 to age 5, at no cost to their families and regardless of family income. The program has served
+5 children for more than 30 years and is active in communities across all 50 states, with 22 states
+6 establishingstatewideprogramssupportedbypublicfunding.
+7 II. The first 5 years of a child's life are critical to brain and language development, and
+8 access to books in the home and regular shared reading help build the foundation for early literacy
+9 and school readiness. It is the intent of the state of New Hampshire to invest in its youngest
+10 children by establishing the New Hampshire Imagination Library Program and supporting its
+11 expansionthroughoutthestate.
+12 2 New Section; New Hampshire Imagination Library Program. Amend RSA 21-N by inserting
+13 aftersection14thefollowingnewsection:
+14 21-N:15 NewHampshireImaginationLibraryProgram.
+15 I. Inthissection:
+16 (a) "Department"meansthedepartmentofeducation.
+17 (b) "Eligible child" means a child from birth to 5 years of age who is a resident of New
+18 Hampshire.
+19 (c) "Local affiliate" means a local 501(c)(3) nonprofit organization, school district,
+20 municipality, or public library that has entered into a coverage agreement with the Dollywood
+21 Foundationtooperatetheprogramwithinadesignatedgeographicservicearea.
+22 II.(a) There is hereby established the New Hampshire imagination library program under
+23 the department of education. The purpose of the program shall be to provide high-quality, age-
+24 appropriate books to children from birth to age 5 at no cost to their families. The program shall be
+25 implementedthroughalogisticalpartnershipwiththeDollywoodFoundation.
+26 (b) The department shall ensure that the administration, contract oversight, and
+27 verification duties required by this section are conducted within the department's existing personnel
+28 headcount. No new, permanent, temporary, or contracted personnel positions shall be authorized to
+29 administerthisprogram.
+30 III. TheDollywoodFoundationshall:
+
+SB111-FN-ASINTRODUCED
+-Page2-
+1 (a) Managethedailyoperationsoftheprogramandserveasitsprimaryadministrator.
+2 (b) Provide a state-matching grant of 50 percent of the wholesale costs of books and
+3 shipping for all eligible children enrolled in the program through approved local affiliates, subject to
+4 theavailabilityofappropriatedfunds.
+5 (c) Assist local affiliates in meeting their 50 percent local cost-matching requirements
+6 through localized private fundraising, corporate partnerships, and philanthropic grant-seeking
+7 efforts.
+8 (d) Develop and execute a comprehensive, statewide marketing and public awareness
+9 plantomaximizeenrollmentofeligiblechildren.
+10 IV. Toqualifyforstatematchingfundsunderthissection,alocalaffiliateshall:
+11 (a) MaintainavalidoperatingagreementwiththeDollywoodFoundation.
+12 (b) Manage the local enrollment database and coordinate community-level signup
+13 efforts.
+14 V. ByJanuary15ofeachyear,thecommissionerofthedepartment,incoordinationwiththe
+15 Dollywood Foundation, shall submit an annual report to the governor, the president of the senate,
+16 the speaker of the house of representatives, and the chairpersons of house and senate committees
+17 withjurisdictionovereducationpolicyandeducationfinance. Thereportshallinclude:
+18 (a) The total number of children enrolled in the program, broken down by county and
+19 municipality.
+20 (b) Thetotalnumberofbooksdistributedduringtheprecedingcalendaryear.
+21 (c) A statement of all state and private funds expended, verifying that the 50 percent
+22 localmatchingrequirementhasbeenmet.
+23 3 Appropriation;DepartmentofEducation.
+24 I. The sum of $500,000 is hereby appropriated to the department of education for the fiscal
+25 year ending June 30, 2028, for the purpose of providing matching state funds for the New
+26 Hampshire imagination library program established in RSA 21-N:15. The governor is authorized to
+27 drawawarrantforsaidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+28 II. The sum of $500,000 is hereby appropriated to the department of education for the fiscal
+29 year ending June 30, 2029, for the purpose of providing matching state funds for the New
+30 Hampshire imagination library program established in RSA 21-N:15. The governor is authorized to
+31 drawawarrantforsaidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+32 III. Theappropriations madeunderthis sectionshall not betransferred orexpended for any
+33 otherpurpose.
+34 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0271
+12/10/2026
+SB 111-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a program to provide books to young children and making an
+appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures and local school district revenue. This bill also provides an
+appropriationtocoveranticipatedexpenditures.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $500,000 $500,000 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $500,000 $500,000 $0
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 IndeterminableIncrease $0
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+ThisbillestablishestheNew HampshireImaginationLibraryProgramunder theDepartmentofEducationto
+be implemented through a partnership with the Dollywood Foundation. The bill expressly prohibits new
+permanent, temporary, or contracted positions for program administration, requiring the Department to
+absorb its new administrative, contract oversight, verification, and annual reporting duties with existing
+resources.TheDepartmentestimatesthesedutiesat0.1FTE,whichcouldimpactotherprojects.
+Thebillprovidesgeneralfunds of$500,000 ineachofFY2028 andFY2029 totheDepartmentofEducation
+formatchinggrants thatthe DollywoodFoundationwouldprovide toqualifyinglocalaffiliates.Tothe extent
+alocalschooldistrictseekstobeaparticipatinglocalaffiliate,itcouldseeanincreaseinrevenue.Itisassumed
+
+all funding would be expended in each fiscal year, however, should there be any unexpended amounts at the
+endofafiscalyear,itwouldlapsebacktothegeneralfund.
+SOURCE(S)
+DepartmentofEducation

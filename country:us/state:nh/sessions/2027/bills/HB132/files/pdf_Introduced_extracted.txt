@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB132-A-ASINTRODUCED
+2027SESSION
+27-0659
+05/07
+132-A
+HOUSEBILL
+ANACT making an appropriation to the Alzheimer's disease and related disorders
+caregiverrespiteprogram.
+SPONSORS: Rep. Wallner, Merr. 19; Rep. Weber, Ches. 5; Sen. Altschiller, Dist 24; Sen.
+Telerski,Dist13;Sen.Long,Dist20
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill makes an appropriation to the department of health and human services for the
+purpose of funding the Alzheimer's disease and related disorders caregiver respite program. This
+bill also limits the amount of the appropriation that may be used for administrative costs of the
+program.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB132-A-ASINTRODUCED
+27-0659
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT making an appropriation to the Alzheimer's disease and related disorders
+caregiverrespiteprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation; Alzheimer's Disease and Related Disorders; Caregiver Respite. The sum of
+2 $552,508for the fiscal year ending June 30, 2028, and the sum of $552,508 for the fiscal year ending
+3 June 30, 2029, are hereby appropriated to the department of health and human services for the
+4 purpose of funding the Alzheimer's disease and related disorders (ADRD) caregiver respite program.
+5 ThefundsshallnotlapseuntilJune30,2029. Thegovernorisauthorizedtodrawawarrantforsaid
+6 sumsoutofanymoneyinthetreasurynototherwiseappropriated.
+7 2 Alzheimer's Disease and Related Disorders; Respite Care Service Established. Amend RSA
+8 161-F:67toreadasfollows:
+9 161-F:67 RespiteCareServiceEstablished.
+10 I. The commissioner shall establish and administer a statewide respite care service for the
+11 purpose of providing respite care for eligible persons by trained respite care providers. The service
+12 shall be purchased through contracts, and to the extent feasible shall be coordinated through local
+13 agencies.
+14 II. No more than 15 percent of the money appropriated for the purpose of funding
+15 the Alzheimer's disease and related disorders (ADRD) caregiver respite program shall be
+16 usedbythedepartmentforthecostsofadministrationoftheprogram.
+17 3 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

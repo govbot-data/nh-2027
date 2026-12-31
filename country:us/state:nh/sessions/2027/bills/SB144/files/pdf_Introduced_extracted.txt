@@ -1,0 +1,143 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB144-FN-A-ASINTRODUCED
+2027SESSION
+27-0425
+05/08
+144-FN-A
+SENATEBILL
+ANACT relativetoLymedisease,babesiosis,anaplasmosis,alpha-galsyndrome,andother
+current or potentially emergent tick-born illnesses and making an appropriation
+therefor.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Fenton, Dist 10; Sen. Gannon, Dist 23; Sen. Harned, Dist 7; Sen. Long, Dist 20;
+Sen.McCarthy,Dist16;Sen.McLaughlin,Dist9;Rep.Goley,Hills.21
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Makes an appropriation to the department of fish and game for the purpose of funding a
+regional outdoor healthscientist through theNortheast Associationof Fish and Wildlife Agencies, to
+assistinevaluatingtheprevalenceandspreadoftick-borneillnessesinthestate.
+II. Makes an appropriation to the department of health and human services for the purpose of
+monitoringtick-borneillnessesanddevelopingstrategiestomitigaterisk.
+III. Directs the director of fish and game to develop and implement a plan to manage the state
+deerpopulationtoaddressthespreadoftick-borneillnesses.
+IV. Includes alpha-gal syndrome in the list of communicable diseases reported to the
+department of health and human services, requires an annual report the CDC regarding such
+findings,andrequiresthedepartmenttoadoptrulesregardingthereportingoftick-borneillnesses.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB144-FN-A-ASINTRODUCED
+27-0425
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoLymedisease,babesiosis,anaplasmosis,alpha-galsyndrome,andother
+current or potentially emergent tick-born illnesses and making an appropriation
+therefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation;DepartmentofFishandGame;RegionalOutdoorHealthScientist. Thesumof
+2 $20,000 for the fiscal year ending June 30, 2028, is hereby appropriated to the department of fish
+3 and game for the purpose of contributing to the funding of a regional outdoor health scientist
+4 through the Northeast Association of Fish and Wildlife Agencies. The regional outdoor health
+5 scientist shall assist the department of fish and game by conducting research, surveys, and
+6 evaluations to aid both the department of fish and game and the department of health and human
+7 services in assessing the prevalence, spread, and public health impacts of Lyme disease, babesiosis,
+8 anaplasmosis, alpha-gal syndrome, and other tick-borne illnesses. The governor is authorized to
+9 drawawarrantforsaidsumoutofanymoneyinthetreasurynototherwiseappropriated.
+10 2 Appropriation; Department of Health and Human Services; Monitoring of Tick-Borne
+11 Illnesses. Thesumof$50,000,forthefiscalyearendingJune30,2028,isherebyappropriatedtothe
+12 department of health and human services for the purpose of working in cooperation with the
+13 department of fish and game to monitor, map, report, and develop public information for avoiding
+14 tick-borne illnesses, and to consider strategies with municipal public health officials for reduction of
+15 public risk. The governor is authorized to draw a warrant for said sum out of any money in the
+16 treasurynototherwiseappropriated.
+17 3 New Section; Fish and Game Commission; Executive Director; Management of State Deer
+18 Population. AmendRSA206byinsertingaftersection23-cthefollowingnewsection:
+19 206:23-d Plan to Manage State Deer Population. The executive director shall develop and
+20 implement a plan to manage the state deer population as necessary to address the spread of tick-
+21 borneillnesses,throughchangesinregulationofthehuntingseasonandthroughcullingprograms.
+22 4 New Section; Communicable Disease; Reporting of Alpha-gal Syndrome. Amend RSA 141-C
+23 byinsertingaftersection8thefollowingnewsection:
+24 141-C:8-a ReportingofAlpha-galSyndrome.
+25 I. The list of diseases reported under RSA 141-C:8 shall include any laboratory blood test
+26 result for alpha-gal immunoglobulin E that yields a level consistent with sensitization to alpha-gal,
+27 as determined by laboratory standards. Upon receipt of such information, the department shall
+28 inform public health officials and the department of fish and game of the results to enable the
+29 departments to determine the prevalence tick-borne illnesses within the state and to recommend
+
+SB144-FN-A-ASINTRODUCED
+-Page2-
+1 methodstopreventthespreadofsuchillnesses.
+2 II. The department of health and human services may follow up on reported alpha-gal
+3 immunoglobulin E blood test results by applying an appropriate random sampling method to
+4 ascertaincasestatususingthecurrentnationalcasedefinitionofalpha-galsyndrome.
+5 III. The department shall submit an annual report to the Centers for Disease Control and
+6 Prevention summarizing its findings regarding the reporting and incidence of alpha-gal syndrome.
+7 Neitherthelaboratorynorthedepartmentshalldiscloseanidentifiabletestresultorotherprotected
+8 health information relating to an individual who has undergone such testing to any person other
+9 than the individual who was tested and the health care provider who ordered the laboratory blood
+10 test.
+11 5 New Paragraph; Communicable Disease; Rulemaking; Serologic Tests; Babeosis,
+12 Anaplasmosis, Alpha-gal Syndrome, and Other Emergent Tick-born Illnesses. Amend RSA 141-C:6
+13 byinsertingafterparagraphXXIIthefollowingnewparagraph:
+14 XXIII. The reporting of serologic tests, both done in accordance with RSA 141-C:19 and by
+15 facilitieslicensed underRSA151,for babeosis, anaplasmosis,alpha-gal syndrome,and other current
+16 or potentially emergent tick-born illnesses, and methods to educate the public and health care
+17 providersregardingdiagnosisorthesediseasesandtreatmentsavailable.
+18 6 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0425
+12/21/2026
+SB 144-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to Lyme disease, babesiosis, anaplasmosis, alpha-gal syndrome,
+and other current or potentially emergent tick-born illnesses and making an
+appropriation therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill will increase state expenditures and provides appropriations. The potential impacts are outlined
+below.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $70,000 $0 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 Indeterminable
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+The Office is unable to provide a complete fiscal note for this bill as it is awaiting information from the Fish
+and Game Department and the Department of Health and Human Services. The Departments were
+contacted on 11/24/2026 for a fiscal note worksheet. When completed, a revised fiscal note will be
+forwardedtotheSenateClerk'sOffice.
+METHODOLOGY
+This bill requires the Fish and Game Department and the Department of Health and Human Services to
+undertake various activities to monitor and mitigate the spread of tick-borne illnesses, including deer
+population management, expanded disease reporting, and public education. This bill appropriates $70,000
+fromtheGeneralFundinFY2028asfollows:
+· $20,000 to the Fish and Game Department to contribute toward the funding of a regional outdoor
+healthscientistthroughtheNortheastAssociationofFishandWildlifeAgenciestoconductresearch,
+surveys, and evaluations regarding the prevalence, spread, and public health impacts of tick-borne
+illnesses.
+
+· $50,000 to the Department of Health and Human Services to work cooperatively with the Fish and
+Game Department to monitor, map, and report tick-borne illnesses, develop public education
+materials,andconsiderstrategieswithmunicipalpublichealthofficialstoreducepublicrisk.
+As neither department has provided fiscal impact information, the estimated expenditures associated with
+implementingthisbill,includinganycostsbeyondtheamountsappropriated,areindeterminable.
+SOURCE(S)
+None

@@ -1,0 +1,290 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB170 -ASINTRODUCED
+2027SESSION
+27-0603
+05/07
+170
+SENATEBILL
+ANACT relative to public employee participation in retiree health reimbursement
+programs.
+SPONSORS: Sen. Reardon, Dist 15; Sen. Harned, Dist 7; Sen. Telerski, Dist 13; Sen.
+Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Chandley, Dist 11; Sen. Long, Dist 20;
+Sen. McLaughlin, Dist 9; Sen. Webber, Dist 2; Rep. Soucy, Merr. 21; Rep.
+Chouinard,Straf.15;Rep.Glavin,Rock.13;Rep.Bordes,Belk.5
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill enables public employees represented by an exclusive bargaining representative to
+participate in a qualified retiree health reimbursement program upon approval by a majority of the
+eligiblebargainingunitemployeesvoting.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB170-ASINTRODUCED
+27-0603
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to public employee participation in retiree health reimbursement
+programs.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewSubdivision;PublicEmployeeLaborRelations;RetireeHealthReimbursementPrograms.
+2 AmendRSA273-Abyinsertingaftersection17thefollowingnewsubdivision:
+3 RetireeHealthReimbursementPrograms
+4 273-A:18 Definitions. Inthissubdivision:
+5 I. "Qualified retiree health reimbursement program" means a legally established voluntary
+6 employees' beneficiary association, medical expense reimbursement plan, health reimbursement
+7 arrangement, retiree medical trust, federally tax-advantaged plan, or other qualified arrangement
+8 designed to fund or reimburse eligible health care expenses following retirement or separation from
+9 publicemployment,consistentwithapplicablefederallaw.
+10 II. "Employee-funded contribution" means a contribution made on behalf of an employee
+11 from compensation, accrued leave, or other eligible amounts pursuant to a collectively established
+12 contributionarrangementpermittedbyapplicablefederallaw.
+13 III. "Exclusive representative" means the employee organization certified to represent a
+14 bargainingunitpursuanttothischapter.
+15 IV. "Publicemployer"meansapublicemployerasdefinedinRSA273-A:1,X.
+16 273-A:19 RighttoParticipation.
+17 I. Public employees represented by an exclusive representative shall have the right to
+18 participate in a qualified retiree health reimbursement program upon approval by a majority of the
+19 eligible bargaining unit employees casting ballots in a vote conducted by the exclusive
+20 representative.
+21 II. The vote shall be conducted by secret ballot, with reasonable advance notice provided to
+22 allemployeesinthebargainingunit.
+23 III. The vote shall identify the proposed employee-funded contribution amount, percentage,
+24 orobjectiveformula,togetherwiththegeneraltermsofparticipation.
+25 IV. Upon approval, the exclusive representative shall provide written certification of the
+26 election results to the public employer, together with identification of the selected program and the
+27 approvedcontributionarrangement.
+28 V. The exclusive representative may conduct subsequent votes to establish or modify
+29 contribution arrangements, subject to applicable federal law and the governing documents of the
+30 selectedprogram.
+
+SB170 -ASINTRODUCED
+-Page2-
+1 273-A:20 SelectionofProgram.
+2 I. The exclusive representative shall have the sole authority to select a qualified retiree
+3 healthreimbursementprogramonbehalfofthebargainingunit.
+4 II. The selected program shall be legally qualified, accept participation by the bargaining
+5 unit,andcomplywithapplicablefederalandstatelaw.
+6 III. Selection of the program shall not require approval, consent, or authorization of the
+7 publicemployer.
+8 IV. The public employer shall not require selection of an alternative program or
+9 administratorasaconditionofparticipation.
+10 V. The exclusive representative may subsequently select a different qualified program,
+11 providedsuchselectioncomplieswithapplicablelaw,governingprogramdocuments,andprotections
+12 forpreviouslyaccruedparticipantbenefits.
+13 273-A:21 MandatoryEmployerParticipation;IndependentStatutoryRight.
+14 I. UponcertificationofapprovalpursuanttoRSA237-A:19,thepublicemployershallpermit
+15 and facilitate participation in the qualified retiree health reimbursement program selected by the
+16 exclusiverepresentative.
+17 II. The right to employee-funded participation established under this section shall be an
+18 independentstatutoryrightandshallnotbecontingentupon:
+19 (a) Agreement,approval,orconsentofthepublicemployer;
+20 (b) Inclusionin,oramendmentof,acollectivebargainingagreement;
+21 (c) Execution of a memorandum of understanding or other agreement with the public
+22 employer;
+23 (d) Agreementconcerningemployer-fundedcontributions;
+24 (e) Approval or appropriation by the legislative body of the public employer for
+25 participantbenefitcontributions;or
+26 (f) Resolution of negotiations concerning wages, hours, benefits, or other terms and
+27 conditionsofemployment.
+28 III. Notwithstanding RSA 273-A:3, or any other provision of this chapter to the contrary, a
+29 publicemployershallhavenoauthoritytodeny,condition,orprohibitemployee-fundedparticipation
+30 thatsatisfiestherequirementsofthissubdivision.
+31 IV. The public employer shall implement payroll deductions, contribution remittance, and
+32 othernecessaryministerialadministrativefunctionsnolaterthan60calendardaysfollowingreceipt
+33 of the exclusive representative's certification and documentation reasonably necessary to establish
+34 lawfulparticipation.
+35 V. Within 10 business days after receiving the certification, the public employer shall notify
+36 the exclusive representative in writing of any specific documentation reasonably necessary for
+37 implementation that has not been provided. Failure to identify such documentation within this
+
+SB170 -ASINTRODUCED
+-Page3-
+1 periodshallnotindependentlyextendtheimplementationdeadline.
+2 VI. Nothinginthissubdivisionshallrequireapublicemployertomakecontributionstoward
+3 participantbenefitsabsentagreementorotherlawfulauthorization.
+4 273-A:22 CollectiveBargaining;EmployerContributions.
+5 I. Employer-funded contributions, matching contributions, accrued leave transfers,
+6 retirement or separation contributions, and other additional funding arrangements for qualified
+7 retiree health reimbursement programs shall be mandatory subjects of collective bargaining under
+8 thischapter.
+9 II. Upon proposal by either party, the public employer and exclusive representative shall
+10 bargainingoodfaithconcerningemployercontributionsandothernegotiablefundingarrangements.
+11 III. Nothing in this subdivision shall compel a public employer to agree to an employer-
+12 fundedcontributionorpreventthepartiesfromnegotiatingadditionalbenefits.
+13 IV. Failure to reach agreement regarding employer-funded contributions or other negotiable
+14 funding arrangements shall not delay, restrict, or prevent otherwise lawful employee-funded
+15 participationapprovedpursuanttoRSA273-A:19.
+16 V. The right to employee-funded participation established under this subdivision shall not
+17 itself be subject to collective bargaining or conditioned upon the negotiation or execution of a
+18 collectivebargainingagreement.
+19 VI. A public employer shall not demand concessions involving wages, benefits, staffing,
+20 working conditions, or other terms of employment as a condition of implementing employee-funded
+21 participation.
+22 273-A:23 Employee-FundedContributions;StatutoryPayrollAuthorization.
+23 I. The amount, percentage, or objective formula for employee-funded contributions shall be
+24 established through the bargaining unit approval process and shall comply with applicable federal
+25 lawandthegoverningdocumentsoftheselectedprogram.
+26 II. Contributions may be established on a uniform basis or according to objectively defined
+27 employeeclassifications,compensationlevels,orothercriteriapermittedbyapplicablelaw.
+28 III. Where permitted by applicable federal law, an approved contribution arrangement may
+29 apply to all eligible employees within the bargaining unit, including employees who did not vote in
+30 favorofparticipation.
+31 IV. Notwithstanding RSA 275:48, or any other provision of state law to the contrary,
+32 employee-funded contributions established and approved pursuant to this subdivision shall be
+33 authorized by law and shall not require separate written authorization from each individual
+34 employee.
+35 V. Upon certification of approval by the exclusive representative, the public employer shall
+36 deduct the applicable contributions from the compensation of all eligible employees within the
+37 bargaining unit and remit such contributions to the qualified retiree health reimbursement program
+
+SB170 -ASINTRODUCED
+-Page4-
+1 selected by the exclusive representative, provided such deductions and contributions are permitted
+2 underapplicablefederallaw.
+3 VI. A public employer shall not refuse, delay, or condition implementation of employee-
+4 funded contributions on the basis of any requirement for individual employee authorization under
+5 RSA 275:48, provided the contributions have been approved in accordance with this subdivision and
+6 areotherwiselawfulunderapplicablefederallaw.
+7 VII. Contributions shall be remitted in accordance with the reasonable requirements of the
+8 selected program, but in no event later than 15 business days following the payroll date from which
+9 thecontributionswerededucted,unlessashorterperiodisrequiredbyapplicablelaw.
+10 VIII. Nothing in this subdivision shall exempt a public employer, exclusive representative,
+11 or program administrator from applicable federal tax requirements or other federal laws governing
+12 employeebenefitarrangements.
+13 273-A:24 EmployerAdministrativeResponsibilities.
+14 I. Upon establishment of an employee-funded participation arrangement, the public
+15 employer shall perform reasonable ministerial administrative functions necessary to facilitate
+16 participation,including:
+17 (a) Payrolldeductionsandcontributionremittance;
+18 (b) Employeeenrollmentandeligibilityverification;
+19 (c) Contributionreportingandpayrollreconciliation;and
+20 (d) Otherreasonableadministrativefunctionsrequiredbytheselectedprogram.
+21 II. The public employer and exclusive representative shall cooperate in establishing
+22 reasonable implementation procedures. Such cooperation shall not constitute a requirement to
+23 negotiateorobtainagreementconcerningtherighttoparticipate.
+24 III. Disagreement concerning administrative procedures shall not constitute grounds for
+25 denying or delaying participation where lawful and reasonably practicable implementation
+26 proceduresareavailable.
+27 IV. The public employer shall not be required to assume fiduciary responsibility for the
+28 management, investment, or administration of program assets solely by reason of performing the
+29 ministerial functions required under this subdivision. Nothing in this provision shall relieve the
+30 publicemployerofanyresponsibilityimposedbyapplicablelawforitsownactsoromissions.
+31 V. A public employer shall not impose unreasonable administrative requirements, fees,
+32 conditions, or procedural barriers that have the purpose or effect of preventing or materially
+33 delayingparticipation.
+34 VI. The public employer shall provide the exclusive representative with reasonable
+35 confirmation of contribution remittances and shall promptly investigate and correct payroll or
+36 remittanceerrors.
+37 273-A:25 EmployerContributions.
+
+SB170 -ASINTRODUCED
+-Page5-
+1 I. Employer-funded contributions may be established through collective bargaining and may
+2 include fixed contributions, matching contributions, contributions based upon compensation or years
+3 ofservice,accruedleavetransfers,retirementincentives,orotherlawfulfundingarrangements.
+4 II. Nopublicemployershallberequiredtocontributefinanciallytowardparticipantbenefits
+5 unless such contribution is established by collective bargaining agreement or otherwise authorized
+6 bylaw.
+7 III. An employer-funded contribution shall not be required as a condition of employee-
+8 fundedparticipation.
+9 273-A:26 ExistingPrograms;ContractProtections;FinancialResponsibilities.
+10 I. Nothing in this subdivision shall impair an existing qualified retiree health
+11 reimbursement program or prevent a bargaining unit from continuing participation in an existing
+12 arrangement.
+13 II. Nothinginthissubdivisionshallrequireapublicemployerto:
+14 (a) Establishoradministeraseparateretireemedicaltrust;
+15 (b) Guaranteeparticipantbenefitsorinvestmentreturns;
+16 (c) Assumeliabilityforactuarialdeficienciesorinvestmentlosses;or
+17 (d) Make employer-funded contributions absent agreement or other lawful
+18 authorization.
+19 II. Reasonable payroll and administrative responsibilities required under this subdivision
+20 shallnotconstituteanemployer-fundedcontributiontowardparticipantbenefits.
+21 III. The rights established under this subdivision shall apply during the term of a collective
+22 bargaining agreement, following its expiration, and during periods in which no collective bargaining
+23 agreementisineffect.
+24 IV. A public employer shall not rely upon the absence of a collective bargaining agreement,
+25 the expiration of an agreement, or the existence of a contractual provision concerning employee
+26 benefits as grounds for denying participation otherwise authorized under this subdivision, except
+27 where application would violate applicable federal law or constitutional protections for existing
+28 contracts.
+29 V. Nothing in this subdivision shall authorize the impairment, forfeiture, or unauthorized
+30 transferofaccruedparticipantbenefitsortrustassets.
+31 273-A:27 ComplianceWithApplicableLaw.
+32 I. All contribution arrangements, payroll deductions, and program participation shall
+33 comply with applicable federal law and the governing documents of the selected program. Payroll
+34 deductions authorized pursuant to RSA 273-A:23 shall be governed by this subdivisions,
+35 notwithstandingconflictingrequirementsofRSA275:48.
+36 II. Nothing in this subdivision shall require participation in an arrangement prohibited by
+37 federallaw.
+
+SB170 -ASINTRODUCED
+-Page6-
+1 III. The exclusive representative shall provide documentation from the selected program
+2 administrator reasonably sufficient to establish that the program accepts the bargaining unit and
+3 thattheproposedcontributionarrangementispermittedunderthegoverningprogramdocuments.
+4 IV. Apublicemployerassertingthatparticipationoraproposedcontributionarrangementis
+5 prohibited by federal law shall identify the specific legal prohibition in writing and promptly notify
+6 theexclusiverepresentative.
+7 V. A public employer shall not rely upon a generalized concern regarding federal tax
+8 treatment, an unsupported assertion of legal uncertainty, or a preference for an alternative program
+9 as grounds for refusing participation. Nothing in this section shall require a public employer to
+10 undertakeanactionactuallyprohibitedbyfederallaw.
+11 283-A:28 Enforcement;ProhibitedPractices.
+12 I. Failure or refusal by a public employer to comply with this subdivision shall constitute a
+13 prohibitedpracticeunderRSA273-A:5.
+14 II. Prohibitedpracticesshallinclude:
+15 (a) Refusing to implement participation following certification of bargaining unit
+16 approval;
+17 (b) Conditioningparticipationuponemployer-fundedcontributions;
+18 (c) Requiring the exclusive representative to negotiate or execute a collective bargaining
+19 agreementormemorandumofunderstandingasaprerequisitetoparticipation;
+20 (d) Refusing to perform required payroll deduction, remittance, or administrative
+21 functions;
+22 (e) Failing to implement participation within the time required by RSA 273-A:21
+23 withoutanextensionorderedbytheboard;
+24 (f) Conditioning participation upon concessions involving wages, benefits, staffing, or
+25 othertermsandconditionsofemployment;
+26 (g) Requiringselectionofadifferentqualifiedprogramasaconditionofparticipation;
+27 (h) Withholding or failing to remit employee contributions in accordance with RSA 273-
+28 A:23;or
+29 (i) Otherwiseinterferingwiththeexerciseofrightsestablishedunderthissubdivision.
+30 III. The public employee labor relations board shall have jurisdiction to hear complaints
+31 allegingviolationsofthissubdivisionpursuanttoRSA273-A:6.
+32 IV. Upon finding a violation, the board may order appropriate relief within its statutory
+33 authority,including:
+34 (a) Immediate implementation of required payroll deductions and contribution
+35 remittance;
+36 (b) Cessationofunlawfulconditionsorinterference;
+37 (c) Correctionofpayrollorremittanceerrors;
+
+SB170 -ASINTRODUCED
+-Page7-
+1 (d) Periodicreportingdemonstratingcompliance;and
+2 (e) SuchotherreliefastheboardisauthorizedtoorderunderRSA273-A:6.
+3 V. AcomplaintallegingfailuretomeettheimplementationdeadlineestablishedinRSA273-
+4 A:21 may include a request for expedited consideration or interim relief to the extent permitted
+5 underRSA273-A:6andapplicableboardrules.
+6 VI. Nothing in this subdivision shall limit the right of an exclusive representative to
+7 negotiateemployer-fundedcontributionsorotheradditionalbenefits.
+8 2 New Subparagraph; Withholding of Wages; Retiree Health Reimbursement Contributions.
+9 AmendRSA275:48,Ibyinsertingaftersubparagraph(f)thefollowingnewsubparagraph:
+10 (g) The employer is required to make deductions pursuant to RSA 273-A:23 for
+11 contributions to a qualified retiree health reimbursement program approved by a majority of eligible
+12 bargaining unit employees voting in accordance with that subdivision. Such deductions shall be
+13 authorized by law and shall not require separate written authorization from individual employees,
+14 notwithstanding any contrary provision of this section, provided the contribution arrangement
+15 complieswithapplicablefederallaw.
+16 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

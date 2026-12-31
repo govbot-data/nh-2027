@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB256 -ASINTRODUCED
+2027SESSION
+27-0623
+11/09
+256
+SENATEBILL
+ANACT relativetomeetingrequirementsforcondominiumassociations.
+SPONSORS: Sen.Reardon,Dist15
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires unit owners' associations to maintain comprehensive minutes of every regular
+orspecialmeetingandrequirestheminutestobeappendedwithanywrittensubmissionfromaunit
+owner to be available to all unit owners as an exhibit. This bill also prohibits members of the unit
+owners'association'sboardofdirectorsfromexcludinganyallegationsagainstthemfromtherecord.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB256-ASINTRODUCED
+27-0623
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetomeetingrequirementsforcondominiumassociations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewSubparagraph;CondominiumAct;UnitOwners'Association;Meetings. AmendRSA356-
+2 B:37,VIIbyinsertingaftersubparagraph(b)thefollowingnewsubparagraph:
+3 (c) The minutes of all meetings of the unit owners' association and all regular or special
+4 meetings of the board of directors shall include a comprehensive summary of any open forum, public
+5 comment, or owner comment period. Such summary shall record the full name of any unit owner
+6 addressing the assembly, the specific topic, lot, or unit referenced, and a brief description of the
+7 subject matter or grievance discussed. Where a unit owner submits written testimony, letters, or
+8 physical documentation to the board, presiding officer, or managing agent during or prior to the
+9 meeting, the minutes shall both record the receipt of the submission and be appended by the
+10 uneditedsubmissiontobemadeapermanentexhibitavailabletoallunitowners.
+11 2 Condominium Act; Unit Owners' Association; Meetings of the Board of Directors and
+12 CommitteesoftheAssociation. AmendRSA356-B:37-c,IItoreadasfollows:
+13 II. Not less than once each quarter, and at such additional times as may be specified in the
+14 condominium bylaws, the board of directors shall, subject to the provisions of RSA 356-B:37-d, hold
+15 an open regular meeting during which unit owners shall be afforded a reasonable opportunity to
+16 comment on any matter affecting the association. The minutes of all meetings of the unit
+17 owners' association and all regular or special meetings of the board of directors shall
+18 include a comprehensive summary of any open forum, public comment, or owner comment
+19 period. Such summary shall record the full name of any unit owner addressing the
+20 assembly, the specific topic, lot, or unit referenced, and a brief description of the subject
+21 matter or grievance discussed. Where a unit owner submits written testimony, letters, or
+22 physical documentation to the board, presiding officer, or managing agent during or prior
+23 tothemeeting,theminutesshallbothrecordthereceiptofthesubmissionandbeappended
+24 bytheuneditedsubmissiontobemadeapermanentexhibitavailabletoallunitowners. At
+25 its discretion, the board of directors may meet in a meeting not open to unit owners provided the
+26 meeting is recorded and the recording is made available to unit owners for up to 30 days upon
+27 request.
+28 3 New Subparagraph; Condominium Act; Members of the Board of Directors and Officers.
+29 AmendRSA356-B:40,IIbyinsertingaftersubparagraph(e)thefollowingnewsubparagraph:
+30 (f) Strike, omit, or exclude from the meeting summary or open session log the record of
+31 any formal complaint, safety violation notice, or rule infraction allegation leveled against a member
+
+SB256 -ASINTRODUCED
+-Page2-
+1 oftheboardoroneofitsofficers.
+2 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

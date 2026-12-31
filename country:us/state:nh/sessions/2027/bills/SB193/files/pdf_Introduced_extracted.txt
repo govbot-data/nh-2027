@@ -1,0 +1,40 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB193 -ASINTRODUCED
+2027SESSION
+27-0971
+02/09
+193
+SENATEBILL
+ANACT relativetothecostoflucky7tickets.
+SPONSORS: Sen.McLaughlin,Dist9;Sen.Watters,Dist4;Sen.Webber,Dist2
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillincreasesthemaximumpriceallowedforlucky7ticketssoldbydispenserdevices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB193-ASINTRODUCED
+27-0971
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothecostoflucky7tickets.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Lucky7Licenses. AmendRSA287-E:20,IItoreadasfollows:
+2 II. Thepriceofanylucky7ticketpack orticketcardshallnotexceed$1,exceptthatlucky7
+3 tickets sold by dispenser devices shall not exceed [$2] $5, provided that at any location where a
+4 charitableorganization offers $1 tickets or higher for salethe charitableorganization shall also offer
+5 $.50ticketsforsale.
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

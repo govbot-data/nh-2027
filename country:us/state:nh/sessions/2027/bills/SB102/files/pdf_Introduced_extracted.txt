@@ -1,0 +1,92 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB102-ASINTRODUCED
+2027SESSION
+27-0921
+06/07
+102
+SENATEBILL
+ANACT relativetotuitionchargesforstudentsattendinganopenenrollmentschool.
+SPONSORS: Sen.Birdsell,Dist19
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes requirements for tuition payments for pupils attending open enrollment
+schools.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB102-ASINTRODUCED
+27-0921
+06/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotuitionchargesforstudentsattendinganopenenrollmentschool.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 OpenEnrollmentSchoolFunding. RSA194-D:5isrepealedandreenactedtoreadasfollows:
+2 194-D:5 Funding.
+3 I.(a) Thereshallbenotuitionchargeforanypupilattendinganopenenrollmentschool.
+4 (b) For each open enrollment pupil, the department of education shall pay aid amount
+5 pursuant to RSA 198:40-a, II plus the additional grant pursuant to RSA 194-B:11, I(b)(1)(A) to all
+6 openenrollmentpublicschoolsaccordingtotheaveragedailymembershipinattendancepursuantto
+7 RSA 198:38, I(a). The department shall adjust the rates specified in this subparagraph in
+8 accordancewithRSA198:40-d.
+9 II.(a) Districts with an existing tuition agreement shall follow the terms of any existing and
+10 active tuition agreement as applicable between both parties. Notwithstanding any provisions
+11 herein,nothinginthisparagraphshallrelieveadistrictfromprovidingatleastoneeducationoption
+12 that does not require additional tuition payment from the parent. A district not operating a school
+13 orservinganygradefromkindergartenthroughgrade12shallmaintainanactivetuitionagreement
+14 that has been approved by the school board to provide pupils with the opportunity to acquire an
+15 adequateeducationasdefinedinRSA193-E:2.
+16 (b) Districts receivingan openenrollment pupil from a resident district that already has
+17 a tuition agreement with the receiving open enrollment school shall not receive an open enrollment
+18 aidamount. Theresidentdistrictshallfollowtheirtuitionagreementandshallreceivetheadequacy
+19 aid amount as calculated and distributed pursuant to RSA 198:42, III. Open enrollment public
+20 schools shall report to the department of education the number of open enrollment pupils attending
+21 eachschool.
+22 (c) Any district where the number of pupils residing in the district and calculated
+23 towards the open enrollment grant pursuant to paragraph I exceeds the number of resident district
+24 pupils calculated towards the adequacy calculation pursuant to RSA 198:38, I-a shall have their
+25 existing tuition agreement presented by the district to the state board of education. The state board
+26 ofeducationmayrequirethedistricttoenterintoanewtuitionagreement.
+27 III. For a pupil attending an open enrollment school in another school district, the
+28 department of education shall calculate and distribute open enrollment aid payments during the
+29 year in which the pupil is educated as set forth in this paragraph. The first payment shall be 30
+30 percentoftheperpupilopenenrollmentaidamount,excludingdifferentialaidcomponentspursuant
+31 to RSA 198:40-a, II(b)-(d), multiplied by the number of eligible pupils enrolled on October 1. Such
+
+SB102-ASINTRODUCED
+-Page2-
+1 payment shall be made on November 1, January 1, and April 1. To calculate the final payment, the
+2 department of education shall multiply the per pupil amount, including differential aid components
+3 pursuant to RSA 198:40-a, II(b)-(d), by the average daily membership in attendance for the full
+4 school year, and subtract the total amount of the first 3 payments made. The remaining balance
+5 shallbethefinalpaymentpaidonOctober1ofthefollowingschoolyear.
+6 IV. The source of funds for payments under this section shall be moneys from the education
+7 trust fund established in RSA 198:39. Notwithstanding RSA 198:39, the governor is authorized to
+8 draw a warrant from the education trust fund to satisfy the state's obligation under this section.
+9 Such warrant for payment shall be issued regardless of the balance of funds available in the
+10 education trust fund. If the balance in the education trust fund, after the issuance of any such
+11 warrant, is less than zero, thestate comptroller shall transfer sufficient funds from the general fund
+12 toeliminatesuchdeficit.
+13 V. In accordance with current department of education standards, the funding and
+14 educational decision-making process for children with disabilities transferring to a school shall be
+15 the responsibility of the resident school district and shall retain all current options available to the
+16 parentandtotheschooldistrict.
+17 VI. The commissioner of the department of education shall apply for all federal funding
+18 available to open enrollment schools under any federal source of funds. The commissioner shall
+19 expendanysuchfundsreceivedinamanneracceptabletothefundingsource.
+20 VII. Aresidentdistrictmayprovidefunds,services,transportation,equipment,materials,or
+21 personnel to a school, in addition to the amounts specified in this section in accordance with the
+22 policiesoftheresidentschooldistricts.
+23 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

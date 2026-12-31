@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB134 -ASINTRODUCED
+2027SESSION
+27-1329
+09/08
+134
+HOUSEBILL
+ANACT relativetocriticalincidentstressmanagementteams.
+SPONSORS: Rep.Foote,Rock.13
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillamendsthetrainingrequirementsforcriticalincidentstressmanagementteams.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB134-ASINTRODUCED
+27-1329
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetocriticalincidentstressmanagementteams.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Emergency Medical and Trauma Services; Critical Incident Intervention and Management.
+2 AmendRSA153-A:17-a,II(a)toreadasfollows:
+3 II.(a) Team members shall undergo initial training set forth in guidelines established by the
+4 International Critical Incident Stress Foundation (ICISF) approved by the commissioner of the
+5 department of safety, or a similar organization for which the commissioner shall not unreasonably
+6 withhold approval. Team members shall not be required to complete any other testing or
+7 certification. Theteamshallberegisteredwiththecommissionerofsafety. [and]The team shall
+8 maintaintrainingstandardstodateasrequired by either the team leader or the team clinician.
+9 ICISFcontinuingeducationshallnotberequired.
+10 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

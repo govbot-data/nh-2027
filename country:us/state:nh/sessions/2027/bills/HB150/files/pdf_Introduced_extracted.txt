@@ -1,0 +1,112 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB150-FN-ASINTRODUCED
+2027SESSION
+27-0118
+05/09
+150-FN
+HOUSEBILL
+ANACT relative to line of duty death benefits through the New Hampshire retirement
+system.
+SPONSORS: Rep. N. Murphy, Hills. 12; Rep. Rung, Hills. 12; Rep. Chouinard, Straf. 15; Rep.
+Goley, Hills. 21; Rep. MacKenzie, Hills. 40; Rep. Soucy, Merr. 21; Rep. Bordes,
+Belk. 5; Rep. D. Mannion, Rock. 25; Rep. Foote, Rock. 13; Rep. Thomas, Hills. 12;
+Sen. Gannon, Dist 23; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Harned,Dist7
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill extends accidental death benefits in the retirement system to retired group II
+employeeswhowerefoundeligibleforthelineofdutydeathbenefitunderRSA21-I:29-a.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB150-FN-ASINTRODUCED
+27-0118
+05/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to line of duty death benefits through the New Hampshire retirement
+system.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act shall be known and may be cited as the "Lieutenant Jessica L. Wyman
+2 Act".
+3 2 NewHampshireRetirementSystem;AccidentalDeathBenefits;GroupIIMembers;InService
+4 orRetired. AmendRSA100-A:8,II(a)toreadasfollows:
+5 (a) If, upon the receipt by the board of trustees of proper proof of the death of a group II
+6 member in service or retired indicating that such death was the natural and proximate result of an
+7 accident occurring while in the performance of duty at some definite time and place, or as the
+8 natural and proximate result of repeated trauma or gradual degeneration occurring while in the
+9 actual performance of duty or arising out of and in the course of employment or of any occupational
+10 disease arising out of or in the course of employment, as defined by RSA 281-A:2, XI and found to be
+11 compensablebythecommissioneroflaborpursuanttoRSA281-A:43;orasdeterminedbyRSA21-
+12 I:29-a;theboarddecidesthatdeathwastheresultofanaccidentintheperformanceofdutyandnot
+13 causedbywillfulnegligenceonthepartofthemember,astateannuityshallbepaidtothemember's
+14 surviving spouse, or if there is no surviving spouse, or if the surviving spouse dies before the
+15 youngest child of the deceased member has attained age 18, then to the deceased members' child or
+16 children under such age, divided in such manner as the board in its discretion shall determine, to
+17 continueasajointand survivorshipstateannuityfor thebenefitofsuchchildorchildrenunder said
+18 age until every child dies or attains said age; or if there is no surviving spouse or child under age 18
+19 living at the death of the member, then to the member's dependent father or dependent mother as
+20 the board shall determine, to continue for life; provided that if none of the aforementioned
+21 beneficiaries is living or eligible for benefits under the provisions of this section, there shall be
+22 payable to the person or persons nominated by the member, if living, otherwise to the member's
+23 estate, a lump sum amount which is equal to the deceased member's base salary plus accrued
+24 benefitsnotpaidatthetimeofdeath,inadditiontotheamountpayableunderRSA100-A:11.
+25 3 Applicability. RSA 100-A:8, II(a), as amended by section 2 of this act, shall apply to
+26 applications received on or after the effective date of this act regardless of whether the death
+27 occurred prior to the effective date of this act and regardless of whether the benefit had been denied
+28 underthepriorversionofthestatute.
+29 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0118
+Revised12/29/2026
+HB 150-FN- Fiscal Note
+Bill As Introduced
+AN ACT relative to line of duty death benefits through the New Hampshire
+retirement system.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 Indeterminable $30,000+
+FundingSource(s) GeneralFund&VariousAgencyFunds
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+PotentialCosts $0 $0 $0 $170,000
+*The New Hampshire Retirement System states it is not able to separate the fiscal impact of this legislation
+betweencountyandlocalgovernment,thereforethefiscalimpactisshowntogetheraspoliticalsubdivisions.
+METHODOLOGY
+This bill expands the eligibility by extending such benefits to retired Group II members who are determined
+eligible for line of duty death benefits under RSA 21-I:29-a. To the extent an eligible individual is determined
+tohavebeenkilledinthelineofduty,generalfundappropriationsandexpenditureswouldincrease.
+The NHRS actuary estimates the bill would increase the unfunded actuarial accrued liability (UAAL) by
+approximately $2.6 million, based on three requests and subsequent requests related to this provision. NHRS
+estimates employer contribution rates for Group II police to increase by 0.02% and Group II fire would
+increase by 0.05 percent when the new rates come out beginning in FY 2030. As a result, state employer
+expenditures are estimated to increase by approximately $30,000 annually and political subdivision employer
+expenditures are estimated to increase by approximately $170,000 annually beginning in FY 2030. NHRS
+further states the bill may involve currently indeterminable administrative costs associated with
+
+reprogrammingthepensionadministrationsystem.
+It is assumed the fiscal impact associated with changes to the pension administration system would not occur
+untilafterFY2027.
+SOURCE(S)
+NewHampshireRetirementSystem

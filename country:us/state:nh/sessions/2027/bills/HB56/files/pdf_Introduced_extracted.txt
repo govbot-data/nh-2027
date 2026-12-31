@@ -1,0 +1,84 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB56 -ASINTRODUCED
+2027SESSION
+27-0012
+11/09
+56
+HOUSEBILL
+ANACT relative to the disclosure of rights and responsibilities during the sale of a mobile
+homeinamobilehomepark.
+SPONSORS: Rep. Rung, Hills. 12; Rep. Booras, Hills. 8; Rep. Howland, Straf. 20; Rep. N.
+Murphy,Hills.12
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires disclosure of purchaser approval criteria, mandates seller communication
+access,andreducesparkfeesafterrepeateddenialsofqualifiedbuyersinlargermobilehomeparks.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB56-ASINTRODUCED
+27-0012
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the disclosure of rights and responsibilities during the sale of a mobile
+homeinamobilehomepark.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Manufactured Housing Parks; Prohibition. Amend the introductory paragraph of RSA 205-
+2 A:2,II(f)toreadasfollows:
+3 (f) [If the park rules require a pre-sale inspection of the home,] Fail to provide written
+4 notice to the park tenant, within 14 calendar days of receiving written notification from the tenant
+5 that he or she is going to attempt to sell his or her home in place, of all repairs and improvements
+6 thattheparkowner requires [inorder toapprovethesale.If theparkrules donotrequire apre-sale
+7 inspection of the home and the tenant makes a written request for a specification of the repairs and
+8 improvements that the park owner requires for approval of an on-site sale, the park owner shall
+9 have 14 days to provide a written list of the required repairs and improvements]. The seller or
+10 purchaser shall be responsible for completing the identified repairs or improvements. The
+11 park owner shall allow the purchaser to assume such responsibility, provided that the
+12 purchaser has executed a written agreement to complete the required repairs or
+13 improvements within 60 days following the transfer of ownership. Any written notice
+14 provided by the park owner or operator to a homeowner or purchaser regarding required
+15 repairs or improvements shall be specific and clearly state the nature of the requested
+16 actions. Such notice shall not be vague, ambiguous, or general in nature. The park owner's
+17 responsetothetenantisvalidfor90daysafterwhichtimeifasalehasnotbeencompleted,thepark
+18 ownermayrequireadditionalimprovementsorrepairs ofanydefectiveconditionswhichhave arisen
+19 sincetheparkowner'sinitialresponse. Theparkownermaynotrequire:
+20 2 ManufacturedHousingParks;Prohibition. AmendRSA205-A:2,II(g)toreadasfollows:
+21 (g) Fail to [provided] disclose in writing as part of the application for tenancy the
+22 specific standards, requirements, or criteria used to determine acceptance of a prospective
+23 purchaser into the park. The park owner or operator shall provide written notice to the
+24 prospective buyer, within 14 calendar days of receipt of the prospective buyer's completed
+25 applicationfor tenancy, setting forththereasonfor thepark owner's refusal toapproveor indicating
+26 the park owner's approval of the prospective buyer as a park tenant. If the prospective buyer is
+27 denied the park owner shall, upon request of the seller, send a notice of the denial to the seller that
+28 doesnotdisclosethereasontherefor.
+29 (h) During the sales process, the park owner or operator shall provide the seller
+30 with a reliable method of communication, including either an email address or telephone
+
+HB56 -ASINTRODUCED
+-Page2-
+1 number, through which the seller may submit inquiries. The park owner or operator shall
+2 respondtothesellerortheirdesigneetoallsuchinquirieswithin10days.
+3 (i) In any manufactured housing park containing more than 25 units, if the
+4 park owner or operator refuses to approve the first qualified prospective buyer of a home
+5 who meets the requirements for tenancy as provided pursuant to RSA 205-A:2, II(g), is
+6 represented by a licensed real estate agent, and is under a valid purchase contract, the
+7 sellershall beentitledtoareductioninthemonthly parkfee forthe lotassociatedwiththe
+8 home. The monthly park fee shall be reduced by 25 percent upon such initial refusal, with
+9 an additional 25 percent reduction for each subsequent refusal of a qualified prospective
+10 buyer, up to a maximum reduction of 75 percent of the original park fee. The reduced rate
+11 shall remain in effect until the home is sold or a qualified buyer is approved by the park
+12 owneroroperator.
+13 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

@@ -1,0 +1,67 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB184 -ASINTRODUCED
+2027SESSION
+27-0573
+02/08
+184
+HOUSEBILL
+ANACT amending the candidate nomination and filing deadlines to adhere to the new
+stateprimaryschedule.
+SPONSORS: Rep.C. Wood, Merr.13; Rep. Lane,Merr. 16; Rep.Popovici-Muller, Rock. 17; Rep.
+Osborne,Rock.2;Rep.Muirhead,Graf.12;Rep.Roy,Rock.31
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill modifies deadlines for candidates to align with the state primary date moving from
+SeptembertoJune.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB184-ASINTRODUCED
+27-0573
+02/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT amending the candidate nomination and filing deadlines to adhere to the new
+stateprimaryschedule.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 FilingbyOtherCandidates. AmendRSA655:14-atoreadasfollows:
+2 655:14-a Filing by Other Candidates. Every candidate for state or federal office who intends to
+3 have his name placed on the ballot for the state general election by means other than nomination by
+4 partyprimaryshallfileadeclarationofintentwiththesecretaryofstateasprovidedinRSA655:17-
+5 a or RSA 655:17-b between the first Friday in March and the first Tuesday in June of the
+6 year of the general election [during the same time period in which party candidates file a
+7 declarationunderRSA655:14].
+8 2 Elections;Nominations;Certification. AmendRSA655:41,Itoreadasfollows:
+9 I. Each nomination paper shall be submitted to the supervisors of the checklist of the town
+10 or ward in which the signer is domiciled or is registered, and a majority of the supervisors shall
+11 certify whether or not the signer is a registered voter in said town or ward. The supervisors of the
+12 checklist shall certify nomination papers under this section in a timely fashion, so that their
+13 certification shall be complete for each candidate, together with any objections to the nomination
+14 papers submitted, no later than 5:00 p.m. on the Friday [2] 14 weeks before the general election
+15 [primary]. Each nomination paper shall be submitted to the supervisors of the checklist no later
+16 than5:00p.m.ontheFriday[5]16weeksbeforethegeneralelection[primary].
+17 3 Elections;Nominations;FilingDeadlines. AmendRSA655:43,Itoreadasfollows:
+18 I. Nomination papers shall be filed with the secretary of state no later than 5:00 p.m. on the
+19 Friday [one week]13 weeks before the general election[primary]. Nomination papers to be filed
+20 shall be grouped by municipality. No nomination papers shall be accepted by the secretary of state
+21 unless the candidate shall have met the age and domicile qualifications for the office he or she seeks
+22 atthetimeofthegeneral electionand meets all theother qualifications atthetimeoffiling; and if a
+23 candidatefortheofficeofgovernor,executivecouncilor,statesenator,orstaterepresentative,unless
+24 the candidate shall file with the nomination papers an affidavit of qualifications as provided in RSA
+25 655:28 and 655:29; and if a candidate for United States senator or United States representative,
+26 unlessthecandidateshallmeetthequalificationsforofficeunderRSA655:3and655:4.
+27 4 EffectiveDate.
+28 I. Section1ofthisactshalltakeeffectJanuary1,2028.
+29 II. TheremainderofthisactshalltakeeffectJanuary1,2028at12:01a.m.

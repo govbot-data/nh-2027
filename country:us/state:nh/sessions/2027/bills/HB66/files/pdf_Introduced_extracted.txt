@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB66-FN-LOCAL-ASINTRODUCED
+2027SESSION
+27-0220
+08/05
+66-FN-LOCAL
+HOUSEBILL
+ANACT relativetopenaltiesforlatefiledgrouplicensesfordogowners.
+SPONSORS: Rep.Weyler,Rock.14;Rep.DeRoy,Straf.3
+COMMITTEE: EnvironmentandAgriculture
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillestablishesapenaltyforlatefiledgrouplicensesfordogowners.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB66-FN-LOCAL-ASINTRODUCED
+27-0220
+08/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetopenaltiesforlatefiledgrouplicensesfordogowners.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 DogLicenseFees;GroupLicenses. AmendRSA466:7toreadasfollows:
+2 466:7 AdditionalChargeWherePaymentofLicenseFeeisDelayed.
+3 I. Forindividual doglicenses,inadditiontothelicensefeesprovidedinRSA466:4,there
+4 shallbeachargeof$1foreachmonthoranypartthereofthatthefeesremainunpaidifsaidfeesare
+5 notpaidbeforeJune1inanyyear.
+6 II. For group licenses of dogs, in addition to the license fee provided in RSA 466:6,
+7 there shall be an additional charge of $30 if the group license fee is not paid before June 1
+8 inanyyear.
+9 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0220
+11/19/2026
+HB 66-FN-LOCAL- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to penalties for late filed group licenses for dog owners.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 IndeterminableIncrease
+LocalPotentialCosts $0 $0 $0 $0
+METHODOLOGY
+This bill establishes a $30 additional charge for group dog licenses when the license fee required under RSA
+466:6isnotpaidbeforeJune1ofanyyear.
+The bill may increase municipal revenue by an indeterminable amount as the number of group dog license
+holderswhowouldbesubjecttotheadditionalchargeisunknown.Thebillisnotexpectedtohaveanimpact
+onmunicipalexpenditures.
+SOURCE(S)
+None

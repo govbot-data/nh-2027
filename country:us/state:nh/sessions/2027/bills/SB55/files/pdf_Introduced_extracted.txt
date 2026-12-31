@@ -1,0 +1,156 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB55-FN-A-ASINTRODUCED
+2027SESSION
+27-0291
+06/09
+55-FN-A
+SENATEBILL
+ANACT relative to the Southern New Hampshire Regional Water Interconnection Project
+andmakingappropriationstherefor.
+SPONSORS: Sen. Abbas, Dist 22; Sen. Watters, Dist 4; Sen. Birdsell, Dist 19; Sen. McConkey,
+Dist3;Rep.Lynn,Rock.17;Rep.Foote,Rock.13;Rep.Janigian,Rock.25
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill makes appropriations to the department of environmental services for the purpose of
+funding portions of Phase 2B of the Southern New Hampshire Regional Water Interconnection
+Project.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB55-FN-A-ASINTRODUCED
+27-0291
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the Southern New Hampshire Regional Water Interconnection Project
+andmakingappropriationstherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 CapitalAppropriation;DepartmentofEnvironmentalServices.
+2 I. Thesumof$27,000,000forthefiscalyearendingJune30,2027,isherebyappropriatedto
+3 the department of environmental services for the purpose of funding a portion of the costs of Phase
+4 2B of the Southern New Hampshire Regional Water Interconnection project, which costs may
+5 include interest during construction and up to 6 months following the final completion date of the
+6 projectsbeingfundedwiththebonds.
+7 II. To provide funds for the appropriation made in this section, the state treasurer is hereby
+8 authorized to borrow upon the credit of the state not exceeding the sum of $27,000,000 and for said
+9 purpose may issue general obligation or revenue bonds, or both, in the name of and on behalf of the
+10 stateofNewHampshireinaccordancewithRSA6-A.
+11 III. Notwithstanding the provisions of RSA 6-A:2, the maturity date of the bonds issued
+12 pursuant to this section shall not belater than 30 years from thedate of the issue, as determined by
+13 the state treasurer. The projects financed with the proceeds of the bonds issued pursuant to this
+14 sectionshallbethefacilityreferencedinRSA6-A:11.
+15 IV. Payments of the principal and interest on the bonds shall be made from revenues
+16 collected by the Manchester Water Works to repay the bonds. The department and the state
+17 treasurer, on behalf of the state and the Manchester Water Works are authorized to enter into a
+18 financingagreementthatwillincludecovenantsandconditionstorepaytheprincipalofandinterest
+19 on the bonds issued pursuant to this section, provisions regarding the disbursement of the bond
+20 proceeds, and such other terms and conditions as the state treasurer shall consider necessary or
+21 desirable to carry out the projects and provide for payment of the bonds. Notwithstanding the
+22 provisionsofRSA9:18,theappropriationmadeinthissectionshallnotlapse.
+23 2 Appropriation;DepartmentofEnvironmentalServices.
+24 The sum of $6,000,000 for the fiscal year ending June 30, 2027, is hereby appropriated to the
+25 departmentofenvironmentalservicesforthepurposeoffundingaportionofthecostsofPhase2Bof
+26 the Southern New Hampshire Regional Water Interconnection Project. The appropriation shall be
+27 funded from any federal funds, grants, donations, or gifts that can be used for this purpose. Any
+28 amount of the appropriation remaining after the use of these federal and other funds shall be
+29 appropriated from the general fund and the governor is authorized to draw a warrant for said sum
+30 outofanymoneyinthetreasurynototherwiseappropriated. Theappropriationmadeinthissection
+
+SB55-FN-A-ASINTRODUCED
+-Page2-
+1 shallnotlapse.
+2 3 EffectiveDate. ThisactshalltakeeffectJune1,2027.
+
+27-0291
+12/15/2026
+SB 55-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the Southern New Hampshire Regional Water Interconnection
+Project and making appropriations therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillincludesappropriationsandwillincreasestateandlocalrevenuesandexpenditures.The
+estimatedimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $1,551,740
+RevenueFund(s) DebtService
+$27,000,000
+(CapitalFunds)
+Appropriation(s)* $0 $0 $0
+$6,000,000
+(FederalFunds,Other
+FundsandGeneral
+Fund)
+FundingSource(s) CapitalFunds,FederalFunds,OtherFundsandGeneralFund
+$33,000,000intotalbeginninginFY2027
+PotentialCosts
+DebtServicePaymentof$1,551,740inFY2030
+CapitalFunds,FederalFunds,OtherFundsandGeneralFund,Debt
+FundingSource(s)
+Service
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+LocalRevenue $0 IndeterminableIncrease
+LocalPotentialCosts $0 IndeterminableIncrease
+METHODOLOGY
+This bill, effective June 1, 2027, appropriates $33,000,000 in FY 2027 to the Department of Environmental
+Services for the purpose of funding a portion of the costs of Phase 2B of the Southern New Hampshire
+Regional Water Interconnection Project. Of this amount, $27,000,000 is to be funded through the issuance of
+
+general obligation or revenue bonds, or both, pursuant to RSA 6-A. Project costs may include interest during
+construction and up to six months following final completion of the projects funded with the bonds. The
+remaining $6,000,000 is to be funded from available federal funds, grants, donations, or gifts, with any
+remainingamountappropriatedfromtheGeneralFund.Bothappropriationsarenonlapsing.Thebillprovides
+fortherepaymentofprincipalandinterestonthebondsfromrevenuescollectedbyManchesterWaterWorks
+andlimitsthematurityofthebondsto30years.
+DepartmentofEnvironmentalServicesImpact
+TheDepartmentofEnvironmentalServicesstatesManchesterWaterWorksproducesandsellsdrinkingwater
+to several communities and water utilities in southern New Hampshire. Upon completion of Phase 2B of the
+project, regional water capacity will increase from 1 million gallons per day to 3.13 million gallons per day.
+The Department will distribute the appropriated funds in the form of grants to the communities and water
+utilities constructing the infrastructure necessary for this phase of the project. The Department states the
+projectisacontinuationofanongoingprojectandisbeingmanagedbyexistingstaffusingexistingfunding.
+TheDepartmentstatesthebondswillberepaidusingaportionoftherevenuescollectedbyManchesterWater
+Works from the sale of water and by the Town of Derry from wheeling fees. A wheeling fee is a charge
+assessed by a water utility for the use of its infrastructure to transport water between water systems. The
+communities and water utilities participating in the project are currently negotiating an amendment to the
+existingSouthernNewHampshireInterconnectionAgreementtoincreasetheirminimumpurchasesofwater.
+These purchase commitments will be used to secure repayment of the bonds. The $6,000,000 appropriation
+willnotberepaid.
+StateTreasuryImpact
+TheState Treasury estimates debtservice costs basedontheissuance of$27,000,000 inbonds inthe springof
+2028,afixedinterestrateof4%,anda30-yearamortizationperiodwithleveldebtservicepayments.TheState
+Treasury assumes no principal or interest payments will be made during the two-year construction period.
+Annual debt service payments are estimated to be approximately $1.48 million beginning in FY 2030
+($1,475,760inFY2030),withtotalinterestcostsofapproximately$18.7millionandtotaldebtservicecostsof
+approximately$45.7millionoverthelifeofthebonds.
+Actualdebtservicecostswilldependonmarketconditionsatthetimethebondsareissued.Stateexpenditures
+associatedwithdebtservicewillbeoffsetbyrevenuesreceivedfromManchesterWaterWorkspursuanttothe
+financingagreementauthorizedbythisbill.
+Asbothappropriationsarenonlapsing,stateexpendituresassociatedwiththeprojectmayoccurovermultiple
+fiscal years. Total project expenditures from the appropriations will not exceed $33,000,000. The timing of
+expendituresisindeterminable.
+LocalImpact
+Localrevenuesandexpenditureswillincreasebyanindeterminableamountassociatedwiththereceiptofstate
+
+grants and construction of water infrastructure. Beginning in FY 2030, local revenues and expenditures are
+also anticipated to increase as a result of the purchase and sale of water, wheeling fees, and repayment of the
+bonds. The actual fiscal impact on individual municipalities will depend on the timing of grant distributions
+andconstructionexpendituresandthetermsofthefinancingandwaterinterconnectionagreements.
+SOURCE(S)
+DepartmentofEnvironmentalServicesandStateTreasury

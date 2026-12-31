@@ -1,0 +1,163 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB220 -ASINTRODUCED
+2027SESSION
+27-1241
+05/08
+220
+SENATEBILL
+ANACT establishing minimum standards for insurance claim reviews and settlement
+practices and establishing a private right of action for violations of such
+standards.
+SPONSORS: Sen.McCarthy,Dist16;Sen.Webber,Dist2
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes minimum standards for insurance claim reviews and settlement practices.
+Thisbillalsoestablishesaprivaterightofactionforviolationofsuchstandards.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB220-ASINTRODUCED
+27-1241
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing minimum standards for insurance claim reviews and settlement
+practices and establishing a private right of action for violations of such
+standards.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewParagraph;StandardsforAccidentandHealthInsurance;MinimumStandardsforClaim
+2 Review. AmendRSA415-A:4-abyinsertingafterparagraphVthefollowingnewparagraph:
+3 VI. In any request for a pre- or post-service claim or benefit determination by a claimant or
+4 a physician, if the carrier fails to follow the provisions of this section or denies a medical benefit
+5 claim for a covered service that a licensed health care provider as defined in RSA 420-J:3, XXI has
+6 determined to be medically necessary, without reasonable grounds for doing so, it will be considered
+7 anunfairclaimsettlementpracticebyaninsurerunderRSA417:4,XV.
+8 2 New Section; Private Right of Action. Amend RSA 415-A by inserting after section 7 the
+9 followingnewsection:
+10 415-A:7-a PrivateRightofAction.
+11 I. Any person injured by an action or unfair claim settlement practice declared unlawful
+12 under this chapter or under RSA 417:4, XV may bring an action for damages and for such equitable
+13 relief,includinganinjunction,asthecourtdeemsnecessaryandproper.
+14 II. At least 30 days prior to the filing of any such action, a written demand for relief,
+15 identifying the claimant and reasonably describing the unfair or deceptive action or practice relied
+16 uponandtheinjurysuffered,shallbemailedordeliveredtoanyprospectiverespondent. Anyperson
+17 receiving such a demand for relief who, within 30 days of the mailing or delivery of the demand for
+18 relief, makes a written offer of settlement, which if rejected by the claimant may, in any subsequent
+19 action, file the written offer and an affidavit concerning its rejection and thereby limit any recovery
+20 to the relief offered if the court finds that the relief offered was reasonable in relation to the injury
+21 actually suffered by the claimant. In all other cases, if the court finds for the claimant, recovery
+22 shall be in the amount of actual damages or $25, whichever is greater; or up to 3 but not less than 2
+23 times such amount if the court finds that the use or employment of the act or practice was a willful
+24 orknowingviolationof thischapter orthat therefusaltograntrelief upondemand wasmadeinbad
+25 faith with knowledge or reason to know that the act or practice complained of violated this chapter.
+26 For the purposes of this section, the amount of actual damages to be multiplied by the court shall be
+27 the amount of the judgment on all claims arising out of the same and underlying transaction or
+28 occurrence,regardlessoftheexistenceornonexistenceofinsurancecoverageavailableinpaymentof
+29 the claim. In addition, the court shall award such other equitable relief, including an injunction, as
+
+SB220 -ASINTRODUCED
+-Page2-
+1 itdeemstobenecessaryandproper.
+2 III. If the court finds in any action commenced hereunder that there has been a violation of
+3 sectionone,theclaimantshall,inadditiontootherreliefprovidedforbythissectionandirrespective
+4 oftheamountincontroversy,beawardedreasonableattorneys'feesandcostsincurredinconnection
+5 with said action; provided, however, the court shall deny recovery of attorneys' fees and costs which
+6 areincurredaftertherejectionofareasonablewrittenofferofsettlementmadewithin30daysofthe
+7 mailingordeliveryofthewrittendemandforreliefrequiredbythissection.
+8 IV. Anypersonentitledtobringanactionunderthissectionshallnotberequiredtoinitiate,
+9 pursue, or exhaust any remedy established by any regulation, administrative procedure, local, state
+10 or federal law or statute or the common law in order to bring an action under this section or to
+11 obtain injunctive relief or recover damages or attorneys' fees or costs or other relief as provided in
+12 thissection.
+13 3 Unfair Insurance Trade Practices; Action Against Supplier. RSA 417:19 is repealed and
+14 reenactedtoreadasfollows:
+15 417:19 ActionAgainstSupplier.
+16 I. Any consumer claiming to be adversely affected by an act or practice of a supplier in
+17 violation of this chapter or the rules adopted thereunder may bring an action for damages and for
+18 such equitable relief, including an injunction, as the court deems necessary and proper for any loss
+19 sufferedbecauseofsuchactionorpractice.
+20 II. At least 30 days prior to the filing of any such action, a written demand for relief,
+21 identifying the consumer and reasonably describing the unfair or deceptive action or practice relied
+22 uponandtheinjurysuffered,shallbemailedordeliveredtoanyprospectiverespondent. Anyperson
+23 receiving such a demand for relief who, within 30 days of the mailing or delivery of the demand for
+24 relief, makes a written offer of settlement, which if rejected by the claimant may, in any subsequent
+25 action, file the written offer and an affidavit concerning its rejection and thereby limit any recovery
+26 to the relief offered if the court finds that the relief offered was reasonable in relation to the injury
+27 actually suffered by the consumer. In all other cases, if the court finds for the consumer, recovery
+28 shall be in the amount of actual damages or $25, whichever is greater; or up to 3 but not less than 2
+29 times such amount if the court finds that the use or employment of the act or practice was a willful
+30 orknowingviolationof thischapter orthat therefusaltograntrelief upondemand wasmadeinbad
+31 faith with knowledge or reason to know that the act or practice complained of violated this chapter.
+32 For the purposes of this section, the amount of actual damages to be multiplied by the court shall be
+33 the amount of the judgment on all claims arising out of the same and underlying transaction or
+34 occurrence,regardlessoftheexistenceornonexistenceofinsurancecoverageavailableinpaymentof
+35 the claim. In addition, the court shall award such other equitable relief, including an injunction, as
+36 itdeemstobenecessaryandproper.
+37 III. If the court finds in any action commenced under this section that there has been a
+
+SB220 -ASINTRODUCED
+-Page3-
+1 violation of paragraph I, the consumer shall, in addition to other relief provided for by this section
+2 and irrespective of the amount in controversy, be awarded reasonable attorneys' fees and costs
+3 incurred in connection with said action; provided, however, the court shall deny recovery of
+4 attorneys' fees and costs which are incurred after the rejection of a reasonable written offer of
+5 settlement made within 30 days of the mailing or delivery of the written demand for relief required
+6 bythissection.
+7 IV. Any consumer entitled to bring an action under this section shall not be required to
+8 initiate, pursue, or exhaust any remedy established by any regulation, administrative procedure,
+9 local,stateorfederal laworstatuteor thecommonlawinordertobringanactionunderthis section
+10 or to obtain injunctive relief or recover damages or attorneys' fees or costs or other relief as provided
+11 inthissection.
+12 4 New Paragraphs; Workers' Compensation. Employees Presumed to Have Accepted. Amend
+13 RSA281-A:8byinsertingaftersectionIIIthefollowingnewsections:
+14 IV. Notwithstanding paragraph I, an insurer subject to the provisions of this chapter who
+15 fails to comply with its terms without reasonable grounds for doing so shall be considered to have
+16 engaged in an unfair claim settlement practice by an insurer under RSA 417:4, XV. An employee
+17 adversely affected by an act or practice of an insurer in violation of this chapter or the rules of the
+18 commissionermaybringanactionfordamagesandforsuchequitablerelief,includinganinjunction,
+19 asthecourtdeemsnecessaryandproperforanylosssufferedbecauseofsuchactionorpractice.
+20 V. At least 30 days prior to the filing of any such action, a written demand for relief,
+21 identifying the employee and reasonably describing the unfair or deceptive action or practice relied
+22 uponandtheinjurysuffered,shallbemailedordeliveredtoanyprospectiverespondent. Anyperson
+23 receiving such a demand for relief who, within 30 days of the mailing or delivery of the demand for
+24 relief, makes a writtenoffer of settlement, which if rejected by theemployeemay, inany subsequent
+25 action, file the written offer and an affidavit concerning its rejection and thereby limit any recovery
+26 to the relief offered if the court finds that the relief offered was reasonable in relation to the injury
+27 actually suffered by the employee. In all other cases, if the court finds for the consumer, recovery
+28 shall be in the amount of actual damages or $25, whichever is greater; or up to 3 but not less than 2
+29 times such amount if the court finds that the use or employment of the act or practice was a willful
+30 orknowingviolationof thischapter orthat therefusaltograntrelief upondemand wasmadeinbad
+31 faith with knowledge or reason to know that the act or practice complained of violated this chapter.
+32 For the purposes of this section, the amount of actual damages to be multiplied by the court shall be
+33 the amount of the judgment on all claims arising out of the same and underlying transaction or
+34 occurrence,regardlessoftheexistenceornonexistenceofinsurancecoverageavailableinpaymentof
+35 the claim. In addition, the court shall award such other equitable relief, including an injunction, as
+36 itdeemstobenecessaryandproper.
+37 VI. If the court finds in any action commenced under this section that there has been a
+
+SB220 -ASINTRODUCED
+-Page4-
+1 violation of paragraph IV, the employee shall, in addition to other relief provided for by this section
+2 and irrespective of the amount in controversy, be awarded reasonable attorneys' fees and costs
+3 incurred in connection with said action; provided, however, the court shall deny recovery of
+4 attorneys' fees and costs which are incurred after the rejection of a reasonable written offer of
+5 settlement made within 30 days of the mailing or delivery of the written demand for relief required
+6 bythissection.
+7 VII. Any employee entitled to bring an action under this section shall not be required to
+8 initiate, pursue, or exhaust any remedy established by any regulation, administrative procedure,
+9 local,stateorfederal laworstatuteor thecommonlawinordertobringanactionunderthis section
+10 or to obtain injunctive relief or recover damages or attorneys' fees or costs or other relief as provided
+11 inthissection.
+12 5 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

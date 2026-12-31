@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB163 -ASINTRODUCED
+2027SESSION
+27-1384
+06/09
+163
+HOUSEBILL
+ANACT exempting individuals declaring candidacy for the offices of both school district
+treasurer and school district clerk from the prohibition of declaring candidacy for
+2ormoreincompatibleschooldistrictoffices.
+SPONSORS: Rep.Spilsbury,Sull.3
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows an individual to hold office as both a school district treasurer and a school
+districtclerksimultaneously.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB163-ASINTRODUCED
+27-1384
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT exempting individuals declaring candidacy for the offices of both school district
+treasurer and school district clerk from the prohibition of declaring candidacy for
+2ormoreincompatibleschooldistrictoffices.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 SchoolDistrictElections;Qualifications. AmendRSA671:18,Itoreadasfollows:
+2 I. To becomea candidatefor anyschool district office, a personmust bea registered voter in
+3 the district. No person shall simultaneously hold more than one of the following offices: member of
+4 school board, school district moderator, school district treasurer, school district auditor, school
+5 district clerk, or budget committee member-at-large under RSA 32:15 covering the school district, or
+6 advisory budget or finance committee member under RSA 32:24 covering the school district, except
+7 that the offices of a school district treasurer and school district clerk may be held by the
+8 sameindividual. Nopersonemployedonasalariedbasisbyaschooladministrativeunitorbyany
+9 school district within a school administrative unit shall be a school board member or budget
+10 committee member-at-large under RSA 32:15. Salaried positions shall include, but are not limited
+11 to, the following: teacher, custodian, administrator, secretary, school bus driver (if paid by the
+12 district),schoollunchworkerandteacher'saide.
+13 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB146-FN-ASINTRODUCED
+2027SESSION
+27-0500
+11/05
+146-FN
+SENATEBILL
+ANACT modifyingthedefinitionof"child"infostercareandresidentialplacement.
+SPONSORS: Sen.Rochefort,Dist1;Sen.Birdsell,Dist19;Sen.Prentiss,Dist5
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill lowers the maximum age of a child from 21 to 18 for the purposes of foster care and
+residentialplacement.
+Thebillisarequestofthedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB146-FN-ASINTRODUCED
+27-0500
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT modifyingthedefinitionof"child"infostercareandresidentialplacement.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Child Day Care; Residential Care and Child-Placing Agency Licensing; Definitions. Amend
+2 RSA170-E:25,Itoreadasfollows:
+3 I. "Child" means any person under [21] 18 years of age, or up to the age of a child with a
+4 disability as defined in RSA 186-C:2, I and is receiving special education or special education and
+5 relatedservicesasidentifiedbythechild'sschooldistrict.
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0500
+12/21/2026
+SB 146-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT modifying the definition of "child" in foster care and residential placement.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 12/02/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

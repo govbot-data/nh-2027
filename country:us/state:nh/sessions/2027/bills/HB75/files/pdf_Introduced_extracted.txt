@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB75 -ASINTRODUCED
+2027SESSION
+27-0162
+11/09
+75
+HOUSEBILL
+ANACT removing licensing requirements for certain persons engaged in assisting licensed
+plumbers.
+SPONSORS: Rep. Moffett, Merr. 4; Rep. Bernardy, Rock. 36; Rep. Harrington, Straf. 18; Rep.
+Belcher, Carr. 4; Rep. Popovici-Muller, Rock. 17; Rep. Edwards, Rock. 31; Rep.
+Freeman,Belk.8
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill defines a plumbing assistant, requires the mechanical licensing board to adopt rules
+regarding plumbing licensees' supervision of plumbing assistants, and creates an exception to the
+licenserequirementsforplumbingassistants.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB75-ASINTRODUCED
+27-0162
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT removing licensing requirements for certain persons engaged in assisting licensed
+plumbers.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Mechanical Licensing; Definitions. Amend RSA 153:27 by inserting after
+2 paragraphXVthefollowingnewparagraph:
+3 XV-a. "Plumbing assistant" means any person who is not licensed under RSA 153:27-36 and is
+4 employed and directly supervised by a licensed plumber to assist in the transport of tools and other
+5 materialsnecessaryforthepracticeofplumbing,ortoperformmanuallaborinsupportof,butwhich
+6 doesnotconstitute,thepracticeofplumbingasdefinedinRSA153:27,XIV.
+7 2 New Subparagraph; Mechanical Licensing Board; Rulemaking. Amend RSA 153:28, I by
+8 insertingaftersubparagraph(c)thefollowingnewsubparagraph:
+9 (d) Standards regarding the supervision of a plumbing assistant, as defined in RSA
+10 153:27,XV-a,byalicensedplumber.
+11 3 New Paragraph; Mechanical Licensing; Exceptions. Amend RSA 153:36 by inserting after
+12 paragraphIXthefollowingnewparagraph:
+13 IX. The license requirements of this subdivision shall not apply to a plumbing assistant
+14 employed and directly supervised by a licensed plumber to assist in the transport of tools and other
+15 materialsnecessaryforthepracticeofplumbing,ortoperformmanuallaborinsupportof,butwhich
+16 doesnotconstitute,thepracticeofplumbingasdefinedinRSA153:27,XIV.
+17 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

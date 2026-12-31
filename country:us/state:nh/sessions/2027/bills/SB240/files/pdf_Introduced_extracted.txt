@@ -1,0 +1,436 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB240-FN-ASINTRODUCED
+2027SESSION
+27-1444
+05/08
+240-FN
+SENATEBILL
+ANACT requiring commercial health insurance plans to cover doula services; establishing
+a grant program for the purpose of maintaining and expanding hospital labor and
+delivery units; requiring Medicaid to reimburse birth centers at rates comparable
+to hospitals; allowing minors to consent to certain services related to sexually
+transmitted infections, contraception, and pregnancy; making an appropriation
+for family planning Medicaid reimbursement rates, and establishing a
+commissiontostudyactionsnecessaryforpreservingaccesstomaternitycareand
+birthingservices.
+SPONSORS: Sen. Prentiss, Dist 5; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Fenton,Dist10;Sen.PerkinsKwoka,Dist21;Sen.Telerski,Dist13
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requirescommercialhealthinsuranceplanstocoverdoulaservices.
+II. Establishes a grant program for the purpose of maintaining birth centers and hospital labor
+anddeliveryunitsandestablishesadedicatedfundforthispurpose.
+III. RequiresMedicaidtoreimbursebirthcentersatratescomparabletohospitals.
+IV. Allows minors to consent to certain services related to sexually transmitted infections,
+contraception,andpregnancy.
+V. MakesanappropriationforfamilyplanningMedicaidreimbursementservices.
+VI. Establishes the commission to study actions necessary for preserving access to maternity
+careandbirthingservicesinNewHampshirecommunities.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB240-FN-ASINTRODUCED
+27-1444
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT requiring commercial health insurance plans to cover doula services; establishing
+a grant program for the purpose of maintaining and expanding hospital labor and
+delivery units; requiring Medicaid to reimburse birth centers at rates comparable
+to hospitals; allowing minors to consent to certain services related to sexually
+transmitted infections, contraception, and pregnancy; making an appropriation
+for family planning Medicaid reimbursement rates, and establishing a
+commissiontostudyactionsnecessaryforpreservingaccesstomaternitycareand
+birthingservices.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act shall be known as the Maternal and Newborn Health Access and
+2 StabilizationAct.
+3 2 StatementofFindingsandPurpose. Thegeneralcourtfindsthat:
+4 I. New Hampshire’s women lack equitable, statewide access to health services, including
+5 reproductive,prenatal,andlaboranddeliveryservices.
+6 II. Key policy initiatives that would support a robust system of care for women include
+7 universal access to doula services, improved access to birth centers, and critical stopgap funding to
+8 preserve,protect,andgrowlaboranddeliveryservices.
+9 III. Doulas provide continuous, non-clinical physical, emotional, and informational support
+10 during pregnancy, childbirth, and the postpartum period, and research has associated doula support
+11 with fewer cesarean births, fewer preterm and low-birthweight births, higher breastfeeding
+12 initiation,andimprovedpatientexperience.
+13 IV. The statehas recognizedthevalue of doulacarebyrequiringMedicaid coverageof doula
+14 servicesunderRSA126-A:99andbyestablishingstatecertificationofdoulasunderRSA310-A:222.
+15 V. Personscoveredbycertaincommercialhealthinsurancecurrentlylackcomparableaccess
+16 to doula services. One purpose of this act is to extend coverage for doula services to commercially
+17 insuredresidentsofNewHampshire.
+18 VI. Expanding doula coverage to commercial insurance would provide equitable access to
+19 birth supports and improve health outcomes for women and babies, the majority of whom are
+20 commerciallyinsured.
+21 VII. According to the New Hampshire Birth Center Study released by the department of
+22 health and human services in June 2026, New Hampshire women face growing barriers to accessing
+23 laboranddeliveryservicesatbothhospitalsandbirthcenters.
+24 VIII. Eleven hospital labor and delivery units, nearly half of those in the state, have closed
+25 since2000,leavingmanyruralresidentsfarfromthenearestplacetogivebirth.
+26 IX. Five freestanding birth centers have closed since 2000, and only 4 independent birth
+
+SB240-FN-ASINTRODUCED
+-Page2-
+1 centersremaininNewHampshire,deliveringfewerthanonepercentofthestate’sbirths.
+2 X. It is imperative that New Hampshire sustain birth centers and labor and delivery units
+3 toensurethatwomenhaveaccesstobirthingservices.
+4 XI. Birthcentersprovidesafeandlesscostlycareforuncomplicatedpregnanciesandbirths.
+5 XII. Low reimbursement is one of the main factors forcing birth centers to close. Medicaid
+6 pays$1,500to$2,000moreforahospitalbirththanforacomparablebirthatabirthcenter.
+7 XIII. Parity for birthing services would more adequately compensate birth centers and
+8 ensurethesecriticalservicesdonotdisappearfromNewHampshire.
+9 XIV. Timely and confidential access to sexual and reproductive health care, including
+10 prenatalcare,protectsthehealthofadolescentsandtheirbabies.
+11 XV. Without coordinated and comprehensive support, New Hampshirewill continue tosee a
+12 reduction in available services for women, which places unnecessary health risks on women, babies,
+13 andtheirfamilies.
+14 3 New Section; Coverage of Perinatal Doula Services. Amend RSA 417-D by inserting after
+15 section2-fthefollowingnewsection:
+16 417-D:2-g CoverageofPerinatalDoulaServices.
+17 I. Inthissection:
+18 (a) "Doula"meansapersoncertifiedasadoulabytheofficeofprofessionallicensureand
+19 certification pursuant to RSA 310-A:222 who provides continuous, non-clinical physical, emotional,
+20 andinformationalsupporttoawomanduringtheperinatalperiod.
+21 (b) "Doulaservices"hasthesamemeaningasinRSA126-A:99,II.
+22 (c) "Postpartum period" means the 12-month period following the end of a pregnancy,
+23 regardlessoftheoutcomeofthepregnancy.
+24 II. Eachhealthcarrierthatissuesorrenewsanyindividualorgrouppolicy,plan,orcontract
+25 ofaccidentorhealthinsuranceprovidingbenefitsformedicalorhospitalexpenses,andthatprovides
+26 coverage for maternity or pregnancy-related services, shall provide to certificate holders and
+27 insuredscoveragefordoulaservicesinaccordancewiththissection.
+28 III. CoveragerequiredunderparagraphIIshallinclude:
+29 (a) Not fewer than 8 hours of doula services, in any combination, during pregnancy and
+30 thepostpartumperiod,providedinpersonorbytelehealth;
+31 (b) Continuous support during labor and delivery, regardless of the duration of labor or
+32 theoutcomeofthepregnancy;
+33 (c) Additional hours beyond those required by subparagraph (a) when recommended in
+34 writing by a physician, advanced practice registered nurse, certified nurse midwife, certified
+35 professionalmidwife,orphysicianassistant;and
+36 (d) Instruction,resourcereferral,andmaterialsnecessarytoobtaindoulacare.
+37 IV. Ahealthcarriershallnot:
+
+SB240-FN-ASINTRODUCED
+-Page3-
+1 (a) Require a referral, prior authorization, or supervision by another health care
+2 providerasaconditionofcoverageforthedoulaservicesdescribedinsubparagraphsIII(a)and(b);
+3 (b) Limit coverage based on whether labor and delivery occurs in a hospital, a licensed
+4 birthcenter,orahomesetting;or
+5 (c) Imposeanydeductible,copayment,coinsurance,orothercost-sharingrequirementon
+6 doula services that is greater than that applied to other covered maternity services under the same
+7 policy,plan,orcontract.
+8 (d) Limitcoveragetodoulasrecommendedbyhospitals.
+9 4 New Subdivision; Maternity Care Access Fund; Grant Program. Amend RSA 126-A by
+10 insertingaftersection106thefollowingnewsubdivision:
+11 MaternityCareAccessFund
+12 126-A:107 Maternity Care Access Fund. There is established in the office of the state treasurer
+13 a special nonlapsing fund to be known as the maternity care access fund, which shall be
+14 administered by the department and kept distinct and separate from all other funds. All
+15 appropriations, federal funds, gifts, grants, donations, and interest earned on the fund shall be
+16 deposited in the fund. Moneys in the fund shall be continually appropriated to the department and
+17 used to make grants under RSA 126-A:108 that preserve and expand access to maternity care in
+18 New Hampshire. The department may use not more than 5 percent of the fund each fiscal year for
+19 administration.
+20 126-A:108 MaternityCareAccessGrantProgram.
+21 I. Thefollowingshallbeeligibleforgrantsfromthefund:
+22 (a) BirthcenterslicensedunderRSA151:2,I(d)andRSA151:5.
+23 (b) Not-for-profit hospitals that operate a labor and delivery unit and agree to keep it
+24 openforthegrantperiod.
+25 II. Grants may be used for operating costs, workforce recruitment and retention, training,
+26 equipmentandfacilitycosts,start-upcostsforemergingbirthcenters,andothercoststhathelpkeep
+27 birthservicesopen.
+28 III. Thedepartmentshallawardgrantsusingafundingformulathatgivespriorityto:
+29 (a) Existingbirthcenters.
+30 (b) Not-for-profithospitals.
+31 (c) Not-for-profithospitalsorbirthcenterslocatedinorservingruralareas.
+32 (d) Not-for-profit hospitals or birth centers serving other populations with inequitable
+33 accesstomaternitycare,asidentifiedbythedepartment.
+34 IV. ThedepartmentshalladoptrulesunderRSA541-Arelativetoeligibility,theapplication
+35 process, the funding formula, grant conditions, and reporting by grantees. Grant conditions shall
+36 require a hospital that closes its labor and delivery unit during the grant period to repay a prorated
+37 shareofitsgrant.
+
+SB240-FN-ASINTRODUCED
+-Page4-
+1 V. On or before November 1, 2028, and annually thereafter, the department shall submit a
+2 report tothespeaker of thehouse of representatives, thepresident of thesenate, thechairpersons of
+3 the house and senate committees with jurisdiction over health and human services, and the
+4 governor. The report shall detail thegrants awarded and the program’s effect on access to maternity
+5 care.
+6 5 New Subparagraph; Application of Receipts; Maternity Care Access Fund. Amend RSA 6:12,
+7 I(b)byinsertingaftersubparagraph(419)thefollowingnewsubparagraph:
+8 (420) Moneys deposited in the maternity care access fund established in RSA 126-
+9 A:107.
+10 6 NewSection;Medicaid;BirthCenterFacilityFeeParity. AmendRSA126-Abyinsertingafter
+11 section5-cthefollowingnewsection:
+12 126-A:5-d BirthCenterFacilityFeeParity.
+13 I. Inthissection:
+14 (a) "Birth center" means a facility licensed as a birthing center under RSA 151:2, I(d)
+15 andRSA151:5.
+16 (b) "Facility fee" means the payment to a birth center for the use of its facility, staff
+17 other than practitioners billing separately, equipment, and supplies in connection with labor and
+18 delivery. It does not include payment for the professional services of a physician, advanced practice
+19 registerednurse,ormidwife.
+20 (c) "Comparable hospital facility rate" means the statewide average facility payment
+21 made under the Medicaid program, including Medicaid managed care, to acute care hospitals for an
+22 uncomplicated vaginal delivery for a patient with a low-risk pregnancy, excluding payments for
+23 professionalservices.
+24 (d) "Medicaid managed care organization" means an entity that contracts with the
+25 departmenttoprovideMedicaidbenefitsthroughtheMedicaidcaremanagementprogram.
+26 II. Beginning July 1, 2028, the department shall pay a birth center a facility fee for each
+27 labor and delivery provided at the birth center to a Medicaid member, regardless of whether the
+28 patient was transferred to a hospital before giving birth, at a rate not less than 100 percent of the
+29 comparablehospitalfacilityrate.
+30 III. The facility fee shall be paid to the birth center separately from, and in addition to,
+31 payment for the professional services of the practitioners who provide care, which shall continue to
+32 bereimbursedunderthedepartment’sapplicablefeeschedules.
+33 IV. Aseparatenewbornfacilityfeeforroutinenewborncareprovidedatthebirthcentertoa
+34 Medicaid-eligible newborn at a rate not less than 100 percent of the comparable hospital facility
+35 reimbursementrateforroutinecareofahealthynewborn.
+36 V. EachMedicaidmanagedcareorganizationshall:
+37 (a) PaybirthcentersfacilityfeesnotlessthanthoserequiredbyparagraphsIIandIV;
+
+SB240-FN-ASINTRODUCED
+-Page5-
+1 (b) Offeraparticipationagreementtoeverylicensedbirthcenterinthestatethatagrees
+2 toaccepttheorganization’sstandardtermsandtheratesrequiredbythissection;and
+3 (c) Not impose prior authorization, referral, or other utilization management
+4 requirements on birth center services that are more restrictive than those imposed on comparable
+5 hospitalservices.
+6 VI. The department shall include the requirements of this section in each Medicaid
+7 managed care contract entered into, amended, or renewed on or after the effective date of this
+8 section.
+9 VII. The department shall issue billing guidance for birth center facility fees, including the
+10 revenueandprocedurecodestobeusedfordeliveryfacilityfees,onorbeforeJanuary1,2028.
+11 VIII. Thereimbursementrequirementsestablishedunderthisparagraphshallapplytoboth
+12 Medicaid fee-for-service and Medicaid managed care arrangements. Maternal and newborn facility
+13 reimbursementshallbeseparateanddistinctfromreimbursementforprofessionalservices.
+14 IX. The department shall review the facility fees paid under this section at least every 2
+15 yearsandadjustthemasneededtomaintainparitywiththecomparablehospitalfacilityrate.
+16 X. The department shall seek any state plan amendment, waiver, or approval from the
+17 CentersforMedicareandMedicaidServicesnecessarytocarryoutthissection.
+18 XI. The commissioner shall adopt rules, pursuant to RSA 541-A, necessary to carry out this
+19 section.
+20 7 New Chapter; Sensitive Health Care Services. Amend RSA by inserting after chapter 141-J
+21 thefollowingnewchapter:
+22 CHAPTER141-K
+23 SENSITIVEHEALTHCARESERVICES
+24 141-K:1 Definition. Inthis chapter, "healthcare provider" means a personlicensed, certified, or
+25 registered under title XXX to provide health care services, acting within the scope of that license,
+26 certification,orregistration.
+27 141-K:2 Consent by Minors. A minor may give effective consent to a health care provider for
+28 healthcareservicesrelatedto:
+29 I. Theprevention,diagnosis,andtreatmentofasexuallytransmittedinfection;
+30 II. Familyplanningandcontraception;and
+31 III. Pregnancy,includingprenatalcare,laboranddelivery,andpostpartumcare.
+32 141-K:3 Exclusions. Health care services under this chapter do not include abortion or
+33 sterilization.
+34 8 SexuallyTransmittedDisease;ConsentbyMinor. AmendRSA141-C:18,IItoreadasfollows:
+35 II. Any minor [14 years of age or older] may voluntarily submit himself or herself to
+36 medical diagnosis and treatment for a sexually transmitted disease and a licensed physician may
+37 diagnose, treat or prescribe for the treatment of a sexually transmitted disease in a minor [14 years
+
+SB240-FN-ASINTRODUCED
+-Page6-
+1 ofageorolder,]withouttheknowledgeorconsentoftheparentorlegalguardianofsuchminor.
+2 9 Appropriation. The sum of $2,500,000 for the fiscal year ending June 30, 2028, is hereby
+3 appropriated to the department of health and human services for deposit in the maternity care
+4 access fund established in RSA 126-A:107, as inserted by section 4 of this act. The sum in this
+5 section is in addition to any other sums appropriated to the department of health and human
+6 services. The governor is authorized to draw a warrant for said sums out of any money in the
+7 treasurynototherwiseappropriated.
+8 10 Appropriation; Family Planning Medicaid Reimbursement Increases. For the purpose of
+9 increasing family planning service reimbursement rates to align core family planning services with
+10 leaderstates inNew England, thesum of $225,000for thefiscal year endingJune 30, 2028,and the
+11 sum of $225,000 for the fiscal year ending June 30, 2029, are appropriated to the department of
+12 health and human services, division of Medicaid services. The governor is authorized to draw a
+13 warrantforsaidsumsoutofanymoneyinthetreasurynototherwiseappropriated.
+14 11 NewSubdivision;CommissiontoStudyActionsNecessaryforPreservingAccesstoMaternity
+15 Care and Birthing Services in New Hampshire Communities. Amend RSA 132 by inserting after
+16 section41thefollowingnewsubdivision:
+17 CommissiontoStudyActionsNecessaryforPreservingAccess
+18 toMaternityCareandBirthingServicesinNewHampshireCommunities
+19 132:42 Commission to Study Actions Necessary for Preserving Access to Maternity Care and
+20 BirthingServicesinNewHampshireCommunities.
+21 I. NotwithstandingRSA14:49,thereisherebyestablishedacommissiontostudytheactions
+22 necessary for preserving access to maternity care and birthing services in New Hampshire
+23 communities.
+24 (a) Themembersofthecommissionshallbeasfollows:
+25 (1)Onememberofthesenate,appointedbythepresidentofthesenate.
+26 (2) One member of the house of representatives, appointed by the speaker of the
+27 houseofrepresentatives.
+28 (3) Thecommissionerofthedepartmentofhealthandhumanservices,ordesignee.
+29 (4) Theinsurancecommissioner,ordesignee.
+30 (5) Thecommissionerofbusinessandeconomicaffairs,ordesignee.
+31 (6) A representative of a managed care organization awarded a contract as a vendor
+32 under the Medicaid managed care program, appointed by the speaker of the house of
+33 representatives.
+34 (7) Arepresentativeofprivatehealthinsurers,appointedbythesenatepresident.
+35 (8) A licensed physician, with expertise in obstetrics and gynecology, appointed by
+36 theNewHampshireMedicalSociety.
+37 (9) Alicensedphysician,withexpertiseinnewbornpediatrics,appointedbytheNew
+
+SB240-FN-ASINTRODUCED
+-Page7-
+1 HampshireMedicalSociety.
+2 (10) A representative from a critical access hospital offering labor and delivery
+3 services operating in New Hampshire and a representative from a non-critical access hospital
+4 offering labor and delivery services operating in New Hampshire, each appointed by the speaker of
+5 thehouseofrepresentatives.
+6 (11) An advanced practiced registered nurse (APRN), with expertise in obstetrics
+7 andgynecology,appointedbytheNewHampshireNursePractitionerAssociation.
+8 (12) A certified midwife (CM) appointed by the New Hampshire Midwives
+9 Association.
+10 (13) Anowner or senior staff member of abirthcenter operatinginNew Hampshire,
+11 appointedbythesenatepresident.
+12 (14) A doula who accepts Medicaid, appointed by the speaker of the house of
+13 representatives.
+14 (15) The director of the New Hampshire department of justice, charitable trusts, or
+15 designee.
+16 (16) A representative of emergency medical services, appointed by the senate
+17 president.
+18 (17) A New Hampshire parent who has given birth at a New Hampshire hospital,
+19 appointedbythespeakerofthehouseofrepresentatives.
+20 (18) A New Hampshire parent who has given birth at a New Hampshire birth
+21 center,appointedbythesenatepresident.
+22 II.(a) Thecommission’sdutiesshallinclude,butnotnecessarilybelimitedtothefollowing:
+23 (1) Studying demographics of New Hampshire communities and trends in birth
+24 rates.
+25 (2) Studying the current financial status of hospital labor and delivery units and
+26 independentbirthcentersinNewHampshire.
+27 (3) Reviewing and evaluating the existing supply of providers of labor and delivery
+28 services and determining methods to recruit and encourage more providers to offer labor and
+29 deliveryservices.
+30 (4) Reviewing and evaluating the cost of delivery and newborn care and methods of
+31 payment.
+32 (5) Reviewing and evaluating current rates or reimbursement for maternal health
+33 care, labor and delivery services, and birth center services for both private insurance and Medicaid
+34 andtheimpacttheseratesmayhaveonsustainabilityofservices.
+35 (6) Reviewing and evaluating challenges related to recruitment and retention of
+36 individuals employed in positions related to maternal health care, labor and delivery, and birth
+37 centers,andevaluatingincentives toencourageindividuals topursueand retaincareersinmaternal
+
+SB240-FN-ASINTRODUCED
+-Page8-
+1 health.
+2 (7) Studying socio-economic conditions or other variables that might interfere with
+3 womenobtainingaccessible andhigh-qualitylaboranddeliveryservicesinrurallocations.
+4 (8) Reviewing social, financial, policy, and legal factors that might contribute to the
+5 discontinuationofbirthingservicesathospitalsandtheclosureofbirthcenters.
+6 (9) Studying the socio-economic impact that the discontinuation or reduction of
+7 maternal health care, labor and delivery services, and birth centers may have on surrounding
+8 communities including, but not limited to, effects on surrounding communities’ families, workforce,
+9 localgovernmentsandpublicservices.
+10 (10) Studying the socio-economic impact of the discontinuation of labor and delivery
+11 servicesonunplannedbirths.
+12 (11) Reviewing and evaluating Medicaid regulations and policies for impact on
+13 maternalhealthcare,laboranddeliveryservices,andbirthcenters.
+14 (12) Reviewing and evaluating insurance regulations and policies for impact on
+15 maternalhealthcare,laboranddeliveryservices,andbirthcenters.
+16 (13) Reviewing and evaluating federal regulations and policies for impact on
+17 maternalhealthcare,laboranddeliveryservices,andbirthcenters.
+18 (14) Reviewingandevaluatingthescopeofpracticeformedicalprofessions.
+19 (15) Reviewingandevaluatingalternativemethodsof deliveringcarewithrespect to
+20 maternalhealthcare,laboranddeliveryservices,andbirthcenters.
+21 (b) The commission shall solicit information from any person or entity the commission
+22 deemsrelevanttoitsstudy.
+23 III. Themembers ofthecommissionshall electachairpersonfrom amongthemembers. The
+24 first meeting of the commission shall be called by the first-named senate member. The first meeting
+25 of the commission shall be held within 45 days of the effective date of this section. A majority of the
+26 membersofthecommissionshallconstituteaquorum.
+27 IV. Members of the commission shall serve without compensation, except that legislative
+28 membersofthecommissionshallreceivemileageatthelegislativeratewhenattendingtotheduties
+29 ofthecommission.
+30 V. Thecommissionmaychoosetomeetvirtuallyandvirtualmeetingsmayconstituteofficial
+31 meetings. The commission shall meet at least bi-annually and submit an annual report of its
+32 findingsandrecommendations.
+33 VI. Beginning on or before November 30, 2027, and each November 30 thereafter, the
+34 commission shall provide an annual report, including any recommendations for proposed legislation,
+35 to the president of the senate, the speaker of the house of representatives, the senate clerk, the
+36 houseclerk,thegovernor,andthestatelibrary.
+37 12 Applicability. Section 3 of this act, inserting RSA 417-D:2-g, relative to health insurance
+
+SB240-FN-ASINTRODUCED
+-Page9-
+1 coverage of perinatal doula services, shall apply to policies, plans, and contracts issued or renewed
+2 onorafterJanuary1,2028.
+3 13 EffectiveDate.
+4 I. Section3ofthisactshalltakeeffectJanuary1,2028.
+5 II. Section11ofthisactshalltakeeffectuponitspassage.
+6 III. TheremainderofthisactshalltakeeffectJuly1,2027.
+
+27-1444
+12/21/2026
+SB 240-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT requiring commercial health insurance plans to cover doula services;
+establishing a grant program for the purpose of maintaining and expanding
+hospital labor and delivery units; requiring Medicaid to reimburse birth
+centers at rates comparable to hospitals; allowing minors to consent to
+certain services related to sexually transmitted infections, contraception,
+and pregnancy; making an appropriation for family planning Medicaid
+reimbursement rates, and establishing a commission to study actions
+necessary for preserving access to maternity care and birthing services.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable Indeterminable
+Revenue $0
+Increase Increase Increase
+RevenueFund(s) InsurancePremiumTax
+Appropriation(s)* $0 $2,725,0000 $225,000 $0
+FundingSource(s) None
+$73,000-$93,000 $108,000 $113,000
+(Insurance (Insurance (Insurance
+PotentialCosts $0 Department Department Department
+component) component) component)
+FundingSource(s) None
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+The Office is unable to provide a complete fiscal note for this bill as it is awaiting information from the
+Department of Health and Human Services. The Department was contacted on 12/07/2026 for a fiscal note
+worksheet in response to an earlier version of this bill, and on December 18, 2026 for the current version of
+thebill. Whencompleted,arevisedfiscalnotewillbeforwardedtotheSenateClerk'sOffice.
+METHODOLOGY
+This bill: (1) requires commercial health insurance plans to cover doula services; (2) establishes a Maternity
+CareAccessFundtobeadministeredbytheDepartmentofHealthandHumanServicesandappropriates$2.5
+million in FY28 for this purpose; (3) requires Medicaid to reimburse birth centers at rates comparable to
+
+hospitals;(4)allowsminorstoconsenttocertainservices; (5)appropriates$225,000inFY28and$225,000in
+FY29 for the purpose of increasing family planning reimbursement rates; and (6) establishes a committee to
+studyaccesstomaternitycareandbirthingservicesinNHcommunities.
+Withrespecttosection(1),theInsuranceDepartmentstatesthatthebillmandatescoverageforatleast8hours
+ofdoulaservicesduringpregnancyandthepostpartumperiod,aswellascontinuoussupportduringlaborand
+delivery and additional hours when recommended in writing by a specified health care provider. The new
+mandate requires coverage of the services provided by a specified group, doulas. The Department notes that
+manyoftheservicesprovidedbydoulasarealreadyofferedbyhealthcareprovidersandhealthcaresystemsas
+coveredbenefits.TheDepartmentassumesthenewmandatewouldaddadditionalhealthcosts.Further,these
+additional services would be considered a new mandated benefit and the state would be required to defray or
+coverthecostofprovidingtheseservicesforallqualifiedhealthplans(QHP)inthestate,pursuantto45CFR
+155.170(a)(2)and(3). Fornon-QHPplans,thisnewmandatewouldpotentiallyincreasethetotalhealthcosts
+and correspondingly place upward pressure on premiums, which in turn impacts premium tax revenue.
+Historically, external review of the cost of coverage mandates costs the NHID between $20,000-$40,000.
+Additionally, in order to ensure any defrayal payments made by the state are eligible for defrayal, the
+Departmentwouldneedadditionalresourcestoreviewandprocessdefrayalclaims.
+TheDepartmentassumesitwillneedtohireanewclaimsadjusteratacostof$53,000inFY28(forthesecond
+half of the year, as the relevant component of the bill is effective January 1, 2028), $108,000 in FY29, and
+$113,000inFY30.TheimpactofthenewmandateonInsurancePremiumTaxrevenuesisindeterminable.
+The Office of the Legislative Budget Assistant is awaiting input from the Department of Health and Human
+Serviceswithrespecttotheothercomponentsofthebill.
+SOURCE(S)
+DepartmentsofInsuranceandHealthandHumanServices

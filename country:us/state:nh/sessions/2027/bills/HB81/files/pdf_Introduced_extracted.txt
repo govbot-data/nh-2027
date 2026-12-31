@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB81 -ASINTRODUCED
+2027SESSION
+27-0132
+07/08
+81
+HOUSEBILL
+ANACT repealingcertaindisclosurerequirementsforhomeowners'associations.
+SPONSORS: Rep. Stavis, Graf. 13; Rep. Grund, Hills. 34; Rep. Colby, Merr. 9; Rep. Gilman,
+Rock.11
+COMMITTEE: Housing
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillrepealscertaindisclosurerequirementsforhomeowners'associations.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB81-ASINTRODUCED
+27-0132
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealingcertaindisclosurerequirementsforhomeowners'associations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Homeowners' Associations; Transparency. RSA 292:8-m, IIIis repealed and reenacted to read
+2 asfollows:
+3 III.(a) Homeowners' associations established under this chapter shall retain records of
+4 expenditures and assets of the operation and administration of the association, including meeting
+5 minutesasdefinedinRSA356-B:37-c.
+6 (b) The board of directors and association committees of homeowners' associations
+7 established under this chapter shall make copies of the minutes of all meetings available to the unit
+8 ownerswithin60daysofthemeetingor15daysofthedatesuchminutesareapprovedbytheboard,
+9 whichever occurs first. The association may opt to provide the minutes electronically or publish
+10 themontheassociationwebsite,inwhichcasetheownersshallbeinformedofthewebaddress.
+11 2 Repeal. RSA 292:8-m, IV-V, relative to responsibilities of the boards of directors of
+12 homeowners'associations,isrepealed.
+13 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2027,at12:01a.m.

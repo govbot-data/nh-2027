@@ -1,0 +1,40 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB193 -ASINTRODUCED
+2027SESSION
+27-0773
+05/08
+193
+HOUSEBILL
+ANACT relativetomembershipofthecommissionforthedeafandhardofhearing.
+SPONSORS: Rep. Lucas, Graf. 7; Rep. Nagel, Belk. 6; Rep. Weber, Ches. 5; Rep. LaMontagne,
+Straf.17;Rep.Tellez,Hills.40
+COMMITTEE: Health,HumanServicesandElderlyAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilladdsamembertothecommissionforthedeafandhardofhearing.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB193-ASINTRODUCED
+27-0773
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetomembershipofthecommissionforthedeafandhardofhearing.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewSubparagraph;CommissionfortheDeafandHardofHearing;Membership. AmendRSA
+2 125-Q:1,Ibyinsertingaftersubparagraph(w)thefollowingnewsubparagraph:
+3 (x) A member of the public with a personal interest in the deaf and hard of hearing
+4 community,electedbyamajorityofthemembersofthecommission.
+5 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

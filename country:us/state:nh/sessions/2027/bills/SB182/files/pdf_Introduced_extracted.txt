@@ -1,0 +1,62 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB182 -ASINTRODUCED
+2027SESSION
+27-0804
+11/07
+182
+SENATEBILL
+ANACT relative to annual employee submission for review against the state registry for
+abuse,neglect,orexploitation.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. Birdsell, Dist 19; Sen. Carson, Dist 14; Sen. Long,
+Dist20;Rep.M.Pearson,Rock.34
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows employers to fulfill their obligations of annually checking current employees
+against the state registry by annually attesting that there have been no founded reports of abuse or
+neglectagainstthem.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB182-ASINTRODUCED
+27-0804
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to annual employee submission for review against the state registry for
+abuse,neglect,orexploitation.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ElderlyandAdultServices;ProtectiveServicestoAdults;Registry. AmendRSA161-F:49,VII
+2 toreadasfollows:
+3 VII. All employers of programs which are licensed, certified, or funded by the department to
+4 provide services to individuals shall be required before hiring a prospective employee, consultant,
+5 contractor,orvolunteerwhomayhavecontactwithindividualstosubmithisorhername,forreview
+6 against the registry to determine whether the person is on the registry. The employer shall not hire
+7 the prospective employee, consultant, contractor, or volunteer if he or she is listed on the registry
+8 unless the employer requests and obtains a waiver from the department to hire such person. The
+9 employer, upon receiving notice that a prospective employee, consultant, contractor, or volunteer is
+10 on the registry and in order to determine whether to request a waiver from the department, may
+11 request permission from the prospective employee, consultant, contractor, or volunteer for the
+12 authority to obtain further information about a founded report of abuse, neglect, or exploitation. An
+13 employer shall be required for any current employee, consultant, contractor, or volunteer, to
+14 annually submit his or her name for review against the registry. All employers, upon learning that
+15 thenameofacurrentemployee,consultant,contractor,orvolunteeroftheiragencyisontheregistry
+16 shall take immediate action to ensure the safety of the individuals in their care. Such action may
+17 include,butisnotlimitedto,terminationorre-assignment. Noemployeeshallbeallowedtocarefor
+18 a vulnerable individual if their name is on the registry. An employer shall be deemed to satisfy
+19 the obligations for current employees under this section if the employer is in good-standing
+20 compliance with existing requirements for current employees, consultants, contractors, or
+21 volunteers and annually attest that they have not had a founded report of abuse, neglect,
+22 orexploitationtowardanindividual.
+23 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

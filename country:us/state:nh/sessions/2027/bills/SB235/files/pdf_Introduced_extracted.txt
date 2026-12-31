@@ -1,0 +1,123 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB235-FN-ASINTRODUCED
+2027SESSION
+27-1417
+02/09
+235-FN
+SENATEBILL
+ANACT relativetoreimbursementofindirectcostsincurredbyvendorsunderstategrants
+andcontracts.
+SPONSORS: Sen. Long, Dist 20; Sen. Altschiller, Dist 24; Sen. Harned, Dist 7; Sen.
+McLaughlin,Dist9;Sen.Watters,Dist4;Rep.Tellez,Hills.40
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires a state agency that awards or enters into a contract with a vendor for the
+provision of services to include in the grant or contract reimbursement to the vendor for indirect
+costsincurred. Thisbillfurtherestablishescriteriafordeterminingtheamounttobereimbursed.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB235-FN-ASINTRODUCED
+27-1417
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoreimbursementofindirectcostsincurredbyvendorsunderstategrants
+andcontracts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Vendor Indirect Cost Reimbursement. Amend RSA 21-I by inserting after
+2 section116thefollowingnewsubdivision:
+3 VendorIndirectCostReimbursement
+4 21-I:117 Definitions.
+5 Inthissubdivision:
+6 I. "Indirect costs" means the costs incurred for a common or joint purpose benefitting more
+7 thanonecostobjectivethatcannotbereadilyidentifiedwithaparticularfinalcostobjective.
+8 II. "Negotiated indirect cost rate agreement" or "NICRA" means a federally negotiated
+9 indirectcostrateagreementbetweenavendoranditscognizantfederalagency.
+10 III. "State agency" means any department, agency, board, commission, or other
+11 instrumentality of the state, including quasi-public entities, that awards grants or contracts funded
+12 wholly or in part with state funds. This includes state general funds, special funds, or state-
+13 administeredfederalfundswhenthestateisthepass-throughentity.
+14 IV. "Vendor"meansanyeligibleentitythatentersintoalegalagreementtoprovidegoodsor
+15 servicesinexchangeforfunds.
+16 21-I:118 Requirements.
+17 Notwithstanding any other provision of law, or limitation of a funding source, when a state
+18 agencyawardsagrantorentersintoacontract withavendorfortheprovisionofservices,theterms
+19 of the grant or contract shall provide for reimbursement of the vendor's indirect costs, regardless of
+20 whether the vendor is considered a subrecipient or contractor, and whether the source of funds is
+21 stateorfederal,asfollows:
+22 I. If the vendor has a current, unexpired NICRA, the state agency shall accept and
+23 reimburse indirect costs at the NICRA rate unless a federal regulation, state statute or rule, or
+24 fundingsourceexplicitlyrequiresaprescribedrate.
+25 II. If the vendor does not have a current, unexpired NICRA, the state agency shall accept
+26 and reimburse indirect costs, regardless of whether the funding is subject to 2 C.F.R part 200,
+27 Uniform Guidance, in accordance with the de minimis rate then authorized under 2 C.F.R. section
+28 200.414(f), unless a federal regulation, state statute or rule, or funding source explicitly requires a
+29 prescribedrate.
+30 III. Nothing in this section prohibits a state agency from allowing a vendor without a
+
+SB235-FN-ASINTRODUCED
+-Page2-
+1 NICRAtorequesttonegotiateadifferentratewiththeawardingstateagency.
+2 IV. Avendormayelectnottoreceiveindirectcostreimbursements.
+3 21-I:119 Prohibitions.
+4 I. No state agency shall require, encourage, or condition an award upon a vendor waiving or
+5 acceptinglessthantheindirectcostreimbursementrequiredbythissection.
+6 II. No state agency shall impose a lower indirect cost rate than the rate required by this
+7 section unless a federal regulation, state statute rule, or funding source explicitly requires a
+8 prescribedrate.
+9 III. This section does not apply to cost-reimbursement contracts issued under Federal
+10 Acquisition Regulation when the state is acting solely as a federal contracting agent, to the extent
+11 federallawprohibitsapplicationofthissection.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1417
+12/18/2026
+SB 235-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to reimbursement of indirect costs incurred by vendors under state
+grants and contracts.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+PotentialCosts $0 IndeterminableIncrease
+FundingSource(s) GeneralFundandVariousAgencyFunds
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill requires state agencies that award grants or enter into contracts with vendors for the provision of
+services to reimburse vendors for indirect costs and establishes criteria for determining the amount to be
+reimbursed. Vendors with a current negotiated indirect cost rate agreement (NICRA) would be reimbursed at
+thatrate,whilevendorswithoutaNICRAwouldgenerallyreceivetheapplicablefederaldeminimisrate.
+Thefiscalimpactofthisbillonstateexpendituresisindeterminablebutpotentiallysignificant.Thebillrequires
+stateagenciestoreimburseindirectcostsundergrantsandcontractsforservicesatprescribedrates,includinga
+vendor'sapplicableNICRArate.Asanexampleofthepotentialmagnitude,theDepartmentofAdministrative
+Services(DAS)estimatesthatapplyinga15%indirectcostratetoapplicableFY2027expenditureswithinthe
+Division of Plant and Property alone would increase expenditures by approximately $2.1 million. As this
+example reflects only one division within one state agency, the aggregate statewide impact could be
+substantially greater. The bill would also impose additional administrative and legal requirements associated
+
+withprocurement,contracting,andcompliance.
+SOURCE(S)
+DepartmentofAdministrativeServices

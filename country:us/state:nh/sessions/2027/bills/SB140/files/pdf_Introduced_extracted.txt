@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB140 -ASINTRODUCED
+2027SESSION
+27-1164
+04/07
+140
+SENATEBILL
+ANACT relativetosubsurfacesewagedisposalsystemsandtheseasonalhighwatertable.
+SPONSORS: Sen.McConkey,Dist3
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill adds a condition that certain residential stone-and-pipe and concrete chamber septic
+systems may be designed and constructed 24 inches above the seasonal high water table only if
+impermeablesubstratumisnotlocatedwithin30inchesbelowthesystem.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB140-ASINTRODUCED
+27-1164
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetosubsurfacesewagedisposalsystemsandtheseasonalhighwatertable.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Waste Disposal; Submission and Approval of Plans and Specifications; Chamber Systems
+2 PermitRequirements. AmendRSA485-A:29,I(d)toreadasfollows:
+3 (d) Unless there is impermeable substratum within 30 inches below the system,
+4 the department shall permit stone and pipe and concrete chamber systems for residential use to be
+5 designed and constructed 24 inches above the seasonal high water table, providing that there is a
+6 minimum of 6 inches of sand meeting the ASTM C-33 specification under the stone and pipe system
+7 andthatthedistanceabovetheseasonalhighwatertableismaximizedtotheextentpracticable.
+8 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

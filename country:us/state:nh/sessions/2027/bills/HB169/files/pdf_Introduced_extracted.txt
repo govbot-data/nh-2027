@@ -1,0 +1,117 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB169 -ASINTRODUCED
+2027SESSION
+27-0377
+09/08
+169
+HOUSEBILL
+ANACT relativetoparticipationinfederalimmigrationprogramsandsanctuarypolicies.
+SPONSORS: Rep. Scherr, Rock. 26; Rep. Berch, Ches. 6; Rep. A. Murray, Hills. 20; Rep. N.
+Germana, Ches. 15; Rep. Knab, Rock. 12; Rep. Lane, Merr. 16; Rep. Cook, Rock.
+37;Rep.Lynch,Merr.10;Rep.Tilton,Ches.12
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Repeals the prohibition against the state or its political subdivisions from prohibiting or
+impeding law enforcement agencies from entering into federal 287(g) program agreements with
+Immigration and Customs Enforcement, and replaces it with a requirement that each law
+enforcementagencygaintheapprovalofitsultimategovernmentalauthoritytoparticipate.
+II. Places the ultimate governmental authority in charge of approving 287(g) agreements and
+directsthestatetowithholdstatefundsfromanylawenforcementagencythatdoesnotcomplywith
+thestatute.
+III. Repealsprohibitionsagainstsanctuarypoliciesandrelatedenforcementprovisions.
+IV. Repeals the prohibition against an agency having a blanket policy against honoring
+immigration detainers for inmates and the requirement to report any refusal to honor an
+immigrationdetainertotheattorneygeneral.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB169-ASINTRODUCED
+27-0377
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoparticipationinfederalimmigrationprogramsandsanctuarypolicies.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Chapter Name Change. The chapter name of RSA 106-Q is repealed and reenacted to read as
+2 follows:
+3 COOPERATIONWITHFEDERALIMMIGRATIONENFORCEMENT
+4 2 FederalImmigrationPrograms;Definitions. AmendRSA106-Q:1,IItoreadasfollows:
+5 II. "[Local] Ultimate governmental authority [entity]" means any county, municipality, or
+6 other political subdivision of this state that approves the final budget for the law enforcement
+7 agency.
+8 3 Federal Immigration Programs; Approval of Participation. RSA 106-Q:2 is repealed and
+9 reenactedtoreadasfollows:
+10 106-Q:2 ApprovalofParticipation.
+11 I. IfalawenforcementagencyinNewHampshireintendstoapplytoparticipateinafederal
+12 287(g) program pursuant to 8 U.S.C. section 1357(g) with United States Immigration and Customs
+13 Enforcement (ICE) pursuant to this chapter, it shall first receive permission from the ultimate
+14 governmental authority in that jurisdiction. The law enforcement agency shall not apply or enter
+15 intoasection287(g)agreementwithoutsuchpermission.
+16 II. If the law enforcement agency receives approval from its ultimate governmental
+17 authorityfortheapplicationandICEapprovestheapplication:
+18 (a) The law enforcement agency may not sign the section 287(g) agreement without its
+19 ultimategovernmentalauthority:
+20 (1) Reviewingthesection287(g)agreement;
+21 (2) Providing notice to the residents within its jurisdiction of the proposed
+22 agreement;and
+23 (3) Authorizingthelawenforcementagencytosigntheagreement.
+24 (b) The law enforcement agency shall also provide documented notice to its ultimate
+25 governmental authority of the specific provisions of the section 287(g) agreement that it intends to
+26 performandnotperform.
+27 III. Upon signing of the agreement, the law enforcement agency shall provide a quarterly
+28 reporttoitsultimategovernmentalauthorityof:
+29 (a) The activities its employees engaged in as section 287(g) agents, including the
+30 number of detentions-based ICE detainers or warrants in which the law enforcement agency was
+31 involved.
+
+HB169 -ASINTRODUCED
+-Page2-
+1 (b) The specific number of hours during which each officer operated under the section
+2 287(g)agreement,includingbutnotlimitedto,trainingtime.
+3 (c) Thecosttothelawenforcementforeachofficer’stimespentengagedinsection287(g)
+4 activities,includingbutnotlimitedto,trainingtime.
+5 (d) Any additional costs to the law enforcement agency for the time its officers spent
+6 conductingsection287(g)activities.
+7 (e) Any reimbursement to the law enforcement agency from ICE, the Department of
+8 Homeland Security, or other federal agencies for activities conducted by the law enforcement
+9 agency'sofficersactingpursuanttothesection287(g)agreement.
+10 (f) Identification and number of requests by ICE or the Department of Homeland
+11 Security for the participation of officers from the law enforcement agency under the section 287(g)
+12 agreement,includingthoserequeststhatthelawenforcementagencydeclined.
+13 IV. The requirements in paragraph III shall also include and apply to all law enforcement
+14 agenciesthathaveengagedinsection287(g)agreementspriortotheeffectivedateofthissection.
+15 V. The ultimate governmental authority for a law enforcement agency shall have the
+16 authority to terminate the section 287(g) agreement at any time based on the cost to its political
+17 entity to operate under the agreement. This authority shall apply to all law enforcement agencies
+18 that have entered into a section 287(g) agreement, including those with agreements that pre-dated
+19 theeffectivedateofthissection.
+20 VI. The state shall withhold all state funding to any law enforcement agency that fails to
+21 complywiththissection.
+22 4 Anti-SanctuaryAct. AmendRSA106-R:3,Itoreadasfollows:
+23 I. A law enforcement agency shall, to the extent possible and their ability to safely do so,
+24 comply with immigration detainers for an inmate discovered during the investigation of a violation
+25 of New Hampshire law. Unless otherwise authorized by law, no New Hampshire law enforcement
+26 agency shall investigate or take part in investigations related to an inmate's citizenship status,
+27 unless it is subsequent to an alleged violation of New Hampshire law. [No agency shall have an
+28 explicit or implied blanket policy against honoring immigration detainers for inmates. Any agency
+29 refusing to honor an immigration detainer for an inmate shall report each such refusal to the
+30 attorneygeneralinatime,form,andmannertobeprescribedbyhimorhisdesignee.]
+31 5 Repeal. Thefollowingarerepealed:
+32 I. RSA106-P,relativetoparticipationinfederalimmigrationprograms.
+33 II. RSA106-Q:3,relativetoenforcementoftheanti-sanctuarycityact.
+34 III. RSA106-R:2,relativetoprohibitionofsanctuarypolicies.
+35 IV. RSA106-R:4,relativetoenforcementoftheanti-sanctuaryact.
+36 6 EffectiveDate. Thisactshalltakeeffectuponitspassage.

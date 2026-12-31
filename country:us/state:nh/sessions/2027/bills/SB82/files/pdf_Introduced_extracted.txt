@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB82-ASINTRODUCED
+2027SESSION
+27-0650
+06/09
+82
+SENATEBILL
+ANACT transferring operational, maintenance, and financial responsibilities of a portion
+oflandinNewington,NewHampshire,tothedepartmentoffishandgame.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Birdsell, Dist 19; Sen.
+Chandley, Dist 11; Sen. Harned, Dist 7; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist
+17;Sen.PerkinsKwoka,Dist21;Sen.Rochefort,Dist1;Sen.Webber,Dist2;Rep.
+Goley,Hills.21;Rep.J.MacDonald,Carr.6
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill transfers operational, maintenance, and financial responsibilities of a portion of land in
+Newington,NewHampshire,tothedepartmentoffishandgame.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB82-ASINTRODUCED
+27-0650
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT transferring operational, maintenance, and financial responsibilities of a portion
+oflandinNewington,NewHampshire,tothedepartmentoffishandgame.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Department of Fish and Game. Notwithstanding 1955, 338:4, the department of
+2 transportation is hereby authorized to transfer to the department of fish and game all operational,
+3 maintenance, and financial responsibility of a portion of the recreational land in the town of
+4 Newington acquired pursuant to 1937, 124, as amended by 1945, 173; 1955, 338; 1981, 363; and
+5 1983,103.
+6 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

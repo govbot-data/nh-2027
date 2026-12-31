@@ -1,0 +1,352 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB181 -ASINTRODUCED
+2027SESSION
+27-0779
+05/07
+181
+SENATEBILL
+ANACT relativetosustainablefundingfor988callcenters.
+SPONSORS: Sen. Birdsell, Dist 19; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Carson,
+Dist14;Sen.Chandley,Dist11;Sen.Creighton,Dist8;Sen.Fenton,Dist10;Sen.
+Gannon, Dist 23; Sen. Harned, Dist 7; Sen. McConkey, Dist 3; Sen. Perkins
+Kwoka, Dist 21; Sen. Rochefort, Dist 1; Sen. Watters, Dist 4; Sen. Webber, Dist 2;
+Rep.M.Pearson,Rock.34;Rep.Wallner,Merr.19
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Createsatrustfundtopromoteawarenessofbehavioralhealthcrisisservicesystems.
+II. Createsacommissiontooverseethebehavioralhealthcrisisservicesystemtrustfund.
+III. Establishesacrisisservicestelecommunicationssurcharge.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB181-ASINTRODUCED
+27-0779
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetosustainablefundingfor988callcenters.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act shall be known and may be cited as the “988 Sustaining Access to Vital
+2 EmergencySupportsAct”.
+3 2 PurposeStatementandStatementofFindings. Thegeneralcourtherebyfindsthat:
+4 I. In October 2020, the United States Congress passed, and President Trump signed, the
+5 National Suicide Hotline Designation Act of 2020 (Public Law No: 116-172), formally designating
+6 988asthenationwide,universalnumberforsuicideandbehavioralhealthcrisisservices.
+7 II. Inthisact,Congressauthorizedstatestoenacttelecommunicationssurchargestopayfor
+8 this system to avoid burdening state general funds and provide sustainable funding for this crucial
+9 system.
+10 III. In July 2022, New Hampshire adopted 988 as the state’s Lifeline, as required by the
+11 NationalSuicideHotlineDesignationActof2020.
+12 IV. In 2025, there were 253 suicide deaths in New Hampshire, which is higher than the
+13 nationalaverage.
+14 V. The988LifelineisacriticalcomponenttotheNewHampshirementalhealthsystem and
+15 is highlighted as such in the state’s 10-year mental health plan, suicide prevention plan, and the
+16 systemofcareforchildren’sbehavioralhealth.
+17 VI. In 2025 alone, the 988 Lifeline answered approximately 49,000 contacts in the state of
+18 NewHampshire.
+19 VII. Ensuring sustainable funding for this vital emergency service is critical to reducing
+20 NewHampshire’ssuiciderate.
+21 VIII. As noted in the National Suicide Hotline Designation Act of 2020, and by
+22 recommendation of the New Hampshire commission on behavioral health crisis services, the general
+23 court finds it necessary and appropriate to enact a telecommunications surcharge to sustainably
+24 fundtheNewHampshire988Lifeline.
+25 3 NewSubparagraph;StateTreasurerandStateAccounts;ApplicationofReceipts. AmendRSA
+26 6:12,I(b)byinsertingaftersubparagraph(419)thefollowingnewsubparagraph:
+27 (420) Moneysdepositedinthe988trustfundasestablishedinRSA135-C:70.
+28 4 New Paragraph; Public Health; New Hampshire Mental Health Services System; Definitions.
+29 AmendRSA135-C:2byinsertingafterparagraphXthefollowingnewparagraph:
+30 X-a. "National Suicide Prevention Lifeline" or "988 Suicide and Crisis Lifeline" means the
+31 nationalnetworkoflocalcrisishotlinecentersthatprovidefreeandconfidentialsupporttopeoplein
+
+SB181 -ASINTRODUCED
+-Page2-
+1 suicidal crisis or other behavioral health crisis 24 hours per day, 7 days per week, via a toll-free
+2 telephonehotlinenumberthatreceivescallsmadethroughthe988system.
+3 5 NewParagraphs;PublicHealth;NewHampshireMentalHealthServicesSystem;Definitions.
+4 AmendRSA135-C:2byinsertingafterparagraphXVIthefollowingnewparagraphs:
+5 XVII. "988" means the3-digit telephonenumber designated bytheFederal Communications
+6 Commission for the purpose of connecting individuals experiencing a behavioral health crisis with
+7 counselors trained in suicide prevention and behavioral health crisis and with the capacity to
+8 connect callers to behavioral health crisis services through the National Suicide Prevention Lifeline
+9 network.
+10 XVIII. "988 Administrator" means the Administrator of the national 988 Suicide and Crisis
+11 LifelinesystemmaintainedbytheAssistantSecretaryforMentalHealthandSubstanceUse.
+12 XIX. "988center" means a center operating ona countyor regional basis inNew Hampshire
+13 and participating in the National Suicide Prevention Lifeline network to respond to statewide or
+14 regional988calls,chats,andtexts.
+15 6 New Subdivision; Public Health; New Hampshire Mental Health Services System; 988 Trust
+16 FundandLifeline. AmendRSA135-Cbyinsertingaftersection69thefollowingnewsubdivision:
+17 NewHampshire988TrustFundandLifeline
+18 135-C:70 988TrustFund;FundEstablished.
+19 I. There is hereby established in the state treasury the 988 trust fund that shall be kept
+20 distinctandseparatefromallotherfunds. The988trustfundshallconsistof:
+21 (a) Revenues from the 988 coordinated crisis services telecommunications surcharge
+22 establishedunderRSA135-C:74;
+23 (b) Appropriationsmadebythegeneralcourt;
+24 (c) Federal funds allocated to the state to implement the 988 suicide prevention and
+25 behavioralhealthcrisissystem;
+26 (d) Gifts,grants,anddonationstothefundfrompublicandprivatesources;and
+27 (e) Moneysdepositedintothefundfromothersources.
+28 II. The state treasurer shall be the trustee of the trust fund, and shall invest the trust fund
+29 in accordance with RSA 6:8. Any earnings on trust fund moneys shall be added to the trust fund.
+30 All moneys in the trust fund shall be nonlapsing and shall be continually appropriated to the state
+31 treasury. The statetreasurer shalldisbursefunds fromthetrustfundsolelyforthepurposesand in
+32 themannersetforthinRSA135-C:71.
+33 III. Moneysinthe988trustfundmayonlybeusedforexpensesthatarenot:
+34 (a) Reimbursed through Medicaid, Medicare, federal or state-regulated health insurance
+35 plans, disability insurers, and programs or funding not otherwise covered by another entity,
+36 includingmunicipalorcountyprograms;and
+37 (b) Coveredbecausetheservicerecipient’snameandhealthcoverageinformationcannot
+
+SB181 -ASINTRODUCED
+-Page3-
+1 beobtainedorbilled.
+2 IV Moneys in the 988 trust fund originating from the 988 coordinated crisis services
+3 telecommunications surcharge shall only be used to fund the equipment, communications services,
+4 anddirectcostsforcrisishotlinecenterpersonnelfor988call-takingandappropriatecallroutingfor
+5 988centers.
+6 V. Thedepartmentofhealthandhumanservicesshallprovideanannualreportonorbefore
+7 November 1 of deposits into, and expenditures from, the 988 trust fund to the health and human
+8 services oversight committee, the speaker of the house of representatives, the president of the
+9 senate, the house clerk, the senate clerk, the governor, and to the Federal Communications
+10 Commission. The report shall include all revenue generated by the 988 coordinated crisis services
+11 telecommunicationssurchargeestablishedunderRSA135-C:74.
+12 VI. A local or municipal government may not impose a tax, fee, or surcharge on
+13 telecommunicationsservicesfor988services.
+14 135-C:71 988TrustFund;ManagementandDistributionofFunds.
+15 I. The commissioner of the department of health and human services, in consultation with
+16 the behavioral health crisis services advisory commission established in RSA 135-C:72, shall
+17 administer the 988 trust fund established in RSA 135-C:70. The commissioner shall draw from the
+18 988trustfundforqualifyingpurposesunderparagraphII.
+19 II. The purpose of the 988 trust fund shall be to establish, operate, maintain, promote
+20 awareness of, and improve 988 and the behavioral health crisis services system. The 988 trust fund
+21 shallbeexpendedtooffsetcoststhatareorcanbereasonablyattributedto:
+22 (a) Implementing, maintaining, and improving the National Suicide Prevention Lifeline,
+23 including staffing and technological infrastructure enhancements necessary to achieve operational
+24 andclinicalstandardsandbestpracticessetforthbytheNationalSuicidePreventionLifeline;
+25 (b) A provision of acute behavioral health services, mobile crisis response services, and
+26 receiving and stabilization services by directly responding to the National Suicide Prevention
+27 Lifeline;
+28 (c) Personnel and training for the 988 centers and acute behavioral health services,
+29 mobile crisis response services, and receiving and stabilization services, which should include
+30 individuals that reflect the demographics of the community served and have specialized training to
+31 serveatriskcommunities,includingculturallyandlinguisticallycompetentservices;
+32 (d) Provision of data, reporting, participation in evaluations, and related quality
+33 improvement activities as required by the 988 administrator, department of health and human
+34 services,andthegeneralcourt;and
+35 (e) Administration,oversight,andevaluationofthefund.
+36 135-C:72 BehavioralHealthCrisisServicesAdvisoryCommissionEstablished.
+37 I. Thereisherebyestablishedabehavioralhealthcrisisservicesadvisorycommission.
+
+SB181 -ASINTRODUCED
+-Page4-
+1 II. NotwithstandingRSA14:49,thecommissionshallconsistofthefollowingmembers:
+2 (a) Thestatetreasurer,ordesignee.
+3 (b) Onememberofthehouseofrepresentatives,appointedbythespeakerofthehouseof
+4 representatives.
+5 (c) Onememberofthesenate,appointedbythepresidentofthesenate.
+6 (d) Thecommissionerofthedepartmentofhealthandhumanservices,ordesignee.
+7 (e) The director of the department of safety, division of emergency services and
+8 communications("E911"),ordesignee.
+9 (f) Thecommissioneroftheinsurancedepartment,ordesignee.
+10 (g) One representative from the National Alliance on Mental Illness of New Hampshire,
+11 appointedbythatorganization.
+12 (h) One representative of the New Hampshire Community Behavioral Health
+13 Association,appointedbytheassociation.
+14 (i) One representative of the New Hampshire Hospital Association, appointed by the
+15 association.
+16 (j) OnerepresentativeofNewFutures,appointedbytheorganization.
+17 (k) One representative from each of New Hampshire's centers participating in the 988
+18 SuicideandCrisisLifelinenetwork.
+19 (l) One representative of America's Health Insurance Plans (AHIP), appointed by the
+20 association.
+21 (m) One representative of community health centers appointed by the Bi-State Primary
+22 CareAssociation.
+23 (n) OnerepresentativefromtheNewHampshirePsychologicalAssociation,appointedby
+24 thatorganization.
+25 (o) One representative from the department of safety, fire standards and training,
+26 bureauofemergencymedicalservices,appointedbythecommissionerofthedepartmentofsafety.
+27 III. Members appointed under subparagraphs (b) and (c) shall serve a term coterminous
+28 with their term in office, or for 2 years, whichever is shorter. Members appointed under
+29 subparagraphs (g) through (n) shall serve for 2 years, or until a successor is appointed and qualified
+30 inthecaseofavacancy,andshallbeeligibleforreappointmentattheendoftheirterm. Thetermof
+31 officeforallothermembersshallbecoterminouswiththetermofofficeforthepositionthatqualifies
+32 thatmembertoserveontheadvisorycommission. Avacancyshallbefilledinthesamemanner,but
+33 only for the unexpired term. The advisory commission shall elect a chairperson every year with no
+34 personservingaschairpersonformorethan2consecutiveone-yearterms.
+35 IV. Each member of the advisory commission shall have one vote, with all actions being
+36 taken by an affirmative vote of the majority of members present. A majority of the members shall
+37 constituteaquorum.
+
+SB181 -ASINTRODUCED
+-Page5-
+1 V. Legislative members shall receive mileage at the legislative rate while attending to the
+2 dutiesofthecommission.
+3 VI. Meetings of the advisory commission shall be conducted in accordance with RSA 91-A
+4 andtakeplacenolessthan4timesperyear.
+5 VII. The department of health and human services shall provide administrative support to
+6 theadvisorycommission.
+7 135-C:73 Behavioral Health Crisis Services Advisory Commission; Duties. The behavioral
+8 healthcrisisservicesadvisorycommissionestablishedinRSA135-C:72shallberesponsiblefor:
+9 I. Consulting with, and advising the commissioner of the department of health and human
+10 services on, the administration and management of the 988 trust fund under RSA 135-C:70, and
+11 advisingandmakingrecommendationsonexpendituresfromthatfundunderRSA135-C:71.
+12 II. Advising and making recommendations to the governor, general court, department of
+13 health and human services, and other necessary stakeholders on strategies to support and fund the
+14 behavioralhealthcrisissystem.
+15 III. Overseeing and making recommendations about the provision of 988 and behavioral
+16 healthcrisisservicesthroughoutthestate.
+17 135-C:74 988CoordinatedCrisisServicesTelecommunicationsSurchargeEstablished.
+18 I. In compliance with the National Suicide Hotline Designation Act of 2020, and by
+19 recommendation of the commission on behavioral health crisis services, the equipment,
+20 communications services, and direct costs for crisis hotline center personnel for 988 call-taking and
+21 appropriate call routing for 988 centers shall be funded, in part, through a surcharge to be levied
+22 upon each residence and business telephone exchange line, including PBX trunks and Centrex lines,
+23 each individual commercial mobile radio service number and each VoIP service number with a place
+24 of primary use within New Hampshire, and each semi-public and public coin and public access line.
+25 Forpurposesofthisparagraph,"placeofprimaryuse"shallhavethesamemeaningasthedefinition
+26 contained in 4 U.S.C. section 124(8). No other services shall be funded using revenue from the 988
+27 coordinatedcrisisservicestelecommunicationssurcharge.
+28 II. In the case of local exchange telephone companies, the surcharge shall be contained
+29 within tariffs or rate schedules filed with the public utilities commission and shall be billed on a
+30 monthlybasisbyeachlocalexchangetelephonecompany.
+31 III. In the case of an entity which provides commercial mobile radio service, the surcharge
+32 shall be billed to each customer on a monthly basis and shall not be subject to any state or local tax;
+33 the surcharge shall be collected by the commercial mobile radio service provider and may be
+34 identified on the customer's bill. For prepaid commercial mobile radio service, the provisions of
+35 paragraphVIshallapply.
+36 IV. In the case of a VoIP provider, the surcharge shall be billed to each customer on a
+37 monthly basis and shall not be subject to any state or local tax; the surcharge shall be collected by
+
+SB181 -ASINTRODUCED
+-Page6-
+1 theVoIPprovider,andmaybeidentifiedonthecustomer'sbill.
+2 V. Each local exchange telephone company, VoIP service provider, or entity which provides
+3 commercial mobile radio service, including prepaid commercial mobile radio service except as
+4 otherwise provided in subparagraph VI(i), shall remit the surcharge amounts on a monthly basis to
+5 the department of health and human services, which shall be forwarded to the state treasurer for
+6 depositinthe988trustfund. Thestatetreasurershalldisbursefundsfromthe988trustfundsolely
+7 for the purposes and in the manner set forth in RSA 135-C:71. 988 coordinated crisis services
+8 telecommunications surcharge revenue shall be used to supplement, not supplant, any federal, state
+9 or local funding for suicide prevention or behavioral health crisis services. Surcharge amounts shall
+10 be reviewed by the public utilities commission after the operating budgets of the 988 call centers
+11 have been approved or modified, and if appropriate, new tariffs or rate schedules shall be filed with
+12 thepublicutilitiescommissionreflectingthesurchargeamount.
+13 VI.(a) Inthisparagraph:
+14 (1) "Consumer" means a natural person or any other person who purchases prepaid
+15 commercialmobileradioserviceinaretailtransaction.
+16 (2) "Commissioner"meansthecommissionerofthedepartmentofhealthandhuman
+17 services.
+18 (3) "Division" means the division of behavioral health of the department of health
+19 andhumanservices.
+20 (4) "Entity" means a natural person or any other person, including any firm,
+21 corporation,partnership,orbusinessorganization.
+22 (5) "Provider" means an entity that provides prepaid commercial mobile radio
+23 servicepursuanttoalicenseissuedbytheFederalCommunicationsCommission.
+24 (6) "Retail transaction" means the purchase of prepaid commercial mobile radio
+25 servicefromasellerforanypurposeotherthanresale.
+26 (7) "Seller" means an entity, including a provider, who sells prepaid commercial
+27 mobileradioservicetoaconsumer.
+28 (b) There is hereby imposed a prepaid commercial mobile radio service 988 coordinated
+29 crisis services telecommunications surcharge that shall be levied on each retail transaction sourced
+30 toNewHampshire. Theamountofthesurchargeleviedforeachretailtransactionshallbethesame
+31 asthesurchargeimposedunderRSA135-C:74,I.
+32 (c) Forpurposesofsubparagraph(b),aretailtransactionissourcedtoNewHampshire:
+33 (1) Ifthetransactionoccursinpersonataseller'slocationinNewHampshire;
+34 (2) If subparagraph (1) does not apply, the prepaid commercial mobile radio service
+35 is evidenced by a physical item, such as a card, and the purchaser provides a New Hampshire
+36 deliveryaddressforsuchitem;
+37 (3) If subparagraphs (1) and (2) do not apply, the consumer gives a New Hampshire
+
+SB181 -ASINTRODUCED
+-Page7-
+1 address during the consummation of the sale, including the address associated with the consumer's
+2 paymentinstrumentifnootheraddressisavailable,andtheaddressisnotgiveninbadfaith;or
+3 (4) If subparagraphs (1)-(3) donot apply, theconsumer's mobiletelephonenumber is
+4 associatedwithapostalzipcode,telephoneareacode,orlocationwithinNewHampshire.
+5 (d) The prepaid commercial mobile radio service 988 coordinated crisis services
+6 telecommunicationssurchargeshallbecollectedbythesellerfromtheconsumerwithrespecttoeach
+7 retail transaction sourced to New Hampshire. The amount of the surcharge shall be either
+8 separately stated on an invoice, receipt, or other similar document that is provided by the seller to
+9 theconsumer,orotherwisedisclosedtotheconsumer.
+10 (e) The seller shall be liable to remit all charges required by this paragraph that are
+11 collected from consumers, including all such charges that the seller is deemed to collect where the
+12 amount of the surcharge has not been separately stated on an invoice, receipt, or other similar
+13 documentprovidedbythesellertotheconsumer.
+14 (f) The prepaid commercial mobile radio service 988 coordinated crisis services
+15 telecommunicationssurchargeshallnotbesubjecttoanyotherstateorlocaltax.
+16 (g) If a minimal amount of prepaid commercial mobile radio service is sold with a
+17 prepaid mobile device for a single, non-itemized price, then the seller may elect not to apply the
+18 surcharge to such transaction. For purposes of this subparagraph, an amount of service
+19 denominatedas10minutesorless,or$5orless,isminimal.
+20 (h) A seller may deduct and retain 3 percent of the prepaid commercial mobile radio
+21 service988coordinatedcrisisservicestelecommunicationssurchargesthatarecollectedbytheseller
+22 fromconsumers.
+23 (i) A seller having less than 150 retail transactions in a calendar quarter and who has
+24 not collected the surcharge on such transactions shall not be required to remit the surcharge on
+25 thosetransactions,providedthattheseller:
+26 (1) Submitsacertificationtothedepartmentofhealthandhumanservices,notlater
+27 than the 15th day following such quarter, that the seller had less than 150 retail transactions in
+28 suchquarteranddidnotcollectthesurcharge;and
+29 (2) Submits with such certification copies of invoices, receipts, or other similar
+30 documentationestablishingthenumberofretailtransactionsinsuchquarter.
+31 (j) Whenever lawful, providers and sellers of prepaid commercial mobile radio service
+32 shall put forth reasonable good faith efforts to cooperate with and provide timely and reasonable
+33 assistance to the division, and its 988 centers, in connection with locating the source of any
+34 emergency 988 call. In such instances, providers and sellers of prepaid commercial mobile radio
+35 service shall not be liable for damages to any person resulting from or incurred in connection with
+36 theprovisionofsuchlawfulassistance.
+37 (k) Beginning on January 1, 2028, prepaid commercial mobile radio service providers
+
+SB181 -ASINTRODUCED
+-Page8-
+1 shall report annually to the division the total number of active prepaid commercial mobile radio
+2 service customers in New Hampshire. For purposes of such report, "active prepaid commercial
+3 mobile radio service customers" shall include all prepaid commercial mobile radio service customers
+4 withaNewHampshiretelephonenumberonthedateofthereport,orifaccountbalanceinformation
+5 isnotavailable,otherwisedeterminedtobeactivebycomparabledata. Allinformationsubmittedto
+6 the division by a provider shall be considered proprietary and confidential and shall not be
+7 consideredapublicrecordunderRSA91-A.
+8 VII.(a) Notwithstanding any other provision of law, and except as otherwise provided in
+9 RSA 82-A, the records and files of the department related to this section are confidential and
+10 privileged. Neither the department of health and human services, nor any employee of the
+11 department, nor any other person charged with the custody of such records or files, nor any vendor
+12 or any of its employees to whom such information becomes available in the performance of any
+13 contractual services for the department, shall disclose any information obtained from the
+14 department's records, files, or returns or from any examination, investigation, or hearing, nor may
+15 any such employee or person be required to produce any such information for the inspection of any
+16 personorfortheuseinanyactionorproceedingexceptasprovidedinthisparagraph.
+17 (b) Thefollowingexceptionsshallapplytothisparagraph:
+18 (1) Delivery tothesurcharge collector or its representativeof acopyof anyreturn or
+19 otherpapersfiledbythesurchargecollector.
+20 (2) Disclosure of department records, files, returns, or information in a New
+21 Hampshire state judicial or administrative proceeding pertaining to administration of the surcharge
+22 wheretheinformationisdirectlyrelatedtoanissueintheproceedingregardingthesurchargeunder
+23 this section, or the surcharge collector whom the information concerns is a party to such proceeding,
+24 or the information concerns a transactional relationship between a person who is a party to the
+25 proceedingandthesurchargecollector.
+26 (3) Disclosure to the department of revenue administration of records, files, and
+27 information required by the department of revenue administration to administer the
+28 communications services tax pursuant to RSA 82-A and to assist the department of health and
+29 humanservicesinitsadministrationofRSA135-C:74.
+30 (4) Disclosure of department records, files, and information to the legislative budget
+31 assistant,whenrequestedbythelegislativebudgetassistantpursuanttoRSA14:31,IV.
+32 VIII. Any information or records compiled under this chapter shall not be considered a
+33 publicrecordforthepurposesofRSA91-A,regardlessoftheuseofsuchinformation.
+34 IX. Thecommissionerisauthorizedtochargeapenaltynottoexceed$1,000,plusinterest of
+35 18 percent per year, on surcharge receipts that are more than 90 days in arrears, which penalty and
+36 interestshallbeforwardedtothestatetreasurerfordepositinthe988trustfund.
+37 7 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

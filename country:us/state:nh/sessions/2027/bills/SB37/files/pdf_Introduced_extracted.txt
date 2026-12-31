@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB37-ASINTRODUCED
+2027SESSION
+27-0663
+05/08
+37
+SENATEBILL
+ANACT relativetoqualifyingmedicalconditionsforthetherapeuticcannabisprogram.
+SPONSORS: Sen.Birdsell,Dist19;Sen.Prentiss,Dist5;Rep.Chourasia,Hills.11
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Removes hepatitis C as a qualifying condition for the therapeutic cannabis program and
+requires qualifying cases of glaucoma to be certified by an ophthalmologist or optometrist who is
+activelytreatingthepatientforthecondition.
+II. Directs the department of health and human services to develop a process to allow patients
+currentlycertifiedfortheseconditionstoretainprogrameligibility.
+Thebillisarequestofthedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB37-ASINTRODUCED
+27-0663
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoqualifyingmedicalconditionsforthetherapeuticcannabisprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Use of Cannabis for Therapeutic Purposes; Qualifying Medical Condition. Amend RSA 126-
+2 X:1,IX(a)(1)toreadasfollows:
+3 (1) Cancer, [glaucoma,] positive status for human immunodeficiency virus, acquired
+4 immune deficiency syndrome, [hepatitis C,] amyotrophic lateral sclerosis, muscular dystrophy,
+5 Crohn's disease, multiple sclerosis, chronic pancreatitis, spinal cord injury or disease, traumatic
+6 brain injury, epilepsy, lupus, Parkinson's disease, Alzheimer's disease, ulcerative colitis, Ehlers-
+7 Danlos syndrome, or one or more injuries or conditions that has resulted in one or more qualifying
+8 symptomsundersubparagraph(2);and
+9 2 Use of Cannabis for Therapeutic Purposes; Qualifying Medical Condition. Amend RSA 126-
+10 X:1,IX(b)(8)toreadasfollows:
+11 (8) Glaucoma, when certified by an ophthalmologist or optometrist who is
+12 activelytreatingthepatientforglaucoma.
+13 (9) Foradults21yearsofageorolder,anydebilitatingorterminalmedicalcondition
+14 or symptom for which the potential benefits of using therapeutic cannabis would, in the provider's
+15 clinical opinion, likely outweigh the potential health risks for the patient. In order to certify a
+16 patient under this category, a certifying provider shall include on the written certification the
+17 patient'sspecificconditionorsymptomandattesttotheirclinicalopinion.
+18 3 New Paragraph; Use of Cannabis for Therapeutic Purposes; Departmental Administration.
+19 AmendRSA126-X:4byinsertingafterparagraphIthefollowingnewparagraph:
+20 I-a. Thedepartmentshalladministeraprocesstoallowregisteredpatientswhoarecertified
+21 for hepatitis C or glaucoma as of the effective date of this paragraph to maintain their program
+22 eligibilityforaperiodoftimeandunderconditionstobedeterminedbythedepartment.
+23 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

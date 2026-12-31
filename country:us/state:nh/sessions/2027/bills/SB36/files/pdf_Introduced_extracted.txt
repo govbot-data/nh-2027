@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB36-ASINTRODUCED
+2027SESSION
+27-0631
+06/09
+36
+SENATEBILL
+ANACT naming the 4-story burn building at the Raymond S. Burton Training Facility in
+BethleheminmemoryoffallenfirefighterJeffreyM.Whitcomb.
+SPONSORS: Sen.Rochefort,Dist1;Sen.Birdsell,Dist19;Sen.Creighton,Dist8;Sen.Gannon,
+Dist 23; Sen. Gray, Dist 6; Sen. McConkey, Dist 3; Sen. Pearl, Dist 17; Sen.
+Prentiss,Dist5
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill names the 4-story burn building at the Raymond S. Burton Training Facility in
+BethleheminmemoryoffallenfirefighterJeffreyM.Whitcomb.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB36-ASINTRODUCED
+27-0631
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT naming the 4-story burn building at the Raymond S. Burton Training Facility in
+BethleheminmemoryoffallenfirefighterJeffreyM.Whitcomb.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Town of Bethlehem; Burn Building; Named. Pursuant to RSA 4:43, the 4-story burn building
+2 at the Raymond S. Burton Training Facility in Bethlehem shall be named the Jeffrey M. Whitcomb
+3 BuildinginmemoryoffallenfirefighterJeffreyM.Whitcomb.
+4 2 Signage. The cost of design, construction, maintenance, and installation of any signage,
+5 replacement signage, or other markers required under this act shall not be a charge to the state.
+6 However, the design, construction, and installation of any signage or other markers required under
+7 thisactshallbedirectedbythedepartment.
+8 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

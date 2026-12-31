@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB141 -ASINTRODUCED
+2027SESSION
+27-1180
+04/07
+141
+SENATEBILL
+ANACT authorizingtheinterconnectionofcertifiedplug-insolargenerationdevices.
+SPONSORS: Sen. Harned, Dist 7; Sen. Altschiller, Dist 24; Sen. Fenton, Dist 10; Sen. Long,
+Dist 20; Sen. McLaughlin, Dist 9; Sen. Pearl, Dist 17; Sen. Webber, Dist 2; Rep.
+Cormen,Graf.17;Rep.Caplan,Merr.8
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillallowsplug-insolargenerationsystemscertifiedthroughanationallyrecognizedtesting
+and certification program to become eligible for interconnection before the adoption of a nationally
+recognizedstandard.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB141-ASINTRODUCED
+27-1180
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT authorizingtheinterconnectionofcertifiedplug-insolargenerationdevices.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Net Energy Metering; Interconnection Requirements. Amend RSA 362-A:9, X(a) to read as
+2 follows:
+3 (a) Establish reasonable interconnection requirements for safety, reliability, and power
+4 quality as it determines the public interest requires. Such rules shall not exceed applicable test
+5 standards of the American National Standards Institute (ANSI), Underwriters Laboratory (UL), [or]
+6 andtheInstituteofElectricalandElectronics,Inc.(IEEE);and
+7 2 Contingency. AmendRSA2026,262:6toreadasfollows:
+8 262:6 Contingency. RSA 155-A:16, as inserted by section 3 of this act, shall take effect on the
+9 date the commissioner of the department of energy certifies to the director of the office of legislative
+10 services and the secretary of state that [a nationally recognized standard] testing and
+11 certification program dedicated to plug-in solar generation systems from a nationally
+12 recognized testing laboratory exists authorizing plug-in solar systems to be safely connected to a
+13 building’selectricalsystem.
+14 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

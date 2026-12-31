@@ -1,0 +1,138 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB232 -ASINTRODUCED
+2027SESSION
+27-1059
+07/08
+232
+SENATEBILL
+ANACT repealing modifications to the procedures for withdrawal from a cooperative
+school district and discontinuance of elementary and high schools and repealing
+the requirement of the review of school district operating documents by school
+boards.
+SPONSORS: Sen. Harned, Dist 7; Sen. Fenton, Dist 10; Sen. McCarthy, Dist 16; Sen. Perkins
+Kwoka, Dist 21; Sen. Prentiss, Dist 5; Sen. Watters, Dist 4; Sen. Webber, Dist 2;
+Rep.Ware,Merr.5;Rep.E.Kelly,Merr.8;Rep.Payeur,Merr.8
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Removestherequirementthat votersresidinginallmunicipalities thatareservedbyaschool
+districtvoteontheclosureofschools.
+II. Removes the option for the governing bodies of municipalities to preserve the operation of a
+school located within the municipality where the majority of voters residing in all municipalities
+servedbythedistrictelectedtoclosesuchschool.
+III. Removes the requirement that governing bodies of municipalities enter into an operating
+agreement with the district where such option to preserve the operation of a school has been
+exercised.
+IV. Removes the requirement that school administrative units and cooperative school districts
+complywiththeprovisionsoftheact.
+V. Removes the requirement that school boards of single district school districts, cooperative
+school districts, and school administrative units review operating documents every 3 years for each
+districtandprovidefindingsandrecommendationsresultingfromsuchreview.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB232-ASINTRODUCED
+27-1059
+07/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT repealing modifications to the procedures for withdrawal from a cooperative
+school district and discontinuance of elementary and high schools and repealing
+the requirement of the review of school district operating documents by school
+boards.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Withdrawal From Cooperative School District; Vote on Withdrawal. RSA 195:29 is repealed
+2 andreenactedtoreadasfollows:
+3 195:29 VoteonWithdrawal. Ifthestateboardapprovestheplanforwithdrawal,theboardshall
+4 cause the withdrawal plan to be published once in some newspaper generally circulated within the
+5 cooperativeschooldistrict. Uponreceiptofawrittennoticeoftheboard'sapprovalofthewithdrawal
+6 agreement, the school board of the cooperative district shall cause the withdrawal plan to be filed
+7 with the clerk of the cooperative school district and submitted to the voters of the district as soon as
+8 may reasonably be possible at an annual or special meeting called for the purpose, the voting to be
+9 by ballot with the use of the checklist, after reasonable opportunity for debate in open meeting. The
+10 article in the warrant for the district meeting and the question on the ballot to be used at the
+11 meetingshallbeinsubstantiallythefollowingform:
+12 "ShalltheschooldistrictaccepttheprovisionsofRSA195(asamended)providingforthewithdrawal
+13 of the preexisting district of __________ from the __________ cooperative school district in accordance
+14 withtheprovisionsoftheproposedwithdrawalplanfiledwiththeschooldistrictclerk?"
+15 Yes_________No_________
+16 I. If a majority of voters present and voting in the withdrawing preexisting district vote in
+17 thenegative,againstwithdrawal,thenthewithdrawalprocessisterminated.
+18 II. Ifamajorityofthevoterspresentandvotinginthewithdrawingpreexistingdistrictshall
+19 vote in the affirmative, in favor of withdrawal and a majority of the voters present and voting in the
+20 entire cooperative district shall vote in the affirmative, in favor of withdrawal, the clerk of the
+21 cooperative school district shall forthwith send to the state board of education a certified copy of the
+22 warrant,certificateofposting,evidenceofpublication,andminutesofthemeeting.
+23 III. If a 3/5 supermajority of the voters present and voting in the withdrawing preexisting
+24 district vote in the affirmative, in favor of thewithdrawal, the clerk of the cooperative school district
+25 shall forthwith send to the state board of education a certified copy of the warrant, certificate of
+26 posting, evidence of publication, and minutes of the meeting unless a 3/5 supermajority of the voters
+27 presentandvotingintheentirecooperativedistrictvoteinthenegative,againstwithdrawal.
+28 IV. If the state board of education finds that a majority of the voters present and voting, in
+29 the withdrawing preexisting district and the entire cooperative district, or by the alternative
+
+SB232 -ASINTRODUCED
+-Page2-
+1 supermajorityvoteunder paragraphIII, have voted infavor of thewithdrawal plan, it shall issue its
+2 certificate to that effect and such certificate shall be conclusive evidence of the withdrawal of the
+3 preexisting district and the continuation of the cooperative school district as of the date of its
+4 issuance, or the dissolution of a 2-district cooperative if the cooperative was formed by 2 preexisting
+5 districts. A withdrawal plan shall be prepared and it shall provide for the disposition of property
+6 heldwithinthecooperativeandastatementofassumptionofliabilities.
+7 2 Withdrawal From Cooperative School District; Procedure for Review. Amend RSA 195:25, VI
+8 toreadasfollows:
+9 VI. Ifthestateboardapprovesthewithdrawalplan, whethersubmittedbythecommitteeor
+10 by minority report, the plan shall be submitted to the voters of the [withdrawing] cooperative
+11 schooldistrictinaccordancewithRSA195:29.
+12 3 Authorized Regional Enrollment Area (AREA) Schools; Discontinuance of Schools Replaced by
+13 anAreaSchool. AmendRSA195-A:9toreadasfollows:
+14 195-A:9 Discontinuance of Schools Replaced by an Area School. Upon the date of operating
+15 responsibility of an area school, the school buildings of the various sending districts and receiving
+16 district which formerly served the same grades as the area school and have been rendered surplus
+17 thereby under the approved plan, shall automatically be deemed closed and discontinued
+18 notwithstanding [any other provision of law] the provisions of RSA 194:35 or any other
+19 applicable statute, unless the school district in which any such building is located shall have
+20 expresslyvotedtodevotethesametosomedifferenteducationaluse.
+21 4 HighSchools;Discontinuance. RSA194:35isrepealedandreenactedtoreadasfollows:
+22 194:35 Discontinuance. Nohighschoolshallbediscontinued,orthelocationthereofbechanged,
+23 except by the superior court, on petition of 20 or more legal voters of the town or district in which
+24 such high school is located, in addition to a majority of the school board for said town or district,
+25 after such notice as the court may order and proof that the educational interests of the town or
+26 districtrequiresuchdiscontinuanceorchange.
+27 5 Cooperative School Districts; School Board; Powers and Duties. Amend the introductory
+28 paragraphofRSA195:5toreadasfollows:
+29 Thecooperativeschoolboardelectedattheorganizationmeetingshallorganizeandtakeofficeat
+30 the close of such meeting and proceed to assume its responsibilities and duties with respect to the
+31 administration and planning of the new cooperative school district; provided, however, that the
+32 cooperative board shall have no administrative authority as to the schools in the pre-existing
+33 districts until the date of operating responsibility. Thereafter all cooperative school district officers
+34 shall assume office at the close of the annual meeting. The cooperative school board shall have the
+35 same powers and duties as school boards in school districts as prescribed by RSA 189[, with the
+36 exception of the additional duty to review documents as described in RSA 195:5-a]. Except as
+37 provided in this chapter, all the provisions of this chapter or of any other general law relating to or
+
+SB232 -ASINTRODUCED
+-Page3-
+1 affecting school districts in the state shall apply to cooperative school districts organized as herein
+2 provided.
+3 6 Repeals. Thefollowingarerepealed:
+4 I. RSA194:3-f,relativetodiscontinuancesofschools.
+5 II. RSA194:3-g,relativetomunicipalpreservationoptions.
+6 III. RSA194-C:3-a,relativetoschoolclosuresbyschooladministrativeunits.
+7 IV. RSA195:10-a,relativetoschoolclosuresbycooperativeschooldistricts.
+8 V. RSA189:29-c,relativetoreportsondistrictactivities.
+9 VI. RSA194-C:5,IV,relativetorequirementsbyschooladministrativeunits.
+10 VII. RSA195:5-a,relativetocooperativeschooldistrict'sdutytoreviewdocuments.
+11 7 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

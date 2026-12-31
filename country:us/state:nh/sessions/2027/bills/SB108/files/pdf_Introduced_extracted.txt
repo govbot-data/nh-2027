@@ -1,0 +1,65 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB108-ASINTRODUCED
+2027SESSION
+27-0987
+05/07
+108
+SENATEBILL
+ANACT relative to the number of employees required to certify a collective bargaining
+agreement.
+SPONSORS: Sen. McLaughlin, Dist 9; Sen. Altschiller, Dist 24; Sen. Prentiss, Dist 5; Sen.
+Reardon,Dist15;Sen.Watters,Dist4;Sen.Webber,Dist2
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides for certification of a bargaining unit of 5 or more employees. Under current
+law,theminimumnumberis10employeeswiththesamecommunityinterest.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB108-ASINTRODUCED
+27-0987
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to the number of employees required to certify a collective bargaining
+agreement.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Public Employee Labor Relations; Certification of Collective Bargaining Unit. RSA 273-A:8, I
+2 isrepealedandreenactedtoreadasfollows:
+3 I. The board or its designee shall determine the appropriate bargaining unit and shall
+4 certifytheexclusiverepresentativethereofwhenpetitionedtodosounderRSA273-A:10.
+5 (a) In determining a bargaining unit consisting of 5 or more employees, the board shall
+6 take into consideration the principle of community of interest. The community of interest may be
+7 exhibitedbyoneormoreofthefollowingcriteria,althoughitisnotlimitedtosuch:
+8 (1) Employeeswiththesameconditionsofemployment;
+9 (2) Employeeswithahistoryofworkableandacceptablecollectivenegotiations;
+10 (3) Employeesinthesamehistoriccraftorprofession;and
+11 (4) Employeesfunctioningwithinthesameorganizationalunit.
+12 (b) For a bargaining unit that consists of 5 to 9 employees, the community of interest
+13 criteriashallbemetinadditiontothefollowing:
+14 (1) Certification will not result in undue fragmentation of bargaining units within
+15 thepublicemployer;
+16 (2) Certification will promote stable and effective collective bargaining consistent
+17 withthepurposesofthischapter;and
+18 (3) The petition satisfies the showing of interest requirements under RSA 273-A:10,
+19 I(a).
+20 2 PublicEmployeeLaborRelations;Elections. AmendRSA273-A:10,I(a)toreadasfollows:
+21 (a) Atleast30percentoftheemployeesinthebargainingunitof10ormoreemployees
+22 seeking recognition, or 66 percent of employees in the bargaining unit of 5 to 9 employees
+23 seeking recognition, alleging that they wish to be represented in collective bargaining by an
+24 employee organization as their exclusive representative or asserting that the employee organization
+25 which has been certified by the board is no longer the representative of the majority of employees in
+26 thebargainingunit;or
+27 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

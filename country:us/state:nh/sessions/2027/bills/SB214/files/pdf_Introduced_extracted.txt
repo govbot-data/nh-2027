@@ -1,0 +1,208 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB214-FN-ASINTRODUCED
+2027SESSION
+27-1181
+08/09
+214-FN
+SENATEBILL
+ANACT relative to state and local emergency preparedness, mutual aid coordination, and
+disasterassistance.
+SPONSORS: Sen. Harned, Dist 7; Sen. Bell, Dist 18; Sen. Chandley, Dist 11; Sen. Fenton, Dist
+10;Sen.Prentiss,Dist5;Sen.Watters,Dist4
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Requires the division of homeland security and emergency management to perform a
+statewideassessmentofemergencyresponseresources,capabilities,andassets.
+II. Requires the office of the state fire marshal and the division of homeland security and
+emergency management to strengthen statewide all-hazards life-saving response capabilities by
+providing adequate training, equipment, and management, and creates a special fund within the
+divisiontofundsuchtraining,equipment,andmanagementandmakesanappropriationtherefor.
+III. Requires the division of homeland security and emergency management to establish
+measurableemergencypreparednessobjectives.
+IV. Requires the office of the state fire marshal to oversee and develop improved regional and
+statewidefire-basedresourcemobilizationpriortoandduringemergencies.
+V. Requires the division of homeland security and emergency management to develop
+recommendations for enhancing state disaster assistance to political subdivisions when federal
+disasterassistanceisunavailable.
+VI. Requires the division of homeland security and emergency management to coordinate with
+the state treasurer and review existing emergency response and disaster recovery funding sources
+andmechanisms.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB214-FN-ASINTRODUCED
+27-1181
+08/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to state and local emergency preparedness, mutual aid coordination, and
+disasterassistance.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act may be known and cited as the “Strengthening Local and State
+2 PreparednessandResponseCapacityAct.”
+3 2 StatementofFindings.
+4 I. New Hampshire communities face a wide range of natural and human-caused hazards
+5 that threaten lives, property, critical infrastructure, and economic stability. According to the
+6 National Oceanic and Atmospheric Administration’s Storm Events Database, severe weather events
+7 in New Hampshire resulted in an estimated $48 million in reported property damage alone between
+8 2023and2025.
+9 II. Local first responders are the foundation of New Hampshire’s emergency response
+10 system. Many municipalities, particularly small and rural communities, lack the personnel,
+11 equipment,andfinancialresourcestoindependentlysustainspecializedresponsecapabilitiesneeded
+12 for strategic response statewide. Effective regional and statewide resource coordination is essential
+13 toensuringtimelyandequitableaccesstolifesavingassistance.
+14 III. A comprehensive, risk-informed assessment of existing emergency response capabilities
+15 and capacity is necessary to identify critical gaps, prioritize public investments, and ensure the
+16 availability and rapid mobilization of trained and properly equipped all-hazard response assets and
+17 capabilitiesincluding,butnotlimitedto,swiftwaterrescueandhazardousmaterialsteams.
+18 IV. Disasters can overwhelm local response capabilities and municipal budgets without
+19 meeting federal disaster assistance thresholds, leaving communities and property taxpayers to
+20 absorb substantial and unanticipated costs. State investment in emergency preparedness,
+21 specialized response capabilities, and disaster assistance is essential to protecting lives and
+22 livelihoods, preserving essential services, and reducing the long-term financial burden on local
+23 propertytaxpayers.
+24 3 New Sections; Emergency Preparedness; Mutual Aid Coordination; Disaster Assistance.
+25 AmendRSA21-Pbyinsertingaftersection39thefollowingnewsections:
+26 21-P:39-a StatewideCapabilityAssessment.
+27 I. The division of homeland security and emergency management, in consultation with the
+28 office of the state fire marshal, political subdivisions, regional planning commissions, emergency
+29 medical service providers, public utilities, and other public and private response partners, shall
+30 conductastatewideassessmentofemergencyresponsecapabilityandcapacity.
+
+SB214-FN-ASINTRODUCED
+-Page2-
+1 II. Theassessmentshall:
+2 (a) Inventorylocalandregionalemergencyresponseresourcesandassets.
+3 (b) Identify response capabilities availablethroughout thestate and the capacityof such
+4 capabilities.
+5 (c) Evaluate current and projected risks using existing local, regional, and statewide all-
+6 hazardsassessments.
+7 (d) Identify gaps in personnel, equipment, training, communications, logistics,
+8 transportation,sheltering,andcriticalinfrastructuresupport.
+9 (e) Recommendstrategiestocloseidentifiedgapsandimprovestatewidereadiness.
+10 III. The division shall submit a report of its findings and recommendations to the governor,
+11 the senate president, the speaker of the house of representatives, and the chairs of the house and
+12 senatecommittees havingjurisdictionover municipal and countygovernment matters not later than
+13 November1,2028,andbienniallyonNovember1thereafter.
+14 21-P:39-b RegionalandStatewideMutualAidCoordination.
+15 I. The office of the state fire marshal, in coordination with the division of homeland security
+16 and emergency management, shall oversee modernization of regional and statewide fire-based
+17 resourcecoordinationandmobilizationsystems.
+18 II. Theofficeshall:
+19 (a) Review and recommend revisions to existing mutual aid agreements and
+20 mobilizationprocedures.
+21 (b) Develop standardized procedures for requesting, coordinating, tracking, and
+22 deployingmutualaidresources.
+23 (c) Improve interoperability among local, regional, and state emergency response
+24 organizations.
+25 (d) Recommend statutory changes to RSA 21-P, RSA 53-A, RSA 153-A, or other
+26 applicablelawstoenhanceregionalandstatewideemergencyoperations.
+27 III. The office shall build upon the existing statewide fire and all-hazards mobilization plan
+28 and seek to improve response coverage, response speed, and resource availability throughout the
+29 state. Thefindingsfromthe“statewidecapabilityassessment”shallbeincorporatedintoanupdated
+30 versionoftheexistingstatewidefireandall-hazardsmobilizationplan.
+31 21-P:39-c StateDisasterAssistance.
+32 I. The division shall develop recommendations for enhancing state disaster assistance
+33 availabletopoliticalsubdivisionswhenfederaldisasterassistanceisnotavailable.
+34 II. Recommendationsshallinclude:
+35 (a) Objectiveeligibilitycriteriaforstate-onlydisasterassistance.
+36 (b) Procedures for expedited advance payments for emergency response and recovery
+37 activities.
+
+SB214-FN-ASINTRODUCED
+-Page3-
+1 (c) Methods forconsideringverified damages,communityfiscal capacity,and restoration
+2 ofessentialserviceswhendeterminingassistanceawards.
+3 (d) Verify the status of funds available under RSA 21-P:37-d and RSA 21-P:37-e and
+4 reconcilesuchfundswiththeconditionalrepealofRSA21-P:46-a.
+5 (e) Evaluation of existing award limitations and application deadlines established by
+6 law.
+7 III. Priority shall be given to projects restoring emergency access, public safety functions,
+8 utilities,communicationssystems,andotheressentialservices.
+9 21-P:39-c All-HazardsEmergencyResponseCapabilities.
+10 I. The division of homeland security and emergency management, in coordination with the
+11 office of the state fire marshal, shall strengthen and maintain core, all-hazards emergency response
+12 capabilitiesstrategicallypositionedforregionalandstatewidedeployment,including,butnotlimited
+13 to,swiftwaterrescueteamsandhazardousmaterialsresponseteams.
+14 II. The division and office shall provide for the training, equipment, management,
+15 coordination, and periodic validation of such capabilities to ensure operational readiness,
+16 interoperability,andtimelydeploymentthroughoutthestate.
+17 III. There is established a special fund to be known as the all-hazards response capability
+18 preparedness fund. Such fund shall be kept distinct and separate from all other funds and shall be
+19 administered by the division. Moneys in the fund shall be continually appropriated for the
+20 acquisition, maintenance, and replacement of necessary equipment, initial and recurring training,
+21 exercises, and capability validation necessary to establish, strengthen, and sustain the response
+22 capabilitiesidentifiedinthissection.
+23 4 StateEmergencyFundingReview.
+24 I. The division of homeland security and emergency management shall coordinate with the
+25 statetreasurerinorderto:
+26 (a) Inventoryexistingstateemergencyresponseanddisasterrecoveryfundingsources.
+27 (b) Assess whether existing funding mechanisms are adequate to address current and
+28 projectedemergencyanddisasterneeds.
+29 (c) Review the status of all statutory disaster relief funds and associated funding
+30 mechanisms.
+31 (d) Identify any conflicting, obsolete, or unclear statutory references related to
+32 emergencyfunding.
+33 (e) Recommend statutory changes, appropriations, or dedicated funding mechanisms
+34 necessarytoensurethecontinuedavailabilityofemergencyanddisasterassistance.
+35 II. Theofficeofthestatefiremarshal,incoordinationwiththedivisionofhomelandsecurity
+36 and emergency management, shall oversee modernization of regional and statewide fire-based
+37 resourcecoordinationandmobilizationsystems. Theofficeshall:
+
+SB214-FN-ASINTRODUCED
+-Page4-
+1 (a) Review and recommend revisions to existing mutual aid agreements and
+2 mobilizationprocedures.
+3 (b) Develop standardized procedures for requesting, coordinating, tracking, and
+4 deployingmutualaidresources.
+5 (c) Improve interoperability among local, regional, and state emergency response
+6 organizations.
+7 (d) Recommend statutory changes to RSA 21-P, RSA 53-A, RSA 153-A, or other
+8 applicablelawstoenhanceregionalandstatewideemergencyoperations.
+9 III. The office shall build up on the existing statewide fire and all-hazards mobilization plan
+10 and seek to improve response coverage, response speed, and resource availability throughout the
+11 state.
+12 IV. The director of the division of homeland security and emergency management of shall
+13 submit a report with findings and any proposed legislation to the governor, senate president,
+14 speaker of the house of representatives, senate clerk, and house clerk not later than November 1,
+15 2028.
+16 5 NewSubparagraphs; All-HazardsResponseCapabilityPreparedness Fund. AmendRSA6:12,
+17 I(b)byinsertingaftersubparagraph(419)thefollowingnewsubparagraphs:
+18 (420) Moneys deposited in the all-hazards response capability preparedness fund
+19 establishedinRSA21-P:39-c,III.
+20 6 Appropriation; All-Hazards Response Capability Preparedness Fund. There is hereby
+21 appropriatedtothedivisionofhomelandsecurityandemergencymanagementthesumof$1,000,000
+22 inthefiscalyearendingJune30,2028,andthesumof$1,000,000forthefiscalyearendingJune30,
+23 2029, for deposit into the all-hazards response capability preparedness fund established in RSA 21-
+24 P:39-c, III. The commissioner of the department of safety shall identify the ongoing costs of
+25 sustaining the programing funding by the all-hazards response capability preparedness fund in
+26 subsequent biennial budget requests. The governor is authorized to draw a warrant for said sums
+27 outofanymoneyinthetreasurynototherwiseappropriated.
+28 7 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-1181
+12/21/2026
+SB 214-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to state and local emergency preparedness, mutual aid
+coordination, and disaster assistance.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/18/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

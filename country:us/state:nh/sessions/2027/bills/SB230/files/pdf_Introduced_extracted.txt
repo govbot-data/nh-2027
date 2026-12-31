@@ -1,0 +1,77 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB230-FN-ASINTRODUCED
+2027SESSION
+27-1359
+12/05
+230-FN
+SENATEBILL
+ANACT establishingaspecialnumberplateforthesurvivingspousesofveterans.
+SPONSORS: Sen. Prentiss, Dist 5; Sen. Bell, Dist 18; Sen. Birdsell, Dist 19; Sen. Fenton, Dist
+10; Sen. Perkins Kwoka, Dist 21; Sen. Roy, Dist 12; Sen. Watters, Dist 4; Sen.
+Webber,Dist2
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a special number plate for a surviving spouse of a veteran and requires the
+directorof thedivisionof motorvehicles, withtheapproval ofthecommissioner ofthedepartment of
+safety,tocreateadistinctdesignforsuchplates.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB230-FN-ASINTRODUCED
+27-1359
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingaspecialnumberplateforthesurvivingspousesofveterans.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Special Number Plates for Surviving Spouse of a Veteran. Amend RSA 261 by
+2 insertingaftersection87-cthefollowingnewsection:
+3 261:87-d SpecialNumberPlatesforSurvivingSpouseofaVeteran.
+4 I. The director is authorized to issue special number plates to be used on motor vehicles
+5 owned or leased by the surviving spouse of a veteran of the United States armed services, in lieu of
+6 othernumberplates. Thedesignofthesespecialplatesshallbe:
+7 (a) Determined by the director with the approval of the commissioner of the department
+8 ofsafety;
+9 (b) Distinct from the design or designs of those plates issued under RSA 261:86, RSA
+10 261:87-b,RSA261:87-c,andRSA261:97-g;and
+11 (c) Retainthe"livefreeordie"logo.
+12 II. Such plates shall be issued only to the surviving spouse of a veteran as defined in RSA
+13 21:50, I(a). Such plates shall not be transferable to any other person. A surviving spouse shall be
+14 eligibleforsuchplatesuponthesubmissionof:
+15 (a) A death certificate identifying the applicant as the surviving spouse of the deceased
+16 veteran;and
+17 (b) Documentation satisfactory to the department demonstrating that the deceased
+18 veteran was discharged under conditions qualifying the individual as a veteran pursuant to RSA
+19 21:50,I.
+20 III. As a condition for the receipt of such plates, a surviving spouse of a veteran shall be
+21 required to pay regular motor vehicle registration fees and the $4 per plate fees under RSA 261:75.
+22 Renewals of such special number plates shall be charged the fee assessed for standard motor
+23 vehiclesasprescribedunderRSA261:141.
+24 IV. The director may adopt rules, pursuant to RSA 541-A, establishing application
+25 proceduresanddocumentationrequirementsnecessarytoadministerthissection.
+26 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-1359
+12/21/2026
+SB 230-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing a special number plate for the surviving spouses of veterans.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+The Office of Legislative Services forwarded the legislative service request (LSR) for this bill to the Office of
+LegislativeBudgetAssistantforafiscalanalysison12/18/2026.
+Due to time constraints, a fiscal note is unable to be provided for this bill at this time. Once finalized, the
+fiscalnotewillbeforwardedtotheSenateClerk'sOffice.

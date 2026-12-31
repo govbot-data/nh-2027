@@ -1,0 +1,105 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB248 -ASINTRODUCED
+2027SESSION
+27-1499
+05/07
+248
+SENATEBILL
+ANACT raisingthedebtlimitoftheNewHampshirehousingfinanceauthority.
+SPONSORS: Sen. Bell, Dist 18; Sen. Altschiller, Dist 24; Sen. Fenton, Dist 10; Sen. Long, Dist
+20; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen. Perkins Kwoka, Dist
+21;Sen.Reardon,Dist15;Sen.Watters,Dist4;Sen.Webber,Dist2
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill raises the debt limit of the New Hampshire housing finance authority and includes
+linesofcreditandotherdebtstructuresasobligationsofthehousingfinanceauthority.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB248-ASINTRODUCED
+27-1499
+05/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT raisingthedebtlimitoftheNewHampshirehousingfinanceauthority.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 HousingFinanceAuthority;GeneralObligations. AmendRSA204-C:28toreadasfollows:
+2 204-C:28 GeneralObligations.
+3 I. Except as may otherwise be expressly provided by resolution of the authority, every issue
+4 of its notes and bonds, lines of credit, and other debt structures shall be general obligations of
+5 theauthoritypayableoutofanyrevenuesormoneysoftheauthority,subjectonlytoanyagreements
+6 with the holders of particular notes or bonds pledging any particular revenues. The authority shall
+7 not at any time have total outstanding obligations[, other than obligations to which paragraph II
+8 applies],theunpaidprincipal amountof whichis inexcessof [$1,000,000,000]$6,000,000,000 inthe
+9 aggregate. In this section, general obligations of the authority shall include bonds, notes,
+10 lines of credit, and other debt structures. In computing the total amount of obligations of the
+11 authority which may at any time be outstanding for any purpose under this chapter, the amount of
+12 the outstanding obligations refunded or to be refunded from the proceeds of the sale of new
+13 obligationsorbytheexchangeofnewobligationsshallbeexcluded.
+14 II. [In addition to the obligations which the authority may have outstanding under
+15 paragraph I, the authority may issue notes and bonds not in excess of $1,000,000,000 for the
+16 purposes specified in this paragraph. Such notes and bonds shall constitute general obligations of
+17 theauthoritypayableoutofanyrevenuesormoneysoftheauthority,subjectonlytoanyagreements
+18 with the holders of particular notes or bonds pledging any particular revenues. The purposes for
+19 which such notes and bonds may be issued pursuant to this paragraph shall be to provide sufficient
+20 funds] The general obligations of the authority under paragraph I may include funding for
+21 anyoneormoreofthefollowing:
+22 [(a) The making of loans and mortgage loans to eligible mortgagors and eligible persons
+23 and families and the making of loans to lending institutions in each case to finance the acquisition,
+24 construction or rehabilitation of housing designed and planned, or being converted, to consist of not
+25 more than 4 family units for occupancy by eligible persons and families and of which at least one
+26 unitisoccupiedoristobeoccupiedbyaneligiblepersonorfamilyowningthehousing;
+27 (b) The making of loans or advances with interest and whether or not secured by a
+28 mortgage to a single eligible person or family for the costs of reconstruction, rehabilitation or other
+29 improvements of existing housing owned by such single person or family and consisting of not more
+30 than 4 family units of which one is or is to be occupied by the owner, and for down payment costs,
+31 closing costs and other initial expenses of acquiring, financing or refinancing housing owned or to be
+
+SB248 -ASINTRODUCED
+-Page2-
+1 owned by a single eligible person or family and consisting of not more than 4 family units of which
+2 one is or is to be occupied by the owner; the purchase of mortgages on any such housing or securing
+3 such loans or advances described above; the establishment of reserves to secure such notes and
+4 bonds,includinganyreservefundcreatedpursuanttoRSA204-C:40;and
+5 (c)] (a)(1) The making of loans or advances with interest and whether or not
+6 secured by a mortgage to a single eligible person or family for the costs of reconstruction,
+7 rehabilitation, or other improvements of existing housing owned by such single person or
+8 familyandconsistingofnotmorethan4familyunitsofwhichoneisoristobeoccupiedby
+9 the owner, and for down payment costs, closing costs and other initial expenses of
+10 acquiring, financing or refinancing housing owned or to be owned by a single eligible
+11 person or family and consisting of not more than 4 family units of which one is or is to be
+12 occupiedbytheowner;
+13 (2) The purchase of mortgages on any such housing or securing such loans
+14 oradvancesdescribedinsubparagraph(1);and
+15 (3) The establishment of reserves to secure such notes and bonds, including
+16 anyreservefundcreatedpursuanttoRSA204-C:40;and
+17 (b) All other expenditures of the authority incident to and necessary or convenient to
+18 carryout the issuance of notes and bonds to providesufficient funds for any one or more of the other
+19 purposes enumerated in this paragraph. The provisions of RSA 204-C:41 shall not apply with
+20 respect to any bond reserve fund established under RSA 204-C:40 with respect to bonds of the
+21 authoritytowhichthisparagraphapplies.
+22 III. [In addition to the obligations which the authority may have outstanding under
+23 paragraphs I and II, the authority may issue notes and bonds not in excess of $1,000,000,000 for the
+24 purposes specified in this paragraph.] The general obligations of the authority under
+25 paragraph I may include the issuance of such bonds, notes, lines of credit, and other debt
+26 structures as may be necessary to provide sufficient funds for any purpose authorized by
+27 this chapter. Such notes and bonds shall constitute general obligations of the authority payable
+28 out of any revenue or moneys of the authority, subject only to any agreements with the holders of
+29 particular notes or bonds pledging any particular revenues. [The purposes for which such notes and
+30 bonds may be issued shall be to provide sufficient funds for any purpose authorized by this chapter;]
+31 Such notes and bonds may, at the discretion of the authority, be subject to the provisions of RSA
+32 204-C:41 with respect to any bond reserve fund established under RSA 204-C:40 and may, at the
+33 discretionoftheauthority,besubjecttotheprovisionsofRSA204-C:49,II.
+34 2 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

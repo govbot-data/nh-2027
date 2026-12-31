@@ -1,0 +1,206 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB153-FN-ASINTRODUCED
+2027SESSION
+27-0786
+05/08
+153-FN
+SENATEBILL
+ANACT relativetocertificationofrecoveryresidences.
+SPONSORS: Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. Watters, Dist 4; Rep. A. Murray,
+Hills.20;Rep.Tellez,Hills.40;Rep.MacKenzie,Hills.40
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a procedure for certification of recovery residences through the department
+ofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB153-FN-ASINTRODUCED
+27-0786
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetocertificationofrecoveryresidences.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewParagraph; Alcoholismand Alcohol Abuse;Definitions. Amend RSA172-B:1byinserting
+2 afterparagraphXIIIthefollowingnewparagraph:
+3 XIII-a. "Recovery residence” also known as “recovery housing” or “sober living,” means a
+4 dwellingordwellingunitoperatedtoprovideasharedlivingenvironmentforindividualsinrecovery
+5 from substance use disorder, including individuals prescribed medications. Residents live together
+6 as a single household providing mutual peer support and connection to the community. The
+7 residence prohibits alcohol, illicit drugs, and the misuse of medications. A recovery residence does
+8 not include a halfway house, a detoxification or withdrawal management facility, or a facility that
+9 provides residential substance use disorder treatment, whether licensed or unlicensed. This term
+10 does not include ordinary familyor roommatearrangements not operated or represented as recovery
+11 housing.
+12 2 AlcoholismandAlcoholAbuse;ProvisionofServices;AcceptanceIntoTreatment. AmendRSA
+13 172-B:2,V-VIItoreadasfollows:
+14 V.(a) The commissioner shall adopt rules, pursuant to RSA 541-A, relative to establishing
+15 and providing for the administration of a [voluntary registration] certification program for
+16 operators of [certified] recovery [housing seeking registration] residences in the state of New
+17 Hampshire. The rules developed for the administration of the [registration] certification program
+18 shallinclude:
+19 (1) A process for receiving complaints against certified recovery [housing operators]
+20 residences.
+21 (2) A process for certification by a certifying entity designated by the commissioner
+22 that is based on [nationally recognized standards including, but not limited to, documents to show
+23 the recovery house meets minimum safety and recovery standards including, but not limited to
+24 health, building, zoning, and fire inspection approvals, proof of insurance, resident agreement,
+25 emergency procedures, and policies and procedures addressing grievances, non-discrimination, code
+26 of ethics, and safe storage of medication.] New Hampshire’s recovery residence certification
+27 standards, approved by the department and incorporated into rule pursuant to RSA 541-A.
+28 Certification shall include verification of applicable health, building, zoning, and fire
+29 safety requirements, proof of insurance, written resident agreements, emergency
+30 procedures addressing grievances, non-discrimination, codes of ethics, and safe storage of
+31 medication.
+
+SB153-FN-ASINTRODUCED
+-Page2-
+1 (3) Criteria by which the department may [exclude] revoke certification of a
+2 residence [from the list] if the frequency or severity of complaints received supports a determination
+3 that the recovery [housing] residence at issue does not maintain standards or provide an
+4 environmentthatappropriatelysupportsrecovery.
+5 (4) Resident rights, a certificate of certification, and grievance procedures
+6 shallbepostedwithintheresidenceforresidentstoreview.
+7 (5) Enforcement actions, including the administration of fines, and
+8 suspension or revocation of certification for failing to comply with this chapter and the
+9 rulesadoptedthereunder.
+10 (6) Theprocessforestablishmentofrecoveryresidences.
+11 VI. The department shall prepare, publish, and disseminate a list of [recovery housing
+12 pursuant to paragraph V] all certified recovery residences, which shall be publicly available.
+13 A state agency or vendor with a state or federally funded contract that is providing treatment or
+14 recovery support services to a person shall not refer the person to a recovery [housing] residence
+15 unlesstherecovery[housing]residenceiscertifiedpursuanttoparagraphV.
+16 VII.(a) The commissioner or designee shall designate an entity to serve as the certifying
+17 body for [a voluntary] the certification program for recovery residences based upon nationally
+18 recognized standards. The certifying body shall establish and implement a certification program for
+19 recoveryresidencesthatmaintainnationallyrecognizedstandardsthat:
+20 (1) Upholdindustrybestpracticesandsupportasafe,healthy,andeffectiverecovery
+21 environment;
+22 (2) Evaluate the residence's ability to assist persons in achieving long-term recovery
+23 goals;
+24 (3) Protect residents of recovery residences against unreasonable and unfair
+25 practicesinsettingandcollectingfeepayments;and
+26 (4) Verify good standing with regard to local, state, and federal laws and any
+27 regulations and ordinances including, but not limited to, building, maximum occupancy, fire safety
+28 andsanitationcodes.
+29 (b) The certifying body shall investigate complaints received by the department
+30 regarding non-compliance with [NARR] the New Hampshire recovery residence certification
+31 standards. The certifying body shall provide an annual report to the department, and shall report
+32 quarterly on any newly certified [houses or houses] residences or residences that are out of
+33 compliance. The certifying body shall inform the department [within 5 business days if a recovery
+34 house's]andthe municipality inwhicha recovery residence operateswithin3 business days
+35 ifcertificationissuspendedorrevoked.
+36 [(c) The department shall identify certified recovery houses in good-standing on the
+37 registrycreatedpursuanttoparagraphV.
+
+SB153-FN-ASINTRODUCED
+-Page3-
+1 (d) The department shall adopt rules, pursuant to RSA 541-A, relative to the process for
+2 certificationandtherequirementsofthisparagraph.]
+3 VIII. AllrecoveryresidencesoperatinginthestateofNewHampshireshallfilewith
+4 the department, on a form prescribed by the department, within 120 days of the effective
+5 date of this paragraph to initiate the certification process. For any recovery housing
+6 residence that begins operations after the effective date of this paragraph, the required
+7 form shall be filed with the department no later than 30 days before the first resident
+8 beginsoccupancy. Thefollowinginformationshallbeincludedontheform:
+9 (a) Residencenameandphysicaladdress.
+10 (b) Thenameandcontactinformationoftheoperator.
+11 (c) Thefirstdateofoccupancy.
+12 (d) Plannedmaximumresidentcapacity.
+13 (e) Information related to any existing certification or equivalent accreditation
+14 theresidencehasobtainedorisintheprocessofobtaining.
+15 (f) Municipalapprovalsandinspections.
+16 (g) Anyotherinformationrequiredbythedepartmentthroughrule.
+17 IX. All recovery residences operating within the state shall obtain and maintain
+18 certification directly or through a contracted entity pursuant to the rules adopted under
+19 thischapterandthefollowing:
+20 (a) An operator may continue to operate a recovery residence while actively
+21 pursuing certification for a period not to exceed 12 months from the date of filing the
+22 required registration form, provided the operator demonstrates documented and ongoing
+23 efforts to meet certification requirements. The department may grant one extension, not to
+24 exceed3months,uponashowingofgoodcauseandacorrectiveactionplan.
+25 (b) If the department finds that a recovery residence is operating without
+26 certification, the department shall issue by certified mail a cease operations notice. The
+27 department shall notify the municipality in which a recovery residence operates and the
+28 attorneygeneralforprosecution.
+29 (c) No person, business, or government entity shall advertise or represent any
+30 residence or other building to be a recovery residence, sober living home, or any other
+31 alcohol and drug free housing for persons recovering from substance use disorder unless
+32 theresidenceorbuildingmeetsoneofthefollowingconditions:
+33 (1) Theresidenceorbuildingiscertifiedunderthischapter;or
+34 (2) Theresidenceorbuildingisregulatedandlicensedbythedepartment;
+35 3 StateBoardofFireControl;ExemptionforRecoveryResidences. AmendRSA153:10-dtoread
+36 asfollows:
+37 153:10-d ExemptionforRecovery[Houses]Residences.
+
+SB153-FN-ASINTRODUCED
+-Page4-
+1 I. An owner or operator of a recovery [house] residence which is in compliance with rules
+2 adoptedbythecommissionerofhealthandhumanservicesunderRSA172-B:2,Vforthe[voluntary]
+3 registry for operators of recovery [houses or who is certified by the New Hampshire Coalition of
+4 Recovery Residences] residences may apply to the state fire marshal and maybe granted an
+5 exemption under RSA 153:5, IV from certain requirements of the state fire code, provided the
+6 followingrequirementsareinplace:
+7 (a) Aproperlymaintainedelectricalsystem.
+8 (b) A properly maintained heating system, inspected and tagged annually by a qualified
+9 service technician, including a domestic sprinkler head over the unit and smoke separation from
+10 livingarea.
+11 (c) Properlymaintainedcookingappliances.
+12 (d) Streetnumberoftherecovery[house]residencepostedandvisiblefromthestreet.
+13 (e) No smoking within 10 feet of the building unless approved by the local fire
+14 department.
+15 (f) Awrittenevacuationplansubmittedtoandapprovedbythelocalfiredepartment.
+16 (g) Monthly evacuation drills must be conducted with documentation available for
+17 reviewonsite.
+18 (h) Basementlivingspacesshallhaveanexitdirectlytograde.
+19 (i) Thefacilityshallhaveaminimumof50grosssquarefeetperbedpersleepingroom.
+20 (j) At least one escape window in each sleeping room. An escape window shall comply
+21 with the state fire marshal's most recent informational bulletin document relative to size and
+22 dimensions.
+23 (k) Installed interconnected smoke and carbon monoxide alarms, electrically powered
+24 withbatterybackup,oneachlevelandineachsleepingroom. Ten-yearbatteryalarmswithwireless
+25 interconnectivity may be substituted for electrically powered alarms. For occupancies exceeding 8
+26 occupants, the installation of a complete fire alarm system, with carbon monoxide detection,
+27 includingautomaticnotificationtothelocalfiredepartmentshallberequired.
+28 (l) Annualcomplianceinspectionbythelocalfiredepartment.
+29 (m) If thetravel distancetoanexit isgreater than75feet, or foroccupancies withliving
+30 space above the second floor regardless of travel distance, there shall be 2 remote means of egress
+31 fromeachfloor.
+32 (n) A 24-hour emergency contact person with contact information and the approved
+33 building occupant load shall be posted in the common area of the building so it is readily visible to
+34 thefiredepartment.
+35 II. In this section, ["recovery house" means a residence that provides a safe, healthy, family-
+36 like, substance-free living environment that supports individuals in recovery from addiction and is
+37 centeredonpeersupportandaconnectiontoservicesthatpromotelong-termrecovery;providedthat
+
+SB153-FN-ASINTRODUCED
+-Page5-
+1 "recovery housing" shall not include a halfway house or any other facility requiring a license
+2 pursuant to RSA 151] "recovery residence" shall have the same meaning as in RSA 172-B:1,
+3 XIII-a.
+4 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0786
+12/21/2026
+SB 153-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to certification of recovery residences.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was contacted on 11/25/2026 for a fiscal note
+worksheet.Whencompleted,thefiscalnotewillbeforwardedtotheSenateClerk'sOffice.

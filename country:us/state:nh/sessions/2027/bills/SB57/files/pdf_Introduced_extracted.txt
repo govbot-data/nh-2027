@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB57-ASINTRODUCED
+2027SESSION
+27-0328
+11/09
+57
+SENATEBILL
+ANACT modifyingthedeadlineforemployerstopaydischargedemployees.
+SPONSORS: Sen. Long, Dist 20; Sen. McLaughlin, Dist 9; Sen. Reardon, Dist 15; Sen. Watters,
+Dist4
+COMMITTEE: Commerce
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill extends the period of time an employer has to pay a discharged employee's wages to 3
+business days after discharge and eliminates the requirement to pay wages within 72 hours if an
+employeegivesatleastonepayperiod'snoticeofintentiontoquit.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB57-ASINTRODUCED
+27-0328
+11/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT modifyingthedeadlineforemployerstopaydischargedemployees.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Labor; Protective Legislation; Employees Separated From Payroll Before Pay Days. Amend
+2 RSA275:44,I-IItoreadasfollows:
+3 I. Whenever an employer discharges an employee, the employer shall pay the employee's
+4 wagesinfullwithin[72hours]3businessdays.
+5 II. Whenever an employee quits or resigns, the employer shall pay the employee's wages no
+6 later than the next regular payday, as provided under RSA 275:43, either through the regular pay
+7 channels or by mail if requested by the employee[, except that if the employee gives at least one pay
+8 period's notice of intention to quit the employer shall pay all wages earned by the employee within
+9 72hours].
+10 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

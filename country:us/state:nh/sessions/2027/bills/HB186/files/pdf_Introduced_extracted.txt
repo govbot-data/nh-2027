@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB186 -ASINTRODUCED
+2027SESSION
+27-0668
+04/08
+186
+HOUSEBILL
+ANACT relativetoadministrativepenaltiesforinvasivespeciesviolations.
+SPONSORS: Rep.Bixby,Straf.13
+COMMITTEE: EnvironmentandAgriculture
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the maximum administrative fine for violations of the invasive species laws
+from $1,000 to $5,0000 and authorizes the commissioner to adopt rules establishing tiered
+administrativepenaltyschedules.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB186-ASINTRODUCED
+27-0668
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetoadministrativepenaltiesforinvasivespeciesviolations.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 InvasiveSpecies;Penalties. AmendRSA430:57,IIItoreadasfollows:
+2 III. Any person who violates any provision of this subdivision, or any rule or order of the
+3 commissioner, shall be subject to the imposition of an administrative fine levied by the
+4 commissioner,nottoexceed[$1,000]$5,000foreachviolation.
+5 IV. The commissioner may adopt rules under RSA 541-A establishing
+6 administrativepenaltyschedulesforviolationsofthissubdivision. Suchschedulesmay:
+7 (a) Establish classes of prohibited invasive species based upon relative
+8 environmental,agricultural,economic,orinfrastructurerisk;
+9 (b) Provide for differing penalty amounts based upon the class of invasive
+10 speciesinvolved;
+11 (c) Consider prior violations, quantities involves, risk of spread, failure to
+12 complywithordersofthecommissioner,andotheraggravatingormitigatingfactors;and
+13 (d) Treateachseparateactorcontinuingviolationasaseparateviolation.
+14 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

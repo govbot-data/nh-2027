@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB38-FN-ASINTRODUCED
+2027SESSION
+27-0791
+09/05
+38-FN
+SENATEBILL
+ANACT relativetothepenaltyforescape.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Carson, Dist 14; Sen. Birdsell, Dist 19; Sen. Chandley,
+Dist 11; Sen. Creighton, Dist 8; Sen. Pearl, Dist 17; Rep. Bernardy, Rock. 36; Rep.
+L.Miner,Rock.7
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbillamendsthepenaltyforescape.
+Thisbillisarequestofthedepartmentofcorrections.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB38-FN-ASINTRODUCED
+27-0791
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothepenaltyforescape.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Escape;Penalty. AmendRSA642:6,IIItoreadasfollows:
+2 III. The offense is a class A felony if the actor employs forceagainst any person or threatens
+3 any person with a deadly weapon to effect the escape, except that if the deadly weapon is a firearm,
+4 the actor shall be sentenced in accordance with RSA 651:2, II-g. The offense is a class B felony,
+5 regardless of whether force is used, if the actor was on parole, subject to a bail order, was a
+6 prisoner at an adult or juvenile correction facility at the time, or had been released from any
+7 correctional institution pursuant to administrative home confinement or any treatment program or
+8 other place as directed by the correctional authority or sentencing court, or had a prior conviction of
+9 the crime of escape. In all other cases, if no physical force was used by the actor and no persons
+10 other than the actor sustained bodily injury as a result of the escape, the offense is a class A
+11 misdemeanor.
+12 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0791
+11/23/2026
+SB 38-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the penalty for escape.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

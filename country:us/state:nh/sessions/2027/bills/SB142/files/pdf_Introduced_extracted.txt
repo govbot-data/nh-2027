@@ -1,0 +1,288 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB142-FN-ASINTRODUCED
+2027SESSION
+27-0322
+04/07
+142-FN
+SENATEBILL
+ANACT relative to municipal zoning authority regarding elevated solar carports and state
+agencydeploymentofelevatedsolarcarports.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Long, Dist
+20; Sen. McLaughlin, Dist 9; Sen. Prentiss, Dist 5; Sen. Webber, Dist 2; Rep.
+Cormen, Graf. 17; Rep. Veilleux, Hills. 34; Rep. Johnson, Straf. 11; Rep. Major,
+Rock.9
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Defines elevate solar carports and solar canopies, authorizes such facilities as an accessory
+useincertainzoningdistricts,andlimitsmunicipalregulationoftheirinstallation.
+II. Authorizes the development of elevated solar carports and solar canopies at certain state-
+ownedfacilitiesandestablishesrequirementsgoverningtheirconstructionandoperation.
+III. Expandsthepropertytaxexemptionforsolarenergysystemstoincludecanopystructures.
+IV. Modifiesnetenergymeteringprovisionsforcertainsolarcanopyprojects.
+V. Directsthepublicutilitiescommissiontoestablishanetenergymeteringcreditforqualifying
+netmeteredelectricitygenerated.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB142-FN-ASINTRODUCED
+27-0322
+04/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to municipal zoning authority regarding elevated solar carports and state
+agencydeploymentofelevatedsolarcarports.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; State Deployment of Elevated Solar Canopies. Amend RSA by inserting after
+2 chapter238-Athefollowingnewchapter:
+3 CHAPTER238-B
+4 STATEDEPLOYMENTOFELEVATEDSOLARCANOPIES
+5 238-B:1 DepartmentofTransportationFacilities.
+6 I. Thedepartmentoftransportationshall:
+7 (a) Consult with the New Hampshire transportation council established in RSA 238-A:2
+8 to determine which parking and park-and-ride lots under department ownership are suitable for an
+9 elevated solar canopy, as defined in RSA 674:21-c, whose power would reduce costs for state energy
+10 requirementsoverthecommerciallifespanofthesolarcanopy.
+11 (b) Consideranyfeasibleleasingarrangement fortheconstructionandoperationof such
+12 canopies.
+13 (c) Report its findings and recommendations to the governor and the legislature on or
+14 beforeJune30,2028.
+15 II. The department of transportation shall be authorized to construct, or cause to be
+16 constructed through a lease or contractual agreement, elevated solar carports or solar canopies on
+17 anydepartment-ownedparkinglotorpark-and-ridefacility.
+18 III. Prior to the commencement of construction under paragraph II, the department shall
+19 submit project plans to the host municipality's planning board for informational review and
+20 commentatleast30daysbeforeconstructionbegins.
+21 IV. In developing a project under paragraph II, the department shall make reasonable
+22 efforts to accommodate local aesthetic, setback, and screening preferences, provided that such
+23 accommodations do not impair the structural integrity, economic feasibility, or energy output of the
+24 solarcanopy.
+25 V. Any lease agreement with a private entity for a state-owned facility under this section
+26 shallincludeprovisionsforthedecommissioningandremovalofthesolarcanopyattheexpirationof
+27 theleaseterm.
+28 VI. Projects under this section shall remain subject to the state building code and state fire
+29 code under RSA 155-A and shall not require formal municipal zoning variances or local site plan
+30 approval.
+
+SB142-FN-ASINTRODUCED
+-Page2-
+1 VII. If the department and a municipality dispute public health and safety parameters, the
+2 state building inspector shall review the plan and issue a final, binding determination within 30
+3 days.
+4 238-B:2 OtherStateAgencyFacilities.
+5 I. State agencies shall be authorized to construct, or cause to be constructed through a lease
+6 or contractual agreement, elevated solar carports or solar canopies, as defined in RSA 674:21-c, I, on
+7 parking lots owned or controlled by the state and contiguous with agency facilities, including
+8 through lease arrangements for the construction and operation of such solar canopies whose power
+9 wouldreducecostsforstateenergyrequirementsoverthecommerciallifespanofthesolarcanopy.
+10 II. Priortothedevelopmentofanysuchsolarcanopyunderthissection,thedevelopingstate
+11 agencyshall:
+12 (a) Hold a public informational session in the host municipality to present the site plan
+13 andreceivepublicinput.
+14 (b) Consult with the local planning board regarding stormwater management and
+15 emergencyvehicleaccess.
+16 III. Any contract or lease arrangement with a third-party developer under this section shall
+17 requirefinancialassurancesoradecommissioningandremovalofthesolarcanopy.
+18 IV. Local land use regulations and historic district ordinances shall serve as advisory
+19 guidelines for state-owned or state-controlled property. Formal local approvals, permits, or zoning
+20 variances shall not be required, provided the project complies with all applicable state building, fire,
+21 andsafetycodes.
+22 V. Disagreements regarding safety standards that cannot be resolved through local
+23 consultationshallbesubmittedtothestatebuildinginspectorforfinaladministrativeresolution.
+24 2 New Subdivision; Elevated Solar Carports and Solar Canopies. Amend RSA 674 by inserting
+25 aftersection21-bthefollowingnewsubdivision:
+26 ElevatedSolarCarportsandSolarCanopies
+27 674:21-c ElevatedSolarCarportsandParkingLotCanopies.
+28 I. Inthissection, "elevatedsolar carport"or "solarcanopy" meansastructureengineered for
+29 the primary purpose of supporting solar photovoltaic modules, constructed over an existing, legally
+30 non-conforming, or newly approved parking lot, parking space, or driving lane, which permits the
+31 parkingorpassageofvehiclesbeneaththesolararray.
+32 II. An elevated solar carport or solar canopy shall be deemed a permitted accessory use by
+33 rightinallcommercial,industrial,institutional,andmulti-familyresidentialzoningdistricts.
+34 III. No municipal zoning ordinance, land use regulation, or historic district regulation shall
+35 explicitly prohibit or have the practical effect of prohibiting the installation of an elevated solar
+36 carportorsolarcanopywithinthezoningdistrictsidentifiedinparagraphII.
+37 IV. Subsequent amendments to local zoning ordinances or site plan regulations shall not
+
+SB142-FN-ASINTRODUCED
+-Page3-
+1 impairthevestedrightsofanapprovedorconstructedsolarcanopyproject.
+2 V. Theinstallationofanelevatedsolar carportorsolarcanopyoverexistingpavedor legally
+3 establishedparkingsurfacesshallnotbeconstruedas:
+4 (a) An increase in lot coverage or a violation of open-space requirements under local
+5 zoningordinances.
+6 (b) Thecreationofaneworsecondaryprincipalstructurerequiringavarianceorspecial
+7 exception.
+8 VI. Municipalities may subject elevated solar carport projects, other than projects exempt
+9 from municipal site plan approval under RSA 238-B:1, VI and RSA 238-B:2, IV, to expedited site
+10 plan review by the planning board; provided, however, that such review shall be limited to objective
+11 publichealthandsafetyconsiderations,including:
+12 (a) Structuralintegrityunderthestatebuildingcode.
+13 (b) Emergencyvehicleclearance.
+14 (c) Stormwaterrunoffmanagement.
+15 (d) Minimalsafetylighting.
+16 VII. The planning board shall render a final decision on any such application submitted
+17 underparagraphVIwithin60daysofsubmission.
+18 VIII. An elevated solar carport or solar canopy may exceed the maximum building height
+19 restrictions of the underlying zoning district by up to 5 feet without requiring a variance from the
+20 zoning board of adjustment, provided that the additional height is structurally necessary to clear
+21 commercialoremergencyvehicles.
+22 IX. All elevated solar carports or solar canopies, includingthoseowned bythestate, shall go
+23 through the same utility interconnection review process that applies to other distributed energy
+24 resourcesinNewHampshire.
+25 3 New Paragraph; Property Tax Exemptions; Solar Energy Systems. Amend RSA 72:61 by
+26 insertingafterparagraphIIthefollowingnewparagraph:
+27 III. Forpurposes of anexemptionunder RSA72:62, thedefinitionof a"solar energysystem"
+28 shall include all structural support steel, framing, foundations, and elevated overhead canopies
+29 engineered specifically to support solar photovoltaic panels over a parking lot, parking space, or
+30 drivinglane.
+31 4 AmendRSA362-A:1-a,II-btoreadasfollows:
+32 II-b. "Eligible customer-generator" or "customer-generator" means an electric utility
+33 customer who owns, operates, or purchases power from an electrical generating facility either
+34 powered by renewable energy or which employs a heat led combined heat and power system, with a
+35 total peak generatingcapacity, or maximum nameplate rating, of up to and includingone megawatt,
+36 except as provided for a municipal host as defined in paragraph II-c, that is located behind a retail
+37 meter on the customer's premises, is interconnected and operates in parallel with the electric grid,
+
+SB142-FN-ASINTRODUCED
+-Page4-
+1 and is used to offset the customer's own electricityrequirements. Energy storage, as defined in RSA
+2 374-H:1, III, may be added to such a generation facility without affecting the generation facility's
+3 size determination relating to its eligibility to net meter. Such energy storage, if configured to allow
+4 electricity to be exported to the grid, shall be charged only from such generation facility, except as
+5 provided for in RSA 362-A:9, XXV. Incremental generation added to an existing generation facility,
+6 that does not itself qualify for net metering, shall qualify if such incremental generation meets the
+7 qualifications of this paragraph and is metered separately from the non-qualifying facility. The
+8 term customer generator includes an elevated solar carport or solar canopy as defined in
+9 RSA674:32-c,I.
+10 5 New Paragraph; Onsite Host; Definition. Amend RSA 362-A:1-a by inserting after paragraph
+11 III-athefollowingnewparagraph:
+12 III-b. “Onsite host” means an eligible customer generator whose net-metered facility is
+13 located on the same parcel or a contiguous parcel under common ownership, including a parcel
+14 separatedonlybyapublicwayfromtheelectricloadtheinstallationisintendedtoserve.
+15 6 NetEnergyMetering. AmendRSA362-A:9,IIIandIVtoreadasfollows:
+16 III. Metering shall be done in accordance with normal metering practices. A single net
+17 meter that shows the customer's net energy usage by measuring both the inflow and outflow of
+18 electricity internally shall be the extent of metering that is required at facilities with a total peak
+19 generating capacity of not more than 100 kilowatts, or not more than 500 kilowatts in the case
+20 of an onsite host. A bidirectional metering system that records the total amount of electricity that
+21 flows in each direction from the customer premises, either instantaneously or over intervals of an
+22 hour or less, shall be required at facilities with a total peak generating capacity of more than 100
+23 kilowatts, or more than 500 kilowatts in the case of an onsite host. The bidirectional system
+24 may consist of one or more meters, as long as it can be used to appropriately meter and bill in
+25 compliance with utility tariffs and rules. Customer-generators shall not be required to pay for the
+26 installation of net meters, but shall pay for the installation of, or procure at their own cost if
+27 approved by the interconnecting utility, all bidirectional metering systems as outlined in utility
+28 interconnectiontariffsorrules.
+29 IV.(a) Forfacilitieswithatotalpeakgeneratingcapacityofnotmorethan100kilowatts, or
+30 not more than 500 kilowatts in the case of an onsite host, when billing a customer-generator
+31 under a net energy metering tariff that is not time-based, the utility shall apply the customer's net
+32 energy usage when calculating all charges that are based on kilowatt hour usage. Customer net
+33 energy usage shall equal the kilowatt hours supplied to the customer over the electric distribution
+34 system minus the kilowatt hours generated by the customer-generator and fed into the electric
+35 distributionsystemoverabillingperiod.
+36 (b) For facilities with a total peak generating capacity of more than 100 kilowatts, or
+37 more than 500 kilowatts in the case of an onsite host, the customer-generator shall pay all
+
+SB142-FN-ASINTRODUCED
+-Page5-
+1 applicable charges on all kilowatt hours supplied to the customer over the electric distribution
+2 system, less a credit on default service charges equal to the metered energy generated by the
+3 customer-generatorandfedintotheelectricdistributionsystemoverabillingperiod.
+4 7 New Paragraph; Net Energy Metering; Elevated Canopy Net Metering Credit. Amend RSA
+5 362-A:9byinsertingafterparagraphIXthefollowingnewparagraph:
+6 IX-a. Thecommissionshallestablishanadditionalnetmeteringcreditof$0.05perkilowatt-
+7 hour for electricity generated by an eligible solar installation constructed as an elevated canopy over
+8 a parking lot, parking space, or driving lane, provided that the installation is not owned by the state
+9 of New Hampshire. The credit shall be available to the customer-generator for 20 years from the
+10 dateofinterconnection.
+11 8 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0322
+12/21/2026
+SB 142-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to municipal zoning authority regarding elevated solar carports and
+state agency deployment of elevated solar carports.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 Indeterminable
+RevenueFund(s) StateEnergyInvestmentFundandOtherFunds
+Appropriation(s)* $0 $0 $0 $0
+FundingSource(s) None
+$10,000to
+$100,000
+PotentialCosts $0 Indeterminable Indeterminable
+(Highway&
+TurnpikeFund)
+FundingSource(s) HighwayFundandVariousAgencyFunds
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts $0 Indeterminable
+LocalRevenue $0 Indeterminable
+LocalPotentialCosts $0 Indeterminable
+The Office is unable to provide a complete fiscal note for this bill as it is awaiting information from the
+DepartmentofEnergyandPublicUtilitiesCommission. TheDepartmentandCommissionwerecontactedon
+12/08/2026 for a fiscal note worksheet. When completed, a revised fiscal note will be forwarded to the
+SenateClerk'sOffice.
+METHODOLOGY
+
+This bill, effective 60 days after its passage, authorizes state agencies to construct elevated solar carports and
+solarcanopiesonstate-ownedorstate-controlledpropertyandestablishesrequirementsfortheirdevelopment.
+The bill also limits municipal regulation of such facilities, expands the definition of solar energy systems for
+purposesofthepropertytaxexemptionunderRSA72:62,modifiesnetmeteringrequirementsforonsitehosts,
+and requires the Public Utilities Commission to establish an additional net metering credit of $0.05 per
+kilowatt-hour for qualifyingsolar canopy installations notowned by the State.The additionalcreditwould be
+availablefor20yearsfromthedateofinterconnection.
+DepartmentofTransportationImpact
+TheDepartmentofTransportationstatesthisbillwouldrequiretheDepartmenttoevaluatedepartment-owned
+parking lots and park-and-ride facilities for potential solar canopy development, consult with the New
+Hampshire Transportation Council, and submit its findings and recommendations to the Governor and
+LegislaturebyJune30,2028.TheDepartmentanticipatesexistingstaffcouldperformmostoftheseactivities;
+however, consultant services may be necessary. The Department estimates expenditures would be more than
+$10,000 but not more than $100,000 in FY 2028, funded through a combination of Highway Funds and
+TurnpikeFunds.TheDepartmentstatestheseexpenditurescannotbeabsorbedwithinitsexistingbudget.
+The bill authorizes, but does not require, the Department to construct solar canopies. Should the Department
+proceed with the development of these projects, additional expenditures for consultant services, project
+management,construction,andongoingmaintenancemaybeincurred.TheDepartmentisunabletoestimate
+these expenditures or any potential energy cost savings or lease revenues, as the scope of the projects and the
+termsofanyfinancing,lease,orownershipagreementsareunknown.
+DepartmentofAdministrativeServicesImpact
+The Department of Administrative Services states the bill does not require state agencies to install solar
+carports. The Department's Division of Plant and Property would consider installing solar carports on state
+properties if the projects were determined to be cost-effective or provide other benefits to the State. The fiscal
+impact is unknown as it is does not know how many installations would occur. The Department states any
+revenuesgeneratedthroughgroupnetmeteringwouldbedepositedintotheStateEnergyInvestmentFundfor
+futureenergy-reducingprojectsatstatefacilities.
+PoliticalSubdivisionImpact
+Municipalrevenuesandexpendituresmaybeimpactedbychangestoexistingzoning,permitting,andsiteplan
+reviewrequirements.Totheextentmunicipalitieswouldnolongercollectfeesassociatedwiththeseactivities,
+local revenues may decrease. The expansion of the definition of solar energy systems for purposes of the
+property tax exemption under RSA 72:62 may result in a shift in the property tax burden among taxpayers in
+municipalities that have adopted the exemption, without changing the total amount of property tax revenue
+collected. Any impact on state, county, and local electricity expenditures associated with changes to net
+meteringisindeterminable.
+
+SOURCE(S)
+DepartmentofTransportationandDepartmentofAdministrativeServices

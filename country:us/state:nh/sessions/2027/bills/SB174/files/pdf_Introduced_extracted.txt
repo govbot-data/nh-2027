@@ -1,0 +1,99 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB174-FN-A-ASINTRODUCED
+2027SESSION
+27-0621
+07/05
+174-FN-A
+SENATEBILL
+ANACT increasing the amount of money transferred to the affordable housing fund each
+year from real estate transfer tax revenues and making an appropriation to the
+housingchampiondesignationandgrantprogramfund.
+SPONSORS: Sen. Reardon, Dist 15; Sen. Altschiller, Dist 24; Sen. Bell, Dist 18; Sen. Chandley,
+Dist 11; Sen. Fenton, Dist 10; Sen. McCarthy, Dist 16; Sen. Watters, Dist 4; Sen.
+Webber,Dist2
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the amount of money transferred to the affordable housing fund each year
+from real estate transfer tax revenues and makes an appropriation to the housing champion
+designationandgrantprogramfund.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB174-FN-A-ASINTRODUCED
+27-0621
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT increasing the amount of money transferred to the affordable housing fund each
+year from real estate transfer tax revenues and making an appropriation to the
+housingchampiondesignationandgrantprogramfund.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Statement of Purpose. The purpose of this act is to expand affordable housing supply and
+2 options by letting the affordable housing fund grow with the housing market and by funding the
+3 housing champion program, which rewards municipalities that allow more housing and helps them
+4 buildtheinfrastructurenewhomesneed.
+5 2 Tax on Transfer of Real Property; Distribution of Funds. Amend RSA 78-B:13, III to read as
+6 follows:
+7 III. Annually, on or before October 1, the commissioner shall direct the state treasurer to
+8 transfer [thesum of $5,000,000from] 5 percent of revenue collected pursuant tothetaximposed by
+9 RSA 78-B:1 or $10,000,000, whichever is greater, to the affordable housing fund established in
+10 RSA204-C:57.
+11 3 Appropriation; Housing Champion Fund. The sum of $5,000,000 for the fiscal year ending
+12 June 30, 2028, is hereby appropriated to the New Hampshire housing champion designation and
+13 grant program fund established in RSA 12-O:74 for the purposes set forth in RSA 12-O:72 and 12-
+14 O:73. The governor is authorized to draw a warrant for said sum out of any money in the treasury
+15 nototherwiseappropriated.
+16 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.
+
+27-0621
+12/08/2026
+SB 174-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT increasing the amount of money transferred to the affordable housing fund
+each year from real estate transfer tax revenues and making an
+appropriation to the housing champion designation and grant program
+fund.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+It is unknown year to year if the real estate transfer tax collection will increase or decrease therefore the
+estimatedimpactofthisbillbelowmaybeoverstatedorunderstatedforfutureyears.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+EstimatedIncreaseof$6,800,000toAffordableHousing
+Fundeachyear.
+Revenue $0
+EstimatedDecreaseof$6,800,000totheGeneralFundand
+EducationTrustFundeachyear.
+RevenueFund(s) GeneralFundandEducationTrustFundandAffordableHousingFund
+Appropriation(s)* $0 $5,000,000 $0 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $5,000,000 $0 $0
+FundingSource(s) HousingChampionDesignationandGrantProgramFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill changes the amount transfered from the real estate transfer tax (RETT) revenue to the affordable
+housing fund from $5 million to 5% of the revenue collected in the prior year, or $10 million, whichever is
+greater. This bill also appropriates $5 million to the New Hampshire Housing Champion Designation and
+GrantProgramFundforthefiscalyearendingJune30,2028.
+Based on FY 2026 RETT collections of approximately $235,800,000, a transfer equal to 5% of collections
+would be approximately $11,790,000. The amount exceeds the currently outlined $5 million sum for this
+purpose by approximately $6,790,000. Therefore, under the assumption that RETT revenue doesn't decline,
+thebillwouldincreasetransferstotheaffordablehousingfundandcorrespondinglydecreaserevenueretained
+inthegeneralfundandeducationtrustfund.However,itis unknownyeartoyearifthe RETTcollectionwill
+increaseordecrease.Therefore,theexactimpactofthisbillcannotbedetermined.
+
+SOURCE(S)
+DepartmentofRevenueAdministration

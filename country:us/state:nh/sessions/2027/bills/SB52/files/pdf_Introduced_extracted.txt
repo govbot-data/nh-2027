@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB52-ASINTRODUCED
+2027SESSION
+27-0811
+09/05
+52
+SENATEBILL
+ANACT adding prosecutors to critical incident stress management and crisis intervention
+services.
+SPONSORS: Sen. Chandley, Dist 11; Sen. Altschiller, Dist 24; Sen. Carson, Dist 14; Sen.
+Fenton, Dist 10; Sen. Gannon, Dist 23; Sen. Harned, Dist 7; Sen. Long, Dist 20;
+Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen. Reardon, Dist 15; Sen.
+Watters,Dist4;Rep. D.Mannion,Rock. 25;Rep.Foote,Rock. 13;Rep.A. Murray,
+Hills.20;Rep.N.Murphy,Hills.12;Rep.Harriott-Gathright,Hills.10
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbilladdsprosecutorstocriticalincidentstressmanagementandcrisisinterventionservices.
+Thisbillisattherequestofthedepartmentofjustice.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB52-ASINTRODUCED
+27-0811
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT adding prosecutors to critical incident stress management and crisis intervention
+services.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Emergency Medical and Trauma Services; Critical Incident Intervention and Management.
+2 AmendRSA153-A:17-a,I(g)toreadasfollows:
+3 (g) "Emergency response/public safety worker" means any law enforcement officer
+4 certified under RSA 106-L, certified county corrections officer, sheriff or deputy sheriff, state police
+5 officer, civilian law enforcement employee, prosecutor, civilian county corrections employee, any
+6 call, volunteer, or regular firefighter, civilian fire department employee, rescue or ambulance
+7 worker, including ambulance service, emergency medical personnel, first responder service, and
+8 volunteer personnel, hospital emergency department personnel, telecommunicators, and local
+9 dispatchers.
+10 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

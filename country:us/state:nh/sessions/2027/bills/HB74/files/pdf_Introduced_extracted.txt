@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB74 -ASINTRODUCED
+2027SESSION
+27-0164
+07/05
+74
+HOUSEBILL
+ANACT relativetopricetransparencyanddisclosureofmandatoryfees.
+SPONSORS: Rep.P.Jones,Ches.3
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill labels most pricing practices that do not disclose all mandatory fees or other costs as a
+deceptiveactintheconductoftradeorcommerceunderRSA358-A.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB74-ASINTRODUCED
+27-0164
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetopricetransparencyanddisclosureofmandatoryfees.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Paragraph; Regulation of Business Practices for Consumer Protection; Acts Unlawful.
+2 AmendRSA358-A:2byinsertingafterparagraphXIXthefollowingnewparagraph:
+3 XX. Sell, lease, or provide any good or service to advertise, display, or offer a price for such
+4 good or service that does not include all mandatory fees, charges, and costs that a consumer pays to
+5 completeatransaction.
+6 (a) For the purposes of this paragraph, "mandatory fee" means any fee, surcharge, or
+7 charge required as part of an advertised price, including convenience fees, service charges, facility
+8 fees,andresortfees.
+9 (b) A business may omit mandatory gratuities from the initially advertised price,
+10 provided that the existence of the mandatory gratuity and the method by which it is calculated are
+11 clearlyandconspicuouslydisclosedbeforeaconsumerselectsthegoodorservice.
+12 (c) This paragraph shall apply to all forms of advertising and display, including print,
+13 digital,onlinemarketplaces,andresidentialleaseadvertisements.
+14 2 New Paragraph; Regulation of Business Practices for Consumer Protection; Exempt
+15 Transactions. AmendRSA358-A:3byinsertingafterparagraphVthefollowingnewparagraph:
+16 VI. AsappliedtoRSA358-A:2,XX:
+17 (a) Taxesorfeesimposedbyafederal,state,orquasi-governmentalentity;and
+18 (b) Shipping or delivery fees that reflect the actual, reasonable cost incurred to send
+19 physicalgoodsorprovideservicestoapurchaser,providedthatsuchshippingordeliverypoliciesare
+20 prominentlydisclosedpriortotheconsumeragreeingtopay.
+21 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.

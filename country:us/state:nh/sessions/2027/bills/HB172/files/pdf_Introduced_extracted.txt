@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB172 -ASINTRODUCED
+2027SESSION
+27-0408
+07/05
+172
+HOUSEBILL
+ANACT establishing reverse mortgage products to be used for the payment of property
+taxes.
+SPONSORS: Rep.Lascelles,Hills.14;Rep.Hunt,Ches.14
+COMMITTEE: CommerceandConsumerAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill allows for the creation and marketing of reverse mortgage products to be used for the
+paymentofpropertytaxesbyseniorhomeowners.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB172-ASINTRODUCED
+27-0408
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishing reverse mortgage products to be used for the payment of property
+taxes.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Subdivision; Reverse Mortgage Products. Amend RSA 477 by inserting after section 52
+2 thefollowingnewsubdivision:
+3 ReverseMortgageProducts
+4 477:53 Policy. It shall be the policy of the state of New Hampshire to encourage the mortgage
+5 industry to develop and market reverse mortgage products that may be used for the direct payment
+6 of property taxes, which would enable senior homeowners with high equity but limited income to
+7 remainintheirhomesastheyagedespiterisinghomeownershipcosts.
+8 477:54 ReverseMortgageProducts. Notwithstandinganyprovisionof lawtothecontrary, there
+9 shall be allowed the creation and marketing of reverse mortgage products that may be used for the
+10 direct payment of property taxes to enable senior homeowners with high equity but limited income
+11 toremainintheirhomesastheyage.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

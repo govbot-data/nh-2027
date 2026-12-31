@@ -1,0 +1,178 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB149-FN-ASINTRODUCED
+2027SESSION
+27-0588
+04/05
+149-FN
+SENATEBILL
+ANACT relativetothestatecouncilonthearts.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Fenton, Dist 10; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. McLaughlin,
+Dist9;Sen.Prentiss,Dist5;Rep.Butler,Straf.12
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Revises the administration and funding of the New Hampshire state council on the arts,
+includingestablishingapercent-for-artfundforcertainstatecapitalconstructionprojects.
+II. Modifies council duties and reporting requirements, including annual reporting on the social
+andeconomicimpactoftheartsandassistancetoartsorganizationsseekingfunding.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB149-FN-ASINTRODUCED
+27-0588
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothestatecouncilonthearts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 CouncilontheArts. AmendRSA19-A:1through19-A:9toreadasfollows:
+2 19-A:1 Declaration of Policy. [It is hereby found that many of our citizens lack the opportunity
+3 to view, enjoy or participate in living theatrical performances, musical concerts, operas, dance and
+4 ballet recitals, art exhibits, examples of fine architecture, and the performing and fine arts
+5 generally.] It is hereby [further] found that[, with increasing leisure time,] the practice and
+6 enjoyment of the arts are of increasing importance and that the general welfare of the people of the
+7 state will be promoted by giving further recognition to the arts as a vital aspect of our culture and
+8 heritage and as a valued means of expanding the scope of our educational programs. It is hereby
+9 further found that arts organizations and businesses are important entertainment hubs and
+10 economic multipliers for New Hampshire's local economies, especially in regard to tourism and
+11 workforce. They serve as critical tax bases as employers and tourism destinations and as revenue
+12 generatorsfor neighboringbusinesses suchas restaurants, hotels,and retail. Thecultural impact of
+13 New Hampshire's creative sector is difficult to calculate and serves as an important draw for young
+14 peopletothestate. Itisherebydeclaredtobethepolicyofthestatetojoinwithprivatepatronsand
+15 with institutions and professional organizations concerned with the arts to [insure]ensure that the
+16 role of the arts in the life of our communities will continue to grow and[ will] play an ever more
+17 significant part in the welfare and educational experience of our citizens. It is further declared that
+18 allactivitiesundertakenbythestateincarryingoutthispolicyshallbedirectedtowardencouraging
+19 andassistingratherthaninanywayslimitingthefreedom ofartistic expressionthat isessential for
+20 thewell-beingofthearts.
+21 19-A:2 Council Created. A state council, to be known as the New Hampshire state council on
+22 the arts, is hereby created and established. The council shall consist of 15 members, broadly
+23 representativeofallfieldsoftheperformingandfinearts,inclusive of New Hampshire'stourism
+24 economy, arts workforce, and economic development, to be appointed by the governor with the
+25 advice and consent of the council from among private citizens who are widely known for their
+26 professional competence and experience in connection with the performing and fine arts. In making
+27 suchappointments,dueconsiderationshallbegiventotherecommendationsmadebyrepresentative
+28 civic, educational and professional associations and groups, concerned with or engaged in the
+29 productionorpresentationoftheperformingandfineartsgenerally.
+30 19-A:3 Terms of Office. The term of office of each member shall be 5 years, provided, however,
+31 that of the members first appointed, 3 shall be appointed for terms of one year, 3 for terms of 2
+
+SB149-FN-ASINTRODUCED
+-Page2-
+1 years, 3 for terms of 3 years. The governor shall designate a chairman from the members of the
+2 council, to serve as such. The chairman shall be the chief executive officer of the council. All
+3 vacancies shall be filled for the balance of the unexpired term in the same manner as original
+4 appointments.
+5 19-A:4 Compensation. Nomemberofthecouncilshallreceiveanycompensationforhisservices.
+6 19-A:5 Duties. Thedutiesofthecouncilshallbe:
+7 I. To stimulate and encourage throughout the state the study and presentation of the
+8 performingandfineartsandpublicinterestandparticipationtherein.
+9 II. To make such surveys as may be deemed advisable of public and private institutions
+10 engaged within the state in artistic and cultural activities, including, but not limited to, music,
+11 theater, dance, painting, sculpture, architecture, and allied arts and crafts, and to make
+12 recommendations concerning appropriate methods to encourage participation in and appreciation of
+13 theartstomeetthelegitimateneedsandaspirationsofpersonsinallpartsofthestate.
+14 III. To take such steps as may be necessary and appropriate to encourage public interest in
+15 theculturalheritageofourstateandtoexpandthestate'sculturalresources.
+16 IV. To advise the commissioner of natural and cultural resources in all matters concerning
+17 thearts.
+18 V. Tomeetatleastquarterlyandatsuchothertimesasitdeemsnecessary.
+19 VI. Toholdpublichearingsasitdeemsnecessary.
+20 VII. Toadministeranyfederalfundsreceived fromtheNationalEndowmentoftheArts and
+21 theart[fund]fundsestablishedunderRSA19-A:9and19-A:9-a.
+22 VIII. Toacceptrestrictedgiftswhereappropriate.
+23 IX. To provide reasonable technical assistance to arts organizations that are
+24 seekingtoaccessfederalorprivatefunding.
+25 X. To collaboratively interface with other departments and agencies in furtherance
+26 ofthepoliciesanddutiesadvancedbythischapter.
+27 19-A:6 Repealedby1985,268:43,I,eff.Jan.1,1986.
+28 19-A:7 Reports. The council shall make [biennial reports to the governor and council. The
+29 council's strategic plan and biennial report under this section shall address the activities related to
+30 the save our granite stages fund created under RSA 19-A:15] an annual report to the governor
+31 and executive council, senate president, speaker of the house, and the commissioner of
+32 natural and cultural resources. The report shall address the division’s strategic priorities
+33 and utilize data demonstrating the social and economic impact of the arts statewide,
+34 including the impact that has resulted from or is attributable to the division’s
+35 appropriations. ThisreportshallbesubmittedbyJanuary1ofeachcalendaryear.
+36 19-A:8 Definitions. Asusedinthissubdivision:
+37 I. "Acquisition"meanstoobtainbycommissioninganartisttocreateorbypurchasing.
+
+SB149-FN-ASINTRODUCED
+-Page3-
+1 II. "Commissioner"meansthecommissionerofnaturalandculturalresources.
+2 III. "Work of art" means any object of historical significance or work of visual art, including,
+3 but not limited to, a drawing, painting, mural, fresco, sculpture, mosaic, or photograph, a work of
+4 calligraphy, a work of graphic art, including, but not limited to, an etching, lithograph, offset print,
+5 silkscreen,or awork ofgraphic artof likenature, crafts,including, butnot limitedto, craftsinclay,
+6 textile, fiber, wood, metal, plastic, glass, and like materials, or mixed media, including, but not
+7 limited to, a collage, assemblage, or any combination of the foregoing art media. The term "work of
+8 art"doesnotincludeenvironmentallandscapingplacedaboutabuilding.
+9 19-A:9 GranitePatronoftheArtsFund.
+10 I. There is hereby established in the office of the state treasurer a fund to be known as the
+11 granite patron of the arts fund, which shall be kept separate and distinct from all other funds and
+12 shall be continually appropriated to the division of the arts and the New Hampshire council on the
+13 arts. Such fund shall be the depository of all gifts, grants, federal funds, or donations made to the
+14 division of the arts or the New Hampshire council on the arts pursuant to RSA 19-A and RSA 12-
+15 A:2-K, IV. Implementation expenses, the expenses of the division and council, any employees of the
+16 division or council, and operations and initiatives of the division and council shall be paid from such
+17 fund.Anymoneysinsuchfundshallnotlapseintothegeneralfundofthestate.
+18 II. The division and the council are authorized to institute programs to solicit and receive
+19 any gifts, grants, donations, or to receive federal matching funds made for the encouragement of the
+20 arts and to deposit such gifts, grants, or donations in the New Hampshire council on the arts fund
+21 under this section. The division and the council shall acknowledge receipt of any gifts, grants, or
+22 donations within 15 days of receipt on a form provided by the commissioner of the department of
+23 revenue administration. Donations greater than or equal to $50,000 shall require the approval of
+24 the governor and executive council. Expenditures greater than or equal to $50,000, and
+25 expenditures on employees of the division, shall require the approval of the governor and executive
+26 council,andwithareporttothefiscalcommitteeofthegeneralcourt.
+27 III. Quarterly expenditure reports shall be filed with the governor, executive council, and
+28 thefiscalcommitteeofthegeneralcourt.
+29 19-A:9-a Percent-for-ArtFund.
+30 I. There is hereby established a nonlapsing art fund consisting of half of one
+31 percent of the first $15,000,000 of the bid contract price of each new building or major
+32 additionauthorizedby thecapital budgettobe paidfrom thegeneralfund. Asusedinthis
+33 section, "major addition" means any addition which increases by 25 percent or more the
+34 square footage of the building to which it is being added. Contracts for the following
+35 projectsareexcluded:
+36 (a) Repairs;
+37 (b) UniversitysystemofNewHampshire;
+
+SB149-FN-ASINTRODUCED
+-Page4-
+1 (c) Those paid for by the highway fund, fish and game fund, or federal funds;
+2 and
+3 (d) Self-liquidatingprojects.
+4 II. The commissioner of administrative services shall pay the specified percent to
+5 the fund out of the original capital budget appropriation when the governor and council
+6 approve the construction contract. The percent shall be a charge against the bond or note
+7 financingtheconstruction.
+8 2 New Subparagraph; Dedicated Funds; Percent-for-Art Fund. Amend RSA 6:12, I by inserting
+9 aftersubparagraph(419)thefollowingnewsubparagraph:
+10 (420) Moneysdepositedinthepercent-for-artfundestablishedinRSA19-A:9-a.
+11 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0588
+12/21/2026
+SB 149-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to the state council on the arts.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A fiscal note is unable to be completed for this bill as it is awaiting information from the Department of
+Natural and Cultural Resources and the Department of Administrative Services. Both Departments were
+contacted on 12/02/2026 for a fiscal note worksheet. When completed, the fiscal note will be forwarded to
+theSenateClerk'sOffice.

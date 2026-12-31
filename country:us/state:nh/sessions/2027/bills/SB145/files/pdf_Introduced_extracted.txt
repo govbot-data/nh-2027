@@ -1,0 +1,169 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB145-FN-ASINTRODUCED
+2027SESSION
+27-0481
+05/08
+145-FN
+SENATEBILL
+ANACT authorizinghealthcareproviderstoprovidecertainpreventiveprebirthcare.
+SPONSORS: Sen.Rochefort,Dist1;Rep.Edwards,Rock.31;Rep.Bernardy,Rock.36
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes licensed health care facilities and physicians to provide preventive prebirth
+care under certain circumstances. The bill defines "preventive prebirth care" as treatment
+reasonablycalculatedtopreventanembryoorfetusfromdevelopingadebilitatingcondition.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB145-FN-ASINTRODUCED
+27-0481
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT authorizinghealthcareproviderstoprovidecertainpreventiveprebirthcare.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactmaybeknownandcitedasthe“PreventivePrebirthCareAct".
+2 2 Legislative Findings and Purpose. The general court recognizes that emerging technologies
+3 increasingly allow the identification of serious genetic conditions in early stages of embryonic
+4 development, and that a growing range of therapies may allow clinicians to correct such conditions
+5 before birth. This state intends to allow access to preventive prebirth care within the existing
+6 framework of medical facility licensing, physician licensing, and human-subjects protections that
+7 already govern novel medical procedures in New Hampshire, adding only those additional
+8 safeguardsspecifictotheunique,heritablenatureofgermlinecorrection.
+9 3 New Chapter; Preventative Prebirth Care Act. Amend RSA by inserting after chapter 126-Z
+10 thefollowingnewchapter:
+11 CHAPTER126-ZZ
+12 PREVENTATIVEPREBIRTHCAREACT
+13 126-ZZ:1 Definitions. Inthischapter:
+14 I. "Preventive prebirth care" means treatment reasonably calculated to prevent an embryo
+15 or fetus, between fertilization and birth, from developing a debilitating condition as defined in
+16 paragraphII;providedhowever,that:
+17 (a) The act of aborting, discarding, or otherwise terminating an embryo or fetus is not
+18 preventive prebirth care. This chapter shall not be interpreted to protect or expand the ability to
+19 terminateanyembryoorfetus.
+20 (b) Preventive prebirth care may include germline gene correction only if the correction
+21 isintendedtopreventanindividualfromdevelopingadebilitatingcondition.
+22 (c) Any treatment intended to augment or enhance a child, defined herein as any
+23 treatment intended to alter a child's phenotype except as provided in subparagraph (b), is not
+24 eligibleaspreventiveprebirthcareforthepurposesofthischapter.
+25 II. "Debilitating condition" includes any illness that would qualify as "severely debilitating"
+26 withinthemeaningof21C.F.R.312.81(b)orasaterminalillnessunderRSA126-Z:1.
+27 III. "Prebirth care provider" means a health care facility licensed under RSA 151, or a
+28 physicianlicensedunderRSA329practicingwithinsuchafacility,thatprovidespreventiveprebirth
+29 care in compliance with this chapter. No separate or additional facility license is required beyond
+30 thatalreadyheldunderRSA151.
+31 IV. "Physician" means the licensed allopathic or osteopathic physician providing medical
+
+SB145-FN-ASINTRODUCED
+-Page2-
+1 careortreatmenttothepatient.
+2 V. "Other protected access" includes expanded access or compassionate use, in which the
+3 treating physician has requested access under 21 C.F.R. Part 312, Subpart I and other applicable
+4 FDA regulations, or off-label use consistent with the physician's professional obligations under RSA
+5 329.
+6 126-ZZ:2 Eligibility.
+7 I. Aprebirthcareprovidermayperformpreventiveprebirthcarethatisnotapprovedbythe
+8 United States Food and Drug Administration if such therapy satisfies the requirements of this
+9 chapter. Theeligibilityofanembryoforpreventiveprebirthcareshallbedeterminedasfollows:
+10 (a) If an embryo is produced by parents who have a substantial probability of producing
+11 achildwithadebilitatingcondition,theembryomaybeeligibleforpreventiveprebirthcare.
+12 (b) If an embryo may be eligible for preventive prebirth care under subparagraph (a), a
+13 prebirth care provider seeking to perform preventive prebirth care shall first perform whole-genome
+14 sequencingofthetrophoblast.
+15 (c) If the results of the sequencing are consistent with a substantial probability that the
+16 offspring will have a debilitating condition, the embryo is eligible for preventive prebirth care
+17 consistentwiththischapter.
+18 II. A prebirth care provider maintaining an embryology laboratory remains subject to all
+19 federal Clinical Laboratory Improvement Amendments requirements and any other laboratory
+20 accreditationrequired bystate or federal law. Nothingin this chapter imposes an additional facility
+21 licensingcategory,application,orfeebeyondthatalreadyapplicabletotheproviderunderRSA151.
+22 126-ZZ:3 ReviewofTherapies.
+23 I. A prebirth care provider may only administer a germline correction therapy under RSA
+24 126-ZZ:1(b)thathasbeenreviewedandapprovedbyaninstitutionalreviewboard(IRB)meetingthe
+25 requirements already applicable to investigational treatments under 21 C.F.R. Part 56 or 45 C.F.R.
+26 Part 46. A provider may use its own qualifying IRB or contract with an independent one, and may
+27 shareanIRBwithotherprovidersoracademicinstitutions.
+28 II. A therapy consists of the application of a specific genetic correction to a specific
+29 debilitating condition. An IRB's approval shall govern future instances of the same therapy unless
+30 approvaliswithdrawn.
+31 126-ZZ:4 InformedConsent.
+32 I. Preventive prebirth care under this chapter shall be performed under the supervision of a
+33 NewHampshirelicensedphysician.
+34 II. Parents eligible to obtain prebirth care shall first provide informed consent. If the care
+35 includes germline correction under RSA 126-ZZ:1(b), the consent form shall, in good faith and in
+36 plainlanguage,discloseatleastthefollowingmaterialrisks:
+37 (a) That genome-editing systems may rarely produce off-target genetic modifications,
+
+SB145-FN-ASINTRODUCED
+-Page3-
+1 including heritable modifications that may be passed to future generations, which are not detected
+2 bygenetictestingoftrophoblasttissue;
+3 (b) That epigenetic dysregulation may occur from the binding of enzymes to DNA,
+4 potentiallyresultinginunintendeddemethylationormethylationatnon-targetsites;and
+5 (c) That recipients may experience autoimmune or toxic reactions to expressed
+6 transgenesorgene-editingcomponents.
+7 126-ZZ:5 AdverseEventandOutcomeReporting.
+8 I. A prebirth care provider shall report to the department of health and human services any
+9 serious adverse event arising from preventive prebirth care within 30 days of the provider becoming
+10 aware of it. A report shall exclude personally-identifying patient information but shall reasonably
+11 describe the nature of the debilitating condition being addressed, the nature of the care
+12 administered,andthenatureoftheadverseevent.
+13 II. For germline correction under RSA 126-ZZ:1, I(b), a serious adverse event includes any
+14 confirmed off-target genetic modification, confirmed epigenetic dysregulation with clinical effect, or
+15 confirmedautoimmuneortoxicreactionattributabletothetherapy.
+16 III. The commissioner may adopt rules under RSA 541-A establishing additional informed
+17 consentandadverseeventreportingproceduresconsistentwiththissection.
+18 126-ZZ:6 ProvisionofFreeCare.
+19 I. An entity that performs preventive prebirth care for profit under this chapter may
+20 voluntarily allocate 2 percent of its net annual profits to provide or support access to free preventive
+21 prebirth care for qualifying New Hampshire residents. The entity may document and report this
+22 allocationonaformprovidedbythedepartmentofhealthandhumanservices,ifavailable.
+23 II. The commissioner of the department of health and human services may adopt rules,
+24 pursuant to RSA 541-A, establishing criteria for identifying “qualifying New Hampshire residents”
+25 who may be prioritized for receiving free preventive prebirth care under a nonprofit or subdivision
+26 formedusingtheallocatedvoluntaryfunds. Suchrulesmayconsiderincomelevelandotherfactors.
+27 126-ZZ:7 AllowanceforCare.
+28 I. Notwithstanding any provision of law to the contrary, the board of medicine shall not
+29 revoke, fail to renew, or take any other action against a physician's license issued pursuant to RSA
+30 329 or any other law based primarily on a physician's recommendation to an eligible patient
+31 regardingorprescriptionforpreventiveprebirthcareunderthischapter.
+32 II. Notwithstanding any provision of law to the contrary, the department of health and
+33 human services shall not take action against a provider licensed under RSA 151 or any other law
+34 based primarily on the institution's participation in preventive prebirth care authorized under this
+35 chapter.
+36 126-ZZ:8 Disciplinary Action. A violation of the requirements of this chapter may subject a
+37 physician to disciplinary action by the board of medicine under RSA 329, using the same procedures
+
+SB145-FN-ASINTRODUCED
+-Page4-
+1 applicabletootherstandard-of-careviolations.
+2 126-ZZ:9 Severability. If any provision of this chapter or the application thereof to any person
+3 or circumstances is held invalid, such invalidity shall not affect other provisions or applications of
+4 thechapterwhichcanbegiveneffectwithouttheinvalidprovisionorapplication.
+5 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0481
+12/21/2026
+SB 145-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT authorizing health care providers to provide certain preventive prebirth
+care.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 11/24/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

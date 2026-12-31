@@ -1,0 +1,58 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB28-ASINTRODUCED
+2027SESSION
+27-0286
+07/05
+28
+SENATEBILL
+ANACT relativetothedepictionofpropertytaxbills.
+SPONSORS: Sen. Rochefort, Dist 1; Sen. Abbas, Dist 22; Sen. Birdsell, Dist 19; Sen. Carson,
+Dist 14; Sen. Creighton, Dist 8; Sen. Gannon, Dist 23; Sen. McConkey, Dist 3;
+Sen.Pearl,Dist17;Sen.Gray,Dist6
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill requires that property tax bills identify revenues received by the state from
+municipalitiesandtheimpactofthatrevenueonlocaltaxrates.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB28-ASINTRODUCED
+27-0286
+07/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothedepictionofpropertytaxbills.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 PropertyTaxRates; Settingof TaxRates byCommissioner. Amend RSA21-J:35, Vtoread as
+2 follows:
+3 V. The commissioner shall notify in writing the governing body of each city or town of the
+4 rate he or she has established. This notification shall include a detailed explanation of all changes
+5 made in the appropriations or revenue estimates submitted by the municipality or district in
+6 question, the revenue from state sources utilized in computing the tax rate, the impact of
+7 that revenue on the tax rate, and the amount of revenues, if any, dedicated to reducing the
+8 localproperty-taxlevy.
+9 2 Assessment;Information. AmendRSA76:11-a,Itoreadasfollows:
+10 I. The tax bill which is sent to every person taxed, as provided in RSA 76:11, shall show the
+11 rate for municipal, local education, state education, and county taxes separately, the revenue from
+12 state sources utilized in computing the municipal tax rate, the impact of that revenue on
+13 the tax rate, the amount of revenues, if any, dedicated to reducing the local property-tax
+14 levy, the assessed valuation of all lands and buildings for which said person is being taxed, and the
+15 right to apply in writing to the selectmen or assessors for an abatement of the tax assessed as
+16 provided under RSA 76:16. The department of revenue administration shall compute for each town
+17 and city the rates which are to appear on the tax bills and shall furnish the required information to
+18 theappropriatetownorcity.
+19 3 Applicability. Sections 1 and 2 of this act shall apply to taxable periods beginning on or after
+20 December31,2027.
+21 4 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

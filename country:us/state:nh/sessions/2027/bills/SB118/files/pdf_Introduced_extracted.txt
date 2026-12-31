@@ -1,0 +1,287 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB118-FN-ASINTRODUCED
+2027SESSION
+27-0485
+11/05
+118-FN
+SENATEBILL
+ANACT establishingtheregistrationandoversightofbuilders.
+SPONSORS: Sen. Fenton, Dist 10; Sen. Long, Dist 20; Sen. Reardon, Dist 15; Rep. Lascelles,
+Hills.14
+COMMITTEE: ExecutiveDepartmentsandAdministration
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a board of builder registration, administratively attached to the department
+of labor and requires the registration of and sets regulatory requirements for certain builders and
+generalcontractorsengagedinconstruction-relatedbusinessonanyresidentialproperty.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB118-FN-ASINTRODUCED
+27-0485
+11/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingtheregistrationandoversightofbuilders.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Chapter; Builders. Amend RSA by inserting after chapter 310-C the following new
+2 chapter:
+3 CHAPTER310-D
+4 BUILDERS
+5 310-D:1 Definitions. Inthischapter:
+6 I. "Board" means the board of builder registration, administratively attached to the New
+7 Hampshiredepartmentoflabor.
+8 II. "Registration program administrator" or "RPA" means a New Hampshire non-profit
+9 organization qualified under section 501(c)(3), registered with the director of charitable trusts, and
+10 undercontractwiththeboardtoadministerthischapterinaccordancewithboardrules.
+11 III. "Builder"meansanyindividual,partnership,orlimitedliabilitycompanyengagedinthe
+12 business of constructing, renovating, remodeling, or other similar activities on residential buildings
+13 thatarenototherwiserequiredtoholdaprofessionallicensewithinthestateofNewHampshire.
+14 IV. "Construction-related business" means the provisioning of contracting, remodeling,
+15 renovation,orrepairservicesforcompensationonpropertynotdomiciledbytheapplicant.
+16 V. "Approved education program" means a course or series of courses, totaling not less than
+17 8 hours of instruction covering construction safety, building codes, and professional business
+18 practices,approvedbytheboardunderthischapter.
+19 VI. "Continuing education" means additional instruction provided by an approved program
+20 asrequiredforthebiennialrenewalofregistration.
+21 VII. "Falsification" means the intentional misrepresentation, alteration, or concealment of
+22 anymaterialfactinanyapplicationorsupportingdocumentationsubmittedunderthischapter.
+23 310-D:2 BoardEstablished;PowersandDuties;Composition.
+24 I. There is established the board of builder registration within the New Hampshire
+25 departmentoflabor.
+26 II. Theboardshallconsistof8members:
+27 (a) Three members of the New Hampshire Home Builders Association with at least 5
+28 years of active experience in residential construction, appointed by the New Hampshire Home
+29 BuildersAssociation. Onemembershallservea4yearterm,anotherfora3yeartermandthethird
+30 fora2yearterm.
+31 (b) Onememberofthebuildingcodereviewboard,appointedbythechairofthebuilding
+
+SB118-FN-ASINTRODUCED
+-Page2-
+1 codereviewboard. Thispositionshallservefora3yearterm.
+2 (c) One member of a New Hampshire consumer advocacy organization, appointed by the
+3 governor. Thismembershallservefora2yearterm.
+4 (d) One current or former member of a New Hampshire municipal zoning or planning
+5 board, appointed by the New Hampshire Building Officials Association. This member shall serve a
+6 termof3years.
+7 (e) One member withexperience in electrical, plumbing, or engineering as nominated by
+8 AssociatedGeneralContractors.
+9 (f) The commissioner of the New Hampshire department of labor or their designee as a
+10 permanentmember.
+11 III. The chief executive officer of the New Hampshire Home Builders Association shall serve
+12 asanon-votingmemberasapermanentmember.
+13 IV. Theboardshall:
+14 (a) Adopt rules in consultation with the RPA under RSA 541-A by the department of
+15 labor for applications, renewals, continuing education, insurance minimums, complaint handling,
+16 investigations,sanctions,advertisingandpermitverification,andRPAperformancemetrics.
+17 (b) Issue, renew, deny, suspend, revoke, or otherwisedisciplineregistrations after notice
+18 andopportunityforhearing.
+19 (c) Oversee the RPA; approve its forms and policies; audit compliance; and require
+20 correctiveaction.
+21 (d) Maintainultimateauthorityoverfinaldisciplinarydecisionsandsanctions.
+22 (e) Establish and adjust fees through rulemaking process for initial registration,
+23 renewal,andotherservicesasnecessarytosupporttheadministrationofthischapter.
+24 310-D:3 RegistrationProgramAdministrator;DesignationandContract.
+25 The board may designate an RPA through a competitive process and shall enter into a written
+26 contractapprovedbythegovernorandcouncil. Theboardshall:
+27 I. Set measurable performance standards and require annual independent financial and
+28 performanceaudits.
+29 II. Authorizeadministrativefeesasestablishedbyboardrulestocoveroperatingcosts.
+30 III. Require annual reporting, secure data access for the board, and cooperation with the
+31 departmentoflaborandtheofficeoftheattorneygeneral.
+32 IV. Mandateethicspoliciesandcompliancewithprivacyandrecords-retentionstandards.
+33 V. Provideremediesforbreach,includingsuspensionorterminationforcause.
+34 310-D:4 ApplicabilityandRegistrationRequirements.
+35 I. The provisions of this chapter shall apply to all builders and general contractors engaged
+36 in construction-related business on any residential property not owned by the builder/general
+37 contractor(GC),theaggregateannualvolumeofwhichis$5,000ormore.
+
+SB118-FN-ASINTRODUCED
+-Page3-
+1 II. Thischaptershallnotapplytoanyindividualalreadyrequiredtobelicensedpursuantto
+2 existingstatelawandworkingunderthescopeoftheirlicense.
+3 III. This chapter shall apply when requesting a permit from a New Hampshire municipality
+4 onanon-builder/GCownedorbuilder/GCoccupiedstructure.
+5 IV. Registrationapplicationrequirementsshallinclude:
+6 (a) The business name and principal place of business, together with the owner's legal
+7 name, phone number, email address, physical address, and mailing address. This shall include all
+8 other legal entities qualifying for registration under the owner's name and responsibility. While
+9 companies may be held under a limited liability corporation (LLC), the name of the person
+10 responsible for its legal filing, creation, and performance of duties shall be registered along the LLC
+11 nameasa“doingbusinessas”("dba").
+12 (b) Owner'ssocialsecuritynumber,orindividualtaxpayeridentificationnumber.
+13 (c) Proof of current liability and workers' compensation insurance conforming to state
+14 standards.
+15 (d) Certification of successful completion of an approved education program of not less
+16 than8hours.
+17 (e) Paymentofinitialregistrationfeeasestablishedbyboardrules.
+18 (f) Asuretybondintheamountofnolessthan$50,000.
+19 (g) Astatementofanybankruptcyfilingwithinthelast7years.
+20 (h) Documentation of any applicable out of state registration or licensing to conduct
+21 residentialbuildingconstruction,remodeling,and/orrenovation.
+22 310-D:5 DutiesoftheRPA.
+23 TheRPA'sdutiesshallbeto:
+24 I. Offerrecommendationsontherulestothedepartmentoflaborforboardapproval.
+25 II. Develop and operate an online application and renewal portal; verify identity, insurance,
+26 andcontinuingeducation;issueregistrationnumbersonceapprovedbytheboardorunderdelegated
+27 ministerialauthority.
+28 III. Maintain a public registry showing business name, registration status, and insurance
+29 effectivedates,excludingpersonalidentifyinginformation.
+30 IV. Managecontinuing-educationapprovalsandrosters;transmitcompletionstotheboard.
+31 V. Work with the secretary of state’s office to include an online reminder in the secretary of
+32 state’s business name filing system stating: “RSA 310-D:4 requires you to register your residential
+33 construction/remodeling business with the department of labor at [insert website address]” or
+34 similardepartmentoflaborapprovedlanguage.
+35 VI. Complaintintakeandearlyresolution:
+36 (a) Receive consumer and municipal complaints; conduct pre-hearing investigation; offer
+37 mediation; request records; and prepare a written report with a probable cause recommendation to
+
+SB118-FN-ASINTRODUCED
+-Page4-
+1 theboard'sdisciplinaryunit.
+2 (b) In emergencies implicating safety of lives, make an immediate referral to the board
+3 forinterimsuspensionconsiderationandnotifythelocalbuildingofficial.
+4 (c) Maintainconfidentialityofinvestigativefilesuntiltheboardvotesonprobablecause,
+5 consistentwithboardrules.
+6 VII. Provideaninternalreviewandappealmechanismforadministrativedenials.
+7 310-D:6 ContinuingEducationandRenewal.
+8 I. Each registration issued under this chapter shall remain valid for a period of 2 years,
+9 afterwhichrenewalisrequired.
+10 II. Renewalshallbeconditioneduponsubmissionof:
+11 (a) Documentation evidencing completion of not less than 8 hours of continuing
+12 education provided in approved programs including at least 2 hours of "building code update"
+13 classes. The “building code update” class shall be mandatory for each new and renewing
+14 registration.
+15 (b) Updatedevidenceofcurrentliabilityandworkers'compensationinsurance.
+16 (c) Paymentofbiennialrenewalfeeasestablishedbyboardrules.
+17 (d) Anyadditionalinformationasmayberequiredbytheboard.
+18 III. Failure to satisfy the continuing education requirement within the prescribed time
+19 period shall result in administrative penalties, including possible suspension of registration until
+20 suchdeficiencyisremedieduptoandincludingpossiblecriminalproceedings.
+21 310-D:7 Enforcement;CriminalPenalties.
+22 I. Unregisteredpractice;failuretomaintaininsurance;falsification;violationofthischapter
+23 orrules;andnoncompliancewithboardordersaregroundsfordiscipline.
+24 II. The board may impose fines up to $5,000 per violation and up to $500 per day for
+25 continuing violations, order restitution as appropriate, and require additional education, suspend,
+26 revoke,orrefuserenewal.
+27 III. Any applicant or registrant who willfully violates any provision of this chapter,
+28 including by falsification of documents, shall be subject to criminal prosecution. Such offense shall
+29 be a class B felony punishable by imprisonment for a period not to exceed 5 years and by additional
+30 finesasprovidedbylaw.
+31 IV. Theboardmayseekinjunctivereliefinsuperiorcourt.
+32 V. ProceedingsshallbegovernedbyRSA541-A,withappealsunderRSA541.
+33 310-D:8 MunicipalPermits.
+34 No municipality shall issue a permit for covered work unless the applicant lists a valid
+35 registrationnumber,whichtheRPAandboardshallmakeavailableforinstantonlineverification.
+36 310-D:9 Advertising,VehicleIdentification,andContractualDisclosureRequirements.
+37 I. Every builder or general contractor registered under this chapter shall, as a condition of
+
+SB118-FN-ASINTRODUCED
+-Page5-
+1 doingbusiness:
+2 (a) Clearlydisplaytheofficialregistrationnumberonallcompanybrandedvehiclesused
+3 intheconductofbusiness.
+4 (b) Conspicuously include the official registration number on all marketing materials
+5 and advertisements, whether distributed in print, broadcast, digital, or via any other medium. Font
+6 sizeanddisplayrequirementsshallbeestablishedbyrulesadoptedbytheboard.
+7 (c) Incorporate the official registration number into any contract, written or electronic,
+8 enteredintowithaconsumerfortheprovisionofconstruction-relatedservices.
+9 (d) Incorporate the official registration number into any written or electronic estimate
+10 providedtotheconsumerforthepossibleprovidingofconstruction-relatedservices.
+11 II. Any advertisement or contract failing to meet the requirements of this section shall be
+12 deemednoncompliantwiththeprovisionsof thischapterand subjecttotheenforcementand penalty
+13 provisionssetforthherein.
+14 310-D:10 BuilderRegistrationFund.
+15 There is established a nonlapsing dedicated fund for fees, fines, and settlements. The board,
+16 through the department of labor, shall pay the RPA from this fund according to the contracted
+17 administrativefeestructureasestablishedbyboardrules.
+18 310-D:11 Rulemaking.
+19 The board shall adopt rules under RSA 541-A to implement this chapter, including but not
+20 limitedto:
+21 I. Feeschedulesforinitialregistration,renewal,andotherservices.
+22 II. RPAperformancemetricsandauditstandards.
+23 III. Data-sharingprotocolsandregistryformat.
+24 IV. Complainttimelinesandmediationprocedures.
+25 V. Advertisingandvehicleidentificationdisplayrequirements.
+26 VI. Insuranceminimumrequirementsandstandards.
+27 VII. Educationprogramapprovalcriteriaandcontinuingeducationrequirements.
+28 2 New Subparagraph; Application of Receipts; Builder Registration Fund. Amend RSA 6:12,
+29 I(b)byinsertingaftersubparagraph(419)thefollowingnewsubparagraph:
+30 (420) Moneys deposited in the builder registration fund as established in RSA 310-
+31 D:10.
+32 3 EffectiveDate. ThisactshalltakeeffectJanuary1,2029.
+
+27-0485
+12/08/2026
+SB 118-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT establishing the registration and oversight of builders.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillmayincreasestateexpenditures,butitdoesnotincludeanappropriationorauthorizenewpositions.
+Any fiscal impact would need to be addressed either through the reallocation of existing resources, amending
+this bill to add funding, or through new future budget requests as part of the operating budget process. The
+potentialimpactsareoutlinedbelow.
+EstimatedStateImpact
+FY2027 FY2028 FY2029 FY2030
+Indeterminable Indeterminable
+Revenue $0 $0
+Increase Increase
+RevenueFund BuilderRegistrationFund
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+Indeterminable Indeterminable
+PotentialCosts $0 $0
+Increase Increase
+FundingSource BuilderRegistrationFundandGeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+EstimatedPoliticalSubdivisionImpact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY:
+This bill establishes a Board of Builder Registration, administratively attached to the Department of Labor to
+regulate residential builders and general contractors. The Board will oversee builder registration, continuing
+education,insurancerequirements,andenforcementactions.ItalsoestablishesaBuilderRegistrationFundfor
+feeandpenaltyrevenuetosupportboardoperations.
+BasedonthefiscalanalysisprovidedbytheDepartmentofLaborforsimilarlegislationintroducedduringthe
+
+2026 legislative session (SB 523-FN), the Department's role will be limited to participation in rulemaking and
+consultation with the Board and the Registration Program Administrator. The Department anticipates its
+directagencycoststobeminimalandcanbeabsorbedintotheircurrentbudget.However,thebillprovidesfor
+the newly created Board to contract with a nonprofit Registration Program Administrator that will develop
+and operate the registration portal, verify insurance and continuing education, process applications, manage
+complaintintake,conductearlyinvestigations,andprovideadministrativesupporttotheBoard.Alloperating
+costsfortheBoardandtheRegistrationProgramAdministratormustbepaidfromthenewestablishedBuilder
+Registration Fund. It is unclear how start up and initial implementation costs will be covered prior to the
+collection of fees, and the Department notes it does not have funds budgeted for these activities. As a result,
+state expenditures associated with establishing and operating the new Board and supporting the contracted
+RegistrationProgramAdministratorareindeterminable.
+The Department of Labor also states the bill authorizes the Board to establish and collect initial registration
+fees, renewal fees, administrative fees, and civil penalties of up to $5,000 per violation and $500 per day for
+continuing violations. These revenues will be deposited into the newly created Builder Registration Fund.
+Because the number of builders who will be required to register is unknown and fee levels will be set through
+futurerulemaking,theamountofanticipatedrevenuecannotbeestimatedatthistime.
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Department of Labor, Judicial Branch, Judicial Council, Department of Justice, Department of Corrections,
+NewHampshireAssociationofCounties,andNewHampshireMunicipalAssociation.
+[AsthisbillisidenticaltoSB523,2026Session,weusedthesameinformationtheagencyprovidedatthat
+timetopreparetheabovefiscalnote]

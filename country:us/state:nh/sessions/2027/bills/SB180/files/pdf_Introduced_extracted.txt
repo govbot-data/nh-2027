@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB180-FN-A-ASINTRODUCED
+2027SESSION
+27-0717
+06/09
+180-FN-A
+SENATEBILL
+ANACT makingappropriationstothedepartmentofnaturalandculturalresourcesforthe
+CannonMountainaerialtramwaymodernizationproject.
+SPONSORS: Sen.McConkey,Dist3;Sen.Rochefort,Dist1;Sen.Watters,Dist4;Rep.Cloutier,
+Sull.6;Rep.Sweeney,Rock.25
+COMMITTEE: Finance
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill makes appropriations to the department of natural and cultural resources for the
+Cannon Mountain aerial tramway modernization project and requires for the purpose of servicing
+debt arising out of any revenue bonds issued upon the credit of Cannon Mountain aerial tramway
+revenues that all ticket fees charged by the department for use of the Cannon Mountain aerial
+tramwayshallbeincreasedby$10fromtheratelastauthorized.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB180-FN-A-ASINTRODUCED
+27-0717
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT makingappropriationstothedepartmentofnaturalandculturalresourcesforthe
+CannonMountainaerialtramwaymodernizationproject.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriations; Department of Natural and Cultural Resources; Cannon Mountain Aerial
+2 TramwayModernizationProject.
+3 I. Thereis herebyappropriated tothedepartmentof naturaland culturalresources thesum
+4 of $13,000,000for thefiscal year endingJune 30, 2027, whichshall be nonlapsingand bein addition
+5 to prior appropriations, for the purpose of funding the modernization of the Cannon Mountain aerial
+6 tramway. To provide funds for the total of the appropriations, the state treasurer is hereby
+7 authorized to borrow upon the credit of the state not exceeding the sum of $13,000,000 and for said
+8 purposes may issue bonds and notes in the name and on behalf of the state of New Hampshire in
+9 accordancewiththeprovisionsofRSA6-A.
+10 II. Payments of principal and interest on bonds and notes issued for an appropriation of
+11 $6,500,000 shall be made from the general fund. In addition, payments of principal and interest on
+12 bonds and notes issued for the appropriation of $6,500,000 shall be made from revenues generated
+13 fromtheCannonMountainaerialtramwayfeeincreasepursuanttosection2.
+14 2 AerialTramwayFees.
+15 I. For thepurposeofservicingdebtarisingoutofbonds issuedinaccordancewith section1,
+16 paragraph II, all ticket fees charged by the department for use of the Cannon Mountain aerial
+17 tramway shall be increased by $10 from the rate last authorized under RSA 216-A:3-g. Said fee
+18 increaseshallbeeffectiveuponpassageof thisact withoutanyfurtherapproval underRSA216-A:3-
+19 g. IfrevenuefromtheCannonMountainaerialtramwayisinsufficienttoservicedebtassetforthin
+20 thissection,thedifferenceshallbepaidfromtheCannonMountainskiaccountfund.
+21 II. Nothing in this section is intended to limit the department of natural and cultural
+22 resources' ability to set higher fees to the extent any such higher fee is established in accordance
+23 withtheprovisionsofRSA216-A:3-g.
+24 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+27-0717
+12/21/2026
+SB 180-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT making appropriations to the department of natural and cultural resources
+for the Cannon Mountain aerial tramway modernization project.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+AfiscalnoteisunabletobecompletedforthisbillasitisawaitinginformationfromtheTreasuryDepartment
+andtheDepartmentofNaturalandCulturalResources. BothDepartmentswerecontactedon12/14/2026for
+afiscalnoteworksheet. Whencompleted,thefiscalnotewillbeforwardedtotheSenateClerk'sOffice.

@@ -1,0 +1,259 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB110-FN-ASINTRODUCED
+2027SESSION
+27-0152
+09/05
+110-FN
+HOUSEBILL
+ANACT relative to retail crime offenses and establishing an organized retail crime
+intelligenceunitwithinthedepartmentofsafety,divisionofstatepolice.
+SPONSORS: Rep.Roy,Rock.31
+COMMITTEE: CriminalJusticeandPublicSafety
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+Thisbill:
+I. Modifies the offenses of organized retail crime enterprise and use or possession of theft
+detection shielding devices and theft device removers, and makes other changes regarding multi-
+jurisdictionaloraggregatedtheftoffenses.
+II. Establishes an offense of physical interference with loss prevention personnel or retail
+employees.
+III. Establishes a unit within the division of state police dedicated to organized retail crime
+intelligence.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB110-FN-ASINTRODUCED
+27-0152
+09/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relative to retail crime offenses and establishing an organized retail crime
+intelligenceunitwithinthedepartmentofsafety,divisionofstatepolice.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Short Title. This act may be known as and cited to as the "Combating Interstate Organized
+2 RetailCrimeActof2027."
+3 2 Organized Retail Crime Enterprise. RSA 637:10-c is repealed and reenacted to read as
+4 follows:
+5 637:10-c OrganizedRetailCrimeEnterprise.
+6 I. A person is guilty of the offense of organized retail crime enterprise if such person, acting
+7 inconcertwithoneormorepersons,knowingly:
+8 (a) Steals retail merchandise from one or more merchants with the intent to sell,
+9 exchange, or return the merchandise for value, or place the merchandise into commercial resale
+10 channels;
+11 (b) Recruits,organizes,supervises,directs,finances,ormanagesoneormoreindividuals
+12 to commit retail theft, willful concealment under RSA 637:3-a, or fraudulent retail transactions
+13 underRSA637:10-b;
+14 (c) Receives, purchases, possesses, conceals, or aids in the concealment of stolen retail
+15 merchandise with knowledge or reasonable belief that the property was stolen, in an aggregate
+16 quantityorvalueindicatinganintenttoresellordistribute;or
+17 (d) Uses, coordinates, or deploys digital communications, mobile applications, or
+18 electronic platforms to coordinate theft operations, scout retail security vulnerabilities, or arrange
+19 fencingchannelsforstolenretailproperty.
+20 II.(a) Organized retail crime enterprise is a class B felony, except where the conduct
+21 constitutesaclassAfelonypursuanttosubparagraph(b).
+22 (b) Organized retail crime enterprise is a class A felony if any of the following
+23 circumstancesapply:
+24 (1) The aggregate retail value of the stolen merchandise exceeds $1,500, whether
+25 obtainedfromoneormoremerchants,pursuanttoacommonschemeorcourseofconduct;
+26 (2) The aggregate retail value of the stolen merchandise is $5,000 or more within
+27 any consecutive 180-day period, whether obtained from one or more merchants, municipalities,
+28 counties, or jurisdictions, provided the thefts constitute part of a common scheme or course of
+29 conduct;
+30 (3) The actor recruits, organizes, supervises, directs, finances, or manages one or
+
+HB110-FN-ASINTRODUCED
+-Page2-
+1 moreindividualsengagedinanorganizedretailcrimeenterpriseasdescribedinsubparagraphI(b);
+2 (4) The actor commits organized retail crime involving 2 or more retail
+3 establishments situated in different towns, cities, or counties of this state, or transports stolen retail
+4 merchandiseacrossstatelinesinfurtheranceofthecriminalenterprise;
+5 (5) Theactorutilizesanemergencyexit,firedoor,oravehiculargetawaystagedata
+6 pedestrian entrance during the commission of organized retail crime, and such conduct creates a
+7 substantialriskofbodilyinjurytoanotherperson;
+8 (6) Theactorhaspreviouslybeenconvictedofanoffenseunderthissection;or
+9 (7) Theactor'sconductotherwiseconstitutesaclassAfelonyunderRSA637:11,I.
+10 (c) For purposes of determining the classification of an offense under this section, the
+11 aggregate value of merchandise stolen pursuant to a common scheme or course of conduct may be
+12 established in accordance with RSA 637:2, V(a). Nothing in this paragraph shall restrict any
+13 broaderaggregationauthorityotherwiseprovidedbylaw.
+14 (d) Nothing in this section shall be construed to limit, supersede, or reduce any criminal
+15 liability, offense classification, or penalty otherwise authorized under RSA 631, RSA 636, RSA 637,
+16 RSA 638, or any other applicable provision of law. Conduct constituting organized retail crime may
+17 be prosecuted under this section or any other applicable criminal statute, or both, subject to
+18 constitutionalandstatutorylimitationsonmultipleconvictionsandpunishments.
+19 III. Aconvictionunderthissectionshallnotmergewithaconvictionforanyothertheft,
+20 conspiracy,orreceivingstolenpropertyoffense.
+21 IV. In addition to any fine or term of imprisonment, any person convicted under this section
+22 shall be ordered to make full restitution to any affected merchant, including the full retail market
+23 value of the stolen or damaged goods, costs incurred to repair or replace defeated electronic article
+24 surveillance (EAS) equipment, and direct administrative and private loss prevention overtime
+25 expensesincurredinrecoveringtheproperty.
+26 3 Theft;Definitions. AmendRSA637:2,V(a)toreadasfollows:
+27 (a) Amounts involved in thefts committed pursuant to one scheme or course of conduct,
+28 including conduct occurring across multiple commercial retail establishments, corporate
+29 entities, municipalities, or counties within this state, or across state lines, whether from the
+30 same person or several persons, may be aggregated in determining the grade of the offense. When
+31 thefts occur across multiple transactions within a 180-day period, the aggregate retail
+32 valuemaybeprosecutedasasinglecontinuouscourseofconduct.
+33 4 New Paragraph; Theft; Definitions. Amend RSA 637:2 by inserting after paragraph IX the
+34 followingnewparagraph:
+35 X.(a) "Retail theft" means the unlawful taking, obtaining, exercising of control over, or
+36 appropriation of goods or merchandise belonging to or held for sale by a merchant, as defined in
+37 paragraphVI,withthepurposetodeprivethemerchantthereof,whethercommittedby:
+
+HB110-FN-ASINTRODUCED
+-Page3-
+1 (1) Removing goods or merchandise from the premises of a merchant without
+2 authorizationorwithoutpayingtherequiredpurchaseprice;
+3 (2) Concealing goods or merchandise, altering or removing price markings,
+4 transferring merchandise between containers, or otherwise manipulating the presentation or
+5 recordingofmerchandiseforthepurposeofdeprivingthemerchantthereof;
+6 (3) Using deception, fraudulent returns, exchanges, refunds, receipts, universal
+7 product code labels, or other fraudulent retail transactions to obtain merchandise, money, refunds,
+8 credits,orotherpropertyofamerchant;
+9 (4) Receiving, retaining, possessing, transferring, or disposing of stolen retail
+10 merchandise, with knowledge that the merchandise was stolen or belief that it probably was stolen,
+11 andwiththepurposetodeprivethelawfulownerthereof;or
+12 (5) Usinganyothermeans constitutingtheft underthis chaptertoobtainor exercise
+13 unauthorizedcontrolovergoodsormerchandiseheldforretailsale.
+14 (b) For purposes of this paragraph, conduct shall constitute retail theft only when the
+15 elements of an applicable theft offense under this chapter are established. Nothing in this
+16 paragraph shall independently establish a criminal offense or alter the classification or penalty of
+17 anyoffenseotherwiseprovidedbylaw.
+18 5 New Section; Theft; Multi-Jurisdictional Retail Theft and Enterprise Venue. Amend RSA 637
+19 byinsertingaftersection10-dthefollowingnewsection:
+20 637:10-e Multi-JurisdictionalRetailTheftandEnterpriseVenue.
+21 When an offense under RSA 637:10-c or an aggregated retail theft offense as defined by RSA
+22 637:2involvesactscommittedinmorethanonecountyofthisstate,oractsinitiatedoutofstateand
+23 completed within this state, the prosecution may be commenced and maintained in any county in
+24 whichanyactinfurtheranceofthecommonschemeoccurred,orinanycountywhereanypartofthe
+25 stolen merchandise was taken, transported, received, possessed, or sold. The county attorney of any
+26 county possessing venue, or the attorney general, shall have full jurisdiction to indict and prosecute
+27 theaggregateenterprise.
+28 6 Use or Possession of Theft Detection Shielding Devices and Theft Detection Device Removers.
+29 RSA637:10-aisrepealedandreenactedtoreadasfollows:
+30 637:10-a Use or Possession of Theft Detection Shielding Devices and Theft Detection Device
+31 Removers.
+32 I. ApersonisguiltyofaclassAmisdemeanorifsuchpersonknowingly:
+33 (a) Manufactures, sells, offers for sale, advertises, or distributes a laminated, coated, or
+34 foil-lined bag, container, or shielding apparatus designed to prevent detection by an electronic or
+35 magnetictheftalarmsensor;
+36 (b) Possesses any laminated, coated, or foil-lined bag, container, or shielding apparatus
+37 withthepurposetocommitatheftorconcealretailmerchandise;or
+
+HB110-FN-ASINTRODUCED
+-Page4-
+1 (c) Possesses, manufactures, sells, or transfers any tool, high-powered magnet, acoustic
+2 detacher, key, or device specially designed, adapted, or primarily used to defeat, deactivate, or
+3 detach an electronic article surveillance tag, RFID tag, or anti-theft locking mechanism, with
+4 purposetodepriveamerchantofmerchandise.
+5 II. ApersonisguiltyofaclassBfelonyifsuchperson:
+6 (a) Uses or deploys any device or apparatus described in paragraph I while on the
+7 premisesofamerchantduringthecommissionorattemptedcommissionofaretailtheft;or
+8 (b) Possesses2ormoresuchdevicesortoolssimultaneouslywhileinpossessionof
+9 merchandisestolenfromamerchant.
+10 7 New Section; Physical Interference with Loss Prevention Personnel and Retail Employees.
+11 AmendRSA631byinsertingaftersection4-bthefollowingnewsection:
+12 631:4-c Physical Interference with Loss Prevention Personnel and Retail Employees. Any
+13 person who knowingly commits an assault under this chapter or otherwise uses physical force or
+14 threatens bodily injury against a merchant, retail employee, or loss prevention agent who is
+15 exercising lawful detention or recovery authority under RSA 627:8-a, I, or who is attempting to
+16 prevent the commission of an offense under RSA 637:3-a, RSA 637:10-a, or RSA 637:10-c, shall be
+17 guiltyofaclassBfelony.
+18 8 New Section; The State Police; Organized Retail Crime Intelligence Unit. Amend RSA 106-B
+19 byinsertingaftersection18-athefollowingnewsection:
+20 106-B:18-b OrganizedRetailCrimeIntelligenceUnit.
+21 I. There is established within the division of state police, under the direction of the New
+22 Hampshireinformationandanalysiscenter(NHIAC),anorganizedretailcrimeintelligenceunit.
+23 II. Theunitshall:
+24 (a) Serve as the state central repository and intelligence hub for information, criminal
+25 trends, vehicle license plate entries, and surveillance imagery relating to organized retail crime
+26 enterprisesoperatingwithinortraversingthroughthisstate;
+27 (b) Coordinatecross-borderinvestigativeoperationswiththeMassachusettsstatepolice,
+28 Maine state police, Vermont state police, federal law enforcement agencies, and regional organized
+29 retailcrimealliances;and
+30 (c) Establish a secure, closed-network information sharing portal authorizing municipal
+31 police departments and verified corporate loss prevention directors to exchange incident reports,
+32 suspectprofiles,andreal-timefencingleads.
+33 9 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0152
+12/02/2026
+HB 110-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to retail crime offenses and establishing an organized retail crime
+intelligence unit within the department of safety, division of state police.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+This bill may increase state, county, and local expenditures, but it does not include an appropriation or
+authorize new positions. Any fiscal impact would need to be addressed either through the reallocation of
+existing resources, amending this bill to add funding, or through new future budget requests as part of the
+operatingbudgetprocess.Thepotentialimpactsareoutlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+DepartmentofSafetyImpact
+$518KinFY28,$318KinFY29,&$330KinFY30
+PotentialCosts $0
+JudicialandCorrectionalSystemImpact
+Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill, effective January 1, 2028, revises retail crime offenses and penalties and establishes an Organized
+RetailCrimeIntelligenceUnitwithintheDepartmentofSafety'sDivisionofStatePolice.
+
+DepartmentofSafetyImpact
+ThisbillestablishesanOrganizedRetailCrimeIntelligenceUnitwithintheDivisionofStatePolice,underthe
+direction of the New Hampshire Information and Analysis Center (NHIAC). The NHIAC currently collects
+and shares information on organized retail crime with federal, state, and local law enforcement, whereas the
+new unit would maintain a statewide collection of retail crime reports, coordinate investigations across state
+lines,andsetupasecuresystemforlocalpoliceandretaillosspreventionstafftosharereportsandleads.Itis
+estimated two (2) new positions (management analyst 3’s, SOC 13-08, starting step 3, start date 01/01/28)
+would be required to staff the new unit. In addition to personnel costs, the Department of Safety estimates it
+would incur one-time costs of $250,000 in FY 2028 for updates to the J-One system to track the combined
+value of related thefts across New Hampshire jurisdictions over a 180-day period and share that information
+promptlywithlocal,state,andfederallawenforcement.Thisbill’stotalestimatedimpactontheDepartmentis
+asfollows:
+EstimatedCosts FY2028 FY2029 FY2030
+PositionRelatedCosts(TwoPositions)*
+Salary $73,000 $148,000 $155,000
+Benefits $45,000 $94,000 $99,000
+MiscellaneousCosts
+$150,000 $76,000 $76,000
+(supplies,officeequipment,ITexpenses,etc…)
+TotalPositionRelatedCosts $268,000 $318,000 $330,000
+OtherCosts-J-OneSystemUpdates(one-time) $250,000 $0 $0
+TotalEstimatedCosts $518,000 $318,000 $330,000
+*Itshouldbenotedthisbillprovidesneitherauthorizationnorfundingfornewpersonnel.
+This bill may also result in costs at the local level, as enhanced reporting requirements will need to be met.
+Thesecosts,ifany,areindeterminableandwillvarybymunicipality.
+JudicialandCorrectionalSystemImpact
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf.
+SOURCE(S)
+Department of Safety, Judicial Branch, Judicial Council, Department of Justice, Department of Corrections,
+NewHampshireAssociationofCounties,andNewHampshireMunicipalAssociation

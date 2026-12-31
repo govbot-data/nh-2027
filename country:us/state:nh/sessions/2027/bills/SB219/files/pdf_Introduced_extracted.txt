@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB219 -ASINTRODUCED
+2027SESSION
+27-1240
+04/05
+219
+SENATEBILL
+ANACT relativetothecriteriaforgrantingzoningvariances.
+SPONSORS: Sen.Webber,Dist2;Sen.McLaughlin,Dist9
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill revises the standards under which the zoning board of adjustment may grant variances
+by replacing the unnecessary-hardship requirement with a reasonableness-based standard,
+establishes criteria for evaluating variance applications, and makes a conforming change to the
+provisionallowingvariancestoaccommodatepersonswithaphysicaldisability.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB219-ASINTRODUCED
+27-1240
+04/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetothecriteriaforgrantingzoningvariances.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Powers of Zoning Board of Adjustment. RSA 674:33, I is repealed and reenacted to read as
+2 follows:
+3 I.(a) Thezoningboardofadjustmentshallhavethepowerto:
+4 (1) Hear and decide appeals if it is alleged there is error in any order, requirement,
+5 decision, or determination made by an administrative official in the enforcement of any zoning
+6 ordinanceadoptedpursuanttoRSA674:16;and
+7 (2) Authorize, upon appeal in specific cases, a variance from the terms of the zoning
+8 ordinance when the board finds that the variance is reasonable under the circumstance. A variance
+9 isreasonableunderthecircumstanceswhen:
+10 (A) Thevarianceisconsistentwiththegeneralpurposesandintentofthezoning
+11 ordinanceanddoesnotsubstantiallyunderminetheregulatorypurposeservedbytheprovisionfrom
+12 whichreliefissought;
+13 (B) Granting the variance will not result in substantial detriment to the public
+14 health,safety,orwelfare;
+15 (C) Granting the variance will not cause undue adverse impacts on surrounding
+16 properties,includingunreasonablediminutioninpropertyvalues;and
+17 (D) The benefits of granting the variance, including enabling reasonable use or
+18 development of the property, outweigh the legitimate public purposes served by literal enforcement
+19 oftheprovisionfromwhichreliefissought.
+20 (b) In determining whether to grant a variance under subparagraph (a)(2), the zoning
+21 board of adjustment shall consider the particular circumstances of the property, the character of the
+22 surrounding area, the nature and extent of the variance requested, the purposes served by the
+23 applicable zoning provision, and the anticipated effects of granting or denying the variance. The
+24 board shall not deny a variance solely because the property can be reasonably used or developed
+25 without the variance, if the board finds that the variance otherwise satisfies the criteria of
+26 subparagraphI(a)(2).
+27 (c) The board shall use one voting method consistently for all applications until it
+28 formally votes to change the method. Any change in the board's voting method shall not take effect
+29 until 60 days after the board has voted to adopt such change and shall apply only prospectively, and
+30 nottoanyapplicationthathasbeenfiledandremainspendingatthetimeofthechange.
+31 2 Variances; Reasonable Accommodations for Persons with a Physical Disability. Amend the
+
+SB219 -ASINTRODUCED
+-Page2-
+1 introductoryparagraphofRSA674:33,Vtoreadasfollows:
+2 V. Notwithstanding subparagraph I(a)(2), any zoning board of adjustment may grant a
+3 variancefromthetermsofazoningordinancewithout[findingahardshiparisingfromthecondition
+4 of a premises subject to the ordinance] making the finding required by subparagraph
+5 I(a)(2)(D), when reasonable accommodations are necessary to allow a person or persons with a
+6 recognizedphysicaldisabilitytoresideinorregularlyusethepremises,providedthat:
+7 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

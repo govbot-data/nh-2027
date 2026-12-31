@@ -1,0 +1,41 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB186 -ASINTRODUCED
+2027SESSION
+27-0904
+11/07
+186
+SENATEBILL
+ANACT relativetotaxexemptstatusfortheInternationalOrderofOddFellows.
+SPONSORS: Sen.Rochefort,Dist1
+COMMITTEE: WaysandMeans
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides apotential taxexempt status for propertyowned bytheInternational Order of
+OddFellows.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB186-ASINTRODUCED
+27-0904
+11/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetotaxexemptstatusfortheInternationalOrderofOddFellows.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Property Taxes; International Order of Odd Fellows. Amend RSA 72 by
+2 insertingaftersection23-nthefollowingnewsection:
+3 72:23-o InternationalOrderofOddFellows. Therealestateandpersonalpropertyownedbythe
+4 International Order of Odd Fellows which are incorporated in this state may be exempt from
+5 propertytaxes. Ifsuchpropertyisrentedforbusinesspurposes,therealestateshallnotbeexempt.
+6 2 EffectiveDate. ThisactshalltakeeffectApril1,2028.

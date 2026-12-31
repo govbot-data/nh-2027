@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB86-ASINTRODUCED
+2027SESSION
+27-0729
+06/09
+86
+SENATEBILL
+ANACT establishingregionalclimatereports.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Harned, Dist 7; Sen. Long,
+Dist20;Sen.McLaughlin,Dist9;Sen.Webber,Dist2;Rep.Malloy,Rock.24;Rep.
+Johnson,Straf.11;Rep.Cahill,Rock.10
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes regional climate reports and requires state agencies to rely on science-based
+projectionsfromthereports.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB86-ASINTRODUCED
+27-0729
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingregionalclimatereports.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 RegionalEnvironmentalReports. RSA483-B:22isrepealedandreenactedtoreadasfollows:
+2 483-B:22 RegionalReports.
+3 I. The commissioner of the department of environmental services shall convene
+4 representatives of the department of transportation, the division of homeland security and
+5 emergency management, the office of planning and development, and other agencies as he or she
+6 deemsappropriate,atleastevery10years,commencingwiththenextupdateofthereportsrequired
+7 in subparagraphs II(a) and III(a), to supervise an updating of temperature, precipitation and
+8 droughts, and extreme precipitation projections recommended in the 2021 report "New Hampshire
+9 Climate Assessment 2021.", and an updating of storm surge, sea-level rise, precipitation, and other
+10 relevant projections recommended in the coastal risks and hazards commission 2014 report "Sea-
+11 Level Rise, Storm Surges, and Extreme Precipitation in Coastal New Hampshire: Analysis of Past
+12 andProjectedTrends."
+13 II.(a) Southern and northern regional reports shall include information about the impacts
+14 associated with the projections as well as guidance about how to incorporate the projections in state
+15 and local decisions. This report shall be distributed to all state agencies, municipalities, the
+16 governor, the speaker of the house of representatives, the president of the senate, and the chairs of
+17 thehouseandsenatecommitteeswithjurisdictionoverissuesrelatedtosuchprojections.
+18 (b) Thedepartmentshallmaintainalinktoallversionsofthereportonitswebpage.
+19 III.(a) Coastal and Great Bay regional reports shall include information about the impacts
+20 associated with the projections as well as guidance about how to incorporate the projections in state
+21 and local decisions. This report shall be distributed to all state agencies, municipalities in the
+22 coastal and Great Bay region, the governor, the speaker of the house, the president of the senate,
+23 and the chairs of the house and senate committees with jurisdiction over issues related to such
+24 projections.
+25 (b) Thedepartmentshallmaintainalinktoallversionsofthereportonitswebpage.
+26 IV.(a) New Hampshire state agencies involved in planning, siting, and design of state-
+27 funded structures and facilities, public works projects, transportation projects, land acquisition and
+28 management, and other environmental, development, and permitting activities, shall use science-
+29 based projections from the reports developed under II(a) and III(a) for use in planning, siting, and
+30 design of state-funded structures and facilities, public works projects, transportation projects, and
+31 environmental permitting, and shall reference reports required in this section for guidance on all
+
+SB86-ASINTRODUCED
+-Page2-
+1 potentially affected activities. Agencies shall develop uniform standards of guidance, in conformity
+2 with the reports. Efforts designed with previous reports identified in subparagraphs II(a) and III(a)
+3 shall not be required by the department to adapt their designs to accommodate the findings of an
+4 updatedreportbutmaydosoaspracticable.
+5 (b) The reports and guidance developed in this section shall be incorporated into the
+6 state hazard mitigation plan, state development plan, and state transportation plan, and other
+7 statewideplansasapplicable.
+8 V. New Hampshire municipalities shall incorporate relevant projections and impacts from
+9 thereportsdevelopedundersubparagraphsII(a)andIII(a)intolocalhazardmitigationplans.
+10 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

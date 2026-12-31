@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB95-FN-ASINTRODUCED
+2027SESSION
+27-0584
+05/08
+95-FN
+SENATEBILL
+ANACT relativetocoverageforGLP-1medicationunderthestateMedicaidplan.
+SPONSORS: Sen. Prentiss, Dist 5; Sen. Altschiller, Dist 24; Sen. Birdsell, Dist 19; Sen.
+Chandley, Dist 11; Sen. Fenton, Dist 10; Sen. Gannon, Dist 23; Sen. Harned, Dist
+7; Sen. Long, Dist 20; Sen. McCarthy, Dist 16; Sen. McLaughlin, Dist 9; Sen.
+PerkinsKwoka,Dist21;Sen.Telerski,Dist13;Sen.Watters,Dist4;Rep.Damon,
+Sull.8;Rep.Paul,Straf.19
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the department of health and human services to provide coverage for GLP-1
+medication under the state Medicaid plan if such medication is medically necessary for a patient
+basedoncertainhealthconditions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB95-FN-ASINTRODUCED
+27-0584
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetocoverageforGLP-1medicationunderthestateMedicaidplan.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; State Medicaid Plan; GLP-1 Medication. Amend RSA 167 by inserting after
+2 section3-mthefollowingnewsection:
+3 167:3-n StateMedicaidPlan;GLP-1Medication.
+4 I. Medical assistance under the state Medicaid plan shall include coverage for GLP-1
+5 medication if a health care provider licensed in the state of New Hampshire has determined that
+6 such medication is medically necessary for the patient and the patient meets one or more of the
+7 following:
+8 (a) BMIgreaterthanorequalto30kg/m²(obesity);or
+9 (b) BMI greater than or equal to 27 kg/m² with at least one weight-related comorbidity,
+10 including:
+11 (1) Type2diabetes.
+12 (2) Hypertension.
+13 (3) Dyslipidemia.
+14 (4) Obstructivesleepapnea.
+15 (5) Cardiovasculardisease.
+16 (6) Prediabetes.
+17 (7) Metabolicdysfunctionassociatedsteatoticliverdisease.
+18 II. The department of health and human services shall submit to CMS any amendment to
+19 thestateMedicaidplannecessaryforimplementationnolaterthanJanuary1,2028.
+20 2 EffectiveDate. Thisactshalltakeeffect60daysafteritpassage.
+
+27-0584
+12/18/2026
+SB 95-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to coverage for GLP-1 medication under the state Medicaid plan.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 11/24/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

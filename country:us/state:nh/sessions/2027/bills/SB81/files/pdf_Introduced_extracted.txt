@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB81-ASINTRODUCED
+2027SESSION
+27-0647
+02/09
+81
+SENATEBILL
+ANACT relativetomilitaryrecruiteraccessinschools.
+SPONSORS: Sen. Birdsell, Dist 19; Sen. Carson, Dist 14; Sen. Creighton, Dist 8; Sen. Fenton,
+Dist10;Sen.McLaughlin,Dist9;Sen.Webber,Dist2
+COMMITTEE: Education
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill provides recruiter access to public high schools for New Hampshire executive agencies
+and the New Hampshire national guard. Additionally, it changes the Armed Services Vocational
+Aptitude Battery (ASVAB) program to the Armed Services Vocational Aptitude Battery Career
+ExplorationProgramandremovesstatemandatednotificationrequirements.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB81-ASINTRODUCED
+27-0647
+02/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetomilitaryrecruiteraccessinschools.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 MilitaryRecruiters;Access;Reporting. AmendRSA186:68,Itoreadasfollows:
+2 I. Notwithstanding any other provision of law to the contrary, all public high schools and all
+3 institutions within the state university system, and all private high schools, colleges, and
+4 universities which receive state funds shall offer the same on-campus recruiting opportunities to
+5 representatives of state or United States armed services as they offer to nonmilitary recruiters.
+6 State level executive agencies, including New Hampshire national guard recruiters, shall
+7 haveregularmonthlyaccessduringregularschoolhoursinhightrafficcommunalareas.
+8 2 Armed Services Vocational Aptitude Battery Program. Amend RSA 186:68, III to read as
+9 follows:
+10 III.(a) In this paragraph, "ASVAB CEP" means the Armed Services Vocational Aptitude
+11 BatteryCareerExplorationProgram.
+12 (b) [Each] All public [school] schools that [administers] administer the ASVAB CEP
+13 shall designate not less than one school day during a month in the spring for
+14 administrationof the ASVAB CEPto students. Eachhigh school shall provide appropriate
+15 testing accommodations, and the ASVAB CEP shall be voluntary for students. [choose
+16 "option 8" as the score reporting option for military recruiter contact to prohibit the general release
+17 ofanystudentinformationtomilitaryrecruiters.
+18 (c) EachpublicschoolthatadministerstheASVABshall:
+19 (1) Send a written notice to the ASVAB representative coordinating the school's
+20 administrationoftheASVABoftherequirementsetforthinsubparagraph(b);and
+21 (2) Notifystudents takingtheASVABandtheparentor guardianof students taking
+22 the ASVAB of the release of student information requirements set forth in subparagraphs (b) and
+23 (d).
+24 (d) A student or a student's parent or guardian may choose to release the student's
+25 personal information and ASVAB scores to recruiting representatives of the military services by
+26 individually submitting the required forms to the military services authorizing the release of the
+27 information.]
+28 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

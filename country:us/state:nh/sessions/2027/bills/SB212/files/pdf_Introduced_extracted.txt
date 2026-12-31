@@ -1,0 +1,95 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB212 -ASINTRODUCED
+2027SESSION
+27-1459
+05/08
+212
+SENATEBILL
+ANACT establishingamentalhealthincidentreviewpanel.
+SPONSORS: Sen.Bell,Dist18;Sen.Altschiller,Dist24
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill establishes a mental health incident review panel to review incidents involving the use
+ofdeadlyforcebylawenforcement.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB212-ASINTRODUCED
+27-1459
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT establishingamentalhealthincidentreviewpanel.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 NewSubdivision;MentalHealthIncidentReviewPanel. AmendRSA126-Abyinsertingafter
+2 section106thefollowingnewsubdivision:
+3 MentalHealthIncidentReviewPanel
+4 126-A:107 MentalHealthIncidentReviewPanel.
+5 I. There isherebyestablished thementalhealthincidentreviewpanel, thepurposeof which
+6 shall be to review the mental health aspects of incidents involving the use of deadly force by law
+7 enforcement.
+8 II. NotwithstandingRSA14:49,thepanelshallconsistofthefollowingmembers:
+9 (a) Thecommissionerofthedepartmentofhealthandhumanservices,ordesignee.
+10 (b) Thecommissionerofthedepartmentofsafety,ordesignee.
+11 (c) One representative of the department of health and human services responsible for
+12 establishing department policy regarding mental heath crisis intervention, appointed by the
+13 commissioner.
+14 (d) One representative of the department of safety, responsible for statewide oversight
+15 andreviewofSWATengagement,appointedbythecommissioner.
+16 (e) The director of the New Hampshire police standards and training council, or
+17 designee.
+18 (f) ThechiefexecutiveofficeroftheNewHampshirehospital,ordesignee.
+19 (g) TheexecutivedirectoroftheNewHampshireBrainInjuryAssociation,ordesignee.
+20 (h) The executive director of National Alliance for Mental Illness, New Hampshire
+21 chapter,ordesignee.
+22 (i) ThepresidentoftheNewHampshireAssociationofChiefsofPolice,ordesignee.
+23 (j) ThepresidentoftheNewHampshirePoliceAssociation,ordesignee.
+24 (k) A member of the New Hampshire Tactical Officers Association, appointed by the
+25 presidentofsuchassociation.
+26 (l) ThepresidentoftheNewHampshireSheriff'sAssociation,ordesignee.
+27 (m) AmemberoftheNewHampshireAmericanCivilLibertiesUnion,appointedbythat
+28 organization.
+29 (n) ThepresidentoftheNewHampshireTrooper'sAssociation,ordesignee.
+30 (o) Onememberofthesenate,appointedbythesenatepresident.
+31 (p) Onememberofthehouseofrepresentatives,appointedbythespeakerofthehouseof
+
+SB212 -ASINTRODUCED
+-Page2-
+1 representatives.
+2 III. Members of the panel shall serve without compensation, except the legislative members
+3 of the panel shall receive mileage at the legislative rate when attending to the duties of the panel.
+4 Membersshallserveatermcoterminouswiththeirterminofficeora2-yearterm.
+5 IV. The members of the panel shall elect a chairperson from among the members. The first
+6 meeting of the panel shall be called by the senate member. The first meeting of the panel shall be
+7 heldwithin45daysoftheeffectivedateofthissection. Amajorityofthemembersshallconstitutea
+8 quorum.
+9 V. The panel shall perform a comprehensive analysis of all mental health aspects of
+10 incidents involving law enforcement use of deadly force, and such non-lethal SWAT engagements,
+11 including regional SWAT teams, as the mental health incident review panel may choose to review.
+12 The role of the panel shall not be to evaluate justification in the use of deadly force or other aspects
+13 of review handled by the department of justice or individual law enforcement entities. The focus of
+14 thepanelshallbeondevelopingbestpracticesforlawenforcementandmentalhealthservices,while
+15 identifyingopportunitiesforpreventionandearlierintervention.
+16 VI. The panel shall be administratively attached to the department of health and human
+17 services,pursuanttoRSA21-G:10.
+18 VII. Members of the panel shall sign confidentiality statements that prohibit any
+19 unauthorized dissemination of information except when disclosures may be necessary to enable the
+20 panel to carry out its duties. No material shall be used for reasons other than for which it was
+21 intended.
+22 VIII. Beginning November 1, 2027 and annually thereafter, the panel shall submit a report
+23 of its findings and recommendations, including any recommendations for legislation, to the senate
+24 president, the speaker of the house of representatives, the senate clerk, the house clerk, the
+25 governor,andthestatelibrary.
+26 2 EffectiveDate. Theactshalltakeeffectuponitspassage.

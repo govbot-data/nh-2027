@@ -1,0 +1,79 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB13-FN-A-ASINTRODUCED
+2027SESSION
+27-0252
+04/08
+13-FN-A
+SENATEBILL
+ANACT directing the state conservation committee to implement the conservation district
+climateresiliencegrantprogramandmakinganappropriationtherefor.
+SPONSORS: Sen. Watters, Dist 4; Sen. Altschiller, Dist 24; Sen. Chandley, Dist 11; Sen.
+Fenton,Dist10;Sen.Harned,Dist7;Rep.Darby,Hills.11
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the state conservation committee to implement the conservation district climate
+resiliencegrantprogramandmakinganappropriationtherefor.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB13-FN-A-ASINTRODUCED
+27-0252
+04/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT directing the state conservation committee to implement the conservation district
+climateresiliencegrantprogramandmakinganappropriationtherefor.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Appropriation;DepartmentofAgriculture,Markets,andFood. Thedepartmentofagriculture,
+2 markets, and food is hereby appropriated $100,000 for the biennium ending June 30, 2029. Such
+3 funds shall be disbursed by the state conservation committee established in RSA 432:10 to the
+4 state's 10 county conservation districts for the implementation of the conservation district climate
+5 resilience grant program. The governor is authorized to draw a warrant for said sums out of any
+6 moneyinthetreasurynototherwiseappropriated.
+7 2 New Paragraph; Duties; State Conservation Committee. Amend RSA 432:11 by inserting
+8 afterparagraphVIthefollowingnewparagraph:
+9 VII. Implement and administer the conservation district climate resilience grant program
+10 forcountyconservationdistrictsthathavemetannualfinancialreportingrequirements.
+11 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0252
+11/19/2026
+SB 13-FN-A- Fiscal Note
+BILL AS INTRODUCED
+AN ACT directing the state conservation committee to implement the conservation
+district climate resilience grant program and making an appropriation
+therefor.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Thisbillincludesageneralfundappropriationandwillincreasestateexpenditures.Theestimatedimpactsare
+outlinedbelow.
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Appropriation(s)* $0 $100,000 $0
+FundingSource(s) GeneralFund
+PotentialCosts $0 $100,000 $0
+FundingSource(s) GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+METHODOLOGY
+This bill appropriates $100,000 from the General Fund to the Department of Agriculture, Markets, and Food
+for the biennium ending June 30, 2029, for distribution by the State Conservation Committee to the state's 10
+countyconservationdistrictstoimplementtheconservationdistrictclimateresiliencegrantprogram.
+Additionally, this bill also requires the State Conservation Committee to implement and administer the
+programforconservationdistrictsthathavemetannualfinancialreportingrequirements.
+SOURCE(S)
+None

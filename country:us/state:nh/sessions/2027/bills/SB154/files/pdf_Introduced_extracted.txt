@@ -1,0 +1,72 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB154-FN-ASINTRODUCED
+2027SESSION
+27-0898
+05/08
+154-FN
+SENATEBILL
+ANACT relativetofinancialeligibilityfortheMedicaresavingsprogram.
+SPONSORS: Sen.Telerski, Dist 13;Sen. McCarthy, Dist16; Sen. Prentiss,Dist 5; Sen. Perkins
+Kwoka, Dist 21; Sen. Watters, Dist 4; Rep. Weber, Ches. 5; Rep. Nagel, Belk. 6;
+Rep.Lucas,Graf.7;Rep.LaMontagne,Straf.17
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the department of health and human services to remove asset limits and
+increase income thresholds for the Medicare savings program and to submit any amendment to the
+stateMedicaidplanrequiredforimplementation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB154-FN-ASINTRODUCED
+27-0898
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT relativetofinancialeligibilityfortheMedicaresavingsprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactshallbeknownas"TheHelpforLowIncomeSeniorsAct".
+2 2 New Section; Financial Eligibility for Medicare Savings Program. Amend RSA 167 by
+3 insertingaftersection4-gthefollowingnewsection:
+4 167:4-h Medicare Savings Program. The department shall administer the Medicare savings
+5 program as described in 42 U.S.C. section 1396a(a)(10)(E) in accordance with federal law and this
+6 section.
+7 I. FinancialeligibilityfortheMedicaresavingsprogramshallinclude:
+8 (a) Aresourcedisregard,therebyeliminatingtheresourcetest;and
+9 (b) Income disregards so that a person with income that is no more than 185 percent of
+10 the federal poverty level is qualified as a qualified Medicare beneficiary and a person with income
+11 that is more than 185 percent and no more than 250 percent of the federal poverty level is qualified
+12 asaqualifiedindividual.
+13 II. The commissioner of the department of health and human services shall adopt rules
+14 under RSA 541-A relative to the Medicare savings program in accordance with the requirements of
+15 thissection.
+16 III. On or before November 1, 2027, the department of health and human services shall
+17 prepareand submit totheCentersfor Medicareand Medicaid Servicesanyamendments tothestate
+18 Medicaid plan necessary for implementation of the Medicare savings program, including eliminating
+19 thefinancialeligibilityresourcetestandincreasingthefinancialeligibilityincomelimitsasprovided
+20 inparagraphI.
+21 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+27-0898
+12/21/2026
+SB 154-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT relative to financial eligibility for the Medicare savings program.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+A complete fiscal note for this bill is not yet available as the Office is awaiting information from the
+Department of Health and Human Services. The Department was initially contacted on 11/24/2026 for a
+fiscal note worksheet, with follow-up contact made on 12/17/2026. When completed, the fiscal note will be
+forwardedtotheSenateClerk'sOffice.

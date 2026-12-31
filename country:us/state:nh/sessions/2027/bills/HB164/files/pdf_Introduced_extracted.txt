@@ -1,0 +1,81 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HB164-FN-ASINTRODUCED
+2027SESSION
+27-0135
+12/05
+164-FN
+HOUSEBILL
+ANACT increasingthespeedlimitonInterstate93betweentheMassachusettsborderand
+theInterstate89junction.
+SPONSORS: Rep.M.Pearson,Rock.34
+COMMITTEE: Transportation
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the maximum speed limit on Interstate 93 to 70 miles per hour between the
+MassachusettsborderandthejunctionwithInterstate89.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+HB164-FN-ASINTRODUCED
+27-0135
+12/05
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT increasingthespeedlimitonInterstate93betweentheMassachusettsborderand
+theInterstate89junction.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Rules of the Road; Speed Limitations; Basic Rule and Maximum Limits; Exceptions Added.
+2 AmendRSA265:60,II(f)toreadasfollows:
+3 (f) 65 miles an hour on the interstate system, the central New Hampshire turnpike and
+4 the eastern New Hampshire turnpike in locations where said highways are 4-lane divided highways
+5 orotherdividedhighwaysof4ormorelanes,exceptthatthespeedlimitontheportionof:
+6 (1) I-93frommilemarker45totheVermontbordershallbe70milesperhour;
+7 (2) I-93 from the Massachusetts border to mile marker 35 northbound shall
+8 be70milesperhour;and
+9 (3) I-93 from mile marker 35.2 southbound to the Massachusetts border shall
+10 be70milesperhour.
+11 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0135
+12/11/2026
+HB 164-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT increasing the speed limit on Interstate 93 between the Massachusetts
+border and the Interstate 89 junction.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf.
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

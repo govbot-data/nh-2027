@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB21-FN-ASINTRODUCED
+2027SESSION
+27-0293
+09/08
+21-FN
+SENATEBILL
+ANACT classifyingxylazineasascheduleIIIcontrolleddrug.
+SPONSORS: Sen.Gannon,Dist23;Sen.Abbas,Dist22;Sen.McConkey,Dist3;Sen.Rochefort,
+Dist 1; Sen. Watters, Dist 4; Rep. L. Miner, Rock. 7; Rep. M. Pearson, Rock. 34;
+Rep.Roy,Rock.31;Rep.Summers,Rock.20
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbillclassifiesxylazineasascheduleIIIcontrolleddrug.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB21-FN-ASINTRODUCED
+27-0293
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT classifyingxylazineasascheduleIIIcontrolleddrug.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Controlled Drug Act; Xylazine. Amend RSA 318-B by inserting after section 1-c
+2 thefollowingnewsection:
+3 318-B:1-d Xylazine.
+4 I. Notwithstanding the provisions of RSA 318-B:1-a, relative to scheduling by rulemaking of
+5 the commissioner of the department of health and human services, xylazine shall be scheduled as a
+6 scheduleIIIcontrolleddrug.
+7 II. Notwithstanding paragraph I, nothing in this section shall prevent any licensed
+8 veterinarian,asdefinedinRSA332-B:1,fromdoinganyofthefollowing:
+9 (a) Dispensing or prescribing for, or administering to, a nonhuman species of a drug
+10 containing xylazine that has been approved by the Secretary of Health and Human Services under
+11 section512oftheFederalFood,Drug,andCosmeticAct,21U.S.C.section360b.
+12 (b) Dispensing or prescribing for, or administering to, a nonhuman species that is
+13 permissible under section 512(a)(4) of the Federal Food, Drug, and Cosmetic Act, 21 U.S.C. section
+14 360b(a)(4).
+15 (c) Another use that is approved or permissible under the Federal Food, Drug, and
+16 CosmeticAct.
+17 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2028.
+
+27-0293
+11/13/2026
+SB 21-FN- Fiscal Note
+BILL AS INTRODUCED
+AN ACT classifyingxylazineasascheduleIIIcontrolleddrug.
+FiscalnotesarepreparedbytheOfficeofLegislativeBudgetAssistant,pursuanttoRSA14:44–47.
+QuestionsregardingfiscalnotesmaybedirectedtoLBA_FiscalNotes@gc.nh.gov.
+FISCALIMPACT
+Estimated State Impact
+FY2027 FY2028 FY2029 FY2030
+Revenue $0 $0 $0 $0
+RevenueFund None
+Appropriation(s)* $0 $0 $0 $0
+FundingSource None
+PotentialCosts Indeterminable
+FundingSource GeneralFund
+*Appropriation(s)=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2027 FY2028 FY2029 FY2030
+CountyRevenue $0 $0 $0 $0
+CountyPotentialCosts Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalPotentialCosts Indeterminable
+METHODOLOGY
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a penalty for
+violation.Therefore,this billmay have animpactonthe judicialandcorrectionalsystems,whichcouldaffect
+prosecution,incarceration,probation,andparolecosts,forthestate,aswellascountyandlocalgovernments.
+Asummaryofsuchcostscanbefoundat:
+https://gc.nh.gov/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+SOURCE(S)
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New Hampshire
+AssociationofCounties,andNewHampshireMunicipalAssociation

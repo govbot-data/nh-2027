@@ -1,0 +1,53 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB265 -ASINTRODUCED
+2027SESSION
+27-1354
+12/08
+265
+SENATEBILL
+ANACT clarifying that the authority of enforcement officers of the department of safety or
+law enforcement agents to demand the submission of certain documents relative
+totheenforcementofmotorcarrierrulesislimitedtocertaincircumstances.
+SPONSORS: Sen. Gannon, Dist 23; Sen. Birdsell, Dist 19; Sen. McLaughlin, Dist 9; Sen. Pearl,
+Dist 17; Sen. Webber, Dist 2; Rep. Harb, Rock. 20; Rep. Khan, Rock. 30; Rep. M.
+Pearson,Rock.34;Rep.Roy,Rock.31
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill clarifies that the authority of enforcement officers of the department of safety or law
+enforcement agents to demand the submission of certain documents relative to the enforcement of
+motor carrier rules is limited to the circumstances where such officers or agents are conducting a
+compliancereview,anewentrantsafetyaudit,oraninvestigation.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB265-ASINTRODUCED
+27-1354
+12/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Seven
+ANACT clarifying that the authority of enforcement officers of the department of safety or
+law enforcement agents to demand the submission of certain documents relative
+totheenforcementofmotorcarrierrulesislimitedtocertaincircumstances.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Safety Devices Required For Transporting; Motor Carriers; Equipment; Roadside Inspections;
+2 InspectionsLimited. AmendRSA266:72-a,V(b)toreadasfollows:
+3 (b) Every owner/operator of a motor carrier, or his or her authorized agent, shall submit
+4 accounts, books, records, memoranda, correspondence, and other documents for inspection, upon
+5 demand by any enforcement officer of the department of safety or other law enforcement agent
+6 certified to conduct truck inspections who in the course of enforcing the motor carrier rules is acting
+7 within the scope of his or her duties and authority, for the purpose of conducting a compliance
+8 review, new entrant safety audit, or investigation at the motor carrier's principal place of
+9 businessduringregularbusinesshours.
+10 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
