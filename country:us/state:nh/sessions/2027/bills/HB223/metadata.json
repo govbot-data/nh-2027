@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB223",
+  "title": "relative to the sale and lease of county-owned real property.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-nh-2027-hb223"
+    }
+  ],
+  "actions": [
+    {
+      "description": "To Be  Introduced 01/06/2027 and referred to Municipal and County Government",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T12:49:13Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Anita Burroughs",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Anita Burroughs\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Karel Crawford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Karel Crawford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Adam Heard",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Adam Heard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John MacDonald",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John MacDonald\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jim Maggiore",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jim Maggiore\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://gc.nh.gov/bill_Status/pdf.aspx?id=6266&q=billVersion",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0473&sy=2027&sortoption=&txtsessionyear=2027",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "LSR": "0473",
+    "_code": "1021"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:nh/government",
+    "name": "New Hampshire",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:nh"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-31T12:49:13Z"
+  }
+}
