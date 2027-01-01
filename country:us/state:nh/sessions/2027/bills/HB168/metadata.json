@@ -75,6 +75,7 @@
     "logs_latest_update": "2026-12-31T10:09:35Z",
     "text_extraction_latest_update": "2026-12-31T10:23:17.853678Z",
     "text_extraction_from_logs_update": "2026-12-31T10:09:35Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "nh/2027:2027-01-01-nh-map-text"
   }
 }
